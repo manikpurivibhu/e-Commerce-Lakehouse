@@ -1,0 +1,5852 @@
+{
+  "endpoint": "geolocation",
+  "page": 884,
+  "record_count": 835,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "85990",
+      "geolocation_lat": "-24.16458058612229",
+      "geolocation_lng": "-54.10324063647867",
+      "geolocation_city": "terra roxa",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85903",
+      "geolocation_lat": "-24.721130806962105",
+      "geolocation_lng": "-53.747385361627586",
+      "geolocation_city": "toledo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85950",
+      "geolocation_lat": "-24.277172663814934",
+      "geolocation_lng": "-53.83432548245854",
+      "geolocation_city": "palotina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85903",
+      "geolocation_lat": "-24.73090204312466",
+      "geolocation_lng": "-53.754358204211066",
+      "geolocation_city": "toledo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85950",
+      "geolocation_lat": "-24.289495876479137",
+      "geolocation_lng": "-53.84299522266801",
+      "geolocation_city": "palotina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85960",
+      "geolocation_lat": "-24.560400003355607",
+      "geolocation_lng": "-54.07255202091199",
+      "geolocation_city": "marechal c\u00e2ndido rondon",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.30663451154119",
+      "geolocation_lng": "-51.16454999999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314604821600437",
+      "geolocation_lng": "-51.166636289220385",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.300005493219327",
+      "geolocation_lng": "-51.16752260352587",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86049",
+      "geolocation_lat": "-23.36891478518663",
+      "geolocation_lng": "-51.15406074173358",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.314308766595612",
+      "geolocation_lng": "-51.119659856846035",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86058",
+      "geolocation_lat": "-23.348334768868305",
+      "geolocation_lng": "-51.210697538480616",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.326503549252777",
+      "geolocation_lng": "-51.122454800161606",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.31839640244674",
+      "geolocation_lng": "-51.224745561486465",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.362527183156548",
+      "geolocation_lng": "-51.15813509735721",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.306545499567303",
+      "geolocation_lng": "-51.153471419095155",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.32090779750426",
+      "geolocation_lng": "-51.15760695247892",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.309045999999995",
+      "geolocation_lng": "-51.16797041286276",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.363292042551095",
+      "geolocation_lng": "-51.1464824908819",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86049",
+      "geolocation_lat": "-23.37042415488478",
+      "geolocation_lng": "-51.15360681141435",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.304947270046764",
+      "geolocation_lng": "-51.20519766871963",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.30510513237932",
+      "geolocation_lng": "-51.20051303176763",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.302228544326464",
+      "geolocation_lng": "-51.16143341490801",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.292964885928182",
+      "geolocation_lng": "-51.15382096548856",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.285663979155043",
+      "geolocation_lng": "-51.18045084353287",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.297585859061133",
+      "geolocation_lng": "-51.198316531208135",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.30857924701369",
+      "geolocation_lng": "-51.196409511945205",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.303265034422026",
+      "geolocation_lng": "-51.18830821980504",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.298811879537244",
+      "geolocation_lng": "-51.15244442299031",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.350693931734682",
+      "geolocation_lng": "-51.16308555117244",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310026465722206",
+      "geolocation_lng": "-51.16552987679594",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.323840543849784",
+      "geolocation_lng": "-51.19324769917922",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.325326444630374",
+      "geolocation_lng": "-51.158433938397955",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.316208922273155",
+      "geolocation_lng": "-51.11121320098855",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.330789255179702",
+      "geolocation_lng": "-51.18499489937459",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.29898321426511",
+      "geolocation_lng": "-51.148631159847774",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.300330636966955",
+      "geolocation_lng": "-51.15304609270582",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.316182768398757",
+      "geolocation_lng": "-51.13811265980884",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.26404502553522",
+      "geolocation_lng": "-51.1416100799239",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.331043778111706",
+      "geolocation_lng": "-51.17743350000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.309902583386343",
+      "geolocation_lng": "-51.172848272548926",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.357633512987647",
+      "geolocation_lng": "-51.13515094048337",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.27415226886964",
+      "geolocation_lng": "-51.171848947024756",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33041554754996",
+      "geolocation_lng": "-51.17950350000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35559030556401",
+      "geolocation_lng": "-51.14622801283728",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.280367482796247",
+      "geolocation_lng": "-51.188884291727966",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.317397999999997",
+      "geolocation_lng": "-51.16796043839798",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.308298863725536",
+      "geolocation_lng": "-51.16924990564939",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.255320568959615",
+      "geolocation_lng": "-51.14744899417161",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.257298482110823",
+      "geolocation_lng": "-51.1710038381903",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.334060011304196",
+      "geolocation_lng": "-51.18112647612879",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.302428760616085",
+      "geolocation_lng": "-51.186114437099526",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.32094346070866",
+      "geolocation_lng": "-51.106077773789835",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.333696999999994",
+      "geolocation_lng": "-51.17619375",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34725214100632",
+      "geolocation_lng": "-51.15045275673721",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.315377097409037",
+      "geolocation_lng": "-51.14494497224309",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.363292425760253",
+      "geolocation_lng": "-51.14234103179628",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310948475474383",
+      "geolocation_lng": "-51.16211116763807",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.311950692509452",
+      "geolocation_lng": "-51.13072630985647",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.327236462741034",
+      "geolocation_lng": "-51.18165871289223",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.283798818111645",
+      "geolocation_lng": "-51.1502715",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.311991559111252",
+      "geolocation_lng": "-51.188538016047694",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.342255999999992",
+      "geolocation_lng": "-51.14887301774495",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.311601999999993",
+      "geolocation_lng": "-51.165540931184594",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.342768923541822",
+      "geolocation_lng": "-51.162586368207975",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.28394519900166",
+      "geolocation_lng": "-51.18480385457894",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.311565276992322",
+      "geolocation_lng": "-51.16921390564939",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.317888346565532",
+      "geolocation_lng": "-51.124277691846586",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.32689447792723",
+      "geolocation_lng": "-51.1579120284494",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.342966024438702",
+      "geolocation_lng": "-51.14564267583238",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34190508327077",
+      "geolocation_lng": "-51.1461614815339",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.322806999999997",
+      "geolocation_lng": "-51.16019146782833",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.318557344711184",
+      "geolocation_lng": "-51.17755380195063",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.320781664723867",
+      "geolocation_lng": "-51.1563225910324",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316508499567302",
+      "geolocation_lng": "-51.155991",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316516503462456",
+      "geolocation_lng": "-51.16486033236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.343416299122563",
+      "geolocation_lng": "-51.172416461474974",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.28497354287882",
+      "geolocation_lng": "-51.17842759478306",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34577710041851",
+      "geolocation_lng": "-51.181529120815256",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.310013499999997",
+      "geolocation_lng": "-51.210994500000005",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35322575617321",
+      "geolocation_lng": "-51.128959001333264",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86044",
+      "geolocation_lat": "-23.377058530291723",
+      "geolocation_lng": "-51.13484712020678",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.36631045414578",
+      "geolocation_lng": "-51.13702716959766",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.321179651428835",
+      "geolocation_lng": "-51.16023323890539",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.344644736821213",
+      "geolocation_lng": "-51.16172751443036",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.3337015",
+      "geolocation_lng": "-51.17618700000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.358099392751868",
+      "geolocation_lng": "-51.1435888198971",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.370579533181278",
+      "geolocation_lng": "-51.137603748542915",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.263893735839538",
+      "geolocation_lng": "-51.18150870269487",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.312868686075493",
+      "geolocation_lng": "-51.13516470581098",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.351764378036687",
+      "geolocation_lng": "-51.137420086184974",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.326254108416865",
+      "geolocation_lng": "-51.17956403752661",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.342758049973927",
+      "geolocation_lng": "-51.14619159201335",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.325885639188645",
+      "geolocation_lng": "-51.1691705688154",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.298002937272788",
+      "geolocation_lng": "-51.1511893842691",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.30651041020836",
+      "geolocation_lng": "-51.195946582722506",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.304571332794627",
+      "geolocation_lng": "-51.18549703872119",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310893536211033",
+      "geolocation_lng": "-51.15722383236192",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.311394968636396",
+      "geolocation_lng": "-51.16276293839797",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.334906617697524",
+      "geolocation_lng": "-51.1731170575287",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34866408381903",
+      "geolocation_lng": "-51.14820355438866",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.33047367461568",
+      "geolocation_lng": "-51.177157335604484",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.335533031363607",
+      "geolocation_lng": "-51.170750112095554",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332389267644963",
+      "geolocation_lng": "-51.17504089825084",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.352042460266116",
+      "geolocation_lng": "-51.14928181566694",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.327754463788956",
+      "geolocation_lng": "-51.15583333236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86077",
+      "geolocation_lat": "-23.27771716763806",
+      "geolocation_lng": "-51.17100304328015",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.336381792522396",
+      "geolocation_lng": "-51.17637417443649",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.26789834239597",
+      "geolocation_lng": "-51.201444169719736",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.261609492201334",
+      "geolocation_lng": "-51.18708154646319",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.317664858566403",
+      "geolocation_lng": "-51.2173677754145",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.327831556176555",
+      "geolocation_lng": "-51.18161740128924",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.357331124143585",
+      "geolocation_lng": "-51.18184789502082",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.25795336554321",
+      "geolocation_lng": "-51.15321467790985",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.309848486005965",
+      "geolocation_lng": "-51.16613302553523",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.28193075133742",
+      "geolocation_lng": "-51.18000242096855",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.26954597446478",
+      "geolocation_lng": "-51.16972143118461",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.293495256188958",
+      "geolocation_lng": "-51.197364764643076",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.328324000000002",
+      "geolocation_lng": "-51.11360775",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.302294312799322",
+      "geolocation_lng": "-51.18449426796129",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.31982808436729",
+      "geolocation_lng": "-51.177078262825404",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.29585885880823",
+      "geolocation_lng": "-51.165747578558396",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.309127000000004",
+      "geolocation_lng": "-51.170512108777324",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.341173828841598",
+      "geolocation_lng": "-51.16460713635705",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.281137906085274",
+      "geolocation_lng": "-51.11127951783484",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332788899458652",
+      "geolocation_lng": "-51.18518029051537",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.34947128192105",
+      "geolocation_lng": "-51.13827706638151",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31429128441452",
+      "geolocation_lng": "-51.19902891272113",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.25839473839377",
+      "geolocation_lng": "-51.147189738393784",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316263497085814",
+      "geolocation_lng": "-51.164013938397964",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.316076248842094",
+      "geolocation_lng": "-51.12066174016193",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332347729936348",
+      "geolocation_lng": "-51.176797339464954",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.27976440356915",
+      "geolocation_lng": "-51.18663590329226",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332383363489967",
+      "geolocation_lng": "-51.17507420915395",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.283378036336288",
+      "geolocation_lng": "-51.184123498864665",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.271289162661564",
+      "geolocation_lng": "-51.15658588993851",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.313268477927227",
+      "geolocation_lng": "-51.15749327699231",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.349501271112256",
+      "geolocation_lng": "-51.179956982485855",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.33478488769554",
+      "geolocation_lng": "-51.152924775431046",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.296297502752495",
+      "geolocation_lng": "-51.18570169059656",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.318922516158416",
+      "geolocation_lng": "-51.13479116472388",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.317173639188656",
+      "geolocation_lng": "-51.166723394540874",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.34199501182292",
+      "geolocation_lng": "-51.19379297845573",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.3048067485429",
+      "geolocation_lng": "-51.15892008713726",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.27745262724342",
+      "geolocation_lng": "-51.18205573327946",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.33193961143173",
+      "geolocation_lng": "-51.15498051679265",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33154037893919",
+      "geolocation_lng": "-51.174410558033664",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.322696087638803",
+      "geolocation_lng": "-51.11560632210353",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.325991522072766",
+      "geolocation_lng": "-51.15095083236193",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34513538338201",
+      "geolocation_lng": "-51.16334327982729",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.286941999999996",
+      "geolocation_lng": "-51.18048244287002",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.317163360811346",
+      "geolocation_lng": "-51.16927140954453",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.32100562753189",
+      "geolocation_lng": "-51.17422214152592",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.33472238190318",
+      "geolocation_lng": "-51.14522312378098",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.304545673308304",
+      "geolocation_lng": "-51.19078598007511",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.3291004346406",
+      "geolocation_lng": "-51.11494147626712",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.276828482110826",
+      "geolocation_lng": "-51.142270499999995",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313368702692333",
+      "geolocation_lng": "-51.169562146827964",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.299216666459532",
+      "geolocation_lng": "-51.16491011242246",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.35252787362012",
+      "geolocation_lng": "-51.14824673420069",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.36000448127411",
+      "geolocation_lng": "-51.140241996104855",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.352873903975944",
+      "geolocation_lng": "-51.14075990896762",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332542024367186",
+      "geolocation_lng": "-51.174417917654246",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.307700493219325",
+      "geolocation_lng": "-51.16898152553523",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.319626585800687",
+      "geolocation_lng": "-51.21623406880214",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.315703817233103",
+      "geolocation_lng": "-51.19384192314426",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.346000398003337",
+      "geolocation_lng": "-51.14742129629513",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.343390392148883",
+      "geolocation_lng": "-51.17458681279542",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31872947489747",
+      "geolocation_lng": "-51.16338444754456",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.30848191257429",
+      "geolocation_lng": "-51.17928044269715",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33752961726011",
+      "geolocation_lng": "-51.1707126444401",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31132188484694",
+      "geolocation_lng": "-51.20486582311344",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.285582783640454",
+      "geolocation_lng": "-51.185841184884346",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33105236505696",
+      "geolocation_lng": "-51.17743350000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.266251734744035",
+      "geolocation_lng": "-51.183426765255966",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.267600832361936",
+      "geolocation_lng": "-51.17701991286273",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.309709810868277",
+      "geolocation_lng": "-51.20531792577446",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.3192882923452",
+      "geolocation_lng": "-51.147289983666845",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.373701497634062",
+      "geolocation_lng": "-51.14523031681002",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33899035287582",
+      "geolocation_lng": "-51.171815143928846",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.319007581295708",
+      "geolocation_lng": "-51.13541698886819",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.312693169023042",
+      "geolocation_lng": "-51.19014598514059",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.306573495672176",
+      "geolocation_lng": "-51.1647615",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.321261933556848",
+      "geolocation_lng": "-51.13055493097068",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.319189115182635",
+      "geolocation_lng": "-51.17342238011417",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31070061616359",
+      "geolocation_lng": "-51.209779829043725",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.321967525967906",
+      "geolocation_lng": "-51.15482983236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.294709000000005",
+      "geolocation_lng": "-51.114588749999996",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34300162698362",
+      "geolocation_lng": "-51.144726809452436",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.330690223237745",
+      "geolocation_lng": "-51.177133969424",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.295236852835828",
+      "geolocation_lng": "-51.14929415857236",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.309793503462448",
+      "geolocation_lng": "-51.1702822456287",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31331952207277",
+      "geolocation_lng": "-51.167321025535216",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.312236809048414",
+      "geolocation_lng": "-51.1776009590571",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.256379718016014",
+      "geolocation_lng": "-51.15199324658101",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.333154370794663",
+      "geolocation_lng": "-51.152469495152566",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316830497085803",
+      "geolocation_lng": "-51.169182923971256",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.271922915389602",
+      "geolocation_lng": "-51.184030221559134",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.35382012190018",
+      "geolocation_lng": "-51.152979743698445",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.308901580904845",
+      "geolocation_lng": "-51.17423343839797",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.351216945397056",
+      "geolocation_lng": "-51.18165617300844",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.35364390414967",
+      "geolocation_lng": "-51.14866350479465",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.328476875832518",
+      "geolocation_lng": "-51.179230293950425",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.274804841557927",
+      "geolocation_lng": "-51.190107197526785",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29124863093689",
+      "geolocation_lng": "-51.134422601778844",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.31708009289257",
+      "geolocation_lng": "-51.11044689798711",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.26392",
+      "geolocation_lng": "-51.18082361988582",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34569014958225",
+      "geolocation_lng": "-51.181526636505644",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.309967434935523",
+      "geolocation_lng": "-51.17857168581569",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.327014586095732",
+      "geolocation_lng": "-51.118694065561705",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.323768659992016",
+      "geolocation_lng": "-51.17446693144442",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.264633411945535",
+      "geolocation_lng": "-51.144291124178686",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31902699999999",
+      "geolocation_lng": "-51.158873054388664",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.329976009068506",
+      "geolocation_lng": "-51.17447602474157",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.286005999999993",
+      "geolocation_lng": "-51.17836852698497",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31318864656554",
+      "geolocation_lng": "-51.210262038034614",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31169788765486",
+      "geolocation_lng": "-51.201210817247514",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.288875806461036",
+      "geolocation_lng": "-51.20611419384779",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.314415415552944",
+      "geolocation_lng": "-51.13337688779292",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.329411416584023",
+      "geolocation_lng": "-51.22630715815624",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.30529518408854",
+      "geolocation_lng": "-51.14147680759537",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.251910960874774",
+      "geolocation_lng": "-51.151929931848436",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.309172000000004",
+      "geolocation_lng": "-51.167912579923886",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.332148768538204",
+      "geolocation_lng": "-51.15435736482206",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.292295936991373",
+      "geolocation_lng": "-51.20515151906936",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310897889948812",
+      "geolocation_lng": "-51.16903127159007",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.3512744149923",
+      "geolocation_lng": "-51.14893623765936",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.33979990957331",
+      "geolocation_lng": "-51.13715674068657",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31256864924409",
+      "geolocation_lng": "-51.21007011890569",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.311132994171615",
+      "geolocation_lng": "-51.208602212880116",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.291688791851726",
+      "geolocation_lng": "-51.20263960961405",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.27016583236194",
+      "geolocation_lng": "-51.14532139454088",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.31862312193163",
+      "geolocation_lng": "-51.18903576165961",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.296554525102533",
+      "geolocation_lng": "-51.15478033236192",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.30216729724742",
+      "geolocation_lng": "-51.13554806105377",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.320187077990653",
+      "geolocation_lng": "-51.157593561602035",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.363701939318556",
+      "geolocation_lng": "-51.15610505438009",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.315957497085805",
+      "geolocation_lng": "-51.16791309824576",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.3323769945756",
+      "geolocation_lng": "-51.177645529934246",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31133832265305",
+      "geolocation_lng": "-51.21394103830922",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.28792822763022",
+      "geolocation_lng": "-51.177009280690044",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.3077104676841",
+      "geolocation_lng": "-51.168563580904845",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.325965562452517",
+      "geolocation_lng": "-51.221968336356476",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.28503439449248",
+      "geolocation_lng": "-51.19955760480893",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.318750503848637",
+      "geolocation_lng": "-51.12594449540207",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.26062993106124",
+      "geolocation_lng": "-51.13956012083659",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.307766513994036",
+      "geolocation_lng": "-51.13700116763806",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.348550154096525",
+      "geolocation_lng": "-51.17360371885728",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.291844801671672",
+      "geolocation_lng": "-51.119435437237854",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.295726671100514",
+      "geolocation_lng": "-51.19830759616827",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.35160849034485",
+      "geolocation_lng": "-51.17104729534187",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310890900831904",
+      "geolocation_lng": "-51.16533003977134",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.326143165083792",
+      "geolocation_lng": "-51.18154692730246",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332488309579844",
+      "geolocation_lng": "-51.1760693761718",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.352208500432685",
+      "geolocation_lng": "-51.1696217514571",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.327997507110805",
+      "geolocation_lng": "-51.12613759700546",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.33733767264969",
+      "geolocation_lng": "-51.18580347584897",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.310740178746567",
+      "geolocation_lng": "-51.19715979574688",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.33911074686946",
+      "geolocation_lng": "-51.13674812366541",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323679999999996",
+      "geolocation_lng": "-51.160133054388666",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.342750580904834",
+      "geolocation_lng": "-51.14726156160203",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316517477927224",
+      "geolocation_lng": "-51.16456333236192",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.32592371700978",
+      "geolocation_lng": "-51.22443019247385",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.303559165127893",
+      "geolocation_lng": "-51.20674298069719",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.321944759651398",
+      "geolocation_lng": "-51.11065268344975",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.315393927525733",
+      "geolocation_lng": "-51.15565024864026",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.252004136274454",
+      "geolocation_lng": "-51.14090291286274",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.314896000000005",
+      "geolocation_lng": "-51.153830587137236",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.29441963670715",
+      "geolocation_lng": "-51.14351563835193",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.337091143199352",
+      "geolocation_lng": "-51.13377329571821",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.28607468997063",
+      "geolocation_lng": "-51.11658377130816",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29440555798659",
+      "geolocation_lng": "-51.12227704345074",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.27908352674331",
+      "geolocation_lng": "-51.18656191024824",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.30139072857625",
+      "geolocation_lng": "-51.1856250588034",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.30642752510253",
+      "geolocation_lng": "-51.17106966180967",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.30528500582838",
+      "geolocation_lng": "-51.176953365687446",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.325762938140176",
+      "geolocation_lng": "-51.11673292657284",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.33007001754893",
+      "geolocation_lng": "-51.13400682164782",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.309785477927225",
+      "geolocation_lng": "-51.15879972300769",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.258852863725533",
+      "geolocation_lng": "-51.14518359824574",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.335649633360266",
+      "geolocation_lng": "-51.1458325943506",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31769380784031",
+      "geolocation_lng": "-51.16259723389859",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.368000499999997",
+      "geolocation_lng": "-51.15430125",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.29197957131299",
+      "geolocation_lng": "-51.215550098012024",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.350151408728607",
+      "geolocation_lng": "-51.16286580550133",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.291028449362237",
+      "geolocation_lng": "-51.153969913266764",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.33264904968546",
+      "geolocation_lng": "-51.11225407617298",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.337626280395224",
+      "geolocation_lng": "-51.17588485606488",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.263947201436658",
+      "geolocation_lng": "-51.18563033149629",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.265972000000005",
+      "geolocation_lng": "-51.158491612672464",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332377005941932",
+      "geolocation_lng": "-51.17764520528337",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.255395500432687",
+      "geolocation_lng": "-51.134084779906516",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.305041387731553",
+      "geolocation_lng": "-51.13140011988583",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332556975632823",
+      "geolocation_lng": "-51.17321758234573",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.329215000000005",
+      "geolocation_lng": "-51.18038297349331",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31068220290256",
+      "geolocation_lng": "-51.15771071324625",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.293909499567302",
+      "geolocation_lng": "-51.16355019317328",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.303295717514857",
+      "geolocation_lng": "-51.16142771751484",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.311724473201206",
+      "geolocation_lng": "-51.170486473201215",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31049391035259",
+      "geolocation_lng": "-51.162704130994335",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.32418896721187",
+      "geolocation_lng": "-51.21536411756257",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.321552720237722",
+      "geolocation_lng": "-51.16686692977097",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.3143988430817",
+      "geolocation_lng": "-51.19906781102269",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.260241482110825",
+      "geolocation_lng": "-51.16697061226844",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.287752449362237",
+      "geolocation_lng": "-51.20491497890816",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33492037617179",
+      "geolocation_lng": "-51.176189690420166",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33236676710924",
+      "geolocation_lng": "-51.176056161680336",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.338076046186657",
+      "geolocation_lng": "-51.1429443807016",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.30805559062836",
+      "geolocation_lng": "-51.20271213820769",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332367082685977",
+      "geolocation_lng": "-51.176055860124464",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.280187317894427",
+      "geolocation_lng": "-51.143646499053524",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.32381596254821",
+      "geolocation_lng": "-51.14229042105706",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310885510675813",
+      "geolocation_lng": "-51.15955469608747",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.35194878405928",
+      "geolocation_lng": "-51.171970898506146",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.318696442120228",
+      "geolocation_lng": "-51.21724008713724",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.3112552649391",
+      "geolocation_lng": "-51.13747628048206",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.30689847521437",
+      "geolocation_lng": "-51.18057966043283",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86077",
+      "geolocation_lat": "-23.278185167638057",
+      "geolocation_lng": "-51.171012105459106",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33426612948585",
+      "geolocation_lng": "-51.17460198496812",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.298489398551595",
+      "geolocation_lng": "-51.176040585204",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.321209493219325",
+      "geolocation_lng": "-51.13732049999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.327918101612504",
+      "geolocation_lng": "-51.12119926648091",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.26037683847878",
+      "geolocation_lng": "-51.156100262969616",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.302800660828733",
+      "geolocation_lng": "-51.20840986121539",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332895884817365",
+      "geolocation_lng": "-51.1745204422931",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.352102520427106",
+      "geolocation_lng": "-51.14916622307752",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.32917935307839",
+      "geolocation_lng": "-51.17540006454487",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.319216502914188",
+      "geolocation_lng": "-51.16150296003805",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.338486950026077",
+      "geolocation_lng": "-51.13596079863239",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.287762876478826",
+      "geolocation_lng": "-51.20215438452891",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.328678982136882",
+      "geolocation_lng": "-51.1148602959593",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.370316859280727",
+      "geolocation_lng": "-51.139424308083825",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.33110101941838",
+      "geolocation_lng": "-51.111121233135215",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.335136811799735",
+      "geolocation_lng": "-51.17620617803873",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.314092128128713",
+      "geolocation_lng": "-51.19494103982974",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.295623687777592",
+      "geolocation_lng": "-51.18287977782903",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.318039972560193",
+      "geolocation_lng": "-51.14317864530549",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.333340497114463",
+      "geolocation_lng": "-51.147112615182635",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.327179607536582",
+      "geolocation_lng": "-51.12504221634258",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.339098150729843",
+      "geolocation_lng": "-51.146648402446736",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.335142893468166",
+      "geolocation_lng": "-51.181171737768395",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.300732106844094",
+      "geolocation_lng": "-51.20500146823235",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.35014638292092",
+      "geolocation_lng": "-51.14831150096817",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.282853158742288",
+      "geolocation_lng": "-51.201430841305886",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86044",
+      "geolocation_lat": "-23.389114483495806",
+      "geolocation_lng": "-51.139060674303174",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.29834559755326",
+      "geolocation_lng": "-51.181095489583974",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.30911811518264",
+      "geolocation_lng": "-51.15634407602874",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.285195788821582",
+      "geolocation_lng": "-51.181510992354276",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31469325477531",
+      "geolocation_lng": "-51.21329214680604",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.307446661117194",
+      "geolocation_lng": "-51.17940202651616",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.28646919136703",
+      "geolocation_lng": "-51.206505145766364",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.33410105233835",
+      "geolocation_lng": "-51.1796405930302",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31605738773155",
+      "geolocation_lng": "-51.16152042007611",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.328484706049586",
+      "geolocation_lng": "-51.17839637583253",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.284194463788957",
+      "geolocation_lng": "-51.18638332944775",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.327983535536134",
+      "geolocation_lng": "-51.19399938514996",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.312278938109507",
+      "geolocation_lng": "-51.19373292827042",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33345355981302",
+      "geolocation_lng": "-51.17614007545184",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31171512152075",
+      "geolocation_lng": "-51.16268081654434",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.32759973767863",
+      "geolocation_lng": "-51.19133737726534",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.309794521207397",
+      "geolocation_lng": "-51.158182332361946",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86067",
+      "geolocation_lat": "-23.292275260055433",
+      "geolocation_lng": "-51.22279967583238",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.302192641958612",
+      "geolocation_lng": "-51.19201723884803",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.306631463788968",
+      "geolocation_lng": "-51.15615241326677",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.339178479978436",
+      "geolocation_lng": "-51.163910689130695",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.25637549624909",
+      "geolocation_lng": "-51.144219220093476",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.333443669167274",
+      "geolocation_lng": "-51.176150133735646",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.258396240980865",
+      "geolocation_lng": "-51.14614427712626",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.30832130941201",
+      "geolocation_lng": "-51.20195924823056",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.32783060283338",
+      "geolocation_lng": "-51.1815900631599",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.362948365321525",
+      "geolocation_lng": "-51.150744",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.31865312712786",
+      "geolocation_lng": "-51.17895247129077",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.31478025618895",
+      "geolocation_lng": "-51.136736599919196",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.26682773447642",
+      "geolocation_lng": "-51.192792328081545",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31035027699232",
+      "geolocation_lng": "-51.16915157271053",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31417346543374",
+      "geolocation_lng": "-51.19743316097297",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.327918101612504",
+      "geolocation_lng": "-51.12119926648091",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.321824492353944",
+      "geolocation_lng": "-51.13710172883606",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.25869061226845",
+      "geolocation_lng": "-51.147210091032385",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.30545753621103",
+      "geolocation_lng": "-51.15444244463038",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.304957517889168",
+      "geolocation_lng": "-51.134580251457095",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.318316136274465",
+      "geolocation_lng": "-51.15633155049351",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.307754220466887",
+      "geolocation_lng": "-51.17485782596468",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.287823391078437",
+      "geolocation_lng": "-51.20389347890818",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314904999999996",
+      "geolocation_lng": "-51.16798293839798",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.26527952510254",
+      "geolocation_lng": "-51.14058299999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.306977583386338",
+      "geolocation_lng": "-51.17681306564139",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.312924843730244",
+      "geolocation_lng": "-51.11745723203871",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.293116503298542",
+      "geolocation_lng": "-51.133189468935505",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.263373492971347",
+      "geolocation_lng": "-51.17350403542685",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.362744818771933",
+      "geolocation_lng": "-51.14527730169082",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.3119791829015",
+      "geolocation_lng": "-51.1737402818684",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.304822201511822",
+      "geolocation_lng": "-51.17250864974889",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.28751811408612",
+      "geolocation_lng": "-51.12464728489815",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.30737602276527",
+      "geolocation_lng": "-51.14716460462239",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.358462300194187",
+      "geolocation_lng": "-51.14481813835653",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.294025323907817",
+      "geolocation_lng": "-51.19980681294354",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323051507646053",
+      "geolocation_lng": "-51.153200999999996",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31553449653755",
+      "geolocation_lng": "-51.167429413266774",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.309632742079394",
+      "geolocation_lng": "-51.20452029810741",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86078",
+      "geolocation_lat": "-23.27397904633858",
+      "geolocation_lng": "-51.156956781983986",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.28858912881058",
+      "geolocation_lng": "-51.18680920652108",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.30231147515726",
+      "geolocation_lng": "-51.17900216276197",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.268770193173278",
+      "geolocation_lng": "-51.14525358713723",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.269302083819028",
+      "geolocation_lng": "-51.18146261988583",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33288599417162",
+      "geolocation_lng": "-51.17457039843602",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.319530999999998",
+      "geolocation_lng": "-51.158872598245765",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.32625612738765",
+      "geolocation_lng": "-51.136686320964984",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.317052587644643",
+      "geolocation_lng": "-51.13503378872553",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.30873312585723",
+      "geolocation_lng": "-51.181719888875506",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.311312292804022",
+      "geolocation_lng": "-51.198040113682076",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.306635507646046",
+      "geolocation_lng": "-51.16975152844941",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.322213000000005",
+      "geolocation_lng": "-51.16013405049352",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.284627378168032",
+      "geolocation_lng": "-51.21154761451455",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.327037900917528",
+      "geolocation_lng": "-51.18225719095159",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.340410147523176",
+      "geolocation_lng": "-51.13769556257635",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.281937272489067",
+      "geolocation_lng": "-51.19582472854404",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31043199999999",
+      "geolocation_lng": "-51.16554242397124",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.334090719040038",
+      "geolocation_lng": "-51.15352618878522",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.328783281724178",
+      "geolocation_lng": "-51.18258981917595",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313494819031735",
+      "geolocation_lng": "-51.170522648536796",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.319630812018517",
+      "geolocation_lng": "-51.16631260210039",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.31065007004162",
+      "geolocation_lng": "-51.17899816952285",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86058",
+      "geolocation_lat": "-23.362901559792856",
+      "geolocation_lng": "-51.206461440840954",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86057",
+      "geolocation_lat": "-23.320838002481505",
+      "geolocation_lng": "-51.19884817262972",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.325929748542904",
+      "geolocation_lng": "-51.16772994229311",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.335319660568935",
+      "geolocation_lng": "-51.15583450637662",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.34784191393462",
+      "geolocation_lng": "-51.19887238915267",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.26876747288426",
+      "geolocation_lng": "-51.179790527115735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316563522649687",
+      "geolocation_lng": "-51.16980094463037",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.322005727990806",
+      "geolocation_lng": "-51.15641735067626",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.32679606300181",
+      "geolocation_lng": "-51.118476236537816",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86057",
+      "geolocation_lat": "-23.321547856256498",
+      "geolocation_lng": "-51.21001212188578",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.316646657248267",
+      "geolocation_lng": "-51.13956645073926",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.266143734794216",
+      "geolocation_lng": "-51.171137265205765",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33253314835099",
+      "geolocation_lng": "-51.17446758147525",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.3130682445322",
+      "geolocation_lng": "-51.13701161933758",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.26196347283872",
+      "geolocation_lng": "-51.139551527161274",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.336279934655984",
+      "geolocation_lng": "-51.217088109262455",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.309873999999994",
+      "geolocation_lng": "-51.13173260156397",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86049",
+      "geolocation_lat": "-23.37133186678396",
+      "geolocation_lng": "-51.15286888954921",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.294752171563122",
+      "geolocation_lng": "-51.12273464635417",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.32191747792722",
+      "geolocation_lng": "-51.15471227699231",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.31823306184044",
+      "geolocation_lng": "-51.14946679635138",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.333463479605644",
+      "geolocation_lng": "-51.15392547403677",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.328277325029386",
+      "geolocation_lng": "-51.16778002667486",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.281504500432693",
+      "geolocation_lng": "-51.19717117055225",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.311696389404997",
+      "geolocation_lng": "-51.2013587946217",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.305454632812",
+      "geolocation_lng": "-51.13140309299429",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.257307190488593",
+      "geolocation_lng": "-51.152213133547626",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310783534277785",
+      "geolocation_lng": "-51.15637188011416",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.30112899748984",
+      "geolocation_lng": "-51.199461173870475",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29169249235395",
+      "geolocation_lng": "-51.12644319317329",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.309785477927225",
+      "geolocation_lng": "-51.15574286081136",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.332074633071812",
+      "geolocation_lng": "-51.15540950957929",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.301820749927877",
+      "geolocation_lng": "-51.20314151304175",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316564518754554",
+      "geolocation_lng": "-51.17000344463037",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.306424212880128",
+      "geolocation_lng": "-51.19751858228981",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.297032349406003",
+      "geolocation_lng": "-51.20434593995509",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.274984377192798",
+      "geolocation_lng": "-51.14855836403526",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316992999999997",
+      "geolocation_lng": "-51.167962427866385",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.334083537992186",
+      "geolocation_lng": "-51.18029081313158",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29910047489746",
+      "geolocation_lng": "-51.135169384817345",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.317082119078883",
+      "geolocation_lng": "-51.19004447682952",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.27671863661448",
+      "geolocation_lng": "-51.18800041122314",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.327833506780667",
+      "geolocation_lng": "-51.16911363918865",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.3038205323159",
+      "geolocation_lng": "-51.149114224536895",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.26878033527612",
+      "geolocation_lng": "-51.14472353996196",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312717497085814",
+      "geolocation_lng": "-51.1692833951178",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.29016943851354",
+      "geolocation_lng": "-51.119265100755925",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.306652900369265",
+      "geolocation_lng": "-51.205259917161904",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.25278286832649",
+      "geolocation_lng": "-51.15950479612038",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.325555812943552",
+      "geolocation_lng": "-51.134115508482765",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.286934573251838",
+      "geolocation_lng": "-51.15581539032724",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.287261653326908",
+      "geolocation_lng": "-51.22650884525944",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.32191767274644",
+      "geolocation_lng": "-51.10950156193657",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.343360536449648",
+      "geolocation_lng": "-51.16976330272579",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.292050311962598",
+      "geolocation_lng": "-51.19905062476191",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.30685972300768",
+      "geolocation_lng": "-51.17380046393318",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.36579723078001",
+      "geolocation_lng": "-51.1339753543564",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.32397294422635",
+      "geolocation_lng": "-51.14328987719997",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.322960708354216",
+      "geolocation_lng": "-51.153275065002504",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31973647071386",
+      "geolocation_lng": "-51.15318316763805",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.32224304830049",
+      "geolocation_lng": "-51.16716509351388",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.29207851788917",
+      "geolocation_lng": "-51.15880358381904",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31887225007211",
+      "geolocation_lng": "-51.16482270384909",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.330468345940986",
+      "geolocation_lng": "-51.17715033734486",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316822000000002",
+      "geolocation_lng": "-51.15255353996194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.354735543424397",
+      "geolocation_lng": "-51.12999863336026",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.3149412514571",
+      "geolocation_lng": "-51.166672572133606",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.323001636418685",
+      "geolocation_lng": "-51.16484387870051",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.35206693311168",
+      "geolocation_lng": "-51.17485545750335",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.255441360811343",
+      "geolocation_lng": "-51.14772205438868",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.296988232840913",
+      "geolocation_lng": "-51.110562699323935",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.288190114501305",
+      "geolocation_lng": "-51.22560092093173",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.346803591569852",
+      "geolocation_lng": "-51.14341972819762",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31650750346245",
+      "geolocation_lng": "-51.160734167638054",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.28853251788917",
+      "geolocation_lng": "-51.18590311809683",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.263493472848428",
+      "geolocation_lng": "-51.141033972848426",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.293241999999992",
+      "geolocation_lng": "-51.162819923971234",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.318308910006007",
+      "geolocation_lng": "-51.16458354379789",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.324012315859797",
+      "geolocation_lng": "-51.17421491771205",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.320619999999995",
+      "geolocation_lng": "-51.126696",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.278881294844822",
+      "geolocation_lng": "-51.17585823840474",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310790658895485",
+      "geolocation_lng": "-51.15890111267248",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.276693126839405",
+      "geolocation_lng": "-51.17906170858096",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33063810140176",
+      "geolocation_lng": "-51.173254925335705",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.261750664723877",
+      "geolocation_lng": "-51.17697288011416",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.275693197668783",
+      "geolocation_lng": "-51.179781985964325",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35959627398504",
+      "geolocation_lng": "-51.140812655477866",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.300777482110828",
+      "geolocation_lng": "-51.16764225437129",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.315823565572078",
+      "geolocation_lng": "-51.11293789513573",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.29707316699161",
+      "geolocation_lng": "-51.2037954341227",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316209999999998",
+      "geolocation_lng": "-51.160203909544514",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.289658287275543",
+      "geolocation_lng": "-51.18745533105351",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31089247792723",
+      "geolocation_lng": "-51.16210183236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.265240269025245",
+      "geolocation_lng": "-51.14025594257171",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.321832224248432",
+      "geolocation_lng": "-51.145176992498186",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.300759587021677",
+      "geolocation_lng": "-51.1532553055573",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.32265048281132",
+      "geolocation_lng": "-51.13889864279901",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.258463255612035",
+      "geolocation_lng": "-51.16528682598529",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316505513994027",
+      "geolocation_lng": "-51.15714299999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.31737094754457",
+      "geolocation_lng": "-51.14400090233117",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.325640847625383",
+      "geolocation_lng": "-51.130924261988675",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314211999999998",
+      "geolocation_lng": "-51.16672391286275",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.319638412718515",
+      "geolocation_lng": "-51.17820324008878",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.268424499999995",
+      "geolocation_lng": "-51.1896815271138",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.269549752591438",
+      "geolocation_lng": "-51.17755141394821",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35904907744239",
+      "geolocation_lng": "-51.13046711353787",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.2821740954812",
+      "geolocation_lng": "-51.12809378996063",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.285816024554244",
+      "geolocation_lng": "-51.15765528364332",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.302932238107136",
+      "geolocation_lng": "-51.1788620238428",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.306562503462448",
+      "geolocation_lng": "-51.16091441909515",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.3209114565756",
+      "geolocation_lng": "-51.159612913266784",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.316604008338544",
+      "geolocation_lng": "-51.1830320405102",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313296992391876",
+      "geolocation_lng": "-51.16657484363367",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310530497085807",
+      "geolocation_lng": "-51.16798090564938",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.349184241902186",
+      "geolocation_lng": "-51.14892559155846",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312043713440975",
+      "geolocation_lng": "-51.16156578655901",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.320349566601006",
+      "geolocation_lng": "-51.116762143228776",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.264163419095155",
+      "geolocation_lng": "-51.14826107992388",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.255904510675816",
+      "geolocation_lng": "-51.168689329447744",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.3303959410949",
+      "geolocation_lng": "-51.17653028359132",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.319125999999997",
+      "geolocation_lng": "-51.15760055049352",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.302827",
+      "geolocation_lng": "-51.161489999999986",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.32687049999999",
+      "geolocation_lng": "-51.185004750000004",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.320834513994026",
+      "geolocation_lng": "-51.15680044463039",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34033425313053",
+      "geolocation_lng": "-51.14403909813019",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31442518172564",
+      "geolocation_lng": "-51.19693666605609",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.319403605891804",
+      "geolocation_lng": "-51.179282988631684",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.362770228403377",
+      "geolocation_lng": "-51.145618216631036",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.32239401489446",
+      "geolocation_lng": "-51.110029871439515",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.306084512499364",
+      "geolocation_lng": "-51.16919947492443",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310982507646056",
+      "geolocation_lng": "-51.16891008090485",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.268733500432692",
+      "geolocation_lng": "-51.17095227407813",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.333036133504496",
+      "geolocation_lng": "-51.11066408338634",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.332248502914183",
+      "geolocation_lng": "-51.16899005049353",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316831419095152",
+      "geolocation_lng": "-51.15387993839797",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.329198912242592",
+      "geolocation_lng": "-51.12129684391729",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.315514463788965",
+      "geolocation_lng": "-51.16117402553522",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.27484074950646",
+      "geolocation_lng": "-51.18601937729965",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.24513728319722",
+      "geolocation_lng": "-51.15720371884848",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.285302183713",
+      "geolocation_lng": "-51.147883845176274",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.300971491257428",
+      "geolocation_lng": "-51.14466309103239",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.3725536994057",
+      "geolocation_lng": "-51.136841122251774",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.2779205434244",
+      "geolocation_lng": "-51.12397344754456",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312142533181266",
+      "geolocation_lng": "-51.16866202553521",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.351524112033477",
+      "geolocation_lng": "-51.150124572299596",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.295402753274768",
+      "geolocation_lng": "-51.18374874937961",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310994095106942",
+      "geolocation_lng": "-51.1620532473744",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.3192929985514",
+      "geolocation_lng": "-51.12033736854943",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86078",
+      "geolocation_lat": "-23.277361458768485",
+      "geolocation_lng": "-51.155291198628106",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.354489358301194",
+      "geolocation_lng": "-51.14245277797326",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.323528540654436",
+      "geolocation_lng": "-51.16527174992789",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.288287696058813",
+      "geolocation_lng": "-51.12686573189448",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.37059842602006",
+      "geolocation_lng": "-51.13245491494022",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.30523526005544",
+      "geolocation_lng": "-51.19950432416762",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.311735994171613",
+      "geolocation_lng": "-51.16674394561133",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.30900852207277",
+      "geolocation_lng": "-51.142421771163924",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.313050664723875",
+      "geolocation_lng": "-51.15765108713725",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.291560372468112",
+      "geolocation_lng": "-51.14315079629514",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.334862114663036",
+      "geolocation_lng": "-51.175236185671466",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.33397554954124",
+      "geolocation_lng": "-51.14456006881538",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.33290265251885",
+      "geolocation_lng": "-51.15289761783701",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.310306209420038",
+      "geolocation_lng": "-51.13178570899826",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.30980648514058",
+      "geolocation_lng": "-51.16859044463038",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.315207587078245",
+      "geolocation_lng": "-51.20035620146986",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86079",
+      "geolocation_lat": "-23.285892354770517",
+      "geolocation_lng": "-51.157309171085906",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.305024436291845",
+      "geolocation_lng": "-51.20211868111249",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34223533072037",
+      "geolocation_lng": "-51.16438853448103",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313299543424392",
+      "geolocation_lng": "-51.16457152553522",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.31601906059539",
+      "geolocation_lng": "-51.12310774947706",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.30860233888281",
+      "geolocation_lng": "-51.17810348791055",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.295068474897466",
+      "geolocation_lng": "-51.19289044463039",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.29660638109954",
+      "geolocation_lng": "-51.1483189923302",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.295461601618005",
+      "geolocation_lng": "-51.20364582628894",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.283449160713158",
+      "geolocation_lng": "-51.11629000998331",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312129467684098",
+      "geolocation_lng": "-51.16472999999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314094999999995",
+      "geolocation_lng": "-51.16792255438867",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.247256799324894",
+      "geolocation_lng": "-51.145198444486155",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86067",
+      "geolocation_lat": "-23.292606159449733",
+      "geolocation_lng": "-51.22402594081005",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.329828000288888",
+      "geolocation_lng": "-51.11311299369634",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314014",
+      "geolocation_lng": "-51.16672047114656",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.327762207051745",
+      "geolocation_lng": "-51.14334245686405",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.251777257801667",
+      "geolocation_lng": "-51.173834567476185",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.3475975",
+      "geolocation_lng": "-51.19205400000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.351539835703765",
+      "geolocation_lng": "-51.15824965775548",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.32383333527612",
+      "geolocation_lng": "-51.16921009435061",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.35479651424158",
+      "geolocation_lng": "-51.14927817663942",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.294887710254397",
+      "geolocation_lng": "-51.174579058572256",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.308984906745902",
+      "geolocation_lng": "-51.17744309590849",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.321976800623176",
+      "geolocation_lng": "-51.17476353740864",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.310859112202497",
+      "geolocation_lng": "-51.15804886402816",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.263677",
+      "geolocation_lng": "-51.14216409824574",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.3230808778638",
+      "geolocation_lng": "-51.144587380806655",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.305246762709828",
+      "geolocation_lng": "-51.18270833709379",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316174502914194",
+      "geolocation_lng": "-51.16146209045548",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.321583000000004",
+      "geolocation_lng": "-51.15515346003805",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.30160572780459",
+      "geolocation_lng": "-51.17155006480842",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.316317497085805",
+      "geolocation_lng": "-51.16153145282468",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.32689750678067",
+      "geolocation_lng": "-51.15651202553522",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.270498558716923",
+      "geolocation_lng": "-51.15765308095582",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.326244528997677",
+      "geolocation_lng": "-51.15586008090483",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.315543748542908",
+      "geolocation_lng": "-51.157673935079735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.352628370854212",
+      "geolocation_lng": "-51.17992553985298",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.300629636773962",
+      "geolocation_lng": "-51.14274433363902",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.321961019132218",
+      "geolocation_lng": "-51.19176455334801",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.35787396324859",
+      "geolocation_lng": "-51.149292454214475",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.326842613941885",
+      "geolocation_lng": "-51.186980523197946",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.331543323234385",
+      "geolocation_lng": "-51.174385747992545",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.260164573412602",
+      "geolocation_lng": "-51.13785625854273",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323554",
+      "geolocation_lng": "-51.156381420076094",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.316113458925688",
+      "geolocation_lng": "-51.18401561121988",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.347990780373852",
+      "geolocation_lng": "-51.16543729706256",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.306550963619127",
+      "geolocation_lng": "-51.1694136189566",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.329506889778138",
+      "geolocation_lng": "-51.17450075749379",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.311934528997668",
+      "geolocation_lng": "-51.155770332361925",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.324838549252775",
+      "geolocation_lng": "-51.12178430016162",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.357254966962948",
+      "geolocation_lng": "-51.15189491199737",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.321456999999995",
+      "geolocation_lng": "-51.151560717992695",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.303183950602985",
+      "geolocation_lng": "-51.183794719805036",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.285808725652494",
+      "geolocation_lng": "-51.1782487256525",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86066",
+      "geolocation_lat": "-23.31484356454836",
+      "geolocation_lng": "-51.21704190931677",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.314904999999996",
+      "geolocation_lng": "-51.16552195671984",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34768497491963",
+      "geolocation_lng": "-51.145348598207015",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.3121544565756",
+      "geolocation_lng": "-51.169931276992315",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.305980858732134",
+      "geolocation_lng": "-51.17685705279979",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312735329447747",
+      "geolocation_lng": "-51.166672094350595",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.298117707167318",
+      "geolocation_lng": "-51.2038882542557",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.294329219848915",
+      "geolocation_lng": "-51.19941473857017",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.24735941326678",
+      "geolocation_lng": "-51.13867338011416",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34628945628714",
+      "geolocation_lng": "-51.14978118927814",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29510446681872",
+      "geolocation_lng": "-51.13613233236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.35963753659685",
+      "geolocation_lng": "-51.15594229588781",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.314005502914185",
+      "geolocation_lng": "-51.16148141286274",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.330681958912873",
+      "geolocation_lng": "-51.161926066045424",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.251779020543566",
+      "geolocation_lng": "-51.15107716305044",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.31082204884875",
+      "geolocation_lng": "-51.18005214308378",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.31719198418829",
+      "geolocation_lng": "-51.11595291716191",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.316837533004968",
+      "geolocation_lng": "-51.119568065484415",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.313311420682446",
+      "geolocation_lng": "-51.20249304198491",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.313859416613656",
+      "geolocation_lng": "-51.12494913044608",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.308762471579247",
+      "geolocation_lng": "-51.167402276992306",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.32834067943905",
+      "geolocation_lng": "-51.15379831002935",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34907303962282",
+      "geolocation_lng": "-51.16537674991668",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.323029024150234",
+      "geolocation_lng": "-51.16751556895963",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86044",
+      "geolocation_lat": "-23.38535192530767",
+      "geolocation_lng": "-51.12422135415818",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323006477927226",
+      "geolocation_lng": "-51.15864149999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35855361666725",
+      "geolocation_lng": "-51.14470879889535",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31435747792722",
+      "geolocation_lng": "-51.16720050000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.326298800998334",
+      "geolocation_lng": "-51.1301124311846",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.328369887092773",
+      "geolocation_lng": "-51.18326090517673",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.298582993594703",
+      "geolocation_lng": "-51.20603229727607",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.268013371171143",
+      "geolocation_lng": "-51.16974993552604",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.362877262039635",
+      "geolocation_lng": "-51.1953890328477",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.302134628916868",
+      "geolocation_lng": "-51.18331817375491",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310967514859417",
+      "geolocation_lng": "-51.16735349999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.32206868952275",
+      "geolocation_lng": "-51.19181439646163",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.370930513734233",
+      "geolocation_lng": "-51.13248745213219",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35285242685678",
+      "geolocation_lng": "-51.144140934762625",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.336136501494277",
+      "geolocation_lng": "-51.141712183414626",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323554",
+      "geolocation_lng": "-51.156321554388654",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.30388649624909",
+      "geolocation_lng": "-51.15046167346645",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.371536331669443",
+      "geolocation_lng": "-51.15906361558666",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.303403315280818",
+      "geolocation_lng": "-51.16866877378967",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.319521999999992",
+      "geolocation_lng": "-51.157601568238455",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.292431957268096",
+      "geolocation_lng": "-51.1964119494778",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.362221766537658",
+      "geolocation_lng": "-51.157128434285084",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.308396376623055",
+      "geolocation_lng": "-51.203149836257076",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.313333456575606",
+      "geolocation_lng": "-51.158182332361946",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.306738688325854",
+      "geolocation_lng": "-51.18889441730615",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.302538958364615",
+      "geolocation_lng": "-51.18797728740834",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86085",
+      "geolocation_lat": "-23.255039482110828",
+      "geolocation_lng": "-51.143332447544566",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.324155500432685",
+      "geolocation_lng": "-51.15284027699232",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.350649458743312",
+      "geolocation_lng": "-51.150416397196445",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86071",
+      "geolocation_lat": "-23.29406548514059",
+      "geolocation_lng": "-51.189119077990654",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86057",
+      "geolocation_lat": "-23.32810064369968",
+      "geolocation_lng": "-51.21044426722522",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.29987322952855",
+      "geolocation_lng": "-51.15474826617226",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.33242048600596",
+      "geolocation_lng": "-51.177050863725526",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313125925801668",
+      "geolocation_lng": "-51.16910780634896",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86057",
+      "geolocation_lat": "-23.319348182283672",
+      "geolocation_lng": "-51.210023760593565",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.334975349414666",
+      "geolocation_lng": "-51.17099606077635",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.28604706621134",
+      "geolocation_lng": "-51.19971343546054",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.306696705810996",
+      "geolocation_lng": "-51.203612672485484",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.293881",
+      "geolocation_lng": "-51.1718614389749",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31875948211083",
+      "geolocation_lng": "-51.16202027699231",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.258450828206996",
+      "geolocation_lng": "-51.165993374401346",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.291352952824692",
+      "geolocation_lng": "-51.14528792342298",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86087",
+      "geolocation_lat": "-23.262984000000003",
+      "geolocation_lng": "-51.14060774999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.32261441691139",
+      "geolocation_lng": "-51.16022002671728",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.303877496249083",
+      "geolocation_lng": "-51.15020542492354",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.317425586733222",
+      "geolocation_lng": "-51.15387290622629",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.305779166541537",
+      "geolocation_lng": "-51.169861210514185",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.314338503462455",
+      "geolocation_lng": "-51.160882499999985",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313264496249086",
+      "geolocation_lng": "-51.16994958090484",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.312097503462443",
+      "geolocation_lng": "-51.16980133236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.32559591035259",
+      "geolocation_lng": "-51.17169311988582",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.355972370849887",
+      "geolocation_lng": "-51.135811786011395",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.296924677221224",
+      "geolocation_lng": "-51.186026537953076",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.324085503462445",
+      "geolocation_lng": "-51.156931499999985",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86072",
+      "geolocation_lat": "-23.281817812804103",
+      "geolocation_lng": "-51.19928020041025",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.298957139056103",
+      "geolocation_lng": "-51.16833750435183",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.281513874208663",
+      "geolocation_lng": "-51.12137645293373",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.301499366120122",
+      "geolocation_lng": "-51.17823608687745",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.34953223473586",
+      "geolocation_lng": "-51.17130676461459",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31653751067581",
+      "geolocation_lng": "-51.16736266763806",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.303769673610674",
+      "geolocation_lng": "-51.18788505216696",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.312455732442736",
+      "geolocation_lng": "-51.17756242962674",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86044",
+      "geolocation_lat": "-23.384975189943887",
+      "geolocation_lng": "-51.12643188866762",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316820522621025",
+      "geolocation_lng": "-51.163960108777324",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.30772052596791",
+      "geolocation_lng": "-51.16900105536962",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.30322176325808",
+      "geolocation_lng": "-51.192735751745545",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.371854463788956",
+      "geolocation_lng": "-51.15740040201405",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86077",
+      "geolocation_lat": "-23.274174456575608",
+      "geolocation_lng": "-51.16231277699231",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86047",
+      "geolocation_lat": "-23.349363753994805",
+      "geolocation_lng": "-51.165986199842955",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.337837031920806",
+      "geolocation_lng": "-51.183597800122996",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86036",
+      "geolocation_lat": "-23.313063520399325",
+      "geolocation_lng": "-51.1254996797275",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86083",
+      "geolocation_lat": "-23.267537265795408",
+      "geolocation_lng": "-51.169746765795395",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.322815665272135",
+      "geolocation_lng": "-51.145257689133906",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.268901500000002",
+      "geolocation_lng": "-51.19310249999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.326225769345236",
+      "geolocation_lng": "-51.17368542261905",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.303951999999995",
+      "geolocation_lng": "-51.162740090455465",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310867519669742",
+      "geolocation_lng": "-51.16265848502509",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86049",
+      "geolocation_lat": "-23.37659999999999",
+      "geolocation_lng": "-51.15298275000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.297345010458578",
+      "geolocation_lng": "-51.140484105400766",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.322845806016524",
+      "geolocation_lng": "-51.17878455076628",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.281290050836947",
+      "geolocation_lng": "-51.179141371394884",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.3137161576579",
+      "geolocation_lng": "-51.20202530429344",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.373592556853666",
+      "geolocation_lng": "-51.21364569530878",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86084",
+      "geolocation_lat": "-23.258672261677287",
+      "geolocation_lng": "-51.15118974610758",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31435853621104",
+      "geolocation_lng": "-51.166120500000005",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.305950220093496",
+      "geolocation_lng": "-51.17264095671983",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86058",
+      "geolocation_lat": "-23.35201346977055",
+      "geolocation_lng": "-51.20819250510804",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.317627159039716",
+      "geolocation_lng": "-51.181270332794625",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86035",
+      "geolocation_lat": "-23.30829119455827",
+      "geolocation_lng": "-51.13860295671982",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35720447489746",
+      "geolocation_lng": "-51.142212303912515",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.32522546378896",
+      "geolocation_lng": "-51.15576077699231",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86056",
+      "geolocation_lat": "-23.335954081155588",
+      "geolocation_lng": "-51.21726081161766",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86075",
+      "geolocation_lat": "-23.28942185605891",
+      "geolocation_lng": "-51.16724685095438",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.25295337713243",
+      "geolocation_lng": "-51.15120153208324",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.295581055802305",
+      "geolocation_lng": "-51.166687908275115",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.383349999999997",
+      "geolocation_lng": "-51.17162850000001",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.307068661117196",
+      "geolocation_lng": "-51.1794620193028",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.322114251457094",
+      "geolocation_lng": "-51.15387394561134",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.337047772281736",
+      "geolocation_lng": "-51.1290709981337",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86070",
+      "geolocation_lat": "-23.296986503462453",
+      "geolocation_lng": "-51.18446288773154",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86043",
+      "geolocation_lat": "-23.37003894754457",
+      "geolocation_lng": "-51.13519106881539",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.310855366639725",
+      "geolocation_lng": "-51.166710931184596",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.31133204163539",
+      "geolocation_lng": "-51.17998161423035",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.309347435426453",
+      "geolocation_lng": "-51.19392610600736",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.325524360811354",
+      "geolocation_lng": "-51.16652344561132",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.30342989508915",
+      "geolocation_lng": "-51.151432891222676",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86078",
+      "geolocation_lat": "-23.27718416515656",
+      "geolocation_lng": "-51.15677840536093",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.32068105949694",
+      "geolocation_lng": "-51.14035820163243",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.259096682400596",
+      "geolocation_lng": "-51.17854765188713",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86038",
+      "geolocation_lat": "-23.325639326966243",
+      "geolocation_lng": "-51.13543327171219",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.314951351376287",
+      "geolocation_lng": "-51.19481242241338",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.259585510675816",
+      "geolocation_lng": "-51.17127191035257",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86057",
+      "geolocation_lat": "-23.32991907680773",
+      "geolocation_lng": "-51.211367943946",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.317616536211027",
+      "geolocation_lng": "-51.164562860811344",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.337533093831006",
+      "geolocation_lng": "-51.13086247544573",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86073",
+      "geolocation_lat": "-23.285107745537726",
+      "geolocation_lng": "-51.182619475097916",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86042",
+      "geolocation_lat": "-23.372295821127853",
+      "geolocation_lng": "-51.144394035083536",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.320953000000003",
+      "geolocation_lng": "-51.153803047175295",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.34275030172139",
+      "geolocation_lng": "-51.14361299801378",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86088",
+      "geolocation_lat": "-23.260428000000005",
+      "geolocation_lng": "-51.146793412862735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.348146579231404",
+      "geolocation_lng": "-51.14557801431114",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86082",
+      "geolocation_lat": "-23.255435482110823",
+      "geolocation_lng": "-51.170642947544565",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.29840649235395",
+      "geolocation_lng": "-51.134921779906506",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.316568500432684",
+      "geolocation_lng": "-51.168541028449425",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.325623083738744",
+      "geolocation_lng": "-51.19280270686733",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.298237719869427",
+      "geolocation_lng": "-51.15396528013058",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.307389748542903",
+      "geolocation_lng": "-51.169214054388675",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86055",
+      "geolocation_lat": "-23.328106614850032",
+      "geolocation_lng": "-51.19398153553614",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.349383664723874",
+      "geolocation_lng": "-51.14742289454089",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.31377745796681",
+      "geolocation_lng": "-51.14985891347164",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323463748542906",
+      "geolocation_lng": "-51.153803565497164",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86065",
+      "geolocation_lat": "-23.307292958653075",
+      "geolocation_lng": "-51.20263313390853",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86063",
+      "geolocation_lat": "-23.31097359682288",
+      "geolocation_lng": "-51.20221863161298",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.324106510675815",
+      "geolocation_lng": "-51.159473832361925",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86039",
+      "geolocation_lat": "-23.321754251353614",
+      "geolocation_lng": "-51.1410391211121",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86061",
+      "geolocation_lat": "-23.316103979196637",
+      "geolocation_lng": "-51.18054455606211",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.337400504085284",
+      "geolocation_lng": "-51.17107803737396",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86026",
+      "geolocation_lat": "-23.60734893978517",
+      "geolocation_lng": "-51.187729326393885",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86086",
+      "geolocation_lat": "-23.256306838190312",
+      "geolocation_lng": "-51.13937013820771",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.333750381903176",
+      "geolocation_lng": "-51.151879042327884",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.27264002553522",
+      "geolocation_lng": "-51.175991054388675",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.323063514859417",
+      "geolocation_lng": "-51.15855149999999",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86080",
+      "geolocation_lat": "-23.27622247489747",
+      "geolocation_lng": "-51.173113196087485",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.313341482110825",
+      "geolocation_lng": "-51.16345183236194",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86025",
+      "geolocation_lat": "-23.29628894587113",
+      "geolocation_lng": "-51.152398385250045",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86081",
+      "geolocation_lat": "-23.270975664723878",
+      "geolocation_lng": "-51.175533938397955",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86060",
+      "geolocation_lat": "-23.32051009325409",
+      "geolocation_lng": "-51.17652232748585",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.353289275895797",
+      "geolocation_lng": "-51.13952272828779",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.287974769346267",
+      "geolocation_lng": "-51.12409609991919",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86037",
+      "geolocation_lat": "-23.32141049546714",
+      "geolocation_lng": "-51.114326868956724",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.33485786482206",
+      "geolocation_lng": "-51.15428421593854",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86027",
+      "geolocation_lat": "-23.327177020964225",
+      "geolocation_lng": "-51.17733802668173",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86046",
+      "geolocation_lat": "-23.358696370794664",
+      "geolocation_lng": "-51.15103765072985",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86030",
+      "geolocation_lat": "-23.292918525102532",
+      "geolocation_lng": "-51.12678069317329",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86015",
+      "geolocation_lat": "-23.33505713821525",
+      "geolocation_lng": "-51.15543827348684",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.31157474854291",
+      "geolocation_lng": "-51.16799996393319",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86050",
+      "geolocation_lat": "-23.334649487557492",
+      "geolocation_lng": "-51.173213985253575",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86031",
+      "geolocation_lat": "-23.27791035913791",
+      "geolocation_lng": "-51.127485317242716",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86076",
+      "geolocation_lat": "-23.2866897286489",
+      "geolocation_lng": "-51.17569552643384",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.30553105412886",
+      "geolocation_lng": "-51.18623358921472",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86041",
+      "geolocation_lat": "-23.35444167444739",
+      "geolocation_lng": "-51.145733222026735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.342535800174392",
+      "geolocation_lng": "-51.13816330418274",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86045",
+      "geolocation_lat": "-23.365791390937616",
+      "geolocation_lng": "-51.15647236178462",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86040",
+      "geolocation_lat": "-23.338788463240707",
+      "geolocation_lng": "-51.128930038432735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.31819050291419",
+      "geolocation_lng": "-51.153862912862735",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86020",
+      "geolocation_lat": "-23.306202251457094",
+      "geolocation_lng": "-51.16674991675788",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86062",
+      "geolocation_lat": "-23.304467399212687",
+      "geolocation_lng": "-51.18237116327826",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.312848376170397",
+      "geolocation_lng": "-51.15629458839039",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "86010",
+      "geolocation_lat": "-23.326622999999998",
+      "geolocation_lng": "-51.1525306054591",
+      "geolocation_city": "londrina",
+      "geolocation_state": "PR"
+    }
+  ]
+}

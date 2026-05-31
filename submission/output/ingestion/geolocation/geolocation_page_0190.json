@@ -1,0 +1,5362 @@
+{
+  "endpoint": "geolocation",
+  "page": 190,
+  "record_count": 765,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.46352486540543",
+      "geolocation_lng": "-46.46814713756759",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.46000166450698",
+      "geolocation_lng": "-46.47416893591805",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.42968315237462",
+      "geolocation_lng": "-46.40111740674589",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07220",
+      "geolocation_lat": "-23.470497649460423",
+      "geolocation_lng": "-46.470050449766255",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.449192535438197",
+      "geolocation_lng": "-46.42795528350557",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.458263454065445",
+      "geolocation_lng": "-46.42981706050551",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.453864769634723",
+      "geolocation_lng": "-46.45650773397196",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.441362763806342",
+      "geolocation_lng": "-46.41400995406545",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.44112862753188",
+      "geolocation_lng": "-46.42023498903572",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45482760199666",
+      "geolocation_lng": "-46.456520175688155",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.451693024698507",
+      "geolocation_lng": "-46.43665577185644",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.45708641326678",
+      "geolocation_lng": "-46.39752010491086",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.452402725229376",
+      "geolocation_lng": "-46.43840297155057",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.466496809048408",
+      "geolocation_lng": "-46.42401213918865",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.462188805989992",
+      "geolocation_lng": "-46.43202983458363",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07262",
+      "geolocation_lat": "-23.47727819095158",
+      "geolocation_lng": "-46.39615027116395",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.437301804605006",
+      "geolocation_lng": "-46.42026118734489",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.439135132667772",
+      "geolocation_lng": "-46.4274969096601",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.461773506520874",
+      "geolocation_lng": "-46.42233761004675",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.445843852068773",
+      "geolocation_lng": "-46.41026470191585",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07262",
+      "geolocation_lat": "-23.47118180682671",
+      "geolocation_lng": "-46.39320067055226",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44774266388715",
+      "geolocation_lng": "-46.43259610130417",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.463438286427376",
+      "geolocation_lng": "-46.42173402331352",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45106133749783",
+      "geolocation_lng": "-46.44939113336025",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.451566280598996",
+      "geolocation_lng": "-46.42038193297361",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.47032985567546",
+      "geolocation_lng": "-46.42182955536961",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.4346340226954",
+      "geolocation_lng": "-46.40696985595594",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44143775457386",
+      "geolocation_lng": "-46.42836478027155",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.440309491257423",
+      "geolocation_lng": "-46.411462408967616",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.428382280598996",
+      "geolocation_lng": "-46.4034872776848",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.436557696087473",
+      "geolocation_lng": "-46.42758219983837",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07224",
+      "geolocation_lat": "-23.46805564224707",
+      "geolocation_lng": "-46.48349802637195",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.450393766028043",
+      "geolocation_lng": "-46.42799419900166",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.447740473772285",
+      "geolocation_lng": "-46.44113272162269",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.449869220093493",
+      "geolocation_lng": "-46.409131293784974",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.438836623925212",
+      "geolocation_lng": "-46.41059266763807",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.44324699056494",
+      "geolocation_lng": "-46.41774358673322",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.4423050613144",
+      "geolocation_lng": "-46.427884751884896",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.440728048300482",
+      "geolocation_lng": "-46.42123413503371",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07210",
+      "geolocation_lat": "-23.454356752149582",
+      "geolocation_lng": "-46.43175765015292",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.451463427108155",
+      "geolocation_lng": "-46.43932528618239",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45418217929482",
+      "geolocation_lng": "-46.45683531709849",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.451197479600665",
+      "geolocation_lng": "-46.44214233527612",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.420561301690817",
+      "geolocation_lng": "-46.374358201223366",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07262",
+      "geolocation_lat": "-23.47481492593258",
+      "geolocation_lng": "-46.39453715732581",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.42962011019097",
+      "geolocation_lng": "-46.40200800360668",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.441712873160597",
+      "geolocation_lng": "-46.42751660713256",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.464499951699512",
+      "geolocation_lng": "-46.42684036066713",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.447903280598993",
+      "geolocation_lng": "-46.421682432973626",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.452234218708508",
+      "geolocation_lng": "-46.450452153759585",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.45893610713256",
+      "geolocation_lng": "-46.465912058283806",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07220",
+      "geolocation_lat": "-23.47621414793122",
+      "geolocation_lng": "-46.46342134194122",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.43243325186764",
+      "geolocation_lng": "-46.41383861560436",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.441787241185317",
+      "geolocation_lng": "-46.42431618512319",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07224",
+      "geolocation_lat": "-23.462220855675454",
+      "geolocation_lng": "-46.48713683458362",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.442449746919134",
+      "geolocation_lng": "-46.427244748101685",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.455934350539568",
+      "geolocation_lng": "-46.45665042423104",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.462025989988014",
+      "geolocation_lng": "-46.422811157510516",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.476215954334908",
+      "geolocation_lng": "-46.453710318702335",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.473298210658427",
+      "geolocation_lng": "-46.43607510421836",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.44649160873147",
+      "geolocation_lng": "-46.41298491749987",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.46936241326678",
+      "geolocation_lng": "-46.42112382569682",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.4349335",
+      "geolocation_lng": "-46.42310475000001",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.449961661665455",
+      "geolocation_lng": "-46.416309385654095",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.463783890645747",
+      "geolocation_lng": "-46.427812522621025",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.4534579045242",
+      "geolocation_lng": "-46.45202089869582",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.428826203445063",
+      "geolocation_lng": "-46.40119479739164",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.44178925229382",
+      "geolocation_lng": "-46.41701763613021",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.450573011656758",
+      "geolocation_lng": "-46.408641820705185",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.451710804605007",
+      "geolocation_lng": "-46.43678298695826",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.427700208436733",
+      "geolocation_lng": "-46.398947731057746",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.465782351376284",
+      "geolocation_lng": "-46.423787144324535",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.40659937829649",
+      "geolocation_lng": "-46.53862619095159",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.45832435858965",
+      "geolocation_lng": "-46.46518503344107",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.46202632361937",
+      "geolocation_lng": "-46.4304650342778",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.472282129523",
+      "geolocation_lng": "-46.44051115215629",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.450608341104513",
+      "geolocation_lng": "-46.421303558283796",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.44861241548848",
+      "geolocation_lng": "-46.40623965889549",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.473333623925214",
+      "geolocation_lng": "-46.438354844018704",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.445225713284156",
+      "geolocation_lng": "-46.43577041854691",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.454062502629327",
+      "geolocation_lng": "-46.399290348124545",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.457352567430902",
+      "geolocation_lng": "-46.404163893448704",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.451551109354252",
+      "geolocation_lng": "-46.41165207951985",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.440346235356934",
+      "geolocation_lng": "-46.42124541978765",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44188955176294",
+      "geolocation_lng": "-46.429727196779965",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.46374563835192",
+      "geolocation_lng": "-46.407800802527525",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.446777023313516",
+      "geolocation_lng": "-46.42758075437129",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.455418581972886",
+      "geolocation_lng": "-46.459821889097306",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.442165000000003",
+      "geolocation_lng": "-46.43051399999999",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.44351727694048",
+      "geolocation_lng": "-46.406705567415884",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.40936188238199",
+      "geolocation_lng": "-46.42255349803304",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44452722852714",
+      "geolocation_lng": "-46.43262749339723",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.42223124756195",
+      "geolocation_lng": "-46.36854171288012",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.446624777684804",
+      "geolocation_lng": "-46.43875747085809",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.446786473772292",
+      "geolocation_lng": "-46.421629742714515",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.44488226672053",
+      "geolocation_lng": "-46.40906970843673",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.453889353913997",
+      "geolocation_lng": "-46.466789382028665",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.4629222428344",
+      "geolocation_lng": "-46.449457394808384",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.45099074799998",
+      "geolocation_lng": "-46.39913999999993",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.43450932291444",
+      "geolocation_lng": "-46.512909618989426",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.463496571469772",
+      "geolocation_lng": "-46.46641841548848",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.45213227477062",
+      "geolocation_lng": "-46.44148254815624",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.45071491618097",
+      "geolocation_lng": "-46.414692586733224",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.4443475",
+      "geolocation_lng": "-46.38450374999999",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44480574049283",
+      "geolocation_lng": "-46.424868621703496",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07210",
+      "geolocation_lat": "-23.453763422701844",
+      "geolocation_lng": "-46.43153882653354",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.411813843330485",
+      "geolocation_lng": "-46.480589700975244",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.451549454065443",
+      "geolocation_lng": "-46.43587953497027",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.420820813491808",
+      "geolocation_lng": "-46.3702296530671",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.46465310851753",
+      "geolocation_lng": "-46.42632563696694",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.45894552622771",
+      "geolocation_lng": "-46.4204173148768",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.44492568443071",
+      "geolocation_lng": "-46.435858925760265",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.45806724039282",
+      "geolocation_lng": "-46.46841734819898",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.44818348542904",
+      "geolocation_lng": "-46.403333575768954",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.46271763696695",
+      "geolocation_lng": "-46.43108331556928",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.440176072998984",
+      "geolocation_lng": "-46.42607289800332",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.446812279214022",
+      "geolocation_lng": "-46.41550885206877",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07224",
+      "geolocation_lat": "-23.463172467107178",
+      "geolocation_lng": "-46.47994335706043",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.463241120057337",
+      "geolocation_lng": "-46.47560967970006",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.42207591035259",
+      "geolocation_lng": "-46.3824603491546",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.46972847960066",
+      "geolocation_lng": "-46.42602395337295",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.45313083458363",
+      "geolocation_lng": "-46.43704078129148",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.436982655713074",
+      "geolocation_lng": "-46.41100159783111",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.445545469328884",
+      "geolocation_lng": "-46.40870834624039",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.41912057868314",
+      "geolocation_lng": "-46.37387073980034",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07262",
+      "geolocation_lat": "-23.47991689869582",
+      "geolocation_lng": "-46.391566578683125",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.445133491257423",
+      "geolocation_lng": "-46.408633941716204",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.4437161537596",
+      "geolocation_lng": "-46.42642718290151",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.466982809048417",
+      "geolocation_lng": "-46.41788960866176",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.47393860421836",
+      "geolocation_lng": "-46.44096169025909",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.452277018321855",
+      "geolocation_lng": "-46.422029985573275",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.448547253086158",
+      "geolocation_lng": "-46.42844483617996",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.429517485429045",
+      "geolocation_lng": "-46.40307070038666",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.445456873160595",
+      "geolocation_lng": "-46.4148482164868",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.46026150652087",
+      "geolocation_lng": "-46.46523933166944",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.47440784041201",
+      "geolocation_lng": "-46.39832031917596",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07261",
+      "geolocation_lat": "-23.453776676380627",
+      "geolocation_lng": "-46.404922416180966",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.444330615875117",
+      "geolocation_lng": "-46.4276417216227",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.463166274770614",
+      "geolocation_lng": "-46.47019586441803",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45171366472387",
+      "geolocation_lng": "-46.45155823688614",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.458370762421364",
+      "geolocation_lng": "-46.4133849307519",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.472594",
+      "geolocation_lng": "-46.43934262822439",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.447752878988982",
+      "geolocation_lng": "-46.438686942552906",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.445229002221705",
+      "geolocation_lng": "-46.440009309048406",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45182243430202",
+      "geolocation_lng": "-46.45150315385984",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.46572781902535",
+      "geolocation_lng": "-46.469138582486764",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.463755434358593",
+      "geolocation_lng": "-46.424893499999996",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.463770280598993",
+      "geolocation_lng": "-46.42931816833055",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.4641752492354",
+      "geolocation_lng": "-46.415950637803654",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.434263524006017",
+      "geolocation_lng": "-46.42103122675859",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44901854731953",
+      "geolocation_lng": "-46.426923282820695",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.466689180974644",
+      "geolocation_lng": "-46.46891141751325",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44262139133823",
+      "geolocation_lng": "-46.42843063627444",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.43891957285476",
+      "geolocation_lng": "-46.42166999125743",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.45548754593456",
+      "geolocation_lng": "-46.461465413959274",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07220",
+      "geolocation_lat": "-23.46858064946043",
+      "geolocation_lng": "-46.4725885335853",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.45272020843673",
+      "geolocation_lng": "-46.436703443793654",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.447384685815695",
+      "geolocation_lng": "-46.40322532431185",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45866249264241",
+      "geolocation_lng": "-46.45800853358531",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.444003083010966",
+      "geolocation_lng": "-46.43676169802071",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07221",
+      "geolocation_lat": "-23.475326353661593",
+      "geolocation_lng": "-46.47024356823985",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45588862753189",
+      "geolocation_lng": "-46.455908091869105",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.43495219677996",
+      "geolocation_lng": "-46.40956023980033",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.445359999999994",
+      "geolocation_lng": "-46.44230400000001",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.443810994171614",
+      "geolocation_lng": "-46.40746041618095",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07221",
+      "geolocation_lat": "-23.4665783433262",
+      "geolocation_lng": "-46.479638540798675",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.433486757977963",
+      "geolocation_lng": "-46.41817024854291",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.465182274770612",
+      "geolocation_lng": "-46.399423080904825",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.458080405216695",
+      "geolocation_lng": "-46.45837456855559",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.457859795169956",
+      "geolocation_lng": "-46.45886123397196",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.45151616763806",
+      "geolocation_lng": "-46.416321220093494",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.460121041419754",
+      "geolocation_lng": "-46.43215490451741",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.46010850652087",
+      "geolocation_lng": "-46.464617760892146",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.440770350485547",
+      "geolocation_lng": "-46.390718136190586",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.458750388597746",
+      "geolocation_lng": "-46.41166809719141",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.44641476019966",
+      "geolocation_lng": "-46.40757088343238",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.439398058532756",
+      "geolocation_lng": "-46.423431593859725",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.47231069386578",
+      "geolocation_lng": "-46.44047199708581",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.45570237246811",
+      "geolocation_lng": "-46.45946534984708",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44198912845897",
+      "geolocation_lng": "-46.42922009273159",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.443064811818374",
+      "geolocation_lng": "-46.42884278711987",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.446491653067113",
+      "geolocation_lng": "-46.40985335789716",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.46691813266777",
+      "geolocation_lng": "-46.40685853205608",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.457514452680467",
+      "geolocation_lng": "-46.42463973980034",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.446569970858093",
+      "geolocation_lng": "-46.422238018177644",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.4501874052167",
+      "geolocation_lng": "-46.435843403831704",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.445690580068113",
+      "geolocation_lng": "-46.412192263113866",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.42827298167813",
+      "geolocation_lng": "-46.39811039064574",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.458616779906503",
+      "geolocation_lng": "-46.41873859478329",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07263",
+      "geolocation_lat": "-23.464959443793653",
+      "geolocation_lng": "-46.394807594783316",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.47662858748513",
+      "geolocation_lng": "-46.46564855135428",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.444560222059685",
+      "geolocation_lng": "-46.415276006090735",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.45350317707312",
+      "geolocation_lng": "-46.461665943937895",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.461925175665215",
+      "geolocation_lng": "-46.429875637037405",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.45510616180968",
+      "geolocation_lng": "-46.42332389064575",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07220",
+      "geolocation_lat": "-23.45893669386578",
+      "geolocation_lng": "-46.471416087425695",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.46229246794391",
+      "geolocation_lng": "-46.421948813347576",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.455479321397664",
+      "geolocation_lng": "-46.455655510271775",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07244",
+      "geolocation_lat": "-23.44691461143173",
+      "geolocation_lng": "-46.41687345767213",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.454903153759606",
+      "geolocation_lng": "-46.41583378434992",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07273",
+      "geolocation_lat": "-23.46308679171931",
+      "geolocation_lng": "-46.4205085855768",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.447860438801992",
+      "geolocation_lng": "-46.43492814876793",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44221759616828",
+      "geolocation_lng": "-46.430736207744246",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.436582034970286",
+      "geolocation_lng": "-46.41727569677997",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.447484534277788",
+      "geolocation_lng": "-46.400601290034054",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.473379134395188",
+      "geolocation_lng": "-46.45665331357214",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.463756000000004",
+      "geolocation_lng": "-46.42777202262104",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07222",
+      "geolocation_lat": "-23.463694938109505",
+      "geolocation_lng": "-46.47138791505578",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07232",
+      "geolocation_lat": "-23.4646911515379",
+      "geolocation_lng": "-46.4661465874257",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.45007454371286",
+      "geolocation_lng": "-46.4358582238444",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07270",
+      "geolocation_lat": "-23.460071196779964",
+      "geolocation_lng": "-46.43103854079865",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07260",
+      "geolocation_lat": "-23.45712783014024",
+      "geolocation_lng": "-46.41550775214958",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07272",
+      "geolocation_lat": "-23.461424350539563",
+      "geolocation_lng": "-46.425830961423024",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07224",
+      "geolocation_lat": "-23.461553346932888",
+      "geolocation_lng": "-46.486810231057746",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.44225507354725",
+      "geolocation_lng": "-46.42801555176294",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.448384974464776",
+      "geolocation_lng": "-46.44189344171619",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07221",
+      "geolocation_lat": "-23.46660875881468",
+      "geolocation_lng": "-46.48224731487679",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.449019521784315",
+      "geolocation_lng": "-46.42682428282069",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.451675317790986",
+      "geolocation_lng": "-46.45844566250216",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07241",
+      "geolocation_lat": "-23.448529593736172",
+      "geolocation_lng": "-46.42918520686388",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07215",
+      "geolocation_lat": "-23.47311980322003",
+      "geolocation_lng": "-46.44034052262103",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07243",
+      "geolocation_lat": "-23.43486980322004",
+      "geolocation_lng": "-46.40952228573488",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07252",
+      "geolocation_lat": "-23.446290091032388",
+      "geolocation_lng": "-46.4020311633389",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.44631341326678",
+      "geolocation_lng": "-46.438000155981285",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.44838567638064",
+      "geolocation_lng": "-46.44003009103239",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07251",
+      "geolocation_lat": "-23.42937466971554",
+      "geolocation_lng": "-46.40156594532286",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07242",
+      "geolocation_lat": "-23.438256621703502",
+      "geolocation_lng": "-46.423453531363606",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.459709457672123",
+      "geolocation_lng": "-46.463419042327864",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07250",
+      "geolocation_lat": "-23.418584245628708",
+      "geolocation_lng": "-46.37133813044608",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07240",
+      "geolocation_lat": "-23.44424320399333",
+      "geolocation_lng": "-46.44125009908246",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07230",
+      "geolocation_lat": "-23.4487553366611",
+      "geolocation_lng": "-46.45212273313522",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07231",
+      "geolocation_lat": "-23.46070133305442",
+      "geolocation_lng": "-46.464567186652424",
+      "geolocation_city": "guarulhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39888374540156",
+      "geolocation_lng": "-46.32526700508771",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.409083593249346",
+      "geolocation_lng": "-46.28845523761368",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38527609065766",
+      "geolocation_lng": "-46.31301787468516",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395911317242717",
+      "geolocation_lng": "-46.31899827976228",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400028215101834",
+      "geolocation_lng": "-46.322612895089144",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40112949486411",
+      "geolocation_lng": "-46.34138851387846",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.404941848573337",
+      "geolocation_lng": "-46.33830104678721",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.407540742714517",
+      "geolocation_lng": "-46.341204344018706",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.39440141271852",
+      "geolocation_lng": "-46.32843946280801",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.4051401067681",
+      "geolocation_lng": "-46.321319501730954",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.423039783771525",
+      "geolocation_lng": "-46.36774410079334",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39200757910312",
+      "geolocation_lng": "-46.31692992813863",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388896250332913",
+      "geolocation_lng": "-46.314986462183576",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40642295272947",
+      "geolocation_lng": "-46.34014813922562",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.392080073547255",
+      "geolocation_lng": "-46.300008965173944",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.388919435992563",
+      "geolocation_lng": "-46.29968347278794",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.407153995954175",
+      "geolocation_lng": "-46.288194902710785",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.423157430406043",
+      "geolocation_lng": "-46.3653324709899",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40266358174535",
+      "geolocation_lng": "-46.338646945180486",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41996124090287",
+      "geolocation_lng": "-46.32738608027274",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.413614766191433",
+      "geolocation_lng": "-46.320318994637105",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395697402446732",
+      "geolocation_lng": "-46.32211434846209",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39481104385708",
+      "geolocation_lng": "-46.32087048848747",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07439",
+      "geolocation_lat": "-23.397539228248547",
+      "geolocation_lng": "-46.27163834118428",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07407",
+      "geolocation_lat": "-23.381211479584266",
+      "geolocation_lng": "-46.30779490895457",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40475196224173",
+      "geolocation_lng": "-46.346041257484536",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.39196792423105",
+      "geolocation_lng": "-46.328519928530234",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.408410877341318",
+      "geolocation_lng": "-46.3550020682082",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403394445467104",
+      "geolocation_lng": "-46.340261130446066",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395679067718866",
+      "geolocation_lng": "-46.32185875506377",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.420704775891938",
+      "geolocation_lng": "-46.31999795222253",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405131713867792",
+      "geolocation_lng": "-46.32105582477958",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40368940628431",
+      "geolocation_lng": "-46.31722068472511",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40845366983008",
+      "geolocation_lng": "-46.32357327289182",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389476527612693",
+      "geolocation_lng": "-46.301384734664424",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.391087779069785",
+      "geolocation_lng": "-46.30914189647413",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.426131478786534",
+      "geolocation_lng": "-46.365101077976206",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39036042353856",
+      "geolocation_lng": "-46.29744568942238",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.411481384923157",
+      "geolocation_lng": "-46.3332044037692",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07413",
+      "geolocation_lat": "-23.408803110739232",
+      "geolocation_lng": "-46.36246254815625",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386418321216574",
+      "geolocation_lng": "-46.301997067412174",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07439",
+      "geolocation_lat": "-23.392719168543646",
+      "geolocation_lng": "-46.2737495700241",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.422840697105485",
+      "geolocation_lng": "-46.3095809615357",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402934524006017",
+      "geolocation_lng": "-46.34227672217095",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405355535199217",
+      "geolocation_lng": "-46.32806508006085",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.402912746799757",
+      "geolocation_lng": "-46.30306686775413",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.4184266880374",
+      "geolocation_lng": "-46.366162826533554",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389464310577615",
+      "geolocation_lng": "-46.2976398702464",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41837113336314",
+      "geolocation_lng": "-46.31794081589927",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.404836572854766",
+      "geolocation_lng": "-46.33810376019966",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40368940628431",
+      "geolocation_lng": "-46.31722068472511",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40932256289788",
+      "geolocation_lng": "-46.28918462571573",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.379132228693216",
+      "geolocation_lng": "-46.3193123129911",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406061840191153",
+      "geolocation_lng": "-46.32079410312604",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40811160519258",
+      "geolocation_lng": "-46.32324649476338",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07439",
+      "geolocation_lat": "-23.40876245175381",
+      "geolocation_lng": "-46.305438999453955",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396117568845874",
+      "geolocation_lng": "-46.324413689257256",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.392465878440717",
+      "geolocation_lng": "-46.3260121604247",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.409158982357425",
+      "geolocation_lng": "-46.289399489066135",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.389926628186238",
+      "geolocation_lng": "-46.31504892861358",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.4175125745282",
+      "geolocation_lng": "-46.36475627032721",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389654955594647",
+      "geolocation_lng": "-46.30109874118532",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.386913855017585",
+      "geolocation_lng": "-46.31304709201245",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.423157708129246",
+      "geolocation_lng": "-46.32457316038785",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400292729065242",
+      "geolocation_lng": "-46.32212849760685",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39945016546675",
+      "geolocation_lng": "-46.31647989828509",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.385298756044726",
+      "geolocation_lng": "-46.31399849694158",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07440",
+      "geolocation_lat": "-23.429882728903994",
+      "geolocation_lng": "-46.29304878043178",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.390435999999944",
+      "geolocation_lng": "-46.307748499999974",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.424424257525512",
+      "geolocation_lng": "-46.29356082367121",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.422871516121642",
+      "geolocation_lng": "-46.36712950359107",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.390413941716186",
+      "geolocation_lng": "-46.3278226902591",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.410871915983964",
+      "geolocation_lng": "-46.29248413693363",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403968596938263",
+      "geolocation_lng": "-46.340370006355926",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39812090729417",
+      "geolocation_lng": "-46.32030848626578",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.401829316117546",
+      "geolocation_lng": "-46.315264714957586",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.399554620152436",
+      "geolocation_lng": "-46.320102896945706",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.416115257662316",
+      "geolocation_lng": "-46.32431657710409",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39498767471598",
+      "geolocation_lng": "-46.327697510568626",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.40133652185801",
+      "geolocation_lng": "-46.32275445429232",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.423157430406043",
+      "geolocation_lng": "-46.3653324709899",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39014880322003",
+      "geolocation_lng": "-46.29577352262103",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39868673655992",
+      "geolocation_lng": "-46.30934959514371",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07407",
+      "geolocation_lat": "-23.376107420842793",
+      "geolocation_lng": "-46.311977604616885",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.404290258351626",
+      "geolocation_lng": "-46.31806403621617",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.389270491257435",
+      "geolocation_lng": "-46.32523049125743",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395265325355606",
+      "geolocation_lng": "-46.3244811746444",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408606922742308",
+      "geolocation_lng": "-46.327127125301665",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396533041857456",
+      "geolocation_lng": "-46.32255454930109",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.406705670552256",
+      "geolocation_lng": "-46.34426179294824",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.418488163253414",
+      "geolocation_lng": "-46.36643791909816",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.425592115461072",
+      "geolocation_lng": "-46.301250165476326",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.40876245175381",
+      "geolocation_lng": "-46.305438999453955",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403352452680462",
+      "geolocation_lng": "-46.33958973980032",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39131484261788",
+      "geolocation_lng": "-46.29563347259899",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.396996153235712",
+      "geolocation_lng": "-46.31679565975775",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.4077487242863",
+      "geolocation_lng": "-46.35500452852116",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386004999999997",
+      "geolocation_lng": "-46.29943837177563",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408034567725515",
+      "geolocation_lng": "-46.32313881529287",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.41463294536991",
+      "geolocation_lng": "-46.328017689291386",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389632147094503",
+      "geolocation_lng": "-46.30283392339434",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41664152291544",
+      "geolocation_lng": "-46.319023704793594",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38669332105069",
+      "geolocation_lng": "-46.332016374943706",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.417844192336567",
+      "geolocation_lng": "-46.36407679655492",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40680503375934",
+      "geolocation_lng": "-46.3508546880688",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.40181576173943",
+      "geolocation_lng": "-46.31785409738732",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.382133658895498",
+      "geolocation_lng": "-46.3257329089676",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.42163589353251",
+      "geolocation_lng": "-46.32571985090197",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.394576352761263",
+      "geolocation_lng": "-46.31009425145709",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.404462529642274",
+      "geolocation_lng": "-46.320842588781055",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.3853353433262",
+      "geolocation_lng": "-46.29383673105775",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39675561004674",
+      "geolocation_lng": "-46.30929811296093",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395697332584405",
+      "geolocation_lng": "-46.31554067939298",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.394739002221694",
+      "geolocation_lng": "-46.31114835137628",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403426274415118",
+      "geolocation_lng": "-46.33713701987701",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.409497561947575",
+      "geolocation_lng": "-46.32298475814083",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.38818521120669",
+      "geolocation_lng": "-46.31230606134223",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.417919335421427",
+      "geolocation_lng": "-46.316138307779795",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.409879370658615",
+      "geolocation_lng": "-46.28962421380117",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.3960717463212",
+      "geolocation_lng": "-46.310501147382965",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.4240251895788",
+      "geolocation_lng": "-46.366273063929704",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.411214209273446",
+      "geolocation_lng": "-46.33027768373821",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.394319009435055",
+      "geolocation_lng": "-46.32003707729816",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40496456726118",
+      "geolocation_lng": "-46.338540217414206",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396489384352286",
+      "geolocation_lng": "-46.32866797527111",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39753624202204",
+      "geolocation_lng": "-46.31997665973221",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.394266388511035",
+      "geolocation_lng": "-46.31575267387241",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.401649472387298",
+      "geolocation_lng": "-46.34062481848346",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.398998255063777",
+      "geolocation_lng": "-46.32485751526344",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389504406890136",
+      "geolocation_lng": "-46.301480732586974",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.403141000000005",
+      "geolocation_lng": "-46.32959249999999",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.398548883825583",
+      "geolocation_lng": "-46.326842928313745",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.417094838114775",
+      "geolocation_lng": "-46.365529621658524",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.397700698770638",
+      "geolocation_lng": "-46.325418771060036",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39097600780602",
+      "geolocation_lng": "-46.30164392210952",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.403395860895145",
+      "geolocation_lng": "-46.32267757220091",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40591790821862",
+      "geolocation_lng": "-46.339822663258495",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40063569969415",
+      "geolocation_lng": "-46.336742040942895",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.386335823703682",
+      "geolocation_lng": "-46.3330076440143",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38819275528957",
+      "geolocation_lng": "-46.3337063583798",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.41474213755955",
+      "geolocation_lng": "-46.32436975686368",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.389686000000005",
+      "geolocation_lng": "-46.32793425000001",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.401309714957595",
+      "geolocation_lng": "-46.31516329447746",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07431",
+      "geolocation_lat": "-23.419418541338626",
+      "geolocation_lng": "-46.35509012683139",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.424424257525512",
+      "geolocation_lng": "-46.29356082367121",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41842959571572",
+      "geolocation_lng": "-46.36426119244784",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07443",
+      "geolocation_lat": "-23.418409552324658",
+      "geolocation_lng": "-46.30508807701302",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.421704060203805",
+      "geolocation_lng": "-46.326888782916605",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39515055879905",
+      "geolocation_lng": "-46.3287119343332",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.405180689422373",
+      "geolocation_lng": "-46.344246873160586",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40732986008132",
+      "geolocation_lng": "-46.293852893596004",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389161789593086",
+      "geolocation_lng": "-46.293078379611025",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.409047451194777",
+      "geolocation_lng": "-46.32179543172938",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402694824720786",
+      "geolocation_lng": "-46.344064137056804",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07424",
+      "geolocation_lat": "-23.332122100233036",
+      "geolocation_lng": "-46.30937039275994",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.401333361648074",
+      "geolocation_lng": "-46.31487970552254",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.418449844571377",
+      "geolocation_lng": "-46.31500235280023",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395813782037155",
+      "geolocation_lng": "-46.321991880828406",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395390035178252",
+      "geolocation_lng": "-46.315711648846396",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.413716802364657",
+      "geolocation_lng": "-46.357597421485536",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39510472833933",
+      "geolocation_lng": "-46.310144350332884",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.40199367277395",
+      "geolocation_lng": "-46.305807322926874",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.390328911645632",
+      "geolocation_lng": "-46.30535668800213",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.400823598431884",
+      "geolocation_lng": "-46.338814449960765",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.4071389200136",
+      "geolocation_lng": "-46.32562085200948",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.408484164263243",
+      "geolocation_lng": "-46.3549694962429",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395813782037155",
+      "geolocation_lng": "-46.321991880828406",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.423399989144897",
+      "geolocation_lng": "-46.32713305433598",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.391273279214012",
+      "geolocation_lng": "-46.30902076824975",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40444020229554",
+      "geolocation_lng": "-46.32293457435189",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07436",
+      "geolocation_lat": "-23.41411051406001",
+      "geolocation_lng": "-46.302893727465666",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402580580068115",
+      "geolocation_lng": "-46.33865254010618",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38825897085809",
+      "geolocation_lng": "-46.32900195712385",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.395279452680466",
+      "geolocation_lng": "-46.32670274562872",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397665801955423",
+      "geolocation_lng": "-46.3081856530911",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.389857806826715",
+      "geolocation_lng": "-46.32837011365343",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39809199999999",
+      "geolocation_lng": "-46.315075500000006",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.390052432973615",
+      "geolocation_lng": "-46.326190269634715",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388967908983187",
+      "geolocation_lng": "-46.31507703075545",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07436",
+      "geolocation_lat": "-23.415444377006104",
+      "geolocation_lng": "-46.306437325601244",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41765341104507",
+      "geolocation_lng": "-46.36545965306712",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.411921718386488",
+      "geolocation_lng": "-46.32794602296436",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.384184507643678",
+      "geolocation_lng": "-46.32569857961257",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.401571120014363",
+      "geolocation_lng": "-46.34026407475008",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395386212492635",
+      "geolocation_lng": "-46.32120556810315",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.391542598389975",
+      "geolocation_lng": "-46.32745721065842",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40258736886143",
+      "geolocation_lng": "-46.33827145989383",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405576834616234",
+      "geolocation_lng": "-46.320220634788726",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388863048920268",
+      "geolocation_lng": "-46.32956408392154",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.388378241825144",
+      "geolocation_lng": "-46.326027867520935",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.402356828831124",
+      "geolocation_lng": "-46.30162580630727",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.418442052132484",
+      "geolocation_lng": "-46.315035081043575",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.41052605168962",
+      "geolocation_lng": "-46.35423216023771",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39856785128365",
+      "geolocation_lng": "-46.32486841834151",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.392785364544466",
+      "geolocation_lng": "-46.32123625355452",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.377924445467105",
+      "geolocation_lng": "-46.3322620896474",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397649795169958",
+      "geolocation_lng": "-46.313434692336564",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07414",
+      "geolocation_lat": "-23.40573127385733",
+      "geolocation_lng": "-46.368945973894164",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.392098741037582",
+      "geolocation_lng": "-46.32495272553286",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.414107710963222",
+      "geolocation_lng": "-46.32890897783493",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40408313464649",
+      "geolocation_lng": "-46.318773383303245",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.396912999999998",
+      "geolocation_lng": "-46.309241249999985",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.388590765990603",
+      "geolocation_lng": "-46.31438912114877",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.3966354454671",
+      "geolocation_lng": "-46.322352450458766",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41658284714194",
+      "geolocation_lng": "-46.365795597273305",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.405752709243384",
+      "geolocation_lng": "-46.284011403699274",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.38373269411324",
+      "geolocation_lng": "-46.29139451909775",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41205059623437",
+      "geolocation_lng": "-46.3214935363583",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.390178118789308",
+      "geolocation_lng": "-46.29632186802471",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389410259341407",
+      "geolocation_lng": "-46.29790171565071",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.381326980315666",
+      "geolocation_lng": "-46.300808218641464",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.40075448389757",
+      "geolocation_lng": "-46.31966166251648",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39080473570366",
+      "geolocation_lng": "-46.30647470731377",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39737530272017",
+      "geolocation_lng": "-46.32623765166702",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.398873236921766",
+      "geolocation_lng": "-46.31593597384353",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38893344856547",
+      "geolocation_lng": "-46.31483899059075",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.404411324899968",
+      "geolocation_lng": "-46.34404484683296",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.4171268541911",
+      "geolocation_lng": "-46.30931765224138",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396026781215568",
+      "geolocation_lng": "-46.32527923730925",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408435441375435",
+      "geolocation_lng": "-46.322715201025886",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.39192326977896",
+      "geolocation_lng": "-46.30850226296961",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405208641992388",
+      "geolocation_lng": "-46.322333102791106",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.391134832361928",
+      "geolocation_lng": "-46.3108509528247",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.398698743599006",
+      "geolocation_lng": "-46.31748819443053",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38839940735498",
+      "geolocation_lng": "-46.32603712744024",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.412912879203493",
+      "geolocation_lng": "-46.3294428853107",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.397588122728845",
+      "geolocation_lng": "-46.330571884653885",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.390620302449413",
+      "geolocation_lng": "-46.33455821833307",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38752969043935",
+      "geolocation_lng": "-46.3128366490298",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.42249389521891",
+      "geolocation_lng": "-46.299109155956096",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.401253303340923",
+      "geolocation_lng": "-46.32127795633228",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.38869169386578",
+      "geolocation_lng": "-46.29332630322003",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.401894583711286",
+      "geolocation_lng": "-46.34114854739023",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07414",
+      "geolocation_lat": "-23.407357294663093",
+      "geolocation_lng": "-46.36972056423199",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.417781604041743",
+      "geolocation_lng": "-46.32604502966697",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.404839303589302",
+      "geolocation_lng": "-46.31881079457665",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.388818846240394",
+      "geolocation_lng": "-46.300368682901514",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.423835515786337",
+      "geolocation_lng": "-46.32468094445588",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.388415544424507",
+      "geolocation_lng": "-46.29314121555533",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.379132228693216",
+      "geolocation_lng": "-46.3193123129911",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.391314832361928",
+      "geolocation_lng": "-46.310852901754245",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07440",
+      "geolocation_lat": "-23.40482193533955",
+      "geolocation_lng": "-46.279087695394985",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.391813653402494",
+      "geolocation_lng": "-46.332325954368",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40235077828998",
+      "geolocation_lng": "-46.301604629413255",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.39679324870144",
+      "geolocation_lng": "-46.31488405312783",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.416521810433387",
+      "geolocation_lng": "-46.366438510820025",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396062240470382",
+      "geolocation_lng": "-46.330481748512916",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405598669749036",
+      "geolocation_lng": "-46.32110638506172",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.394775043857084",
+      "geolocation_lng": "-46.320914514022704",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.412826577218173",
+      "geolocation_lng": "-46.328093818504016",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40393473215589",
+      "geolocation_lng": "-46.31944285300581",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07424",
+      "geolocation_lat": "-23.32797744705465",
+      "geolocation_lng": "-46.30665026511794",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38833677491485",
+      "geolocation_lng": "-46.32445324340702",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402650368861426",
+      "geolocation_lng": "-46.33893745989383",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.394798885776538",
+      "geolocation_lng": "-46.31100817720298",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39999767415893",
+      "geolocation_lng": "-46.320288391338245",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41033759533157",
+      "geolocation_lng": "-46.307413036643716",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.390006913385367",
+      "geolocation_lng": "-46.33336607991325",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39960659838998",
+      "geolocation_lng": "-46.30973072592187",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.390634855675458",
+      "geolocation_lng": "-46.330877242022034",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396690063607966",
+      "geolocation_lng": "-46.32988706468053",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386921270615684",
+      "geolocation_lng": "-46.302446760892146",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40888382765226",
+      "geolocation_lng": "-46.356522388746995",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.406731580904847",
+      "geolocation_lng": "-46.34360153941369",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39022485243507",
+      "geolocation_lng": "-46.3070915713302",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07414",
+      "geolocation_lat": "-23.40572046932889",
+      "geolocation_lng": "-46.36058854218363",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41760354899297",
+      "geolocation_lng": "-46.365074795862434",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.3794524657222",
+      "geolocation_lng": "-46.32550143839796",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07440",
+      "geolocation_lat": "-23.409457354255235",
+      "geolocation_lng": "-46.278291644538896",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40614733527613",
+      "geolocation_lng": "-46.31604308381904",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07436",
+      "geolocation_lat": "-23.412618000000002",
+      "geolocation_lng": "-46.30249429913797",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40933121755059",
+      "geolocation_lng": "-46.291224956687",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.392843685932874",
+      "geolocation_lng": "-46.30440124096149",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400677635624437",
+      "geolocation_lng": "-46.31999969737709",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.389058407688008",
+      "geolocation_lng": "-46.31499692503729",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41805710789085",
+      "geolocation_lng": "-46.36650296667114",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.422282397341203",
+      "geolocation_lng": "-46.293904215454546",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.391391162842528",
+      "geolocation_lng": "-46.30498471751424",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07407",
+      "geolocation_lat": "-23.379681810293384",
+      "geolocation_lng": "-46.30932204833661",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397941419931872",
+      "geolocation_lng": "-46.3115289343586",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40762511485717",
+      "geolocation_lng": "-46.28900383610582",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.39118700943506",
+      "geolocation_lng": "-46.32235216140566",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.412789021091815",
+      "geolocation_lng": "-46.32956496058632",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396574412003574",
+      "geolocation_lng": "-46.3290125610158",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395077398551592",
+      "geolocation_lng": "-46.31790399861503",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39637710713255",
+      "geolocation_lng": "-46.31049172883607",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07424",
+      "geolocation_lat": "-23.33145177693587",
+      "geolocation_lng": "-46.30895388119665",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.390306999999993",
+      "geolocation_lng": "-46.31145353996193",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38905670369997",
+      "geolocation_lng": "-46.31499477138575",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39917826533556",
+      "geolocation_lng": "-46.31772959339832",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.389234763258088",
+      "geolocation_lng": "-46.313046964192985",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.400759068939767",
+      "geolocation_lng": "-46.340164431060224",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40625095259668",
+      "geolocation_lng": "-46.31552156931535",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41754836852906",
+      "geolocation_lng": "-46.366739708997095",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.39972963785135",
+      "geolocation_lng": "-46.31861322995498",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.404998310577618",
+      "geolocation_lng": "-46.33924703788446",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.41052952899767",
+      "geolocation_lng": "-46.328670838190305",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.407632701915855",
+      "geolocation_lng": "-46.34394082070517",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.389297397166622",
+      "geolocation_lng": "-46.314607070633066",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.379649491257425",
+      "geolocation_lng": "-46.325512781291486",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41149983596445",
+      "geolocation_lng": "-46.312734827136055",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403334452680465",
+      "geolocation_lng": "-46.33934223980032",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.405924419931882",
+      "geolocation_lng": "-46.338085623925195",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41679378708455",
+      "geolocation_lng": "-46.32571178556292",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.386650485849252",
+      "geolocation_lng": "-46.33198902631509",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40667039355994",
+      "geolocation_lng": "-46.343551935051075",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.399037733279467",
+      "geolocation_lng": "-46.32103842423106",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39221719975044",
+      "geolocation_lng": "-46.30406853650434",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400788662384787",
+      "geolocation_lng": "-46.322693668507846",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.401182434689506",
+      "geolocation_lng": "-46.3240274002431",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38652264141035",
+      "geolocation_lng": "-46.32930328948579",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38673461809682",
+      "geolocation_lng": "-46.316355595475784",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.392591426476578",
+      "geolocation_lng": "-46.327442233162174",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38869687003449",
+      "geolocation_lng": "-46.31453206687456",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400727669054564",
+      "geolocation_lng": "-46.32239584001506",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.390690280599003",
+      "geolocation_lng": "-46.32496104094288",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39585634277794",
+      "geolocation_lng": "-46.31889927976228",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39657302192854",
+      "geolocation_lng": "-46.31741951817762",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.38825399417162",
+      "geolocation_lng": "-46.29259296003805",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.416850144437092",
+      "geolocation_lng": "-46.32483011313406",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.390830268105514",
+      "geolocation_lng": "-46.3065761312828",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.38614481032675",
+      "geolocation_lng": "-46.296416586066314",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.39498675155061",
+      "geolocation_lng": "-46.31102583906064",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.408911799644986",
+      "geolocation_lng": "-46.35728865249475",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.38047678934157",
+      "geolocation_lng": "-46.32556171968946",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40204958006812",
+      "geolocation_lng": "-46.339201508742576",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.390980423773108",
+      "geolocation_lng": "-46.334172107280835",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.416112037095964",
+      "geolocation_lng": "-46.318584412741345",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.391720167638056",
+      "geolocation_lng": "-46.309640908967616",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38598504079866",
+      "geolocation_lng": "-46.31735692131687",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41323969950465",
+      "geolocation_lng": "-46.319214375496564",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.406154418258435",
+      "geolocation_lng": "-46.34107532139765",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400813942064865",
+      "geolocation_lng": "-46.31957123655372",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.388635239198745",
+      "geolocation_lng": "-46.314651996953515",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.405465383818733",
+      "geolocation_lng": "-46.284547987310326",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408250458514086",
+      "geolocation_lng": "-46.32278461946787",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402058443793656",
+      "geolocation_lng": "-46.34224784624041",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.400797731057764",
+      "geolocation_lng": "-46.314791077990634",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.402221271163935",
+      "geolocation_lng": "-46.32343143435859",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.399788414810825",
+      "geolocation_lng": "-46.323244484859984",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.405247019160942",
+      "geolocation_lng": "-46.284140639998405",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39544833611284",
+      "geolocation_lng": "-46.30871003788448",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07437",
+      "geolocation_lat": "-23.424600379819804",
+      "geolocation_lng": "-46.29351404366767",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.400779804605015",
+      "geolocation_lng": "-46.31693139647413",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.405998029354343",
+      "geolocation_lng": "-46.34375441153059",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.404692531593877",
+      "geolocation_lng": "-46.32395461763036",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41234884483865",
+      "geolocation_lng": "-46.32173705480964",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.385491611025724",
+      "geolocation_lng": "-46.317310454692496",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38859842298346",
+      "geolocation_lng": "-46.314399436819706",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40977615062003",
+      "geolocation_lng": "-46.288131259310724",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397273785734892",
+      "geolocation_lng": "-46.31250236900565",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.401626244243737",
+      "geolocation_lng": "-46.33777129906509",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41205059623437",
+      "geolocation_lng": "-46.3214935363583",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.399873599304488",
+      "geolocation_lng": "-46.319956581495795",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.420704775891938",
+      "geolocation_lng": "-46.31999795222253",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.392196162393667",
+      "geolocation_lng": "-46.3114326147959",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07413",
+      "geolocation_lat": "-23.408803110739232",
+      "geolocation_lng": "-46.36246254815625",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39588834110451",
+      "geolocation_lng": "-46.31438154662703",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07440",
+      "geolocation_lat": "-23.42845576378337",
+      "geolocation_lng": "-46.29237456583074",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.390618411349386",
+      "geolocation_lng": "-46.31014409991952",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.401698276113866",
+      "geolocation_lng": "-46.31542282748906",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.4167254268239",
+      "geolocation_lng": "-46.31717064607973",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40725665053665",
+      "geolocation_lng": "-46.2945473835122",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.390467208436732",
+      "geolocation_lng": "-46.296894174851424",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.398548883825583",
+      "geolocation_lng": "-46.326842928313745",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39611041825844",
+      "geolocation_lng": "-46.32294473757864",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.415800650702163",
+      "geolocation_lng": "-46.32446466280252",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408248534435558",
+      "geolocation_lng": "-46.31874566840327",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.410954254573312",
+      "geolocation_lng": "-46.332888609912715",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.41463294536991",
+      "geolocation_lng": "-46.328017689291386",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405211966924764",
+      "geolocation_lng": "-46.331866266369296",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.396606927001013",
+      "geolocation_lng": "-46.30976475590048",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396133530671115",
+      "geolocation_lng": "-46.32305076242136",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.385841109554253",
+      "geolocation_lng": "-46.298265876102406",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.38627156490326",
+      "geolocation_lng": "-46.295696327402275",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.409205189818753",
+      "geolocation_lng": "-46.321908592046576",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38574909400542",
+      "geolocation_lng": "-46.33261442068216",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38904136780766",
+      "geolocation_lng": "-46.31497538852185",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397790504587626",
+      "geolocation_lng": "-46.31462758979164",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.394059528997673",
+      "geolocation_lng": "-46.31059257799066",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38799223623022",
+      "geolocation_lng": "-46.31744848845283",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.387999327003016",
+      "geolocation_lng": "-46.31735158122467",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.409345912451485",
+      "geolocation_lng": "-46.32402771240476",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.407648684028903",
+      "geolocation_lng": "-46.320584562094666",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.424475596544298",
+      "geolocation_lng": "-46.3219036237806",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406120686362563",
+      "geolocation_lng": "-46.331565544723645",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.396812061296334",
+      "geolocation_lng": "-46.30985230669212",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.424994107170146",
+      "geolocation_lng": "-46.36682333425366",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41149983596445",
+      "geolocation_lng": "-46.312734827136055",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.393475503462444",
+      "geolocation_lng": "-46.31027324562871",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.396395159587986",
+      "geolocation_lng": "-46.3156776880374",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.4128513743736",
+      "geolocation_lng": "-46.30072049644602",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.390458586444765",
+      "geolocation_lng": "-46.31388789231919",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.413287492716474",
+      "geolocation_lng": "-46.32448386041299",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388384152630262",
+      "geolocation_lng": "-46.333708084482325",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.422731372452567",
+      "geolocation_lng": "-46.32036147984712",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.39033433991798",
+      "geolocation_lng": "-46.300756436007944",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.386247926452747",
+      "geolocation_lng": "-46.31742503482606",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.387608301782926",
+      "geolocation_lng": "-46.305039077682856",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.39961762730569",
+      "geolocation_lng": "-46.31530896778399",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39592636303305",
+      "geolocation_lng": "-46.312244067170596",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.38092318512321",
+      "geolocation_lng": "-46.325551751457084",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07413",
+      "geolocation_lat": "-23.405755532836544",
+      "geolocation_lng": "-46.35895285709889",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.41110800339052",
+      "geolocation_lng": "-46.33406940036114",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.384184507643678",
+      "geolocation_lng": "-46.32569857961257",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.4187189761615",
+      "geolocation_lng": "-46.36537917939093",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40215368220902",
+      "geolocation_lng": "-46.34012504593454",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.407457045214684",
+      "geolocation_lng": "-46.320985995723944",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.385071460109454",
+      "geolocation_lng": "-46.31375941887235",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.403870318891403",
+      "geolocation_lng": "-46.32075255472062",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38667186484913",
+      "geolocation_lng": "-46.33315961166607",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.401350199549924",
+      "geolocation_lng": "-46.3223350531479",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.39563261052957",
+      "geolocation_lng": "-46.3112704558776",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.410847825161454",
+      "geolocation_lng": "-46.32585572386983",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386818027756924",
+      "geolocation_lng": "-46.30077319025909",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.401665806826717",
+      "geolocation_lng": "-46.321155686508185",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.394297988925285",
+      "geolocation_lng": "-46.30963094195682",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.426381161442265",
+      "geolocation_lng": "-46.36572432978353",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.393160419095153",
+      "geolocation_lng": "-46.31218340896759",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41692298392986",
+      "geolocation_lng": "-46.3161248267488",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38904477578373",
+      "geolocation_lng": "-46.31497969582494",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07439",
+      "geolocation_lat": "-23.398889615326866",
+      "geolocation_lng": "-46.274976650008696",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395339070170742",
+      "geolocation_lng": "-46.31300253436934",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.42001628971728",
+      "geolocation_lng": "-46.320908832296084",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.412806727803424",
+      "geolocation_lng": "-46.329039270199864",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402694824720786",
+      "geolocation_lng": "-46.344064137056804",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.409775238716925",
+      "geolocation_lng": "-46.29003713265384",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.401780396618353",
+      "geolocation_lng": "-46.318258718016004",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38735201451882",
+      "geolocation_lng": "-46.31361984073887",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.392875596670617",
+      "geolocation_lng": "-46.325691601064044",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07414",
+      "geolocation_lat": "-23.40641705542008",
+      "geolocation_lng": "-46.360096623751886",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39141479636408",
+      "geolocation_lng": "-46.31539567397969",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.39206394892955",
+      "geolocation_lng": "-46.30872357951986",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.387594134052755",
+      "geolocation_lng": "-46.31828985192455",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.40275983138563",
+      "geolocation_lng": "-46.348185068878706",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.395931999999995",
+      "geolocation_lng": "-46.31837625",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.403550143812865",
+      "geolocation_lng": "-46.31760706678753",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.402027231750257",
+      "geolocation_lng": "-46.34433557423973",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.392770087425706",
+      "geolocation_lng": "-46.31608094269714",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.391827944485044",
+      "geolocation_lng": "-46.33233551882792",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.40536871634844",
+      "geolocation_lng": "-46.284632292470185",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39581731556928",
+      "geolocation_lng": "-46.31445002109184",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07436",
+      "geolocation_lat": "-23.412901133246326",
+      "geolocation_lng": "-46.30256255255267",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07438",
+      "geolocation_lat": "-23.405142774299666",
+      "geolocation_lng": "-46.29023596312857",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.416921651356528",
+      "geolocation_lng": "-46.33770129761126",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.392400553147915",
+      "geolocation_lng": "-46.33205404163538",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403538477378962",
+      "geolocation_lng": "-46.34459585123205",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.426347267275876",
+      "geolocation_lng": "-46.36403547579957",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406950693124127",
+      "geolocation_lng": "-46.32629130714896",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.416046999999992",
+      "geolocation_lng": "-46.366621941716204",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.42605042953596",
+      "geolocation_lng": "-46.36510199899042",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.405625680824038",
+      "geolocation_lng": "-46.31618702054355",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.41096988823256",
+      "geolocation_lng": "-46.33077803313419",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.4171975858965",
+      "geolocation_lng": "-46.365751681516514",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07439",
+      "geolocation_lat": "-23.39741858631333",
+      "geolocation_lng": "-46.27185358029486",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.418790169660408",
+      "geolocation_lng": "-46.365598236310646",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39681111824106",
+      "geolocation_lng": "-46.321288511801",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.408146373016365",
+      "geolocation_lng": "-46.339971747157925",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.397650848154523",
+      "geolocation_lng": "-46.32034013504658",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.395820342777945",
+      "geolocation_lng": "-46.31880927976228",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40914344769617",
+      "geolocation_lng": "-46.32356297490942",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396406705522537",
+      "geolocation_lng": "-46.32850676894225",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388803343532523",
+      "geolocation_lng": "-46.330421752019",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388254826566186",
+      "geolocation_lng": "-46.33372669207387",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41322007469126",
+      "geolocation_lng": "-46.31996287725306",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.416001689698327",
+      "geolocation_lng": "-46.32322589439401",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408250458514086",
+      "geolocation_lng": "-46.32278461946787",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.415154657864633",
+      "geolocation_lng": "-46.32093007311855",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.391155959380388",
+      "geolocation_lng": "-46.322265321636394",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.398666596168287",
+      "geolocation_lng": "-46.31919536288883",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.41674005651271",
+      "geolocation_lng": "-46.33106595313026",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.394798885776538",
+      "geolocation_lng": "-46.31100817720298",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400189094090813",
+      "geolocation_lng": "-46.32069027921403",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40395962679854",
+      "geolocation_lng": "-46.31998306675135",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.396352631975287",
+      "geolocation_lng": "-46.31186491479598",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.416428299286142",
+      "geolocation_lng": "-46.31637966837131",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.412258139184956",
+      "geolocation_lng": "-46.32188703556771",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.387683243407015",
+      "geolocation_lng": "-46.297786709821715",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396489384352286",
+      "geolocation_lng": "-46.32866797527111",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40494919326361",
+      "geolocation_lng": "-46.31960460626715",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.416279850507394",
+      "geolocation_lng": "-46.324259371054275",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.42409921174594",
+      "geolocation_lng": "-46.36476907424103",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.408869901627774",
+      "geolocation_lng": "-46.323123523447585",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.42553569327019",
+      "geolocation_lng": "-46.36641319891178",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.392770087425706",
+      "geolocation_lng": "-46.31608094269714",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.390342832361938",
+      "geolocation_lng": "-46.3108399200761",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.397650848154523",
+      "geolocation_lng": "-46.32034013504658",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.404998310577618",
+      "geolocation_lng": "-46.33924703788446",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.403583477378962",
+      "geolocation_lng": "-46.34457237676728",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39674526894224",
+      "geolocation_lng": "-46.31960861878932",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38892606461732",
+      "geolocation_lng": "-46.31482965810073",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41676603430818",
+      "geolocation_lng": "-46.3375504051255",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406990088021587",
+      "geolocation_lng": "-46.32175948086969",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.42417239820094",
+      "geolocation_lng": "-46.32111019713474",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.399208",
+      "geolocation_lng": "-46.3090915582838",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40875345195603",
+      "geolocation_lng": "-46.32681149999999",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.39823770299853",
+      "geolocation_lng": "-46.32600396897635",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.400547823287386",
+      "geolocation_lng": "-46.31848538730771",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.40897585659968",
+      "geolocation_lng": "-46.32689345162411",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07411",
+      "geolocation_lat": "-23.400983975301493",
+      "geolocation_lng": "-46.34293460713255",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07404",
+      "geolocation_lat": "-23.389504406890136",
+      "geolocation_lng": "-46.301480732586974",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.414064010980162",
+      "geolocation_lng": "-46.333711935444924",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.38144471357262",
+      "geolocation_lng": "-46.325612368024714",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.392066216210512",
+      "geolocation_lng": "-46.316878939349586",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.391112979734594",
+      "geolocation_lng": "-46.32176622531476",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07417",
+      "geolocation_lat": "-23.38473568978395",
+      "geolocation_lng": "-46.32572823181632",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07403",
+      "geolocation_lat": "-23.39312441909516",
+      "geolocation_lng": "-46.31081153274858",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07436",
+      "geolocation_lat": "-23.415444377006104",
+      "geolocation_lng": "-46.306437325601244",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.399031472285753",
+      "geolocation_lng": "-46.32500098364823",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.41716820243806",
+      "geolocation_lng": "-46.36534659896986",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.392668656673795",
+      "geolocation_lng": "-46.32828326172886",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.415779269061005",
+      "geolocation_lng": "-46.32444435024342",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406246000000003",
+      "geolocation_lng": "-46.32191999999999",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.397495035869955",
+      "geolocation_lng": "-46.308628109243635",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386840533441067",
+      "geolocation_lng": "-46.29987372453689",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.422617554005374",
+      "geolocation_lng": "-46.29857615364953",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.406348086587247",
+      "geolocation_lng": "-46.33135746046449",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.417854097312116",
+      "geolocation_lng": "-46.31620399150461",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41837113336314",
+      "geolocation_lng": "-46.31794081589927",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.388861595739748",
+      "geolocation_lng": "-46.314942662628326",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07405",
+      "geolocation_lat": "-23.386653219545224",
+      "geolocation_lng": "-46.29754582584106",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.38905556770795",
+      "geolocation_lng": "-46.31499333561805",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07429",
+      "geolocation_lat": "-23.41203545487766",
+      "geolocation_lng": "-46.326923589559456",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07400",
+      "geolocation_lat": "-23.396045427145236",
+      "geolocation_lng": "-46.323669242714516",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.41720621510323",
+      "geolocation_lng": "-46.314080970912336",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.411474417255324",
+      "geolocation_lng": "-46.333216016548924",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07428",
+      "geolocation_lat": "-23.404462529642274",
+      "geolocation_lng": "-46.320842588781055",
+      "geolocation_city": "aruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.38708741022966",
+      "geolocation_lng": "-46.31337842469004",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07402",
+      "geolocation_lat": "-23.39692334110451",
+      "geolocation_lng": "-46.31051206549717",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07435",
+      "geolocation_lat": "-23.399495467783996",
+      "geolocation_lng": "-46.31533187269431",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07434",
+      "geolocation_lat": "-23.41210440299499",
+      "geolocation_lng": "-46.32150835720466",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07432",
+      "geolocation_lat": "-23.42432933611285",
+      "geolocation_lng": "-46.36703504593456",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "07401",
+      "geolocation_lat": "-23.390488900352718",
+      "geolocation_lng": "-46.324356967718565",
+      "geolocation_city": "aruja",
+      "geolocation_state": "SP"
+    }
+  ]
+}

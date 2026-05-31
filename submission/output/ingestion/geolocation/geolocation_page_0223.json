@@ -1,0 +1,4424 @@
+{
+  "endpoint": "geolocation",
+  "page": 223,
+  "record_count": 631,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.702340523910657",
+      "geolocation_lng": "-46.519046023910654",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.677994629753584",
+      "geolocation_lng": "-46.54189683166945",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.68789592977097",
+      "geolocation_lng": "-46.496157521928545",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.688710559264756",
+      "geolocation_lng": "-46.513332880922235",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.689217960836313",
+      "geolocation_lng": "-46.499991448262264",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.681711503750908",
+      "geolocation_lng": "-46.520512742714516",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66636465000869",
+      "geolocation_lng": "-46.49216177852153",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.691894390331107",
+      "geolocation_lng": "-46.49447598386236",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68332491395927",
+      "geolocation_lng": "-46.536982438802",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.696894811669164",
+      "geolocation_lng": "-46.49952048301349",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.682600440186977",
+      "geolocation_lng": "-46.49620065168212",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.693387532056093",
+      "geolocation_lng": "-46.496126949622045",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.681847918950922",
+      "geolocation_lng": "-46.49975983181368",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.66907493810951",
+      "geolocation_lng": "-46.51742618235325",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.680658493479125",
+      "geolocation_lng": "-46.5154313896648",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.727942428058192",
+      "geolocation_lng": "-46.48332606703023",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.681664785734892",
+      "geolocation_lng": "-46.535594956287156",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.710678638351933",
+      "geolocation_lng": "-46.498897817790976",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.670913777136548",
+      "geolocation_lng": "-46.49333830045008",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.676679707666263",
+      "geolocation_lng": "-46.49954524138538",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.702638913959266",
+      "geolocation_lng": "-46.50361375047614",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.679401563419702",
+      "geolocation_lng": "-46.5402589993075",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.695257203508962",
+      "geolocation_lng": "-46.49696667989171",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.680695499307514",
+      "geolocation_lng": "-46.5252745500895",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.70305815237462",
+      "geolocation_lng": "-46.51307788856828",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.703845562871432",
+      "geolocation_lng": "-46.51063810338165",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68315116902304",
+      "geolocation_lng": "-46.52973009922669",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.690546235356926",
+      "geolocation_lng": "-46.52711760574757",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.694431238415355",
+      "geolocation_lng": "-46.498688276444064",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.684482792111524",
+      "geolocation_lng": "-46.515453055513845",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.70629011601935",
+      "geolocation_lng": "-46.50928555121468",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.676397721622703",
+      "geolocation_lng": "-46.51497063864038",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68819433918067",
+      "geolocation_lng": "-46.536626245444644",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.678197291364913",
+      "geolocation_lng": "-46.494364881866424",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67857281848936",
+      "geolocation_lng": "-46.512672211813445",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.688735463788966",
+      "geolocation_lng": "-46.52652052553523",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.687431794621688",
+      "geolocation_lng": "-46.51065705565808",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67197316902304",
+      "geolocation_lng": "-46.51653395239199",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.672295597004997",
+      "geolocation_lng": "-46.49176607161401",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.676115746321205",
+      "geolocation_lng": "-46.49220320566677",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.686511502850795",
+      "geolocation_lng": "-46.52321111691601",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.737300400749348",
+      "geolocation_lng": "-46.47552881025638",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.68097734860633",
+      "geolocation_lng": "-46.50959226449883",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.679931086040735",
+      "geolocation_lng": "-46.541078135581955",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.699376115182627",
+      "geolocation_lng": "-46.528802298084145",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.669575722170958",
+      "geolocation_lng": "-46.49914961878932",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.68937115841753",
+      "geolocation_lng": "-46.518888659978444",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.681059658895492",
+      "geolocation_lng": "-46.498901673466435",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.663048857608697",
+      "geolocation_lng": "-46.5117293351319",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.674212554821352",
+      "geolocation_lng": "-46.54185089480068",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.675142445997935",
+      "geolocation_lng": "-46.49968188739124",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.675367142939557",
+      "geolocation_lng": "-46.49582300914659",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.675255057447085",
+      "geolocation_lng": "-46.4973664977783",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.692474445467102",
+      "geolocation_lng": "-46.49556153136359",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.700480418398858",
+      "geolocation_lng": "-46.50569353508216",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.702556023639296",
+      "geolocation_lng": "-46.50375727319363",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.70802483236193",
+      "geolocation_lng": "-46.50561553719197",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.694415753534567",
+      "geolocation_lng": "-46.495155194846724",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.685749523638123",
+      "geolocation_lng": "-46.505035641828776",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.699640604766618",
+      "geolocation_lng": "-46.50866678296494",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.675652837093804",
+      "geolocation_lng": "-46.490775527612676",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.67563857401348",
+      "geolocation_lng": "-46.49343137597733",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.699848774858932",
+      "geolocation_lng": "-46.52855005223405",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.69499000390958",
+      "geolocation_lng": "-46.53323352828023",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.69268683152522",
+      "geolocation_lng": "-46.50348849347912",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69427792460957",
+      "geolocation_lng": "-46.52181558382345",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67411569248079",
+      "geolocation_lng": "-46.49237090994856",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.695564683045735",
+      "geolocation_lng": "-46.51578399140165",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.694935196779966",
+      "geolocation_lng": "-46.51032814279532",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.673201204457833",
+      "geolocation_lng": "-46.54007834015378",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.670658092886146",
+      "geolocation_lng": "-46.49264097859076",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.698761024698506",
+      "geolocation_lng": "-46.51558761532685",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.685215070777282",
+      "geolocation_lng": "-46.507159827514506",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.673850449622044",
+      "geolocation_lng": "-46.50143824395527",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.673539682144767",
+      "geolocation_lng": "-46.49123422841124",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.689641949665994",
+      "geolocation_lng": "-46.520786215493295",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.674831698935865",
+      "geolocation_lng": "-46.50297394955131",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676397419375206",
+      "geolocation_lng": "-46.48762870610585",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68112525783373",
+      "geolocation_lng": "-46.52405482431186",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67474990342769",
+      "geolocation_lng": "-46.48353919288481",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.680863660280473",
+      "geolocation_lng": "-46.51300662294425",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67611321065843",
+      "geolocation_lng": "-46.52280696211551",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.669692868267052",
+      "geolocation_lng": "-46.50032300596273",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.67415469516706",
+      "geolocation_lng": "-46.510800382281296",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.671468341516228",
+      "geolocation_lng": "-46.49338082909266",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.686049744936224",
+      "geolocation_lng": "-46.522215785734886",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.684420334399174",
+      "geolocation_lng": "-46.52274232753452",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.66657457285476",
+      "geolocation_lng": "-46.503643761728874",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.685741952824696",
+      "geolocation_lng": "-46.528991267268786",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09160",
+      "geolocation_lat": "-23.756666654685965",
+      "geolocation_lng": "-46.463040458897304",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.677963638351923",
+      "geolocation_lng": "-46.50637615237462",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68580862031852",
+      "geolocation_lng": "-46.539817208436716",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.728281247900195",
+      "geolocation_lng": "-46.476635326186674",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.681049348606333",
+      "geolocation_lng": "-46.509821764498845",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.671287848462093",
+      "geolocation_lng": "-46.492986462259765",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.714273482110823",
+      "geolocation_lng": "-46.51233264363204",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68499919677997",
+      "geolocation_lng": "-46.49626296627047",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.68408997668648",
+      "geolocation_lng": "-46.52213181502101",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.715919016100166",
+      "geolocation_lng": "-46.50542278752389",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.691735754919538",
+      "geolocation_lng": "-46.496026739107826",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.675452354434707",
+      "geolocation_lng": "-46.499283900917526",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.686940378296498",
+      "geolocation_lng": "-46.53614675367879",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.67673223036527",
+      "geolocation_lng": "-46.51822391286274",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.745130975809886",
+      "geolocation_lng": "-46.492681751767414",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.687382603670102",
+      "geolocation_lng": "-46.50213072344038",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.705547281935086",
+      "geolocation_lng": "-46.5031822857615",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.691772954674523",
+      "geolocation_lng": "-46.51031682529935",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.66768789064574",
+      "geolocation_lng": "-46.498200411881804",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.694820030526877",
+      "geolocation_lng": "-46.514373532748586",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.682579013330205",
+      "geolocation_lng": "-46.52531434248949",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.707072498470787",
+      "geolocation_lng": "-46.507274764498824",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.694972957962342",
+      "geolocation_lng": "-46.522501411472795",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.689653661440424",
+      "geolocation_lng": "-46.527097340519404",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.6831054973741",
+      "geolocation_lng": "-46.52369798291188",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.69070761965647",
+      "geolocation_lng": "-46.50640302094907",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.677803680824034",
+      "geolocation_lng": "-46.53904718956661",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.674181039961947",
+      "geolocation_lng": "-46.49106331833924",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67171469331751",
+      "geolocation_lng": "-46.48896005190717",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.677119177909837",
+      "geolocation_lng": "-46.493375804605",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.678152743800474",
+      "geolocation_lng": "-46.51876252371931",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69237372799934",
+      "geolocation_lng": "-46.52603131932019",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.699349598031276",
+      "geolocation_lng": "-46.50143698927675",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.674345008886803",
+      "geolocation_lng": "-46.503206396762586",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67687955119317",
+      "geolocation_lng": "-46.487863691349254",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.677360553984638",
+      "geolocation_lng": "-46.52602406411219",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.672242729384326",
+      "geolocation_lng": "-46.51424728642738",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.731146721881117",
+      "geolocation_lng": "-46.48019133649684",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.710701039294563",
+      "geolocation_lng": "-46.49974718353041",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.693950666108854",
+      "geolocation_lng": "-46.52193517831386",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.673941517629373",
+      "geolocation_lng": "-46.501455781579956",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.680749258122194",
+      "geolocation_lng": "-46.53624949985577",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.679000792550042",
+      "geolocation_lng": "-46.52696023316915",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.703143154596326",
+      "geolocation_lng": "-46.51898035304973",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.679557464276268",
+      "geolocation_lng": "-46.49100002829902",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67621208408825",
+      "geolocation_lng": "-46.52252881629894",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.680027754019083",
+      "geolocation_lng": "-46.51942741929791",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.675980610046736",
+      "geolocation_lng": "-46.493492924375275",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.66828678351318",
+      "geolocation_lng": "-46.51780425644876",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.674837966414692",
+      "geolocation_lng": "-46.48421458979165",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.680077096792676",
+      "geolocation_lng": "-46.543416268301556",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.6784186766691",
+      "geolocation_lng": "-46.49923460560334",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.697321220142438",
+      "geolocation_lng": "-46.529463848782534",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.683473282820696",
+      "geolocation_lng": "-46.52455404717531",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.677353555369624",
+      "geolocation_lng": "-46.51288216818632",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676932717779234",
+      "geolocation_lng": "-46.48221346888868",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70102670411342",
+      "geolocation_lng": "-46.499960302150626",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.69760745268047",
+      "geolocation_lng": "-46.5082909941716",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.674445786393107",
+      "geolocation_lng": "-46.50103958856867",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67519403797158",
+      "geolocation_lng": "-46.50804619879118",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.690117472387307",
+      "geolocation_lng": "-46.51156481597332",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676081370246408",
+      "geolocation_lng": "-46.48229376198868",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.71455085928213",
+      "geolocation_lng": "-46.50742400346245",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.682941413266775",
+      "geolocation_lng": "-46.53221277407812",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67444672300768",
+      "geolocation_lng": "-46.51464616818633",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.672630659692853",
+      "geolocation_lng": "-46.51124989457337",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70343830561218",
+      "geolocation_lng": "-46.49996276195331",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.69119121142643",
+      "geolocation_lng": "-46.50631543162339",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.696184090484127",
+      "geolocation_lng": "-46.52552358396325",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.688323120174296",
+      "geolocation_lng": "-46.50340475881469",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.686216092705834",
+      "geolocation_lng": "-46.51356616873458",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.671075358041392",
+      "geolocation_lng": "-46.49206105482135",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.705081067170614",
+      "geolocation_lng": "-46.507318564804685",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.6758463119626",
+      "geolocation_lng": "-46.48279913849615",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68618646295224",
+      "geolocation_lng": "-46.531010011108506",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.693130104910853",
+      "geolocation_lng": "-46.52351642255759",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.684523383463016",
+      "geolocation_lng": "-46.520894656911615",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.696186480148924",
+      "geolocation_lng": "-46.52857432278265",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.688093142939557",
+      "geolocation_lng": "-46.5203030091466",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.740684513197614",
+      "geolocation_lng": "-46.4999479119558",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.680025167102524",
+      "geolocation_lng": "-46.52811049149626",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.675484341392963",
+      "geolocation_lng": "-46.50863482278263",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.672002798776635",
+      "geolocation_lng": "-46.540275505972616",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.709629336661102",
+      "geolocation_lng": "-46.51120287621903",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.673263374689807",
+      "geolocation_lng": "-46.540001421028386",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.674139644180315",
+      "geolocation_lng": "-46.51679265168212",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.678511897887102",
+      "geolocation_lng": "-46.494680676936824",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.698091930881098",
+      "geolocation_lng": "-46.4961230557628",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.711208998615014",
+      "geolocation_lng": "-46.500648547608",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.683721259507177",
+      "geolocation_lng": "-46.52862342936694",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68518933888281",
+      "geolocation_lng": "-46.49751442241336",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687639077442395",
+      "geolocation_lng": "-46.518185189566616",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.672872383288144",
+      "geolocation_lng": "-46.48557967666909",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.691149769634723",
+      "geolocation_lng": "-46.49485414126612",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.675202670552252",
+      "geolocation_lng": "-46.53273229087076",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.688600904524208",
+      "geolocation_lng": "-46.50876290175425",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.673088881093925",
+      "geolocation_lng": "-46.520487272217466",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.68459602811388",
+      "geolocation_lng": "-46.507379239696775",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.6961306880374",
+      "geolocation_lng": "-46.494402768249756",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67527129669916",
+      "geolocation_lng": "-46.532694274626394",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.701807215830044",
+      "geolocation_lng": "-46.50377259066637",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.675705193173282",
+      "geolocation_lng": "-46.51424137177562",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66865987392385",
+      "geolocation_lng": "-46.486449793542725",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.680590007284327",
+      "geolocation_lng": "-46.50752034020698",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.68622799500834",
+      "geolocation_lng": "-46.50944744630383",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.682129639931063",
+      "geolocation_lng": "-46.52361412096268",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.709685709167772",
+      "geolocation_lng": "-46.50510626783774",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68597610964271",
+      "geolocation_lng": "-46.49808120745578",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.678588347390864",
+      "geolocation_lng": "-46.522601024089276",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.670527605603347",
+      "geolocation_lng": "-46.4903211530671",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.679673658895496",
+      "geolocation_lng": "-46.54439348889149",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.69107626034389",
+      "geolocation_lng": "-46.49430620358928",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.681882186007446",
+      "geolocation_lng": "-46.5347168655469",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.66755400083672",
+      "geolocation_lng": "-46.51146444240868",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.698722373015706",
+      "geolocation_lng": "-46.52908735119108",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67662955524819",
+      "geolocation_lng": "-46.48101062299156",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.694257628020416",
+      "geolocation_lng": "-46.53096488786133",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.677669843371874",
+      "geolocation_lng": "-46.51396789710854",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.670870051530283",
+      "geolocation_lng": "-46.49638642296389",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69632416644702",
+      "geolocation_lng": "-46.5213625516547",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67593728642737",
+      "geolocation_lng": "-46.48292866403139",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.701501421021593",
+      "geolocation_lng": "-46.528779070269856",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67624908411002",
+      "geolocation_lng": "-46.50732046586869",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.67691484612619",
+      "geolocation_lng": "-46.4897052211605",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69669096087477",
+      "geolocation_lng": "-46.51734666541637",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.69026484678865",
+      "geolocation_lng": "-46.527999569796336",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.713364514570955",
+      "geolocation_lng": "-46.515221999999994",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.692298814876793",
+      "geolocation_lng": "-46.514560588954936",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.669448432425366",
+      "geolocation_lng": "-46.501686870650445",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.667358592917846",
+      "geolocation_lng": "-46.508419728555836",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.671075358041392",
+      "geolocation_lng": "-46.49206105482135",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.703026699606927",
+      "geolocation_lng": "-46.50174401554717",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.715422126314746",
+      "geolocation_lng": "-46.48305787894422",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09163",
+      "geolocation_lat": "-23.76335247525172",
+      "geolocation_lng": "-46.477509003102014",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.681444930059424",
+      "geolocation_lng": "-46.53603720843671",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.681128190403328",
+      "geolocation_lng": "-46.498814277540575",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.677994242022034",
+      "geolocation_lng": "-46.498841643083786",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68449589814757",
+      "geolocation_lng": "-46.52357516778228",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.725305552581904",
+      "geolocation_lng": "-46.48587693130326",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69139468821893",
+      "geolocation_lng": "-46.51055422108935",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67380516680134",
+      "geolocation_lng": "-46.52129707868315",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.6787653186277",
+      "geolocation_lng": "-46.497737670840706",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70922048613567",
+      "geolocation_lng": "-46.49785474581966",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.66865336303305",
+      "geolocation_lng": "-46.51590169845341",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.704866622442157",
+      "geolocation_lng": "-46.506340147798014",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.670050175688143",
+      "geolocation_lng": "-46.491116987650734",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.6903673985516",
+      "geolocation_lng": "-46.49840211073923",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.68835804079866",
+      "geolocation_lng": "-46.516705502077464",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.709056290322515",
+      "geolocation_lng": "-46.50919168067981",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.699848774858932",
+      "geolocation_lng": "-46.52855005223405",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.671258953084486",
+      "geolocation_lng": "-46.492806542039425",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68650331724272",
+      "geolocation_lng": "-46.52408038911654",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.74511272973553",
+      "geolocation_lng": "-46.492717414549105",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.684326207888475",
+      "geolocation_lng": "-46.522852029978615",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.672385627071193",
+      "geolocation_lng": "-46.49805882576966",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676129471002326",
+      "geolocation_lng": "-46.490094282820706",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.736105727927164",
+      "geolocation_lng": "-46.4726554216911",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67260353456625",
+      "geolocation_lng": "-46.53937978074323",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69841318872989",
+      "geolocation_lng": "-46.51541007744238",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.665565798877346",
+      "geolocation_lng": "-46.490120925760486",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.70598248237063",
+      "geolocation_lng": "-46.512600333746924",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.676845207051752",
+      "geolocation_lng": "-46.52248530446078",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.70860347293556",
+      "geolocation_lng": "-46.511021702752586",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67530391537685",
+      "geolocation_lng": "-46.508382844458396",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66993673881938",
+      "geolocation_lng": "-46.493521392579",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68138169982414",
+      "geolocation_lng": "-46.5257191731259",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.67336564363205",
+      "geolocation_lng": "-46.49070357602874",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.678687641121893",
+      "geolocation_lng": "-46.53838135610813",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.694054968958966",
+      "geolocation_lng": "-46.49650509176816",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.678234748542906",
+      "geolocation_lng": "-46.54004475437128",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.673774782128213",
+      "geolocation_lng": "-46.52065338536561",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.683216379681472",
+      "geolocation_lng": "-46.542299464192986",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.673183555019037",
+      "geolocation_lng": "-46.48851460558736",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68524847647259",
+      "geolocation_lng": "-46.53156131047331",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.708192730981807",
+      "geolocation_lng": "-46.50130558002494",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.710717880741246",
+      "geolocation_lng": "-46.50077647693773",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.702874044693807",
+      "geolocation_lng": "-46.50260516833055",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.680169862859106",
+      "geolocation_lng": "-46.491992711138714",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68092268887411",
+      "geolocation_lng": "-46.49778968541165",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.668136225085146",
+      "geolocation_lng": "-46.48684672424843",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.701496877603997",
+      "geolocation_lng": "-46.5281455814531",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.668089893704167",
+      "geolocation_lng": "-46.49190916556059",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.678179072162266",
+      "geolocation_lng": "-46.51688357992389",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.684168958994626",
+      "geolocation_lng": "-46.516236268036934",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67573613768402",
+      "geolocation_lng": "-46.48816971334354",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09150",
+      "geolocation_lat": "-23.7768397004842",
+      "geolocation_lng": "-46.30435949944131",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.666918584511524",
+      "geolocation_lng": "-46.49208345045875",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.71215823369824",
+      "geolocation_lng": "-46.5109459598357",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.671196632812013",
+      "geolocation_lng": "-46.53822064585375",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.665649793236703",
+      "geolocation_lng": "-46.51283338550986",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.686010914508177",
+      "geolocation_lng": "-46.50245064162792",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67135062946512",
+      "geolocation_lng": "-46.485075144036074",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.73158750596661",
+      "geolocation_lng": "-46.48076639205994",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.664111781811094",
+      "geolocation_lng": "-46.50663018402667",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.710747944840904",
+      "geolocation_lng": "-46.498502079170535",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.687298147094495",
+      "geolocation_lng": "-46.51067894434191",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.6925050291419",
+      "geolocation_lng": "-46.50608294073523",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68283732139766",
+      "geolocation_lng": "-46.49571515514459",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.679582380518195",
+      "geolocation_lng": "-46.53696425007211",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70754912101101",
+      "geolocation_lng": "-46.498821945611326",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.694344119077773",
+      "geolocation_lng": "-46.49695209977495",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67187288908388",
+      "geolocation_lng": "-46.506627046783365",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.668700835420353",
+      "geolocation_lng": "-46.49106677491484",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.692384748348566",
+      "geolocation_lng": "-46.4978680555993",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.666159577298156",
+      "geolocation_lng": "-46.51644211754857",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.676459580068123",
+      "geolocation_lng": "-46.50112123688615",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.66599557323452",
+      "geolocation_lng": "-46.51702463222542",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.710038359974625",
+      "geolocation_lng": "-46.509974240492824",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09169",
+      "geolocation_lat": "-23.712736556687485",
+      "geolocation_lng": "-46.51414000509367",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.667798047780803",
+      "geolocation_lng": "-46.48584522219817",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66761580698516",
+      "geolocation_lng": "-46.49555414970106",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.698292646142214",
+      "geolocation_lng": "-46.51628652080336",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67750187177563",
+      "geolocation_lng": "-46.54412918290149",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.661780021048575",
+      "geolocation_lng": "-46.52294526951121",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687223527612694",
+      "geolocation_lng": "-46.513158034422034",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.682677086592676",
+      "geolocation_lng": "-46.520759778292046",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.689241538138603",
+      "geolocation_lng": "-46.52267105280085",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.671348700530878",
+      "geolocation_lng": "-46.512358658347225",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68241168082404",
+      "geolocation_lng": "-46.530636773385645",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.674909832967334",
+      "geolocation_lng": "-46.52190491317294",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.686250563419705",
+      "geolocation_lng": "-46.535275990564934",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.72888646012831",
+      "geolocation_lng": "-46.48132741597067",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.701051152374614",
+      "geolocation_lng": "-46.50605230350848",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.7057021401696",
+      "geolocation_lng": "-46.510603563708145",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67764331214166",
+      "geolocation_lng": "-46.54200413042736",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.697253940820993",
+      "geolocation_lng": "-46.52785353501278",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66696386678396",
+      "geolocation_lng": "-46.48816809463907",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.676437389696808",
+      "geolocation_lng": "-46.536245627475175",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.674799210110162",
+      "geolocation_lng": "-46.5127191401696",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67506396142303",
+      "geolocation_lng": "-46.5209916397369",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68480164723873",
+      "geolocation_lng": "-46.53700577185643",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.686421931017136",
+      "geolocation_lng": "-46.511145615810634",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.709466561746257",
+      "geolocation_lng": "-46.49978281418429",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.704230928126183",
+      "geolocation_lng": "-46.50255597224308",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.6726005700848",
+      "geolocation_lng": "-46.50227748488079",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.673571292804017",
+      "geolocation_lng": "-46.48265127309718",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.701425391833947",
+      "geolocation_lng": "-46.52821508381367",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.695466907351186",
+      "geolocation_lng": "-46.52520714358564",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.711062201223367",
+      "geolocation_lng": "-46.51106396918467",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67287797807146",
+      "geolocation_lng": "-46.50301529211153",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.713444123444326",
+      "geolocation_lng": "-46.49972708947191",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.691003777062186",
+      "geolocation_lng": "-46.50433422682281",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.695016521784318",
+      "geolocation_lng": "-46.50819266472388",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69452284692382",
+      "geolocation_lng": "-46.51279465739551",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.694328005828382",
+      "geolocation_lng": "-46.496959407438396",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.704866975317856",
+      "geolocation_lng": "-46.51390673224674",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.684251431040384",
+      "geolocation_lng": "-46.51055837607478",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.708705064620833",
+      "geolocation_lng": "-46.51618056710626",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.69605654297854",
+      "geolocation_lng": "-46.49556330084979",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.702534286715835",
+      "geolocation_lng": "-46.50883885501163",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.683607999999992",
+      "geolocation_lng": "-46.52589977029628",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.684238513185967",
+      "geolocation_lng": "-46.5364416530671",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.679223166253088",
+      "geolocation_lng": "-46.52641400346245",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.675482986523587",
+      "geolocation_lng": "-46.51338653359605",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.68722220500124",
+      "geolocation_lng": "-46.50131343353643",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.698034418820832",
+      "geolocation_lng": "-46.532434885820656",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.67948984889684",
+      "geolocation_lng": "-46.49810525646005",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.684070132667784",
+      "geolocation_lng": "-46.52207117387047",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.673957951600638",
+      "geolocation_lng": "-46.50147663858985",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.686884575364914",
+      "geolocation_lng": "-46.51638647766743",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.692385483755604",
+      "geolocation_lng": "-46.52417992284608",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.687783696635734",
+      "geolocation_lng": "-46.53472678642737",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66931238496159",
+      "geolocation_lng": "-46.48925087039065",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.679693667441754",
+      "geolocation_lng": "-46.49376066662107",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.707919863229204",
+      "geolocation_lng": "-46.50230223978192",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687470393559938",
+      "geolocation_lng": "-46.51812888481737",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.6096595",
+      "geolocation_lng": "-46.54540800000001",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.665484316117546",
+      "geolocation_lng": "-46.50933039439666",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.70309352929893",
+      "geolocation_lng": "-46.513793250000006",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.691637718564273",
+      "geolocation_lng": "-46.52927291243004",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.68995207744238",
+      "geolocation_lng": "-46.49665650360669",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.675288877055742",
+      "geolocation_lng": "-46.491746469328895",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67539118818162",
+      "geolocation_lng": "-46.48612974686946",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.698649796843394",
+      "geolocation_lng": "-46.509713665272116",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67421998335158",
+      "geolocation_lng": "-46.50327733847877",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.685710301690825",
+      "geolocation_lng": "-46.50398384984709",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68096756783524",
+      "geolocation_lng": "-46.54066155432445",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.696340233971952",
+      "geolocation_lng": "-46.50117335068381",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.672872890788963",
+      "geolocation_lng": "-46.51231925620576",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.698214238977663",
+      "geolocation_lng": "-46.52795839911347",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.701045869052848",
+      "geolocation_lng": "-46.52861619819501",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.665797177691648",
+      "geolocation_lng": "-46.50295862322085",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.69848025367879",
+      "geolocation_lng": "-46.51118217346644",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09163",
+      "geolocation_lat": "-23.763309890371264",
+      "geolocation_lng": "-46.47029945863708",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68062791821612",
+      "geolocation_lng": "-46.4898052873159",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.682963388334677",
+      "geolocation_lng": "-46.53814783758158",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.709949803558978",
+      "geolocation_lng": "-46.50610697692731",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.67080795697963",
+      "geolocation_lng": "-46.50765600207746",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69100375797797",
+      "geolocation_lng": "-46.51103925797796",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.68732397362805",
+      "geolocation_lng": "-46.49753608312653",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.682683004540355",
+      "geolocation_lng": "-46.524249572400635",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.739903632202925",
+      "geolocation_lng": "-46.474280042401176",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68031671344392",
+      "geolocation_lng": "-46.52788417515967",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.705247823351492",
+      "geolocation_lng": "-46.50805144686606",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.672364684978973",
+      "geolocation_lng": "-46.48921242881867",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.666577192336568",
+      "geolocation_lng": "-46.50125422468112",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69330332529281",
+      "geolocation_lng": "-46.51278954760799",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.681351724392666",
+      "geolocation_lng": "-46.49682465999201",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67696289316273",
+      "geolocation_lng": "-46.48180022293559",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.671960705464244",
+      "geolocation_lng": "-46.4929676132495",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.699541836558115",
+      "geolocation_lng": "-46.50278724516283",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.674163397571597",
+      "geolocation_lng": "-46.5384651528226",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.680294281435714",
+      "geolocation_lng": "-46.513327818771934",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.69232542266833",
+      "geolocation_lng": "-46.49606943949941",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.680625332506168",
+      "geolocation_lng": "-46.49820597071387",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.674443655932897",
+      "geolocation_lng": "-46.53572867547476",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.669479414055804",
+      "geolocation_lng": "-46.50495322988807",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.69579957369148",
+      "geolocation_lng": "-46.53341384012355",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69434822627989",
+      "geolocation_lng": "-46.52191285348993",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.682600145338565",
+      "geolocation_lng": "-46.51394139022488",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.69439911682742",
+      "geolocation_lng": "-46.50497431222239",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.680967930059435",
+      "geolocation_lng": "-46.53566820843673",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.706187470713868",
+      "geolocation_lng": "-46.51162102553522",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.73736380191079",
+      "geolocation_lng": "-46.47950538081984",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.739405489159385",
+      "geolocation_lng": "-46.50052424608773",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.695932394396657",
+      "geolocation_lng": "-46.51834088149914",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68295886744719",
+      "geolocation_lng": "-46.524380169472046",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67165730864438",
+      "geolocation_lng": "-46.5128297282878",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.695354414103495",
+      "geolocation_lng": "-46.49954330486482",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09133",
+      "geolocation_lat": "-23.74001515212884",
+      "geolocation_lng": "-46.47378219581533",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.68970332638932",
+      "geolocation_lng": "-46.51462775936293",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67427568530509",
+      "geolocation_lng": "-46.51968207156395",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69171168953452",
+      "geolocation_lng": "-46.52158670850465",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.675227082982314",
+      "geolocation_lng": "-46.49752743949449",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.66986458457763",
+      "geolocation_lng": "-46.502179073426625",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.708434100099534",
+      "geolocation_lng": "-46.498436316650086",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.709216329970104",
+      "geolocation_lng": "-46.515398006306036",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.695354414103495",
+      "geolocation_lng": "-46.49954330486482",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687374599226704",
+      "geolocation_lng": "-46.518305133504484",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69087651041601",
+      "geolocation_lng": "-46.525129308211696",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.692838773241412",
+      "geolocation_lng": "-46.50440649347913",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.66496580692016",
+      "geolocation_lng": "-46.50176631749558",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.692260170305435",
+      "geolocation_lng": "-46.527360476334934",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67637172799934",
+      "geolocation_lng": "-46.51200940313921",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.680984712082676",
+      "geolocation_lng": "-46.539434318072125",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67351761726011",
+      "geolocation_lng": "-46.50107807631721",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.695358280598995",
+      "geolocation_lng": "-46.50327290798664",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.668891240478228",
+      "geolocation_lng": "-46.48682569956045",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69444454509783",
+      "geolocation_lng": "-46.51144715973222",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.696851111190046",
+      "geolocation_lng": "-46.53446556456542",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.686012770471443",
+      "geolocation_lng": "-46.52342688273989",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68355735276127",
+      "geolocation_lng": "-46.537840901610025",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676493033585295",
+      "geolocation_lng": "-46.48768196918464",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69146122759531",
+      "geolocation_lng": "-46.5103772020601",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66506612241164",
+      "geolocation_lng": "-46.48865307601588",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.670640898959277",
+      "geolocation_lng": "-46.49157777416715",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.679703152374625",
+      "geolocation_lng": "-46.538995746321206",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.685089689422377",
+      "geolocation_lng": "-46.500356713572614",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.690727262277132",
+      "geolocation_lng": "-46.495097157222055",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.680884722800172",
+      "geolocation_lng": "-46.51296127392049",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.685100638351923",
+      "geolocation_lng": "-46.51024632001269",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67573613768402",
+      "geolocation_lng": "-46.48816971334354",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.677971914795982",
+      "geolocation_lng": "-46.533712919643406",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.671542425212",
+      "geolocation_lng": "-46.5209247418778",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.676236380806653",
+      "geolocation_lng": "-46.48467658214559",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.670047598389985",
+      "geolocation_lng": "-46.48897445337295",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.684531479600665",
+      "geolocation_lng": "-46.53644607438397",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.689761128512835",
+      "geolocation_lng": "-46.50492775506376",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.700075993418253",
+      "geolocation_lng": "-46.51390855602897",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.694074213716846",
+      "geolocation_lng": "-46.512692763950575",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.676386123232714",
+      "geolocation_lng": "-46.520415304460776",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.652738158419446",
+      "geolocation_lng": "-46.54748093338932",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.681719265828523",
+      "geolocation_lng": "-46.5081053694837",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.668320824311852",
+      "geolocation_lng": "-46.50249545490217",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.68492319588037",
+      "geolocation_lng": "-46.504700674094195",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.67615872439266",
+      "geolocation_lng": "-46.49626203802869",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.671169674995646",
+      "geolocation_lng": "-46.51244963281199",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.668946790025068",
+      "geolocation_lng": "-46.502842278506186",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.682217253678797",
+      "geolocation_lng": "-46.53481081986846",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.683181184431458",
+      "geolocation_lng": "-46.51138260947494",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.697384893704157",
+      "geolocation_lng": "-46.51476645822037",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68310670361066",
+      "geolocation_lng": "-46.53440572080922",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.689757545934555",
+      "geolocation_lng": "-46.49808278864907",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69510490813089",
+      "geolocation_lng": "-46.51493708021235",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.6917412910811",
+      "geolocation_lng": "-46.53205133783843",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.686245398267214",
+      "geolocation_lng": "-46.51460957110346",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.699081378296498",
+      "geolocation_lng": "-46.50293065652956",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.667832749379617",
+      "geolocation_lng": "-46.48713428296493",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.692970923394334",
+      "geolocation_lng": "-46.52164306604544",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70322184207105",
+      "geolocation_lng": "-46.50169379506008",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687807552599654",
+      "geolocation_lng": "-46.51436273659769",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.685852332217706",
+      "geolocation_lng": "-46.50048905190717",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09150",
+      "geolocation_lat": "-23.780727720930088",
+      "geolocation_lng": "-46.29868534666313",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09112",
+      "geolocation_lat": "-23.66917571885274",
+      "geolocation_lng": "-46.49353099362337",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.673023999999998",
+      "geolocation_lng": "-46.519632477782984",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.695288438253737",
+      "geolocation_lng": "-46.515629572162254",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.68027433250616",
+      "geolocation_lng": "-46.49776399624907",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69343468595474",
+      "geolocation_lng": "-46.514448412934755",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.681067988343244",
+      "geolocation_lng": "-46.5226899672514",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.711786380718564",
+      "geolocation_lng": "-46.49981245824901",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.665879631405097",
+      "geolocation_lng": "-46.50729899561545",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.692801410496813",
+      "geolocation_lng": "-46.52110034000798",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.671943370534866",
+      "geolocation_lng": "-46.48356046531816",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.680661207051752",
+      "geolocation_lng": "-46.49402113725541",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.70405603191186",
+      "geolocation_lng": "-46.50199952775693",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.69449079156327",
+      "geolocation_lng": "-46.529742494171614",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.68844499194991",
+      "geolocation_lng": "-46.50941304913721",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.668142981966593",
+      "geolocation_lng": "-46.506937718996966",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.67082761281671",
+      "geolocation_lng": "-46.486748320705175",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.687248473224027",
+      "geolocation_lng": "-46.514105315136604",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.71071723613166",
+      "geolocation_lng": "-46.51176746192434",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67630654815626",
+      "geolocation_lng": "-46.513452174303175",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.686365258670456",
+      "geolocation_lng": "-46.50748589840737",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.678542781291487",
+      "geolocation_lng": "-46.50720511711588",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.691401769634727",
+      "geolocation_lng": "-46.4947471157309",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68200595781635",
+      "geolocation_lng": "-46.53906509602406",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.671719585636705",
+      "geolocation_lng": "-46.53939761310515",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.680792561746262",
+      "geolocation_lng": "-46.4922322857349",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.67277725736061",
+      "geolocation_lng": "-46.51231046642725",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.67024241271852",
+      "geolocation_lng": "-46.499216400917526",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.694195174851423",
+      "geolocation_lng": "-46.522505489439745",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67118950874257",
+      "geolocation_lng": "-46.53783104232786",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.696917837353592",
+      "geolocation_lng": "-46.52811818858565",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.674991035223915",
+      "geolocation_lng": "-46.5150233324991",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.690139401061753",
+      "geolocation_lng": "-46.52492991465176",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.669716903553663",
+      "geolocation_lng": "-46.51270858343279",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.71146519011486",
+      "geolocation_lng": "-46.51279011838528",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.679289507646043",
+      "geolocation_lng": "-46.52475261226846",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.70127931399901",
+      "geolocation_lng": "-46.519405945822065",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.691556372084623",
+      "geolocation_lng": "-46.503349124184",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.684687308355915",
+      "geolocation_lng": "-46.54117106411218",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.677087661953905",
+      "geolocation_lng": "-46.54092677655962",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.66898076770148",
+      "geolocation_lng": "-46.50290670592656",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.672559688037396",
+      "geolocation_lng": "-46.51583168443071",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.72869231886015",
+      "geolocation_lng": "-46.4797563463713",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.6676562488414",
+      "geolocation_lng": "-46.499599392691614",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.675440315857745",
+      "geolocation_lng": "-46.50850432278265",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.672920399676773",
+      "geolocation_lng": "-46.51678368359399",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.686759341104505",
+      "geolocation_lng": "-46.531091488343236",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09134",
+      "geolocation_lat": "-23.727783501433407",
+      "geolocation_lng": "-46.47700081430657",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67027021954523",
+      "geolocation_lng": "-46.51507945115125",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69258767551304",
+      "geolocation_lng": "-46.50643133221579",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67567610796927",
+      "geolocation_lng": "-46.5120189893242",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.66758962893783",
+      "geolocation_lng": "-46.50933069914506",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.697490966414698",
+      "geolocation_lng": "-46.51790835858964",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.692914031363596",
+      "geolocation_lng": "-46.5283125",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.685467804056746",
+      "geolocation_lng": "-46.540292741877785",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.67992547016561",
+      "geolocation_lng": "-46.509730255208005",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68048020122337",
+      "geolocation_lng": "-46.53528804509782",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.678131902590966",
+      "geolocation_lng": "-46.520208560505495",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.703763473772284",
+      "geolocation_lng": "-46.51058496211553",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.695019748542904",
+      "geolocation_lng": "-46.53185887177562",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.68027727699231",
+      "geolocation_lng": "-46.51741302221699",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.676328289722694",
+      "geolocation_lng": "-46.50637676017658",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.69118041548847",
+      "geolocation_lng": "-46.50283148265909",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.71056266457448",
+      "geolocation_lng": "-46.504372300272216",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.665725701915857",
+      "geolocation_lng": "-46.51102242007611",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.70171457660069",
+      "geolocation_lng": "-46.51267619043161",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.69990411824105",
+      "geolocation_lng": "-46.508477305730196",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09139",
+      "geolocation_lat": "-23.685260545196865",
+      "geolocation_lng": "-46.53125557934594",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67621515895977",
+      "geolocation_lng": "-46.537583919075125",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.681478722383247",
+      "geolocation_lng": "-46.538370754809655",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.69351523100204",
+      "geolocation_lng": "-46.50984294147463",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.676051290034057",
+      "geolocation_lng": "-46.502079470021364",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67481762975359",
+      "geolocation_lng": "-46.51478832361937",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.687845973628054",
+      "geolocation_lng": "-46.50571691548848",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.693505506520868",
+      "geolocation_lng": "-46.496055924086825",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.70030011824106",
+      "geolocation_lng": "-46.508256805730184",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.67230270107914",
+      "geolocation_lng": "-46.504366601852425",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.672879708315417",
+      "geolocation_lng": "-46.505130168413004",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.694350814328526",
+      "geolocation_lng": "-46.52340854801202",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.713012812655098",
+      "geolocation_lng": "-46.50690547599398",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69314222239769",
+      "geolocation_lng": "-46.524841455343044",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.693648039413684",
+      "geolocation_lng": "-46.51790430446078",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.670694400616455",
+      "geolocation_lng": "-46.4972842078565",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.709748652778654",
+      "geolocation_lng": "-46.49722912461769",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.704388178339844",
+      "geolocation_lng": "-46.503088552642616",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.694687499462102",
+      "geolocation_lng": "-46.526708055080114",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.700950331063233",
+      "geolocation_lng": "-46.502136526495",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.6752183309862",
+      "geolocation_lng": "-46.49953241889205",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.675422194011844",
+      "geolocation_lng": "-46.51682599500988",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.68335260505508",
+      "geolocation_lng": "-46.511410682497456",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.683153700925097",
+      "geolocation_lng": "-46.512245111625056",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.684718760488128",
+      "geolocation_lng": "-46.5142977238444",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.702049481822367",
+      "geolocation_lng": "-46.50746675062036",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.67699440383171",
+      "geolocation_lng": "-46.535653707744245",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.700855479769213",
+      "geolocation_lng": "-46.527379039375724",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.672174301690823",
+      "geolocation_lng": "-46.49470234150854",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.680645885649984",
+      "geolocation_lng": "-46.5388689127299",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09132",
+      "geolocation_lat": "-23.69560709602405",
+      "geolocation_lng": "-46.50245168595992",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.669654269108864",
+      "geolocation_lng": "-46.50294907158375",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.694103374974386",
+      "geolocation_lng": "-46.53224243969642",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.680303658895497",
+      "geolocation_lng": "-46.516750528853436",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.66656580322004",
+      "geolocation_lng": "-46.50792633166944",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.670962571181313",
+      "geolocation_lng": "-46.49316525339034",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.679697358041395",
+      "geolocation_lng": "-46.498423028997664",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.679647229548113",
+      "geolocation_lng": "-46.49573921336487",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.683172940331207",
+      "geolocation_lng": "-46.51218804039462",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09176",
+      "geolocation_lat": "-23.679677327092524",
+      "geolocation_lng": "-46.51570807032215",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09131",
+      "geolocation_lat": "-23.693529583126544",
+      "geolocation_lng": "-46.49546868665242",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.672115344999646",
+      "geolocation_lng": "-46.48338143978293",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.66924764053351",
+      "geolocation_lng": "-46.499864990288934",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.667070853174557",
+      "geolocation_lng": "-46.48983978337328",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68876147960067",
+      "geolocation_lng": "-46.524331765883815",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67806382209016",
+      "geolocation_lng": "-46.523306651393675",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.692203555917875",
+      "geolocation_lng": "-46.51622278533085",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.70442175214959",
+      "geolocation_lng": "-46.50758547890816",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.685636887039067",
+      "geolocation_lng": "-46.52398453719198",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.675203587175673",
+      "geolocation_lng": "-46.53582306871517",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09175",
+      "geolocation_lat": "-23.67963986955392",
+      "geolocation_lng": "-46.51624242007612",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.679446311962607",
+      "geolocation_lng": "-46.54392705467711",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.673485787119862",
+      "geolocation_lng": "-46.48860202706444",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68573337191985",
+      "geolocation_lng": "-46.529810854002015",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.675037212331866",
+      "geolocation_lng": "-46.49893801901435",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.67537706480935",
+      "geolocation_lng": "-46.51216590782692",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.672171407064077",
+      "geolocation_lng": "-46.50441080207918",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.694818549799148",
+      "geolocation_lng": "-46.53169263161567",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09130",
+      "geolocation_lat": "-23.687700044693806",
+      "geolocation_lng": "-46.50473791687344",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.666150169946512",
+      "geolocation_lng": "-46.505383786146915",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.679427568411352",
+      "geolocation_lng": "-46.537042757141236",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.68199381487679",
+      "geolocation_lng": "-46.531184972243075",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.682803367230036",
+      "geolocation_lng": "-46.52259943594714",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09170",
+      "geolocation_lat": "-23.708606008598338",
+      "geolocation_lng": "-46.50762292437527",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.6842563455479",
+      "geolocation_lng": "-46.531126639881144",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.674665068600145",
+      "geolocation_lng": "-46.54156450676074",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67797730030584",
+      "geolocation_lng": "-46.542903631975285",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.675696890453683",
+      "geolocation_lng": "-46.504025480732565",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09195",
+      "geolocation_lat": "-23.674755134307",
+      "geolocation_lng": "-46.52087131339702",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.696578236825598",
+      "geolocation_lng": "-46.534082509349574",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.701361966090612",
+      "geolocation_lng": "-46.526862556050425",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.673561714279426",
+      "geolocation_lng": "-46.50560501900808",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.674956495700833",
+      "geolocation_lng": "-46.53458328475394",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09172",
+      "geolocation_lat": "-23.695012739656107",
+      "geolocation_lng": "-46.51234573480868",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.697704028241958",
+      "geolocation_lng": "-46.52830534241375",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.6679506826313",
+      "geolocation_lng": "-46.494152106613654",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09180",
+      "geolocation_lat": "-23.69606980460501",
+      "geolocation_lng": "-46.51971371383242",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09120",
+      "geolocation_lat": "-23.681893681322013",
+      "geolocation_lng": "-46.49308116652557",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.69756963525451",
+      "geolocation_lng": "-46.532830082859434",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09190",
+      "geolocation_lat": "-23.67319065041112",
+      "geolocation_lng": "-46.53995470084967",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.699419464739226",
+      "geolocation_lng": "-46.52602348055762",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09185",
+      "geolocation_lat": "-23.685619588954918",
+      "geolocation_lng": "-46.53570693228112",
+      "geolocation_city": "santo andr\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09121",
+      "geolocation_lat": "-23.680075630590313",
+      "geolocation_lng": "-46.507688208032704",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.702779131282803",
+      "geolocation_lng": "-46.50803993727278",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.67339707576895",
+      "geolocation_lng": "-46.49958875367881",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.697376866522717",
+      "geolocation_lng": "-46.527114332613564",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09110",
+      "geolocation_lat": "-23.67423526977895",
+      "geolocation_lng": "-46.498323320849394",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.70213748043739",
+      "geolocation_lng": "-46.51111644962203",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09181",
+      "geolocation_lat": "-23.68122623757863",
+      "geolocation_lng": "-46.530185400917524",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09182",
+      "geolocation_lat": "-23.698971473502265",
+      "geolocation_lng": "-46.5257635395654",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.713882791199513",
+      "geolocation_lng": "-46.5114436985095",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09171",
+      "geolocation_lat": "-23.696563924231054",
+      "geolocation_lng": "-46.50713493949448",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "09111",
+      "geolocation_lat": "-23.670090000000002",
+      "geolocation_lng": "-46.4864394970858",
+      "geolocation_city": "santo andre",
+      "geolocation_state": "SP"
+    }
+  ]
+}

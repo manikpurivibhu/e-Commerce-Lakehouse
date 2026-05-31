@@ -1,0 +1,5320 @@
+{
+  "endpoint": "geolocation",
+  "page": 386,
+  "record_count": 759,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54689287813372",
+      "geolocation_lng": "-47.18269984869771",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.712041049921996",
+      "geolocation_lng": "-47.41625681532231",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.431021584171127",
+      "geolocation_lng": "-47.06477240914978",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.535528160424697",
+      "geolocation_lng": "-47.13231243741702",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.66247504550663",
+      "geolocation_lng": "-47.215832340627614",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54414269988984",
+      "geolocation_lng": "-47.4474022011301",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65250852027148",
+      "geolocation_lng": "-47.22021516288566",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.712007217385565",
+      "geolocation_lng": "-47.41292894109073",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.412784002221695",
+      "geolocation_lng": "-47.420111231202",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.535121499999992",
+      "geolocation_lng": "-47.439650249999985",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.56915688565409",
+      "geolocation_lng": "-47.46216468108384",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.54367071994926",
+      "geolocation_lng": "-47.44301406327547",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.51510264503045",
+      "geolocation_lng": "-47.250889673857905",
+      "geolocation_city": "alum\u00ednio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.545629649294625",
+      "geolocation_lng": "-47.50572149443514",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.519607244243737",
+      "geolocation_lng": "-47.12585026977896",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.716220656318313",
+      "geolocation_lng": "-47.40679520624702",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.562669530122854",
+      "geolocation_lng": "-47.45028711532687",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.545640338435582",
+      "geolocation_lng": "-47.4484969624695",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.571931050543753",
+      "geolocation_lng": "-47.4543977884193",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.560831088550895",
+      "geolocation_lng": "-47.44993604746377",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.542431269575374",
+      "geolocation_lng": "-47.193208910259855",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.651975359300554",
+      "geolocation_lng": "-47.23543926629503",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.40662634693288",
+      "geolocation_lng": "-47.37568745697962",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.642707929533234",
+      "geolocation_lng": "-47.57771545448046",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.540519314472757",
+      "geolocation_lng": "-47.449078679987316",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.51757258094235",
+      "geolocation_lng": "-47.14098908958619",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.659611576559907",
+      "geolocation_lng": "-47.57102924497575",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.529999906486108",
+      "geolocation_lng": "-47.42705621371685",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.63831418143748",
+      "geolocation_lng": "-47.57270847602606",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.52102154336272",
+      "geolocation_lng": "-47.13302916079943",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.67411130609593",
+      "geolocation_lng": "-47.23892095813533",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.42183776268116",
+      "geolocation_lng": "-47.416410145449724",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.55023742557623",
+      "geolocation_lng": "-47.19071276602355",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.517065866214626",
+      "geolocation_lng": "-47.25094380562715",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.49175966701098",
+      "geolocation_lng": "-47.50431867964744",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.534225497085814",
+      "geolocation_lng": "-47.138833844018706",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.553481205695824",
+      "geolocation_lng": "-47.45368969177614",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.499340061342227",
+      "geolocation_lng": "-47.37476833028446",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.540642336506846",
+      "geolocation_lng": "-47.458127792991434",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.530902223700174",
+      "geolocation_lng": "-47.127373386346555",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.559471735268474",
+      "geolocation_lng": "-47.49184749999047",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.541373699793116",
+      "geolocation_lng": "-47.18278233512719",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.54893649541237",
+      "geolocation_lng": "-47.430744673610675",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.545112616643003",
+      "geolocation_lng": "-47.12129280164945",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.416193356789815",
+      "geolocation_lng": "-47.42092437309989",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.39669884630047",
+      "geolocation_lng": "-47.372044822959616",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.542500797318198",
+      "geolocation_lng": "-47.18146739657995",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.526684733279463",
+      "geolocation_lng": "-47.13479489272321",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.533522918194784",
+      "geolocation_lng": "-47.76260404716355",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.542524197905145",
+      "geolocation_lng": "-47.46346696073055",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.54013827829177",
+      "geolocation_lng": "-47.44409993311831",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.518536003606673",
+      "geolocation_lng": "-47.129112524554266",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.507105207599587",
+      "geolocation_lng": "-47.464965243306196",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.420331516827034",
+      "geolocation_lng": "-47.187899999999985",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71081194348907",
+      "geolocation_lng": "-47.417422014883094",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.530578292205295",
+      "geolocation_lng": "-47.171809716811026",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.533264540106174",
+      "geolocation_lng": "-47.152099843470424",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.660450268258398",
+      "geolocation_lng": "-47.217530053507396",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.395781965029713",
+      "geolocation_lng": "-47.375860599226705",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.534988725517834",
+      "geolocation_lng": "-47.44178018694088",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.579959474187213",
+      "geolocation_lng": "-47.45928109802612",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.546635842608616",
+      "geolocation_lng": "-47.12951369700025",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.434198257138974",
+      "geolocation_lng": "-47.063428375720285",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.529516063501514",
+      "geolocation_lng": "-47.43967970633012",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.64866827377026",
+      "geolocation_lng": "-47.185484768489836",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.520848546949864",
+      "geolocation_lng": "-47.619378148107444",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.531376273411535",
+      "geolocation_lng": "-47.13376312549257",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.50927346295224",
+      "geolocation_lng": "-47.36664151442672",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.398269561473583",
+      "geolocation_lng": "-47.3688991833889",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.659187433051564",
+      "geolocation_lng": "-47.22181130185222",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.546972147931218",
+      "geolocation_lng": "-47.11943463252355",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.54475618945484",
+      "geolocation_lng": "-47.11961899947764",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.517050364418026",
+      "geolocation_lng": "-47.129351459057105",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.559913224659827",
+      "geolocation_lng": "-47.19093443547789",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.506535185942514",
+      "geolocation_lng": "-47.369932348841125",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.569821797700754",
+      "geolocation_lng": "-47.46109957399811",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53276832445609",
+      "geolocation_lng": "-47.13967924701368",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.659888870873452",
+      "geolocation_lng": "-47.214526731397314",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552603203445067",
+      "geolocation_lng": "-47.13347013711117",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.53035393920484",
+      "geolocation_lng": "-47.439759229396344",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.813522547310104",
+      "geolocation_lng": "-47.73130861776674",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.636404234001947",
+      "geolocation_lng": "-47.57483296141007",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.531210969732918",
+      "geolocation_lng": "-47.42971494962203",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.718357458673516",
+      "geolocation_lng": "-47.40679991437743",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.537962550926217",
+      "geolocation_lng": "-47.41186073495289",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.651834169478377",
+      "geolocation_lng": "-47.22022173832343",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.650253762511376",
+      "geolocation_lng": "-47.5849331418435",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.529357125454418",
+      "geolocation_lng": "-47.133426148623705",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.549753365030696",
+      "geolocation_lng": "-47.18985520431818",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.519023983899835",
+      "geolocation_lng": "-47.130238519014334",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.550633324618474",
+      "geolocation_lng": "-47.12215385353285",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.558362145709516",
+      "geolocation_lng": "-47.45243106315989",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.642590917325823",
+      "geolocation_lng": "-47.57257061308706",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.563838724392664",
+      "geolocation_lng": "-47.45887087275656",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43511452332857",
+      "geolocation_lng": "-47.07103554998511",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.524158740439745",
+      "geolocation_lng": "-47.132495771396776",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.531383865110516",
+      "geolocation_lng": "-47.134739504299155",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.534406239451453",
+      "geolocation_lng": "-47.41680123623692",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.565840747706186",
+      "geolocation_lng": "-47.088336300305826",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.56220959707916",
+      "geolocation_lng": "-47.45119332345866",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.393033245628715",
+      "geolocation_lng": "-47.376521460038035",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.553316295574593",
+      "geolocation_lng": "-47.21041274683723",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50467287250326",
+      "geolocation_lng": "-47.597882007710666",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.56041517451729",
+      "geolocation_lng": "-47.49075681500925",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.705772898592272",
+      "geolocation_lng": "-47.439733911149155",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71056044052543",
+      "geolocation_lng": "-47.4143169094733",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.66458961556461",
+      "geolocation_lng": "-47.585497184273144",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.563498159039725",
+      "geolocation_lng": "-47.45813460892155",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.56709591866247",
+      "geolocation_lng": "-47.45902836871719",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65718455112392",
+      "geolocation_lng": "-47.22325969603603",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.816415343361264",
+      "geolocation_lng": "-47.717506644559684",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53133400933868",
+      "geolocation_lng": "-47.135882821647655",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65325415596649",
+      "geolocation_lng": "-47.2204601776651",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.473003315280245",
+      "geolocation_lng": "-47.73861734364748",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.526989140717856",
+      "geolocation_lng": "-47.13542378711987",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.5090964701656",
+      "geolocation_lng": "-47.36646053996195",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.808884001230737",
+      "geolocation_lng": "-47.723185858549414",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50694130234604",
+      "geolocation_lng": "-47.569576992779695",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41984762080488",
+      "geolocation_lng": "-47.40599577499626",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.718435022812226",
+      "geolocation_lng": "-47.40784898548106",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.54229145023359",
+      "geolocation_lng": "-47.492198020538545",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.40356525728548",
+      "geolocation_lng": "-47.379101908967606",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.54167155515526",
+      "geolocation_lng": "-47.49303360788416",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.435250800014565",
+      "geolocation_lng": "-47.06293114711966",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54199246681872",
+      "geolocation_lng": "-47.44840444463037",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.523247639995226",
+      "geolocation_lng": "-47.132557057412946",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.56159610043884",
+      "geolocation_lng": "-47.457135198672155",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.521809952724485",
+      "geolocation_lng": "-47.25348427689941",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.547705345844538",
+      "geolocation_lng": "-47.19073439809374",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.560584433506445",
+      "geolocation_lng": "-47.146285344686305",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.54848741643311",
+      "geolocation_lng": "-47.1158993512958",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71324303949123",
+      "geolocation_lng": "-47.404090934665035",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.551606386545814",
+      "geolocation_lng": "-47.464723976954325",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.530472901958227",
+      "geolocation_lng": "-47.12619715398651",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.53060312315769",
+      "geolocation_lng": "-47.4325826361283",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.53640404218364",
+      "geolocation_lng": "-47.140007845692146",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.536074718852742",
+      "geolocation_lng": "-47.411574921576644",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.429498439991875",
+      "geolocation_lng": "-47.06636692696983",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43172583036615",
+      "geolocation_lng": "-47.06456421903448",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.498448049783168",
+      "geolocation_lng": "-47.37591838516438",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.539665550379674",
+      "geolocation_lng": "-47.407914386277135",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.56103436348123",
+      "geolocation_lng": "-47.26006364751769",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.532998527263487",
+      "geolocation_lng": "-47.1508238411705",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.517037070329824",
+      "geolocation_lng": "-47.261117696031434",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.568161520649685",
+      "geolocation_lng": "-47.45615060231453",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.554527535045267",
+      "geolocation_lng": "-47.204478727582156",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54568743669731",
+      "geolocation_lng": "-47.186207770949196",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.514706152922884",
+      "geolocation_lng": "-47.129900631831056",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.528533263402313",
+      "geolocation_lng": "-47.429344990564935",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.80681691011308",
+      "geolocation_lng": "-47.73106152043472",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53839202904285",
+      "geolocation_lng": "-47.19273597210007",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53523240473305",
+      "geolocation_lng": "-47.13350124645716",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.802453357239113",
+      "geolocation_lng": "-47.73288715681543",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.579379245479466",
+      "geolocation_lng": "-47.47152526795815",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.648557382140268",
+      "geolocation_lng": "-47.57391131720676",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.545532769700323",
+      "geolocation_lng": "-47.18568247492686",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.52803687880375",
+      "geolocation_lng": "-47.129621782208844",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552285618624136",
+      "geolocation_lng": "-47.14479526331628",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.468731818446514",
+      "geolocation_lng": "-47.74507400636219",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.532496535311736",
+      "geolocation_lng": "-47.437124850197456",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.546249875152593",
+      "geolocation_lng": "-47.18153274474851",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552764470713864",
+      "geolocation_lng": "-47.136082499999986",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.646537628961337",
+      "geolocation_lng": "-47.57496522597153",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.541993000000005",
+      "geolocation_lng": "-47.45320150331821",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81023796169805",
+      "geolocation_lng": "-47.71733757391801",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50664704030925",
+      "geolocation_lng": "-47.6167739686968",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.52889882016706",
+      "geolocation_lng": "-47.150170201520595",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.524558773477306",
+      "geolocation_lng": "-47.254604523822614",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.528858742447476",
+      "geolocation_lng": "-47.163309883179984",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.541049449007282",
+      "geolocation_lng": "-47.41166864407806",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65558244199496",
+      "geolocation_lng": "-47.222105825984904",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.535203301142563",
+      "geolocation_lng": "-47.411823159992004",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.570549735613227",
+      "geolocation_lng": "-47.46359034104898",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.711560746131088",
+      "geolocation_lng": "-47.42439814123928",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.395774358589648",
+      "geolocation_lng": "-47.37859275437128",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656033713107508",
+      "geolocation_lng": "-47.223481707316665",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53588077517465",
+      "geolocation_lng": "-47.412123045790324",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.537507720785975",
+      "geolocation_lng": "-47.130514308759956",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53520788749865",
+      "geolocation_lng": "-47.41011026535734",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.505231350800173",
+      "geolocation_lng": "-47.61612491955451",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.65207754728391",
+      "geolocation_lng": "-47.57784962474138",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.417983739107836",
+      "geolocation_lng": "-47.421237504991645",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.540681636359647",
+      "geolocation_lng": "-47.441137584652225",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.55076638853962",
+      "geolocation_lng": "-47.46168211951046",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.536439214265105",
+      "geolocation_lng": "-47.133364882595664",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.414773379681467",
+      "geolocation_lng": "-47.41798403580702",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.708096248834686",
+      "geolocation_lng": "-47.420399032942925",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.528779850789768",
+      "geolocation_lng": "-47.44551297866708",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50301389069412",
+      "geolocation_lng": "-47.55823415172659",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.652294924819255",
+      "geolocation_lng": "-47.20308490604086",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.815036049100136",
+      "geolocation_lng": "-47.71523895940985",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.541207358329842",
+      "geolocation_lng": "-47.43894076672053",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.815746910491537",
+      "geolocation_lng": "-47.73573993186687",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.405811380518198",
+      "geolocation_lng": "-47.38277427560734",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.432221161365092",
+      "geolocation_lng": "-47.06964188196641",
+      "geolocation_city": "ara\u00e7ariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.497480016100162",
+      "geolocation_lng": "-47.36560514709451",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.539032701915854",
+      "geolocation_lng": "-47.436422431184596",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41699918734491",
+      "geolocation_lng": "-47.41448902400601",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.541338246390513",
+      "geolocation_lng": "-47.18509524612221",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.52527021371685",
+      "geolocation_lng": "-47.13905095475793",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.540835730215008",
+      "geolocation_lng": "-47.192600071289945",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.671673984918698",
+      "geolocation_lng": "-47.211554461799274",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.578100391078426",
+      "geolocation_lng": "-47.4588948141843",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.540913072632055",
+      "geolocation_lng": "-47.49353456135786",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.56474675965141",
+      "geolocation_lng": "-47.45273309963073",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.647691828202284",
+      "geolocation_lng": "-47.25980850198585",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.714886240815147",
+      "geolocation_lng": "-47.41158143477612",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.53763845548953",
+      "geolocation_lng": "-47.2567865196252",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.52603545544213",
+      "geolocation_lng": "-47.16643934886357",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.518075159587983",
+      "geolocation_lng": "-47.129409979600666",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.530888357672325",
+      "geolocation_lng": "-47.25467977372128",
+      "geolocation_city": "alum\u00ednio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.533165737482953",
+      "geolocation_lng": "-47.569276086917085",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.42431996947311",
+      "geolocation_lng": "-47.41977863030185",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.51966864282929",
+      "geolocation_lng": "-47.12772898274615",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54830323422395",
+      "geolocation_lng": "-47.184832718968956",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.507935176524867",
+      "geolocation_lng": "-47.3693178769115",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.714562152319512",
+      "geolocation_lng": "-47.410123240105364",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656289327880817",
+      "geolocation_lng": "-47.186565407540286",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.56809537740061",
+      "geolocation_lng": "-47.45649234243477",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.51710126688059",
+      "geolocation_lng": "-47.26113446836631",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.537096391988545",
+      "geolocation_lng": "-47.43856860801144",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.416351042789753",
+      "geolocation_lng": "-47.41178007151705",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.542116286427373",
+      "geolocation_lng": "-47.44321172690281",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.53026295652104",
+      "geolocation_lng": "-47.15290978571285",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41567304440534",
+      "geolocation_lng": "-47.411339799469125",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.653529441553165",
+      "geolocation_lng": "-47.21781903277989",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.812533101894232",
+      "geolocation_lng": "-47.7161386936593",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.5077361254222",
+      "geolocation_lng": "-47.60481509454607",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65568170972325",
+      "geolocation_lng": "-47.21794727400066",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.561301437128567",
+      "geolocation_lng": "-47.4586794049569",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.541605947544564",
+      "geolocation_lng": "-47.457210482255064",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.5361578262451",
+      "geolocation_lng": "-47.4100021522304",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.536019772082522",
+      "geolocation_lng": "-47.259203554275786",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.531078671413773",
+      "geolocation_lng": "-47.17317028885302",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.515790816422562",
+      "geolocation_lng": "-47.2624157689718",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.656587524574892",
+      "geolocation_lng": "-47.576138330194624",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.412103847625378",
+      "geolocation_lng": "-47.40860675367878",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.44437271336229",
+      "geolocation_lng": "-47.05732973265714",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53712415836892",
+      "geolocation_lng": "-47.191827552820314",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.55937518567146",
+      "geolocation_lng": "-47.45840579560265",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.553823586409067",
+      "geolocation_lng": "-47.2120039918508",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.393469499999703",
+      "geolocation_lng": "-47.37536899945371",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.47583104680188",
+      "geolocation_lng": "-47.13486101072542",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18140",
+      "geolocation_lat": "-23.52496640383171",
+      "geolocation_lng": "-47.130333862888826",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.668096485258335",
+      "geolocation_lng": "-47.59099314370953",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.537385525102533",
+      "geolocation_lng": "-47.44205110491087",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.543699883848692",
+      "geolocation_lng": "-47.131851329609994",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.810458383992522",
+      "geolocation_lng": "-47.721968116443165",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53063695920133",
+      "geolocation_lng": "-47.13827329239997",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656667655561108",
+      "geolocation_lng": "-47.22204081279066",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.42088325867045",
+      "geolocation_lng": "-47.411362356512164",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50563410535598",
+      "geolocation_lng": "-47.6164938306686",
+      "geolocation_city": "ara\u00e7oiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54364449321933",
+      "geolocation_lng": "-47.44841310935425",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.55799949486411",
+      "geolocation_lng": "-47.14660542783773",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.516261748386903",
+      "geolocation_lng": "-47.62425316609974",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.711521499999996",
+      "geolocation_lng": "-47.42106975",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.43382591524369",
+      "geolocation_lng": "-47.18928400632881",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.545358924039707",
+      "geolocation_lng": "-47.1298894555594",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53456377312732",
+      "geolocation_lng": "-47.19082533057962",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.649048215371156",
+      "geolocation_lng": "-47.59697064067094",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.542180500432682",
+      "geolocation_lng": "-47.45813302553523",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.568800114329786",
+      "geolocation_lng": "-47.453329310478686",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.521634465722205",
+      "geolocation_lng": "-47.13157770122336",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.512864883002425",
+      "geolocation_lng": "-47.25309899176156",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.528051412170253",
+      "geolocation_lng": "-47.44112056396794",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.551637308031182",
+      "geolocation_lng": "-47.461697457029764",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.562141221720204",
+      "geolocation_lng": "-47.12497943977151",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.553780013330204",
+      "geolocation_lng": "-47.45827973801132",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.430870081970234",
+      "geolocation_lng": "-47.063687057397566",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71254820530512",
+      "geolocation_lng": "-47.41623295304025",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.710875631182518",
+      "geolocation_lng": "-47.42015899392691",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.649074999999996",
+      "geolocation_lng": "-47.135042999999996",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.542991267486716",
+      "geolocation_lng": "-47.180302870361864",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.42539387348677",
+      "geolocation_lng": "-47.414238899934446",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.505777798435986",
+      "geolocation_lng": "-47.61419685049098",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656961317538105",
+      "geolocation_lng": "-47.224149410109284",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.54821432584107",
+      "geolocation_lng": "-47.121005965029724",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.5562348551272",
+      "geolocation_lng": "-47.443514444197696",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.503437983045888",
+      "geolocation_lng": "-47.618076363060204",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54793493413806",
+      "geolocation_lng": "-47.18269526579965",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.398453728836063",
+      "geolocation_lng": "-47.380571392174936",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54277232168612",
+      "geolocation_lng": "-47.46178426464305",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.666505462154245",
+      "geolocation_lng": "-47.22746040372239",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.556405843702308",
+      "geolocation_lng": "-47.2076794294177",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.541055153295247",
+      "geolocation_lng": "-47.49270278776048",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.6516563720566",
+      "geolocation_lng": "-47.57257185182791",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.418427033585296",
+      "geolocation_lng": "-47.413119902995",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.505163817806658",
+      "geolocation_lng": "-47.61526058913353",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81089015886018",
+      "geolocation_lng": "-47.714257138791965",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81342803998003",
+      "geolocation_lng": "-47.717993670125566",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.429772658422387",
+      "geolocation_lng": "-47.065370158422375",
+      "geolocation_city": "ara\u00e7ariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18140",
+      "geolocation_lat": "-23.53925160492043",
+      "geolocation_lng": "-47.036524472121094",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.542778482736612",
+      "geolocation_lng": "-47.192875174231496",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.538235109454725",
+      "geolocation_lng": "-47.431457548545296",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.670269054677537",
+      "geolocation_lng": "-47.584527492705895",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53696788787578",
+      "geolocation_lng": "-47.41133643698433",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.439126545216272",
+      "geolocation_lng": "-47.07103968759259",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.53719973674825",
+      "geolocation_lng": "-47.46030113817397",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.534376239765592",
+      "geolocation_lng": "-47.13726998405521",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.519297147931216",
+      "geolocation_lng": "-47.12951463252354",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552462787784",
+      "geolocation_lng": "-47.134373545973254",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.545424842716685",
+      "geolocation_lng": "-47.119973580630656",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.506298411396227",
+      "geolocation_lng": "-47.62251864835084",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.529102450355733",
+      "geolocation_lng": "-47.155646797306666",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.528475010271784",
+      "geolocation_lng": "-47.138637446852066",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.437152971757772",
+      "geolocation_lng": "-47.066871451768684",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.72438865198824",
+      "geolocation_lng": "-47.41622431248633",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.518224635247947",
+      "geolocation_lng": "-47.57247426685697",
+      "geolocation_city": "ara\u00e7oiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.64196326453973",
+      "geolocation_lng": "-47.570369774382456",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.527728199549927",
+      "geolocation_lng": "-47.13677919830916",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.40618212043956",
+      "geolocation_lng": "-47.38248525409208",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.639964703302425",
+      "geolocation_lng": "-47.57368946036632",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.535171220641747",
+      "geolocation_lng": "-47.13578439898427",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.713128130123543",
+      "geolocation_lng": "-47.41233211930545",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.557357896138615",
+      "geolocation_lng": "-47.489507627802666",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.541257409987157",
+      "geolocation_lng": "-47.18426837785649",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.413158701915858",
+      "geolocation_lng": "-47.41473914293956",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53823091727749",
+      "geolocation_lng": "-47.41385160115995",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.419144435195314",
+      "geolocation_lng": "-47.41305465528881",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.516901000000004",
+      "geolocation_lng": "-47.58637049999999",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41836784762538",
+      "geolocation_lng": "-47.42290033028447",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.539938583627546",
+      "geolocation_lng": "-47.19672483646415",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.5458178069203",
+      "geolocation_lng": "-47.18368018559667",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.542449504327827",
+      "geolocation_lng": "-47.453763556898814",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65609937982286",
+      "geolocation_lng": "-47.21608574201009",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.506569999999954",
+      "geolocation_lng": "-47.616379999999936",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.499456086877444",
+      "geolocation_lng": "-47.374597330284466",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.434858786709928",
+      "geolocation_lng": "-47.06659888030014",
+      "geolocation_city": "ara\u00e7ariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.551250847885175",
+      "geolocation_lng": "-47.46752930780767",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.52433135230023",
+      "geolocation_lng": "-47.13378056482622",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552984231750248",
+      "geolocation_lng": "-47.13351289508915",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43351938321521",
+      "geolocation_lng": "-47.070654633290005",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.65291313593877",
+      "geolocation_lng": "-47.57307332790814",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.57212626755726",
+      "geolocation_lng": "-47.458710896878166",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.554001885878964",
+      "geolocation_lng": "-47.45298671807087",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50598838229428",
+      "geolocation_lng": "-47.55308589704725",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.64998280715266",
+      "geolocation_lng": "-47.573569283588085",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.67167452345625",
+      "geolocation_lng": "-47.21758147404038",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.547569920127717",
+      "geolocation_lng": "-47.187507381097674",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.396112440186986",
+      "geolocation_lng": "-47.38022437385309",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.39599133305443",
+      "geolocation_lng": "-47.379091363725536",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81611526957224",
+      "geolocation_lng": "-47.71569954758036",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.645550358427606",
+      "geolocation_lng": "-47.18643830532312",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.530940528997675",
+      "geolocation_lng": "-47.14163133527612",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.70802508768183",
+      "geolocation_lng": "-47.419426469448005",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.525782202193568",
+      "geolocation_lng": "-47.25345546525684",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.419739868109282",
+      "geolocation_lng": "-47.42362272621196",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.516905201223363",
+      "geolocation_lng": "-47.13128487108312",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.5653433442187",
+      "geolocation_lng": "-47.20157604990904",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.394622818771925",
+      "geolocation_lng": "-47.378863943793654",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43695235222284",
+      "geolocation_lng": "-47.06317975699456",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.52528032500434",
+      "geolocation_lng": "-47.13418665834722",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.810170468241296",
+      "geolocation_lng": "-47.72905694336328",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.813613533328578",
+      "geolocation_lng": "-47.71804215134166",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.540350347221352",
+      "geolocation_lng": "-47.41345431709848",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.541228953372947",
+      "geolocation_lng": "-47.466360105459124",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.40643743075192",
+      "geolocation_lng": "-47.373459956979616",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.569670405504215",
+      "geolocation_lng": "-47.45975600655473",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.547749912697643",
+      "geolocation_lng": "-47.191969903398316",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.559660558560978",
+      "geolocation_lng": "-47.087976671387864",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.429897341577608",
+      "geolocation_lng": "-47.065370158422375",
+      "geolocation_city": "ara\u00e7ariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.541920550637762",
+      "geolocation_lng": "-47.42841988190318",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.54235778328065",
+      "geolocation_lng": "-47.50428779486531",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.42924838051328",
+      "geolocation_lng": "-47.0662929657156",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.510414358168923",
+      "geolocation_lng": "-47.14419844651407",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.532333343188828",
+      "geolocation_lng": "-47.19634028369239",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.654914013417034",
+      "geolocation_lng": "-47.22137871265736",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.649414888486234",
+      "geolocation_lng": "-47.21944557853804",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.542650932281127",
+      "geolocation_lng": "-47.45844165419228",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.5415065928453",
+      "geolocation_lng": "-47.18089442378957",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.559274299469116",
+      "geolocation_lng": "-47.45636909285005",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.429897341577608",
+      "geolocation_lng": "-47.065370158422375",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.529393386635032",
+      "geolocation_lng": "-47.44086848014892",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.520498108517536",
+      "geolocation_lng": "-47.140514994864105",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.416641922009347",
+      "geolocation_lng": "-47.40971320912923",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.545770685173647",
+      "geolocation_lng": "-47.130167973329485",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.539383484586157",
+      "geolocation_lng": "-47.13839330929501",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.528463212331864",
+      "geolocation_lng": "-47.429866990564925",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65409850559506",
+      "geolocation_lng": "-47.21932770009637",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.525709170696487",
+      "geolocation_lng": "-47.13211818818162",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.704820995062626",
+      "geolocation_lng": "-47.42136310011221",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.55451151260519",
+      "geolocation_lng": "-47.46338537353025",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.76835226081693",
+      "geolocation_lng": "-47.41531211348315",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.710822227905958",
+      "geolocation_lng": "-47.41520144375066",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.411555340267793",
+      "geolocation_lng": "-47.405900252842066",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.641691504694595",
+      "geolocation_lng": "-47.57397908192264",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.474996745723672",
+      "geolocation_lng": "-47.73703249403255",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.466168188379854",
+      "geolocation_lng": "-47.018182945322295",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.663164019299874",
+      "geolocation_lng": "-47.21713236207732",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.51755410728251",
+      "geolocation_lng": "-47.259191889991726",
+      "geolocation_city": "alum\u00ednio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.47377097097437",
+      "geolocation_lng": "-47.73666082780926",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.6540478957748",
+      "geolocation_lng": "-47.57330442470198",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.55201943046346",
+      "geolocation_lng": "-47.46229962129948",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.429762850467533",
+      "geolocation_lng": "-47.064937885556105",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43964799999995",
+      "geolocation_lng": "-47.07174949999995",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.56911238856828",
+      "geolocation_lng": "-47.4560527904381",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.812839346566566",
+      "geolocation_lng": "-47.72123946405413",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.650318174295926",
+      "geolocation_lng": "-47.167933597858",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.432905192226123",
+      "geolocation_lng": "-47.07209091036518",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.534567036355263",
+      "geolocation_lng": "-47.13942101817762",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.421957862888824",
+      "geolocation_lng": "-47.41828820206008",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65014087004651",
+      "geolocation_lng": "-47.22078190282426",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.4183300246985",
+      "geolocation_lng": "-47.41311703150784",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.53007314664269",
+      "geolocation_lng": "-47.433175221975056",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.537133263775466",
+      "geolocation_lng": "-47.46112195553909",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54638631330181",
+      "geolocation_lng": "-47.184741825726974",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.54938292091283",
+      "geolocation_lng": "-47.45893599500834",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.414524079046004",
+      "geolocation_lng": "-47.41767325444123",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.42086623313524",
+      "geolocation_lng": "-47.41135238204738",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.527648806703926",
+      "geolocation_lng": "-47.44042872905024",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.533866113248067",
+      "geolocation_lng": "-47.56893403892254",
+      "geolocation_city": "ara\u00e7oiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.5566875589763",
+      "geolocation_lng": "-47.14991312280004",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.717758988681858",
+      "geolocation_lng": "-47.40723285077063",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.556419292377992",
+      "geolocation_lng": "-47.44369119885483",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.539247004112656",
+      "geolocation_lng": "-47.465568064392755",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.545935236710584",
+      "geolocation_lng": "-47.45021647299295",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53759220872519",
+      "geolocation_lng": "-47.42905174078127",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.532473568268983",
+      "geolocation_lng": "-47.16294675287639",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.535697829591967",
+      "geolocation_lng": "-47.41659341144911",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.530615962808017",
+      "geolocation_lng": "-47.134506991949905",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.814695384619636",
+      "geolocation_lng": "-47.71461151354021",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.54948609132085",
+      "geolocation_lng": "-47.43457644864108",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43306436423558",
+      "geolocation_lng": "-47.065087298301734",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18140",
+      "geolocation_lat": "-23.536775470976657",
+      "geolocation_lng": "-47.03615491809941",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.505296713025402",
+      "geolocation_lng": "-47.61284108206437",
+      "geolocation_city": "ara\u00e7oiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.534486245628713",
+      "geolocation_lng": "-47.135796040106186",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.47539509477847",
+      "geolocation_lng": "-47.737165646889586",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.417831650845404",
+      "geolocation_lng": "-47.41665331418431",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.70879376715407",
+      "geolocation_lng": "-47.42554073288216",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.655160913152137",
+      "geolocation_lng": "-47.57411126195797",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.532750324456078",
+      "geolocation_lng": "-47.13962974701369",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.654961805885907",
+      "geolocation_lng": "-47.57107030396613",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.470430179231265",
+      "geolocation_lng": "-47.73280918895679",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.820881396508955",
+      "geolocation_lng": "-47.717428724968414",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.715214153619478",
+      "geolocation_lng": "-47.41059345884187",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.513336654452097",
+      "geolocation_lng": "-47.140737139881146",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50246086201869",
+      "geolocation_lng": "-47.60280805831398",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.66529227953561",
+      "geolocation_lng": "-47.57990469952973",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.570418645305484",
+      "geolocation_lng": "-47.455116298343924",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.660569513459965",
+      "geolocation_lng": "-47.216268313877805",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54611907560133",
+      "geolocation_lng": "-47.19228712058441",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.564491603180166",
+      "geolocation_lng": "-47.194238634981886",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53047889869582",
+      "geolocation_lng": "-47.13732229961334",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.535747858733874",
+      "geolocation_lng": "-47.43670154581898",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65717816351052",
+      "geolocation_lng": "-47.223130403576654",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.641754343230538",
+      "geolocation_lng": "-47.57232321821407",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53215428198397",
+      "geolocation_lng": "-47.138353553984636",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.64598744350213",
+      "geolocation_lng": "-47.59500971324424",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.543462623574264",
+      "geolocation_lng": "-47.492494673467846",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.652896900714886",
+      "geolocation_lng": "-47.21843360302855",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.504701431588632",
+      "geolocation_lng": "-47.37297978267647",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.546740366295285",
+      "geolocation_lng": "-47.11947422745581",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.509197314103375",
+      "geolocation_lng": "-47.61567937864223",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.53928383236193",
+      "geolocation_lng": "-47.43559098946843",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18140",
+      "geolocation_lat": "-23.53582746575736",
+      "geolocation_lng": "-47.034853442023355",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.539705564804684",
+      "geolocation_lng": "-47.13586926089216",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.559175844018696",
+      "geolocation_lng": "-47.08860140175425",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.538450616134927",
+      "geolocation_lng": "-47.465580431444415",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.51022374355124",
+      "geolocation_lng": "-47.360221470165605",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.713799126478296",
+      "geolocation_lng": "-47.40897161041438",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.562099976973983",
+      "geolocation_lng": "-47.45689120440401",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18119",
+      "geolocation_lat": "-23.5441663951084",
+      "geolocation_lng": "-47.49388153027387",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.5067020090127",
+      "geolocation_lng": "-47.6087845460571",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.534671767976892",
+      "geolocation_lng": "-47.191478681709256",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656626413416973",
+      "geolocation_lng": "-47.22293956904055",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.531146559331997",
+      "geolocation_lng": "-47.44022149682461",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.432851781388155",
+      "geolocation_lng": "-47.06456367475382",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81331117110486",
+      "geolocation_lng": "-47.721764155202145",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.543023777715483",
+      "geolocation_lng": "-47.44976282017864",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.514643163194656",
+      "geolocation_lng": "-47.132941232586965",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.655097405575507",
+      "geolocation_lng": "-47.22119365267575",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.521053861855513",
+      "geolocation_lng": "-47.13504345324024",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.55228219983839",
+      "geolocation_lng": "-47.45263188438467",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.424034997778296",
+      "geolocation_lng": "-47.419655851376284",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.673692981068665",
+      "geolocation_lng": "-47.20974878623022",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.5643183849616",
+      "geolocation_lng": "-47.45787518552723",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.546130025653042",
+      "geolocation_lng": "-47.184837165317056",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.707037211894026",
+      "geolocation_lng": "-47.41658776494344",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54364449321933",
+      "geolocation_lng": "-47.448552609354266",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.527865000836716",
+      "geolocation_lng": "-47.13541716541636",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.65619951794228",
+      "geolocation_lng": "-47.21587661467658",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.45191336615063",
+      "geolocation_lng": "-47.20439092897492",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.581824537336217",
+      "geolocation_lng": "-47.461478935743585",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.566166831366143",
+      "geolocation_lng": "-47.08547993741308",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.534558583073917",
+      "geolocation_lng": "-47.19554244362681",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.415758958364613",
+      "geolocation_lng": "-47.41523839716661",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71167450723676",
+      "geolocation_lng": "-47.417580828021975",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.47610679077012",
+      "geolocation_lng": "-47.40644245107365",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.528091776660062",
+      "geolocation_lng": "-47.252506385541636",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.643779251183098",
+      "geolocation_lng": "-47.18748770347558",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71697995697789",
+      "geolocation_lng": "-47.412029950651316",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.51204867286646",
+      "geolocation_lng": "-47.06594281739394",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.504981992399944",
+      "geolocation_lng": "-47.61194381391098",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.542427667580824",
+      "geolocation_lng": "-47.181484866540266",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53775258837933",
+      "geolocation_lng": "-47.19006948601506",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18135",
+      "geolocation_lat": "-23.550269963288958",
+      "geolocation_lng": "-47.12360357405078",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.6433876896118",
+      "geolocation_lng": "-47.188137480431855",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.56016459706539",
+      "geolocation_lng": "-47.14844873039082",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.546511035165988",
+      "geolocation_lng": "-47.190378289583805",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.532507610116646",
+      "geolocation_lng": "-47.1702042189896",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.667463843645752",
+      "geolocation_lng": "-47.58466209192425",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.551757082804983",
+      "geolocation_lng": "-47.45608162540899",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.5349707297968",
+      "geolocation_lng": "-47.17034755490165",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53496890781392",
+      "geolocation_lng": "-47.170276497569276",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.424939641435113",
+      "geolocation_lng": "-47.08955145060595",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.51496096062738",
+      "geolocation_lng": "-47.13248918656727",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.641255266500004",
+      "geolocation_lng": "-47.564216186068954",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.66421930771281",
+      "geolocation_lng": "-47.23008734058854",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.523164827370422",
+      "geolocation_lng": "-47.254066235826464",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.655013823032068",
+      "geolocation_lng": "-47.57751294681992",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.53074966468362",
+      "geolocation_lng": "-47.43956136665695",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50858106383065",
+      "geolocation_lng": "-47.55674856928078",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.393681245628713",
+      "geolocation_lng": "-47.37653346725141",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.423133499307507",
+      "geolocation_lng": "-47.41959872952854",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.534434251526427",
+      "geolocation_lng": "-47.15216450989488",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.648517099372185",
+      "geolocation_lng": "-47.22754580625767",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.643937885335546",
+      "geolocation_lng": "-47.56684015988559",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81091406592789",
+      "geolocation_lng": "-47.72683404873384",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.539337407554818",
+      "geolocation_lng": "-47.180451261291644",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.717518538208363",
+      "geolocation_lng": "-47.410283888367296",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.52469595337295",
+      "geolocation_lng": "-47.13192086900566",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.525106628456626",
+      "geolocation_lng": "-47.16807223740732",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.52394763281201",
+      "geolocation_lng": "-47.130714214957585",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.551078110649247",
+      "geolocation_lng": "-47.45395145263169",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.54057086372553",
+      "geolocation_lng": "-47.43628204328017",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.502178896474124",
+      "geolocation_lng": "-47.365911440186984",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.54617715098964",
+      "geolocation_lng": "-47.447265238126896",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.648979862988686",
+      "geolocation_lng": "-47.22683796389144",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.56642227381738",
+      "geolocation_lng": "-47.20614692968924",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.533545288937532",
+      "geolocation_lng": "-47.44057542936692",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.406578394584024",
+      "geolocation_lng": "-47.38299233712241",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18131",
+      "geolocation_lat": "-23.531573789033178",
+      "geolocation_lng": "-47.147835238027824",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.536071508101227",
+      "geolocation_lng": "-47.257467135679605",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.809954499999996",
+      "geolocation_lng": "-47.721579750000004",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.659052532573345",
+      "geolocation_lng": "-47.57337584418708",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.40023197510967",
+      "geolocation_lng": "-47.3801607013161",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.812901077311004",
+      "geolocation_lng": "-47.71549376670979",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.662446725993547",
+      "geolocation_lng": "-47.582009155404045",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41261080183505",
+      "geolocation_lng": "-47.4065712187085",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.712987066955023",
+      "geolocation_lng": "-47.418788040314496",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.545741356039006",
+      "geolocation_lng": "-47.181212515706",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.541060442838752",
+      "geolocation_lng": "-47.41903574771524",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.550975870792517",
+      "geolocation_lng": "-47.463334523133895",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.560881298986835",
+      "geolocation_lng": "-47.1940223323268",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.551670199838387",
+      "geolocation_lng": "-47.452465384384666",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53326856910426",
+      "geolocation_lng": "-47.13656298398144",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.575870322570026",
+      "geolocation_lng": "-47.46872220160627",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.527328972470876",
+      "geolocation_lng": "-47.13122323842285",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.663822336034308",
+      "geolocation_lng": "-47.581175587132215",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18145",
+      "geolocation_lat": "-23.62848323951081",
+      "geolocation_lng": "-47.155898833565416",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.581242219426628",
+      "geolocation_lng": "-47.460059265207036",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.564783724392665",
+      "geolocation_lng": "-47.459260340007994",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54371090452714",
+      "geolocation_lng": "-47.465872764734605",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.45899359204679",
+      "geolocation_lng": "-47.21252594230364",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.420043460556506",
+      "geolocation_lng": "-47.415398870126985",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.47110118791499",
+      "geolocation_lng": "-47.73909888793534",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.433976682385605",
+      "geolocation_lng": "-47.06597491723315",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.5345348889586",
+      "geolocation_lng": "-47.41864734940478",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.565403163742925",
+      "geolocation_lng": "-47.45171277658829",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.534259220554915",
+      "geolocation_lng": "-47.17012366264457",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.564507511337514",
+      "geolocation_lng": "-47.203475909763974",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.49628188426911",
+      "geolocation_lng": "-47.37016694685209",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.455800572613732",
+      "geolocation_lng": "-47.184925524857725",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.664748294729467",
+      "geolocation_lng": "-47.22496709950389",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81464295032967",
+      "geolocation_lng": "-47.716991125379366",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.658256710857863",
+      "geolocation_lng": "-47.21813725987844",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.648993496858274",
+      "geolocation_lng": "-47.5724609973746",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.41925967554391",
+      "geolocation_lng": "-47.42257191465175",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43127786873017",
+      "geolocation_lng": "-47.0690745051966",
+      "geolocation_city": "ara\u00e7ariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.43855799682822",
+      "geolocation_lng": "-47.06602572784942",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.66304699735178",
+      "geolocation_lng": "-47.5835372154754",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.52639919539498",
+      "geolocation_lng": "-47.129525234808675",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.532983098177134",
+      "geolocation_lng": "-47.196946020729946",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50669241846628",
+      "geolocation_lng": "-47.60885528347504",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.813467104783733",
+      "geolocation_lng": "-47.720984270558795",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.646330927918957",
+      "geolocation_lng": "-47.20521093141674",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53474237275657",
+      "geolocation_lng": "-47.415524568555576",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.500739570119126",
+      "geolocation_lng": "-47.63175408947523",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.533058664943052",
+      "geolocation_lng": "-47.76345386366742",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.656883269023034",
+      "geolocation_lng": "-47.22021115990488",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.513349977067115",
+      "geolocation_lng": "-47.1412614423687",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.53322193362996",
+      "geolocation_lng": "-47.16932216922182",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.666991664088076",
+      "geolocation_lng": "-47.58141704537132",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.70584608490782",
+      "geolocation_lng": "-47.42441932308251",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.52702689117525",
+      "geolocation_lng": "-47.16846423967941",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.714169686170653",
+      "geolocation_lng": "-47.41527064014448",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.798653167522335",
+      "geolocation_lng": "-47.73317381916543",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.555807245080455",
+      "geolocation_lng": "-47.44185709227315",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.527079799479036",
+      "geolocation_lng": "-47.168262311188364",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.530885851630988",
+      "geolocation_lng": "-47.25591289027498",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54244344589597",
+      "geolocation_lng": "-47.44814606869597",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.63788949688976",
+      "geolocation_lng": "-47.578139328370625",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54449656229452",
+      "geolocation_lng": "-47.44846112225178",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.655614905202984",
+      "geolocation_lng": "-47.21590541094987",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18104",
+      "geolocation_lat": "-23.41150582376359",
+      "geolocation_lng": "-47.38852437523808",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.551619647599168",
+      "geolocation_lng": "-47.14474740633145",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.552710952536238",
+      "geolocation_lng": "-47.13507637593055",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.556089089452726",
+      "geolocation_lng": "-47.445239154561975",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.547774022014938",
+      "geolocation_lng": "-47.18397697981963",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.417712659732207",
+      "geolocation_lng": "-47.421942663338875",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18115",
+      "geolocation_lat": "-23.571526781777802",
+      "geolocation_lng": "-47.45470594953256",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.529015869553913",
+      "geolocation_lng": "-47.44479311988582",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18125",
+      "geolocation_lat": "-23.516926323189608",
+      "geolocation_lng": "-47.248910310831675",
+      "geolocation_city": "aluminio",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.545829086300525",
+      "geolocation_lng": "-47.45484018818162",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.519949020321953",
+      "geolocation_lng": "-47.14002741118314",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.71960196205244",
+      "geolocation_lng": "-47.41016001380597",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18147",
+      "geolocation_lat": "-23.432693165544567",
+      "geolocation_lng": "-47.06672228522531",
+      "geolocation_city": "aracariguama",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.636843540571856",
+      "geolocation_lng": "-47.57942439956344",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.64617666657894",
+      "geolocation_lng": "-47.57517178614201",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.474951617926035",
+      "geolocation_lng": "-47.73857886749373",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.398704410658144",
+      "geolocation_lng": "-47.37662548939499",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.56511734248948",
+      "geolocation_lng": "-47.08784997584974",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.520009018033395",
+      "geolocation_lng": "-47.130536058428035",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18113",
+      "geolocation_lat": "-23.53918463445678",
+      "geolocation_lng": "-47.41490112753189",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18133",
+      "geolocation_lat": "-23.520595407304327",
+      "geolocation_lng": "-47.132564696353626",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18105",
+      "geolocation_lat": "-23.393463847637705",
+      "geolocation_lng": "-47.374114850771115",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.547168125454412",
+      "geolocation_lng": "-47.45980427087547",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18143",
+      "geolocation_lat": "-23.566774202483792",
+      "geolocation_lng": "-47.09113594493789",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18117",
+      "geolocation_lat": "-23.562776199290127",
+      "geolocation_lng": "-47.45788953802871",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18111",
+      "geolocation_lat": "-23.540858863725543",
+      "geolocation_lng": "-47.43629104328015",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18134",
+      "geolocation_lat": "-23.52083386427836",
+      "geolocation_lng": "-47.12972143041517",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.526234762680595",
+      "geolocation_lng": "-47.13219232177858",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.50223956568278",
+      "geolocation_lng": "-47.61350745328853",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.4191905037509",
+      "geolocation_lng": "-47.40660413794789",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18110",
+      "geolocation_lat": "-23.54042832668001",
+      "geolocation_lng": "-47.45723688983917",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.47005666292839",
+      "geolocation_lng": "-47.741007805096956",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.508986166700808",
+      "geolocation_lng": "-47.60307874040053",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.475503954051216",
+      "geolocation_lng": "-47.60456854059469",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18136",
+      "geolocation_lat": "-23.55321737246811",
+      "geolocation_lng": "-47.1329759336661",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.815009882992435",
+      "geolocation_lng": "-47.715853513000745",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18195",
+      "geolocation_lat": "-23.532888952391808",
+      "geolocation_lng": "-47.763210221152",
+      "geolocation_city": "capela do alto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.816990913797238",
+      "geolocation_lng": "-47.71846243666604",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18140",
+      "geolocation_lat": "-23.54017137787523",
+      "geolocation_lng": "-47.037874472344036",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.560488197829926",
+      "geolocation_lng": "-47.20113928894434",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54827216814353",
+      "geolocation_lng": "-47.18678522597002",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18112",
+      "geolocation_lat": "-23.52779193286357",
+      "geolocation_lng": "-47.44207085814949",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.81582381541901",
+      "geolocation_lng": "-47.71206176519543",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.64094701353459",
+      "geolocation_lng": "-47.57499644149324",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.660175605792386",
+      "geolocation_lng": "-47.21401787533465",
+      "geolocation_city": "ibi\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18160",
+      "geolocation_lat": "-23.66983258474532",
+      "geolocation_lng": "-47.5892698900461",
+      "geolocation_city": "salto de pirapora",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.536102515745128",
+      "geolocation_lng": "-47.19448443279145",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18150",
+      "geolocation_lat": "-23.653397303505955",
+      "geolocation_lng": "-47.22312615606679",
+      "geolocation_city": "ibiuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18185",
+      "geolocation_lat": "-23.802797169399252",
+      "geolocation_lng": "-47.725534466983994",
+      "geolocation_city": "pilar do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.53207636843004",
+      "geolocation_lng": "-47.127191414226004",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18132",
+      "geolocation_lat": "-23.52452688121069",
+      "geolocation_lng": "-47.13715249417163",
+      "geolocation_city": "sao roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18116",
+      "geolocation_lat": "-23.542232821587245",
+      "geolocation_lng": "-47.4425166227244",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18130",
+      "geolocation_lat": "-23.535369567385914",
+      "geolocation_lng": "-47.136430297065104",
+      "geolocation_city": "s\u00e3o roque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18108",
+      "geolocation_lat": "-23.50453763030184",
+      "geolocation_lng": "-47.37282639953254",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18120",
+      "geolocation_lat": "-23.54564336056227",
+      "geolocation_lng": "-47.191173265588176",
+      "geolocation_city": "mairinque",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18103",
+      "geolocation_lat": "-23.411983421316858",
+      "geolocation_lng": "-47.41337066570481",
+      "geolocation_city": "sorocaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18190",
+      "geolocation_lat": "-23.524518391692187",
+      "geolocation_lng": "-47.56996447477029",
+      "geolocation_city": "aracoiaba da serra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18114",
+      "geolocation_lat": "-23.542958778492864",
+      "geolocation_lng": "-47.44385875408281",
+      "geolocation_city": "votorantim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18170",
+      "geolocation_lat": "-23.713791856531838",
+      "geolocation_lng": "-47.420843892933505",
+      "geolocation_city": "piedade",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18240",
+      "geolocation_lat": "-23.48382538174672",
+      "geolocation_lng": "-48.42423504843037",
+      "geolocation_city": "angatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.876984168948",
+      "geolocation_lng": "-47.99714486734041",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18220",
+      "geolocation_lat": "-23.568092855750987",
+      "geolocation_lng": "-47.88939111855585",
+      "geolocation_city": "alambari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.3512888921318",
+      "geolocation_lng": "-47.844533893650215",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18207",
+      "geolocation_lat": "-23.59969949456289",
+      "geolocation_lng": "-48.06179358650231",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18225",
+      "geolocation_lat": "-23.631679713203596",
+      "geolocation_lng": "-47.825748459490136",
+      "geolocation_city": "sarapui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.350225906753863",
+      "geolocation_lng": "-47.852898132577245",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.32324191018052",
+      "geolocation_lng": "-47.8687957109749",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18212",
+      "geolocation_lat": "-23.575066761735748",
+      "geolocation_lng": "-48.041256260673926",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18212",
+      "geolocation_lat": "-23.57402429603228",
+      "geolocation_lng": "-48.04037295852201",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18285",
+      "geolocation_lat": "-23.235338322949616",
+      "geolocation_lng": "-47.96399245493129",
+      "geolocation_city": "cesario lange",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.351354573361085",
+      "geolocation_lng": "-47.85525165880219",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.799400553078755",
+      "geolocation_lng": "-48.59176821795357",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18213",
+      "geolocation_lat": "-23.570763999300052",
+      "geolocation_lng": "-48.01854694865938",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.587964350055913",
+      "geolocation_lng": "-48.050515104990346",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18260",
+      "geolocation_lat": "-23.181908660352452",
+      "geolocation_lng": "-48.122611436925126",
+      "geolocation_city": "porangaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.348585784968254",
+      "geolocation_lng": "-47.85410848638322",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18209",
+      "geolocation_lat": "-23.58334051783403",
+      "geolocation_lng": "-48.07227311404297",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.35442972622774",
+      "geolocation_lng": "-47.84454757904124",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18211",
+      "geolocation_lat": "-23.570326154506674",
+      "geolocation_lng": "-48.04184261282094",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.34754995613486",
+      "geolocation_lng": "-47.83529083183502",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18250",
+      "geolocation_lat": "-23.37379496850616",
+      "geolocation_lng": "-48.18632120576463",
+      "geolocation_city": "guare\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.590225802690696",
+      "geolocation_lng": "-48.04574152229878",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18209",
+      "geolocation_lat": "-23.590989000000004",
+      "geolocation_lng": "-48.06627974999999",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.884335242682376",
+      "geolocation_lng": "-47.997943734119374",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.352817507353446",
+      "geolocation_lng": "-47.84884117390228",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.356467406126594",
+      "geolocation_lng": "-47.85364242342731",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.879627852897084",
+      "geolocation_lng": "-47.99524097183567",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.89123494999955",
+      "geolocation_lng": "-47.99091725401319",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18225",
+      "geolocation_lat": "-23.64236895576677",
+      "geolocation_lng": "-47.82811852435733",
+      "geolocation_city": "sarapui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.795943153111818",
+      "geolocation_lng": "-48.59465941570646",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18209",
+      "geolocation_lat": "-23.57922327181441",
+      "geolocation_lng": "-48.07742002192236",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18240",
+      "geolocation_lat": "-23.489329500000004",
+      "geolocation_lng": "-48.40597574999999",
+      "geolocation_city": "angatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18285",
+      "geolocation_lat": "-23.22182783224324",
+      "geolocation_lng": "-47.95404413748208",
+      "geolocation_city": "cesario lange",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18202",
+      "geolocation_lat": "-23.58350133698645",
+      "geolocation_lng": "-48.017664538469056",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.353842323947667",
+      "geolocation_lng": "-47.839140673837015",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18279",
+      "geolocation_lat": "-23.313782623850443",
+      "geolocation_lng": "-47.8240690156379",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18285",
+      "geolocation_lat": "-23.2190857141494",
+      "geolocation_lng": "-47.94635656152403",
+      "geolocation_city": "cesario lange",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.344480490384893",
+      "geolocation_lng": "-47.82452011018317",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18240",
+      "geolocation_lat": "-23.51191505190399",
+      "geolocation_lng": "-48.40988533243509",
+      "geolocation_city": "angatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18203",
+      "geolocation_lat": "-23.596908453188874",
+      "geolocation_lng": "-48.02921118738774",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.35166988524529",
+      "geolocation_lng": "-47.843368773905084",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.880501824795413",
+      "geolocation_lng": "-47.998356853705445",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.84665610705456",
+      "geolocation_lng": "-48.20401270802846",
+      "geolocation_city": "s\u00e3o miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.589247499999992",
+      "geolocation_lng": "-48.040631999999995",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18250",
+      "geolocation_lat": "-23.35757524309775",
+      "geolocation_lng": "-48.18484310070168",
+      "geolocation_city": "guare\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.345970659969772",
+      "geolocation_lng": "-47.84160198349558",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18213",
+      "geolocation_lat": "-23.573994647299553",
+      "geolocation_lng": "-48.03232631523005",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18273",
+      "geolocation_lat": "-23.349166470434533",
+      "geolocation_lng": "-47.82274418060707",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18201",
+      "geolocation_lat": "-23.589215823296843",
+      "geolocation_lng": "-48.03714785327651",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.585876435050512",
+      "geolocation_lng": "-48.04171137739768",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18265",
+      "geolocation_lat": "-23.245534335048955",
+      "geolocation_lng": "-48.19498885886232",
+      "geolocation_city": "torre de pedra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.349787035906946",
+      "geolocation_lng": "-47.85176434185726",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18260",
+      "geolocation_lat": "-23.176734983499546",
+      "geolocation_lng": "-48.12497987027447",
+      "geolocation_city": "porangaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18277",
+      "geolocation_lat": "-23.35332480010781",
+      "geolocation_lng": "-47.86800362775606",
+      "geolocation_city": "tatu\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18240",
+      "geolocation_lat": "-23.492801751415822",
+      "geolocation_lng": "-48.415048277486655",
+      "geolocation_city": "angatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.347366017532735",
+      "geolocation_lng": "-47.82838103605637",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.79456434149147",
+      "geolocation_lng": "-48.5986618084968",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18207",
+      "geolocation_lat": "-23.611803687429006",
+      "geolocation_lng": "-48.069235879620706",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18213",
+      "geolocation_lat": "-23.571450752958675",
+      "geolocation_lng": "-47.99742102847325",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18285",
+      "geolocation_lat": "-23.22919956828109",
+      "geolocation_lng": "-47.95056405649249",
+      "geolocation_city": "cesario lange",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.57805210489658",
+      "geolocation_lng": "-48.034346448995926",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18207",
+      "geolocation_lat": "-23.59869255523367",
+      "geolocation_lng": "-48.05957261770985",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.909213999999945",
+      "geolocation_lng": "-48.01249699999997",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18214",
+      "geolocation_lat": "-23.574827335464985",
+      "geolocation_lng": "-48.020010498114516",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18201",
+      "geolocation_lat": "-23.593098469015914",
+      "geolocation_lng": "-48.03873899751736",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18207",
+      "geolocation_lat": "-23.60537213114773",
+      "geolocation_lng": "-48.069062734491546",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18205",
+      "geolocation_lat": "-23.598715573991786",
+      "geolocation_lng": "-48.04625843093877",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18214",
+      "geolocation_lat": "-23.577336697653962",
+      "geolocation_lng": "-48.02296788859085",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.358236810711333",
+      "geolocation_lng": "-47.85775964370208",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18272",
+      "geolocation_lat": "-23.34124490268403",
+      "geolocation_lng": "-47.825578571501495",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18285",
+      "geolocation_lat": "-23.21550299999995",
+      "geolocation_lng": "-47.90665249999995",
+      "geolocation_city": "cesario lange",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18214",
+      "geolocation_lat": "-23.579627857440084",
+      "geolocation_lng": "-48.02801665099793",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.806306887658945",
+      "geolocation_lng": "-48.59070124610295",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.357166391221448",
+      "geolocation_lng": "-47.85519845030834",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18278",
+      "geolocation_lat": "-23.34396804628055",
+      "geolocation_lng": "-47.85528518815087",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.592736314730693",
+      "geolocation_lng": "-48.054885329311745",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18250",
+      "geolocation_lat": "-23.373194569674688",
+      "geolocation_lng": "-48.18716800437105",
+      "geolocation_city": "guarei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.807636513642645",
+      "geolocation_lng": "-48.61054846546205",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18201",
+      "geolocation_lat": "-23.577965999999996",
+      "geolocation_lng": "-48.03639749999999",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18205",
+      "geolocation_lat": "-23.605563130247194",
+      "geolocation_lng": "-48.046753754371714",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.57942273343553",
+      "geolocation_lng": "-48.0436250754982",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.883601525799698",
+      "geolocation_lng": "-48.00044662999579",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.350794810177018",
+      "geolocation_lng": "-47.8520070238758",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18276",
+      "geolocation_lat": "-23.364180706852867",
+      "geolocation_lng": "-47.87145173279761",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18279",
+      "geolocation_lat": "-23.335851739802777",
+      "geolocation_lng": "-47.84383999061605",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.88288776776356",
+      "geolocation_lng": "-47.993461209977205",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18240",
+      "geolocation_lat": "-23.492069734377843",
+      "geolocation_lng": "-48.41596876471654",
+      "geolocation_city": "angatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.34674592192159",
+      "geolocation_lng": "-47.84824042295456",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.345557587703922",
+      "geolocation_lng": "-47.82733325160186",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18272",
+      "geolocation_lat": "-23.34009538253208",
+      "geolocation_lng": "-47.81369289283901",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.87708399542163",
+      "geolocation_lng": "-48.008809571317116",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.877845469038917",
+      "geolocation_lng": "-47.998187515095836",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18230",
+      "geolocation_lat": "-23.887395281496687",
+      "geolocation_lng": "-47.991022523489384",
+      "geolocation_city": "sao miguel arcanjo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18205",
+      "geolocation_lat": "-23.594525132636463",
+      "geolocation_lng": "-48.049696693178",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18202",
+      "geolocation_lat": "-23.589558285563147",
+      "geolocation_lng": "-48.01766988788025",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18206",
+      "geolocation_lat": "-23.614244523133603",
+      "geolocation_lng": "-48.06252215071038",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18290",
+      "geolocation_lat": "-23.7999748135524",
+      "geolocation_lng": "-48.598505690677186",
+      "geolocation_city": "buri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18276",
+      "geolocation_lat": "-23.365624140142476",
+      "geolocation_lng": "-47.86506842241812",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18214",
+      "geolocation_lat": "-23.57392718180537",
+      "geolocation_lng": "-47.98062964617348",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18270",
+      "geolocation_lat": "-23.341993773963672",
+      "geolocation_lng": "-47.85104061852884",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18213",
+      "geolocation_lat": "-23.571370130890013",
+      "geolocation_lng": "-48.03029345951179",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18271",
+      "geolocation_lat": "-23.342002191886774",
+      "geolocation_lng": "-47.83355770798437",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18275",
+      "geolocation_lat": "-23.354236818771962",
+      "geolocation_lng": "-47.852319586429296",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18200",
+      "geolocation_lat": "-23.578227749715438",
+      "geolocation_lng": "-48.03452778601217",
+      "geolocation_city": "itapetininga",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "18280",
+      "geolocation_lat": "-23.334752744566416",
+      "geolocation_lng": "-47.86758202519707",
+      "geolocation_city": "tatui",
+      "geolocation_state": "SP"
+    }
+  ]
+}

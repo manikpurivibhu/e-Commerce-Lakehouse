@@ -1,0 +1,5320 @@
+{
+  "endpoint": "geolocation",
+  "page": 535,
+  "record_count": 759,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.303177188473526",
+      "geolocation_lng": "-40.392826324893925",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.361989057825504",
+      "geolocation_lng": "-40.37476300322395",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.122316859057115",
+      "geolocation_lng": "-40.31745566388514",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.384501404563657",
+      "geolocation_lng": "-40.328370014193",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.046196008705135",
+      "geolocation_lng": "-40.20384814020631",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.147364443893597",
+      "geolocation_lng": "-40.2556897809304",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.167765522072767",
+      "geolocation_lng": "-40.25400232944773",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33548463044931",
+      "geolocation_lng": "-40.365178274151695",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350407881848934",
+      "geolocation_lng": "-40.28504688537801",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.37274290294804",
+      "geolocation_lng": "-40.354214084784026",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.3456293335848",
+      "geolocation_lng": "-40.33072289008589",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.329872624009493",
+      "geolocation_lng": "-40.27862204367574",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34295970164851",
+      "geolocation_lng": "-40.3916041811171",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29107",
+      "geolocation_lat": "-20.347936302563856",
+      "geolocation_lng": "-40.29538228186516",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.15121198287477",
+      "geolocation_lng": "-40.27265860290424",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.337784726854437",
+      "geolocation_lng": "-40.39841508645731",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.140796557851118",
+      "geolocation_lng": "-40.1833612456287",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.331903796607953",
+      "geolocation_lng": "-40.37185348801284",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.3432319868489",
+      "geolocation_lng": "-40.287078825930266",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.14496306466045",
+      "geolocation_lng": "-40.243687276299816",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353025320179583",
+      "geolocation_lng": "-40.28621614315174",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.139572806975444",
+      "geolocation_lng": "-40.1833717812592",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34678245255183",
+      "geolocation_lng": "-40.28420154744817",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.373137325662505",
+      "geolocation_lng": "-40.392302599354494",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.163692999999945",
+      "geolocation_lng": "-40.244092999999964",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.41662519434023",
+      "geolocation_lng": "-40.33153730772955",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.26840042815626",
+      "geolocation_lng": "-40.41549300512802",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.137034703849103",
+      "geolocation_lng": "-40.28952732001269",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.13604818096827",
+      "geolocation_lng": "-40.29823831528083",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.200611394396653",
+      "geolocation_lng": "-40.250641210946895",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.385011439967283",
+      "geolocation_lng": "-40.329178194198306",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.162578500000002",
+      "geolocation_lng": "-40.25340224999998",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37653026974593",
+      "geolocation_lng": "-40.3141848335088",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.197056111575954",
+      "geolocation_lng": "-40.27134242824175",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.361695494800294",
+      "geolocation_lng": "-40.37550244278022",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.1767245822325",
+      "geolocation_lng": "-40.287825413411",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.22651724034859",
+      "geolocation_lng": "-40.27640360254491",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.199687261306625",
+      "geolocation_lng": "-40.27155274881871",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.34165312925091",
+      "geolocation_lng": "-40.32366823578051",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33587418386147",
+      "geolocation_lng": "-40.29245147865707",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.1519386194818",
+      "geolocation_lng": "-40.26871801485942",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17293379918809",
+      "geolocation_lng": "-40.24409420640523",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.371736213058018",
+      "geolocation_lng": "-40.37910430714625",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.2445747282878",
+      "geolocation_lng": "-40.26752198014891",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.819681183979366",
+      "geolocation_lng": "-40.27199369645037",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.184785980794675",
+      "geolocation_lng": "-40.202143697854986",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.9319393197815",
+      "geolocation_lng": "-40.14575756161953",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.334506436095705",
+      "geolocation_lng": "-40.373411684103495",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.821797527211118",
+      "geolocation_lng": "-40.27315925623561",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.212889456418466",
+      "geolocation_lng": "-40.20411542923938",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.352396642221503",
+      "geolocation_lng": "-40.28554144235377",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.822010826204487",
+      "geolocation_lng": "-40.27157595674989",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.350661178121385",
+      "geolocation_lng": "-40.30348665066422",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.161060490709172",
+      "geolocation_lng": "-40.273239117808366",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.367474204591076",
+      "geolocation_lng": "-40.31355697667862",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196995301690826",
+      "geolocation_lng": "-40.25862207034459",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.337054204114967",
+      "geolocation_lng": "-40.36415636485951",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.36907140082858",
+      "geolocation_lng": "-40.35190627135911",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.338896096884966",
+      "geolocation_lng": "-40.28683371272889",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.36962240529012",
+      "geolocation_lng": "-40.32015160611243",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.30433423809136",
+      "geolocation_lng": "-40.3731726206165",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.41669878192559",
+      "geolocation_lng": "-40.33891471936274",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.334083640610324",
+      "geolocation_lng": "-40.285914416718114",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349922321694695",
+      "geolocation_lng": "-40.29334944220228",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.30696119629863",
+      "geolocation_lng": "-40.36791666605946",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.345384975933616",
+      "geolocation_lng": "-40.39231205628091",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.347920163903932",
+      "geolocation_lng": "-40.40070312408589",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332114540555455",
+      "geolocation_lng": "-40.36491127708294",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.13529850957929",
+      "geolocation_lng": "-40.239376157077835",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.185779431443766",
+      "geolocation_lng": "-40.257362788649644",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34689548488443",
+      "geolocation_lng": "-40.28755472978718",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.205912961723698",
+      "geolocation_lng": "-40.249720962687995",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34104501642132",
+      "geolocation_lng": "-40.304079336583804",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.337117644120397",
+      "geolocation_lng": "-40.30846661284844",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.33285055788673",
+      "geolocation_lng": "-40.338340875843286",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.138289297972246",
+      "geolocation_lng": "-40.19135179306735",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37582198089576",
+      "geolocation_lng": "-40.30983052884103",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.329444608857624",
+      "geolocation_lng": "-40.29088532408941",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.35492760488225",
+      "geolocation_lng": "-40.38391300328947",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.331101208298655",
+      "geolocation_lng": "-40.40280354263321",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.359934999999993",
+      "geolocation_lng": "-40.43769573237383",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.352864749375403",
+      "geolocation_lng": "-40.30941715779478",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33579401379443",
+      "geolocation_lng": "-40.36261290761819",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.334831345550853",
+      "geolocation_lng": "-40.329625267630625",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.343815506858963",
+      "geolocation_lng": "-40.392566824065064",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.354857314785583",
+      "geolocation_lng": "-40.30406128251213",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.347456418185104",
+      "geolocation_lng": "-40.42526446839397",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.132884324865454",
+      "geolocation_lng": "-40.310124339821314",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.32995826829987",
+      "geolocation_lng": "-40.407464890100975",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.930898193184255",
+      "geolocation_lng": "-40.1389915663545",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.324532470167778",
+      "geolocation_lng": "-40.3941817151909",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331542837449156",
+      "geolocation_lng": "-40.27799497144383",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.14846154899297",
+      "geolocation_lng": "-40.25585905952456",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.21891343632087",
+      "geolocation_lng": "-40.23070118894114",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.369388278311536",
+      "geolocation_lng": "-40.316388850939106",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.333782989531084",
+      "geolocation_lng": "-40.399231499160784",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29110",
+      "geolocation_lat": "-20.35104539574891",
+      "geolocation_lng": "-40.32039339125357",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.328516912247657",
+      "geolocation_lng": "-40.27466690945518",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.39423194007502",
+      "geolocation_lng": "-40.36636789072335",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.1429608745444",
+      "geolocation_lng": "-40.24058530041328",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.321083079345776",
+      "geolocation_lng": "-40.43435594384649",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.33222617380168",
+      "geolocation_lng": "-40.33652194063909",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.442262261301366",
+      "geolocation_lng": "-40.33801784577707",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331618042309128",
+      "geolocation_lng": "-40.27479336792373",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29155",
+      "geolocation_lat": "-20.298699014830287",
+      "geolocation_lng": "-40.36717419023222",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.340053843807535",
+      "geolocation_lng": "-40.32764791960295",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.824007863460277",
+      "geolocation_lng": "-40.275673987441564",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.197091591339007",
+      "geolocation_lng": "-40.27593226627408",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17267199999999",
+      "geolocation_lng": "-40.24843024952384",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.343599934834263",
+      "geolocation_lng": "-40.298566702670726",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.18150578941462",
+      "geolocation_lng": "-40.20950842667987",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.132282693116817",
+      "geolocation_lng": "-40.19667911539686",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.175215855843202",
+      "geolocation_lng": "-40.21344625226049",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.308434826179173",
+      "geolocation_lng": "-40.38955639842777",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.145359043568618",
+      "geolocation_lng": "-40.265736306970936",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.35263875434482",
+      "geolocation_lng": "-40.33655227516189",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.324532382743033",
+      "geolocation_lng": "-40.36401784643891",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.209511932569594",
+      "geolocation_lng": "-40.245371205291406",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.154168334179612",
+      "geolocation_lng": "-40.26470106064973",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.193834776190585",
+      "geolocation_lng": "-40.27341470744984",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336658775151445",
+      "geolocation_lng": "-40.29633556504357",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332446628600078",
+      "geolocation_lng": "-40.36416103422185",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.052370184834743",
+      "geolocation_lng": "-40.199755233683504",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34653198920208",
+      "geolocation_lng": "-40.28569586370542",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.374426385235243",
+      "geolocation_lng": "-40.375955232691275",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.197452531219366",
+      "geolocation_lng": "-40.247420169455715",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.171493031363607",
+      "geolocation_lng": "-40.24343974952385",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38565103594583",
+      "geolocation_lng": "-40.32987864577552",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331611648850934",
+      "geolocation_lng": "-40.279584526220354",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.147962197698956",
+      "geolocation_lng": "-40.26367951772312",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33118598377983",
+      "geolocation_lng": "-40.28090916188613",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.325284666875422",
+      "geolocation_lng": "-40.395289607392975",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.140047",
+      "geolocation_lng": "-40.29894383650835",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.14015578242088",
+      "geolocation_lng": "-40.25524771903476",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-19.93103081311439",
+      "geolocation_lng": "-40.40530949016042",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.213744689422377",
+      "geolocation_lng": "-40.217634277136554",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.3371216525211",
+      "geolocation_lng": "-40.39364404180922",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.30438725114583",
+      "geolocation_lng": "-40.36629817598958",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.331165664708454",
+      "geolocation_lng": "-40.40301956054775",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-20.033827853497264",
+      "geolocation_lng": "-40.18795085550579",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.2190085",
+      "geolocation_lng": "-40.277758500000004",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29193",
+      "geolocation_lat": "-19.829303191481834",
+      "geolocation_lng": "-40.27433389530185",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.367043216515672",
+      "geolocation_lng": "-40.35896605651465",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.21687902660257",
+      "geolocation_lng": "-40.2744822674005",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.133410061069036",
+      "geolocation_lng": "-40.197257100299396",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.359695270628926",
+      "geolocation_lng": "-40.3201370152267",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.83732266012691",
+      "geolocation_lng": "-40.26464088670898",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29173",
+      "geolocation_lat": "-20.197335782676472",
+      "geolocation_lng": "-40.19539927880998",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.339814784027272",
+      "geolocation_lng": "-40.29349496935206",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.136307148219675",
+      "geolocation_lng": "-40.31714281986846",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.303446653758215",
+      "geolocation_lng": "-40.37181128815377",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.368345499999993",
+      "geolocation_lng": "-40.31248049999999",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.330848149066163",
+      "geolocation_lng": "-40.36722126910594",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.137337267423344",
+      "geolocation_lng": "-40.19309037277745",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.126488316740218",
+      "geolocation_lng": "-40.30985543711235",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.16023266373291",
+      "geolocation_lng": "-40.18796882266982",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.313871703262592",
+      "geolocation_lng": "-40.39302861275548",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.157051602958102",
+      "geolocation_lng": "-40.19200090875917",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35803637278704",
+      "geolocation_lng": "-40.297535450959884",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.3421745382505",
+      "geolocation_lng": "-40.306124307832995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.361565761106004",
+      "geolocation_lng": "-40.31563077740076",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.324811775942333",
+      "geolocation_lng": "-40.38387076358483",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.357875632462257",
+      "geolocation_lng": "-40.375514357393286",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.15944633906484",
+      "geolocation_lng": "-40.18710631493909",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.368252565621546",
+      "geolocation_lng": "-40.3238007320935",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.24273406643017",
+      "geolocation_lng": "-40.266264522143395",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.4317314323257",
+      "geolocation_lng": "-40.34517200559457",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.323503161945638",
+      "geolocation_lng": "-40.36987923092233",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.220871709840836",
+      "geolocation_lng": "-40.250756382077455",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.170550881941782",
+      "geolocation_lng": "-40.18803661623146",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34032935964002",
+      "geolocation_lng": "-40.38388357682914",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.284957390432375",
+      "geolocation_lng": "-40.39268227298701",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.81583525632881",
+      "geolocation_lng": "-40.28055467151157",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.39119496775232",
+      "geolocation_lng": "-40.498160855337034",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.34429905907052",
+      "geolocation_lng": "-40.42431543197551",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.346775015519558",
+      "geolocation_lng": "-40.42784370371871",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.174255413266778",
+      "geolocation_lng": "-40.250311764902854",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.155952561106805",
+      "geolocation_lng": "-40.252750743578154",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33535926442977",
+      "geolocation_lng": "-40.29623348781706",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.444827314800822",
+      "geolocation_lng": "-40.34155529799559",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.35080081949467",
+      "geolocation_lng": "-40.36621338861382",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.34806328358643",
+      "geolocation_lng": "-40.30462616413568",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.27491719177023",
+      "geolocation_lng": "-40.39528697834034",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.144904091015192",
+      "geolocation_lng": "-40.243541841821795",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.29969327223838",
+      "geolocation_lng": "-40.381726173211895",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331450389839116",
+      "geolocation_lng": "-40.28110407660932",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.34854570008439",
+      "geolocation_lng": "-40.39343480457699",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.816589956891434",
+      "geolocation_lng": "-40.27796405617473",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.16488029502249",
+      "geolocation_lng": "-40.185985729779915",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.23594915323244",
+      "geolocation_lng": "-40.276476467209505",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.249443549829696",
+      "geolocation_lng": "-40.26425550709778",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33335791789408",
+      "geolocation_lng": "-40.36277878435064",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.137200196620668",
+      "geolocation_lng": "-40.25664345580946",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.170423507646046",
+      "geolocation_lng": "-40.256140416180955",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29138",
+      "geolocation_lat": "-20.368014232467587",
+      "geolocation_lng": "-40.418473091780164",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.380943395242756",
+      "geolocation_lng": "-40.31863517834434",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.330619137017507",
+      "geolocation_lng": "-40.36931025213571",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350611298190042",
+      "geolocation_lng": "-40.29378660654845",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.339245701333237",
+      "geolocation_lng": "-40.29477583603715",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.34698821647719",
+      "geolocation_lng": "-40.38216529192696",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.122668104910847",
+      "geolocation_lng": "-40.31839640689013",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.815355467566782",
+      "geolocation_lng": "-40.26969174849252",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.433840668299677",
+      "geolocation_lng": "-40.340697334665435",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.21843510462239",
+      "geolocation_lng": "-40.262234888424054",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.12918640108232",
+      "geolocation_lng": "-40.30663744192943",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332726783315586",
+      "geolocation_lng": "-40.36322664871499",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.155927499999997",
+      "geolocation_lng": "-40.272111",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.387641427062142",
+      "geolocation_lng": "-40.32616156348911",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353867469524083",
+      "geolocation_lng": "-40.29220750702267",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.2336349933349",
+      "geolocation_lng": "-40.27168547111789",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.366028591571173",
+      "geolocation_lng": "-40.31307601357612",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.341553650712964",
+      "geolocation_lng": "-40.355144038362845",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.44533400858997",
+      "geolocation_lng": "-40.35712617186533",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.172050999999996",
+      "geolocation_lng": "-40.208282999999994",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.344353708290196",
+      "geolocation_lng": "-40.383887698537016",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.378652697562256",
+      "geolocation_lng": "-40.346926368665066",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.378468621265043",
+      "geolocation_lng": "-40.42531787471592",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.04423776741303",
+      "geolocation_lng": "-40.20302990120598",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.208920155692834",
+      "geolocation_lng": "-40.26155505314791",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.13184344955177",
+      "geolocation_lng": "-40.23737803146726",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.228457929770965",
+      "geolocation_lng": "-40.2740254381095",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.06255260203848",
+      "geolocation_lng": "-40.18667794702669",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.35129030927057",
+      "geolocation_lng": "-40.36516430345538",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.346884304964778",
+      "geolocation_lng": "-40.404127032863705",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.352324556021525",
+      "geolocation_lng": "-40.315535560078345",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.334227114211878",
+      "geolocation_lng": "-40.29070309003312",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.330559912435994",
+      "geolocation_lng": "-40.30797168747954",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37536397801201",
+      "geolocation_lng": "-40.31163308121019",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.356147966865482",
+      "geolocation_lng": "-40.38254205750094",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.23487374023516",
+      "geolocation_lng": "-40.284231720461435",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.34083072050382",
+      "geolocation_lng": "-40.32316007805667",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.330055385336408",
+      "geolocation_lng": "-40.41190131338189",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.340005362382875",
+      "geolocation_lng": "-40.293643713586235",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.19097783636483",
+      "geolocation_lng": "-40.27049361497286",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.351175725907822",
+      "geolocation_lng": "-40.37028741043232",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.332196592599782",
+      "geolocation_lng": "-40.3956881172853",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29138",
+      "geolocation_lat": "-20.368980013825613",
+      "geolocation_lng": "-40.4119197617862",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.356430517630066",
+      "geolocation_lng": "-40.308661733429645",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.234028908548684",
+      "geolocation_lng": "-40.284097371976486",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.179707749743613",
+      "geolocation_lng": "-40.21003727699324",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.24627157905278",
+      "geolocation_lng": "-40.265105424421634",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.367093964201263",
+      "geolocation_lng": "-40.321393837178924",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.224181756143565",
+      "geolocation_lng": "-40.282496648419496",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.1943330659101",
+      "geolocation_lng": "-40.26264541831905",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.349881469003165",
+      "geolocation_lng": "-40.312050313888406",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.15018401560112",
+      "geolocation_lng": "-40.24807868924898",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.133187877892464",
+      "geolocation_lng": "-40.30108553012284",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.35467279818137",
+      "geolocation_lng": "-40.35381800517628",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.061346156856047",
+      "geolocation_lng": "-40.18983180015442",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.20312380850015",
+      "geolocation_lng": "-40.25380461336496",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.20024239439666",
+      "geolocation_lng": "-40.24905826923069",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.3538939681896",
+      "geolocation_lng": "-40.31255755700784",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29128",
+      "geolocation_lat": "-20.51546164948056",
+      "geolocation_lng": "-40.36677629108481",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.828970999999992",
+      "geolocation_lng": "-40.26750747606858",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29121",
+      "geolocation_lat": "-20.335266611672782",
+      "geolocation_lng": "-40.31776787976798",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.165169456575597",
+      "geolocation_lng": "-40.251859962808",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.237977732778578",
+      "geolocation_lng": "-40.21806234635273",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.328269158211487",
+      "geolocation_lng": "-40.38618147479564",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.300505395664143",
+      "geolocation_lng": "-40.383504503634875",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.15827625380555",
+      "geolocation_lng": "-40.19300286497361",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.330338821678254",
+      "geolocation_lng": "-40.28343021445215",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.359693060528578",
+      "geolocation_lng": "-40.34815312949032",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29193",
+      "geolocation_lat": "-19.82890962478162",
+      "geolocation_lng": "-40.28099851904548",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.34517499999999",
+      "geolocation_lng": "-40.334566499999994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.133877775436115",
+      "geolocation_lng": "-40.18593914234362",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.329371474226832",
+      "geolocation_lng": "-40.29210833717194",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.229376072075652",
+      "geolocation_lng": "-40.28950464327445",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.204937890689962",
+      "geolocation_lng": "-40.225993758433034",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.128256497085815",
+      "geolocation_lng": "-40.206782231201984",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.355407991830813",
+      "geolocation_lng": "-40.401553472552024",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.21658949093376",
+      "geolocation_lng": "-40.227984465016974",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.043692026300754",
+      "geolocation_lng": "-40.18913773133707",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.14923717252176",
+      "geolocation_lng": "-40.243648278179954",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.804829673444225",
+      "geolocation_lng": "-40.649292",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.864452703637372",
+      "geolocation_lng": "-40.93655435181763",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29222",
+      "geolocation_lat": "-20.638387527455134",
+      "geolocation_lng": "-40.510928221725095",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794202816501418",
+      "geolocation_lng": "-40.81036048086693",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.665853673556505",
+      "geolocation_lng": "-40.51357286261515",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.684659876348586",
+      "geolocation_lng": "-40.50822291310392",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.4154202422102",
+      "geolocation_lng": "-40.67529451398038",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.664074744312916",
+      "geolocation_lng": "-40.49773392386556",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36457821981136",
+      "geolocation_lng": "-40.65951846538821",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.797402249648428",
+      "geolocation_lng": "-40.810975999196195",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657012779234826",
+      "geolocation_lng": "-40.494091387672256",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.321903999999947",
+      "geolocation_lng": "-40.81665049999995",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67286547406082",
+      "geolocation_lng": "-40.50113742549971",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.614474419934695",
+      "geolocation_lng": "-40.45385545098034",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63564596381401",
+      "geolocation_lng": "-40.749096999405",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.839347450458757",
+      "geolocation_lng": "-40.72739984055626",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.649073832214558",
+      "geolocation_lng": "-40.49245973344379",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.807635499999996",
+      "geolocation_lng": "-40.64542875000001",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.65695050283576",
+      "geolocation_lng": "-40.499486118959304",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66043461400416",
+      "geolocation_lng": "-40.50121188001388",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66693473920304",
+      "geolocation_lng": "-40.495274403034394",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673159021333007",
+      "geolocation_lng": "-40.50410980413223",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36012905555818",
+      "geolocation_lng": "-40.66232832846519",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652049863482606",
+      "geolocation_lng": "-40.4794736365174",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.857107431136736",
+      "geolocation_lng": "-40.95392878327841",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.657277449903184",
+      "geolocation_lng": "-40.505978895652554",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63701230473459",
+      "geolocation_lng": "-40.7550944497175",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.809072886640156",
+      "geolocation_lng": "-40.65896055652139",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.845634416325197",
+      "geolocation_lng": "-40.749216915344256",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.662333729090303",
+      "geolocation_lng": "-40.49862788011641",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837163594494836",
+      "geolocation_lng": "-40.71410186955393",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.656505567134808",
+      "geolocation_lng": "-40.49628481994383",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.73674522575842",
+      "geolocation_lng": "-40.54531912187533",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67084942811633",
+      "geolocation_lng": "-40.49866787684391",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657062550561147",
+      "geolocation_lng": "-40.494154478085896",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29212",
+      "geolocation_lat": "-20.626152669165585",
+      "geolocation_lng": "-40.52619177473063",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657078477385568",
+      "geolocation_lng": "-40.494174667018264",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.659315034055414",
+      "geolocation_lng": "-40.50212803985053",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.863550350416833",
+      "geolocation_lng": "-40.936001199567315",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.846742663816507",
+      "geolocation_lng": "-40.74840281816822",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.789960196121577",
+      "geolocation_lng": "-40.803093577126354",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.634172651346603",
+      "geolocation_lng": "-40.75260541201406",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67517601009357",
+      "geolocation_lng": "-40.50269857570179",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.802817596983978",
+      "geolocation_lng": "-40.647148590689014",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.522855653629467",
+      "geolocation_lng": "-40.98712856025383",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664037017083604",
+      "geolocation_lng": "-40.50596266606482",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29258",
+      "geolocation_lat": "-20.260901936349597",
+      "geolocation_lng": "-40.390305914376235",
+      "geolocation_city": "araguaia",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.662303880116415",
+      "geolocation_lng": "-40.4985162709097",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.408081156877444",
+      "geolocation_lng": "-40.66980426468382",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.7210892360075",
+      "geolocation_lng": "-40.5249317298779",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.806517461297837",
+      "geolocation_lng": "-40.64045765652393",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.868974999999992",
+      "geolocation_lng": "-40.941081",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84271792368279",
+      "geolocation_lng": "-40.73348350014423",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.802946599323754",
+      "geolocation_lng": "-40.65467076702206",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.410815290400297",
+      "geolocation_lng": "-40.673854896478865",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840026250989148",
+      "geolocation_lng": "-40.729703731916445",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63389864345839",
+      "geolocation_lng": "-40.74785480886305",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656956703540505",
+      "geolocation_lng": "-40.49402030580621",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.666669999999954",
+      "geolocation_lng": "-40.98332999999997",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.650283999999996",
+      "geolocation_lng": "-40.502756250000004",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.807057509759627",
+      "geolocation_lng": "-40.63943470955214",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.31680912249455",
+      "geolocation_lng": "-40.803305097396084",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84062545559821",
+      "geolocation_lng": "-40.72508819824526",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.835131411973293",
+      "geolocation_lng": "-40.62749270629213",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.673994666864832",
+      "geolocation_lng": "-40.52174222878604",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63543402860278",
+      "geolocation_lng": "-40.752426948791076",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.8393114135877",
+      "geolocation_lng": "-40.72615454445786",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29202",
+      "geolocation_lat": "-20.67137964137398",
+      "geolocation_lng": "-40.51664894523915",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.67887015355812",
+      "geolocation_lng": "-40.502862",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.849737736049416",
+      "geolocation_lng": "-40.74656349140166",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80347058261415",
+      "geolocation_lng": "-40.654499962393466",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.646788857858485",
+      "geolocation_lng": "-40.49902417771359",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652219882268977",
+      "geolocation_lng": "-40.47865919437299",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65708179547399",
+      "geolocation_lng": "-40.49417887304584",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66921374300551",
+      "geolocation_lng": "-40.49703671211081",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.677916999999944",
+      "geolocation_lng": "-40.68206449999997",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79759127731009",
+      "geolocation_lng": "-40.810861768907806",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651510153582045",
+      "geolocation_lng": "-40.48120478229175",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29263",
+      "geolocation_lat": "-20.380985999999993",
+      "geolocation_lng": "-40.620262499999995",
+      "geolocation_city": "isabel",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.742103668273046",
+      "geolocation_lng": "-40.86815687852742",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.834786592277602",
+      "geolocation_lng": "-40.62530509227759",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.660130539170822",
+      "geolocation_lng": "-40.49533007834093",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.643597593919377",
+      "geolocation_lng": "-40.47972499980231",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.644238555502493",
+      "geolocation_lng": "-41.015067837651735",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652714499461155",
+      "geolocation_lng": "-40.474753980497674",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.808911172809808",
+      "geolocation_lng": "-40.640440418690225",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67481526082906",
+      "geolocation_lng": "-40.50748861797917",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.710583999999997",
+      "geolocation_lng": "-40.722173999999995",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.676494864571335",
+      "geolocation_lng": "-40.51987917812884",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.636423709582576",
+      "geolocation_lng": "-40.74861107010372",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.416361780572334",
+      "geolocation_lng": "-40.6770937772922",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84329329586244",
+      "geolocation_lng": "-40.744182730769296",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.366295148880877",
+      "geolocation_lng": "-40.66064602214158",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656843224916493",
+      "geolocation_lng": "-40.4938764596631",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.660704279912885",
+      "geolocation_lng": "-40.49944543454332",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83882449708581",
+      "geolocation_lng": "-40.727993108373305",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66493893889103",
+      "geolocation_lng": "-40.50047723997241",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.865770999999995",
+      "geolocation_lng": "-40.89637350000001",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.865149999999996",
+      "geolocation_lng": "-40.938458577728504",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650663839424322",
+      "geolocation_lng": "-40.481807137660084",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.688933207183354",
+      "geolocation_lng": "-41.01119451795838",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673945829352885",
+      "geolocation_lng": "-40.49832996767999",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.658756249419397",
+      "geolocation_lng": "-40.49425645847681",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.641775908419156",
+      "geolocation_lng": "-40.51075683024941",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.834218590940235",
+      "geolocation_lng": "-40.72149811520136",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.674883963095134",
+      "geolocation_lng": "-40.50090908088973",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.6594089373292",
+      "geolocation_lng": "-40.501377360831015",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.624511085245356",
+      "geolocation_lng": "-40.477125536033284",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.662245000000002",
+      "geolocation_lng": "-40.5018855",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412676071223824",
+      "geolocation_lng": "-40.684773521609486",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.633518039077185",
+      "geolocation_lng": "-40.749002401956616",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67017803740298",
+      "geolocation_lng": "-40.49543305690966",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.670295599646433",
+      "geolocation_lng": "-40.49656295469668",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.599999999999966",
+      "geolocation_lng": "-40.81666999999993",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.834600579717197",
+      "geolocation_lng": "-40.72287788517743",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.641297427078168",
+      "geolocation_lng": "-40.47780650104528",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.82216681002546",
+      "geolocation_lng": "-40.62465800042045",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657137539359468",
+      "geolocation_lng": "-40.49424953430913",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.639111498480023",
+      "geolocation_lng": "-40.744852204888",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.733808968165132",
+      "geolocation_lng": "-40.544909233885384",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.665893335686746",
+      "geolocation_lng": "-40.50029704246524",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.622708629549944",
+      "geolocation_lng": "-40.461914968035565",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.614346360422676",
+      "geolocation_lng": "-40.45666894985159",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.818802999999946",
+      "geolocation_lng": "-40.93846099999996",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.659634897607454",
+      "geolocation_lng": "-40.50204469512219",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.68264747540891",
+      "geolocation_lng": "-40.51011444653682",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29202",
+      "geolocation_lat": "-20.674550691022727",
+      "geolocation_lng": "-40.518102694464986",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.655798021355796",
+      "geolocation_lng": "-40.49053549446118",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.381033844581136",
+      "geolocation_lng": "-41.02864251727631",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.8627985216051",
+      "geolocation_lng": "-40.9353827312767",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.676776821751215",
+      "geolocation_lng": "-40.50470039732084",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672452656305644",
+      "geolocation_lng": "-40.49731696870621",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837708884269105",
+      "geolocation_lng": "-40.72543961157594",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.64081537996197",
+      "geolocation_lng": "-40.51168033175999",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6525678105286",
+      "geolocation_lng": "-40.48385758707054",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.791656407377765",
+      "geolocation_lng": "-40.81117437533753",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.789683896956394",
+      "geolocation_lng": "-40.81491883360973",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363168030869275",
+      "geolocation_lng": "-40.6578764450101",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652216902181564",
+      "geolocation_lng": "-40.478677852311556",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80489291433789",
+      "geolocation_lng": "-40.65450326958869",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.8460457352127",
+      "geolocation_lng": "-40.74348059339831",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650210135733005",
+      "geolocation_lng": "-40.48009113913004",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79434118831028",
+      "geolocation_lng": "-40.81034951362801",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.620842885999934",
+      "geolocation_lng": "-40.51039949999995",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29212",
+      "geolocation_lat": "-20.63927614795672",
+      "geolocation_lng": "-40.51715879363549",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79458249232861",
+      "geolocation_lng": "-40.810280556411925",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.615669054226633",
+      "geolocation_lng": "-40.45464512017677",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83840352928613",
+      "geolocation_lng": "-40.726943025535235",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.68121937404645",
+      "geolocation_lng": "-40.50588056106969",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.410889818167863",
+      "geolocation_lng": "-40.67517124312068",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.40052140006803",
+      "geolocation_lng": "-40.67157958586779",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79534749810107",
+      "geolocation_lng": "-40.81034617501447",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.674473405324303",
+      "geolocation_lng": "-40.500667322100966",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840273421230915",
+      "geolocation_lng": "-40.73739010230994",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64470251815705",
+      "geolocation_lng": "-40.48856643754909",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67280075380272",
+      "geolocation_lng": "-40.50277617429887",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.72352784806281",
+      "geolocation_lng": "-40.525657190844306",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862927152773068",
+      "geolocation_lng": "-40.9358074705608",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.646976099895983",
+      "geolocation_lng": "-40.48952514395065",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66986150274956",
+      "geolocation_lng": "-40.4965204935291",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673963497834077",
+      "geolocation_lng": "-40.50012331865935",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.809295529893028",
+      "geolocation_lng": "-40.680491820327276",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.411658000000003",
+      "geolocation_lng": "-40.681111499999986",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79407491770288",
+      "geolocation_lng": "-40.810752399638034",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.43204319819986",
+      "geolocation_lng": "-40.68385620903064",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.66358893026587",
+      "geolocation_lng": "-40.503031565065974",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67365416054534",
+      "geolocation_lng": "-40.49966073660096",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84038800360668",
+      "geolocation_lng": "-40.729887712187626",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.617657176497502",
+      "geolocation_lng": "-40.45385558380883",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.8620313146473",
+      "geolocation_lng": "-40.93421071666062",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79416228654901",
+      "geolocation_lng": "-40.81095126976217",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842363934287167",
+      "geolocation_lng": "-40.744551760967724",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.788239809754607",
+      "geolocation_lng": "-40.7996722245348",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36329861291717",
+      "geolocation_lng": "-40.658662373975844",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838694526227712",
+      "geolocation_lng": "-40.72954115514458",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.622215552918426",
+      "geolocation_lng": "-40.46337371506429",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6526656954331",
+      "geolocation_lng": "-40.49037280155802",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668733008866326",
+      "geolocation_lng": "-40.49453424937639",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.641063500000005",
+      "geolocation_lng": "-40.47841799999999",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.733987353767",
+      "geolocation_lng": "-40.54676276114924",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.649891443042357",
+      "geolocation_lng": "-40.48706303415045",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.361050194414855",
+      "geolocation_lng": "-40.659506309048155",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.362062886612442",
+      "geolocation_lng": "-40.659405446459196",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66115628432712",
+      "geolocation_lng": "-40.496277520121296",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840200155981307",
+      "geolocation_lng": "-40.72729417776561",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.410690184726516",
+      "geolocation_lng": "-40.675035653525946",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.660197072698995",
+      "geolocation_lng": "-40.496559589908244",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.65730358827223",
+      "geolocation_lng": "-40.506059691105015",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36049307596247",
+      "geolocation_lng": "-40.661418205585065",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.6298504559288",
+      "geolocation_lng": "-40.744878793846276",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652149538341956",
+      "geolocation_lng": "-40.481215229015355",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.662912811599472",
+      "geolocation_lng": "-40.503062091378105",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.844090294617477",
+      "geolocation_lng": "-40.74490831962671",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.799097858128956",
+      "geolocation_lng": "-40.6422659579042",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.626197104242813",
+      "geolocation_lng": "-40.44624388105574",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.7940083415249",
+      "geolocation_lng": "-40.8106220212895",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.848868665364495",
+      "geolocation_lng": "-40.75120118395187",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67108740306826",
+      "geolocation_lng": "-40.496278009107186",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650394976181726",
+      "geolocation_lng": "-40.489829612158054",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.578407714743147",
+      "geolocation_lng": "-40.69854401771069",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673511304661925",
+      "geolocation_lng": "-40.49968510702696",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67306519982853",
+      "geolocation_lng": "-40.49907333426504",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29227",
+      "geolocation_lat": "-20.648083707640048",
+      "geolocation_lng": "-40.49080179741277",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.841624384146755",
+      "geolocation_lng": "-40.726708179596656",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.670607252987477",
+      "geolocation_lng": "-40.498693491521",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.674109732524187",
+      "geolocation_lng": "-40.509812184794036",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.671487297129495",
+      "geolocation_lng": "-41.00945275972455",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.62346565547474",
+      "geolocation_lng": "-40.467288310949456",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363633369318123",
+      "geolocation_lng": "-40.659486693867386",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79390350691087",
+      "geolocation_lng": "-40.81176329274127",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837232051907165",
+      "geolocation_lng": "-40.72464660574757",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29273",
+      "geolocation_lat": "-20.317836279008972",
+      "geolocation_lng": "-40.80437946834825",
+      "geolocation_city": "paraju",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.864726407560397",
+      "geolocation_lng": "-40.939126304759775",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.676039556409375",
+      "geolocation_lng": "-40.50924759449192",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.833591124831862",
+      "geolocation_lng": "-40.72255617380336",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.653233681288214",
+      "geolocation_lng": "-40.49654169378127",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36025457115565",
+      "geolocation_lng": "-40.66038740171323",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66708782930415",
+      "geolocation_lng": "-40.49531487286958",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64510219037584",
+      "geolocation_lng": "-40.48908922692539",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.839167450458756",
+      "geolocation_lng": "-40.727413340556254",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.661744457226124",
+      "geolocation_lng": "-40.50074086904167",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.788214089807425",
+      "geolocation_lng": "-40.79947420218647",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.642319864560225",
+      "geolocation_lng": "-40.48031542575823",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.370207392863424",
+      "geolocation_lng": "-40.663122439429046",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.805314261740808",
+      "geolocation_lng": "-40.65342858052611",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.661724950506105",
+      "geolocation_lng": "-40.5008654811583",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.566064999999945",
+      "geolocation_lng": "-40.820142499999974",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.649981344285127",
+      "geolocation_lng": "-40.75036531609228",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.67706550498049",
+      "geolocation_lng": "-40.50657987863096",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.410064285338418",
+      "geolocation_lng": "-40.67371574683517",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652053007495205",
+      "geolocation_lng": "-40.48420129916568",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63702275599365",
+      "geolocation_lng": "-40.74802788230153",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41121978492204",
+      "geolocation_lng": "-40.67520666841005",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67460465646393",
+      "geolocation_lng": "-40.50080453920148",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656722446497955",
+      "geolocation_lng": "-40.49372336025932",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.626253135147493",
+      "geolocation_lng": "-40.4807329087167",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.675081209164908",
+      "geolocation_lng": "-40.50068991858998",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80449691607742",
+      "geolocation_lng": "-40.649485957873146",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36520802837638",
+      "geolocation_lng": "-40.65632744213557",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.674087618147162",
+      "geolocation_lng": "-40.50819085775682",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838403645565283",
+      "geolocation_lng": "-40.727736733279464",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36245393737684",
+      "geolocation_lng": "-40.65742468370728",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.844688589993932",
+      "geolocation_lng": "-40.73768192071628",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.78758523498125",
+      "geolocation_lng": "-40.81019794087772",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.863617359992922",
+      "geolocation_lng": "-40.93593791274545",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.671930295984996",
+      "geolocation_lng": "-40.503574623142725",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64820753576183",
+      "geolocation_lng": "-40.47935181713285",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.637286733464233",
+      "geolocation_lng": "-40.745321097901744",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29211",
+      "geolocation_lat": "-20.641881747765616",
+      "geolocation_lng": "-40.51312993928383",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.6566364812577",
+      "geolocation_lng": "-40.499352439458164",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656801085193543",
+      "geolocation_lng": "-40.49382304311288",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672855858070214",
+      "geolocation_lng": "-40.49903385219115",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.656512503242254",
+      "geolocation_lng": "-40.49657661770493",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.6614334615667",
+      "geolocation_lng": "-40.498443675329774",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6481357406669",
+      "geolocation_lng": "-40.485901082254365",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672239431005192",
+      "geolocation_lng": "-40.50289063818997",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29258",
+      "geolocation_lat": "-20.493685315186113",
+      "geolocation_lng": "-40.77148916725206",
+      "geolocation_city": "araguaia",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.677342048442462",
+      "geolocation_lng": "-40.50448286087774",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.6600434154272",
+      "geolocation_lng": "-40.49702702231036",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.674182449259135",
+      "geolocation_lng": "-41.00873693018239",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.841534104362594",
+      "geolocation_lng": "-40.73969078711986",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.62807347157788",
+      "geolocation_lng": "-40.48138605547898",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66290434466905",
+      "geolocation_lng": "-40.49941656311269",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36404122064228",
+      "geolocation_lng": "-40.65730579984081",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67253110835668",
+      "geolocation_lng": "-40.498682305273675",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.849437013820896",
+      "geolocation_lng": "-40.748719452621515",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.807040221556445",
+      "geolocation_lng": "-40.63928003367844",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.645058088317672",
+      "geolocation_lng": "-40.484648912576105",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.634068496558104",
+      "geolocation_lng": "-40.75254244710296",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.636469164891714",
+      "geolocation_lng": "-40.746925810948376",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.836037426232732",
+      "geolocation_lng": "-40.71495703874842",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.40611665524815",
+      "geolocation_lng": "-40.672606437128884",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.72772280861626",
+      "geolocation_lng": "-40.53108902392298",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.663786999999946",
+      "geolocation_lng": "-40.993473499999965",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838404503750912",
+      "geolocation_lng": "-40.726763077990654",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.663008611728888",
+      "geolocation_lng": "-40.49744098177567",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.616669999999942",
+      "geolocation_lng": "-41.03332999999998",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.671549616960007",
+      "geolocation_lng": "-41.009485217969605",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668642145152674",
+      "geolocation_lng": "-40.49703273272809",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.615715199069054",
+      "geolocation_lng": "-40.45915969192601",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664098617807234",
+      "geolocation_lng": "-40.50459418129956",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.61742044667961",
+      "geolocation_lng": "-40.46313064932674",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.861506762964247",
+      "geolocation_lng": "-40.93334814323493",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837014111111074",
+      "geolocation_lng": "-40.71848569590657",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837232051907165",
+      "geolocation_lng": "-40.72464660574757",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.845426786115844",
+      "geolocation_lng": "-40.74166400657564",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67490784784859",
+      "geolocation_lng": "-40.504206954640225",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.382713999999993",
+      "geolocation_lng": "-40.60241099999999",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842057561197993",
+      "geolocation_lng": "-40.738664886894824",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.635008267714326",
+      "geolocation_lng": "-40.750611948754894",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.682047553061512",
+      "geolocation_lng": "-40.50791487260013",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.407094999999998",
+      "geolocation_lng": "-40.67340300000001",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86460215656426",
+      "geolocation_lng": "-40.938766002126314",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.6726162623946",
+      "geolocation_lng": "-40.4974051342097",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.676733163031116",
+      "geolocation_lng": "-40.506063376005855",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64641086047298",
+      "geolocation_lng": "-40.48917171516734",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.798565329057393",
+      "geolocation_lng": "-40.810572232109806",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.409955910917226",
+      "geolocation_lng": "-40.6742816558555",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.618945983715275",
+      "geolocation_lng": "-40.45320609223022",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64914507473858",
+      "geolocation_lng": "-40.49007244283617",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.624354019789937",
+      "geolocation_lng": "-40.47432648105288",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.624426220713854",
+      "geolocation_lng": "-40.48067988578728",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66491074984274",
+      "geolocation_lng": "-40.50048221451035",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672669114363153",
+      "geolocation_lng": "-40.50024681738324",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.644117161461303",
+      "geolocation_lng": "-40.48706114756197",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.836274618569377",
+      "geolocation_lng": "-40.727690136738225",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363860804511962",
+      "geolocation_lng": "-40.65764995022981",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83758764141035",
+      "geolocation_lng": "-40.72429029378497",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65201826059285",
+      "geolocation_lng": "-40.48900441659451",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.42830422517704",
+      "geolocation_lng": "-40.68367554690893",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65255754060537",
+      "geolocation_lng": "-40.48380386747209",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.677775628672187",
+      "geolocation_lng": "-40.517545748815465",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.728064179082324",
+      "geolocation_lng": "-40.88240773581648",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.865662999999998",
+      "geolocation_lng": "-40.92327",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657008133911035",
+      "geolocation_lng": "-40.49408549923365",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.749950798419192",
+      "geolocation_lng": "-40.84904435229198",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.806976552746956",
+      "geolocation_lng": "-40.640135695078754",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.658230999999997",
+      "geolocation_lng": "-40.49603550000001",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.623791140701588",
+      "geolocation_lng": "-40.46847108014271",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.361949521757907",
+      "geolocation_lng": "-40.66261633723902",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.671633735512753",
+      "geolocation_lng": "-40.50267411055954",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66273037413451",
+      "geolocation_lng": "-40.499867260913476",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.67291303133312",
+      "geolocation_lng": "-40.51829327128312",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29211",
+      "geolocation_lat": "-20.641434031191995",
+      "geolocation_lng": "-40.51347754678799",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.672957533336962",
+      "geolocation_lng": "-41.00561299980914",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.399233331060227",
+      "geolocation_lng": "-40.67419916457273",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.797894868341604",
+      "geolocation_lng": "-40.81084111012418",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.638102122697177",
+      "geolocation_lng": "-40.74489604050543",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84183586150384",
+      "geolocation_lng": "-40.730108044549574",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.721954048666422",
+      "geolocation_lng": "-40.52384771152532",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67163052303178",
+      "geolocation_lng": "-40.498554364208886",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.846963996941582",
+      "geolocation_lng": "-40.74729768818163",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.682275828019055",
+      "geolocation_lng": "-40.5077985858643",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.525841",
+      "geolocation_lng": "-40.985957773840745",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.378921087982416",
+      "geolocation_lng": "-41.03260301828147",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668602587937542",
+      "geolocation_lng": "-40.49848575385577",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.792957527804546",
+      "geolocation_lng": "-40.80935896185545",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668561798476265",
+      "geolocation_lng": "-40.4982780357067",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651757307513126",
+      "geolocation_lng": "-40.48256809362645",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.736891897623888",
+      "geolocation_lng": "-40.54563966264859",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63322864010397",
+      "geolocation_lng": "-40.74750815284425",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.364253275585977",
+      "geolocation_lng": "-40.66017568736982",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.677514970000978",
+      "geolocation_lng": "-40.50924513505843",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.790166454468096",
+      "geolocation_lng": "-40.81348899134258",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838894296150904",
+      "geolocation_lng": "-40.72639648765075",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.8048236110992",
+      "geolocation_lng": "-40.649140203068825",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.407146354336387",
+      "geolocation_lng": "-40.67052069653195",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.806663316052486",
+      "geolocation_lng": "-40.64115264752538",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79160122494948",
+      "geolocation_lng": "-40.81066309877352",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86044512829488",
+      "geolocation_lng": "-40.93340693376852",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64958110443896",
+      "geolocation_lng": "-40.48749691308368",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.645211110416337",
+      "geolocation_lng": "-40.489025954968234",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.851625968735306",
+      "geolocation_lng": "-40.749186750705285",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36547478207805",
+      "geolocation_lng": "-40.66034878207804",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86465088759403",
+      "geolocation_lng": "-40.93317817963927",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672848557963935",
+      "geolocation_lng": "-40.5055063955661",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.704239099381997",
+      "geolocation_lng": "-41.025372565026316",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652392883238036",
+      "geolocation_lng": "-40.475127254103924",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67120499877029",
+      "geolocation_lng": "-40.49608828487845",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.85191109937351",
+      "geolocation_lng": "-40.752445195247624",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83841362003006",
+      "geolocation_lng": "-40.727826733279464",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.359913252710733",
+      "geolocation_lng": "-40.660021515021114",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412246929281157",
+      "geolocation_lng": "-40.67577910257191",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673164940838404",
+      "geolocation_lng": "-40.49915993646575",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.805004655968677",
+      "geolocation_lng": "-40.65599946218942",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.541195042238762",
+      "geolocation_lng": "-40.99209884354761",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.658985103854413",
+      "geolocation_lng": "-40.50221958843019",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.846587178573028",
+      "geolocation_lng": "-40.747392717621345",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.430696465556455",
+      "geolocation_lng": "-40.68298586986961",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.6685545132949",
+      "geolocation_lng": "-40.497036671238554",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84222682154189",
+      "geolocation_lng": "-40.73286918567145",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.735284378992194",
+      "geolocation_lng": "-40.54381251201097",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.655737531553875",
+      "geolocation_lng": "-40.49270752283163",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842258945322868",
+      "geolocation_lng": "-40.7323186866524",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.864264452461608",
+      "geolocation_lng": "-40.93738721156253",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.693858911966938",
+      "geolocation_lng": "-40.67835705005802",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.646384015617613",
+      "geolocation_lng": "-40.489147853073675",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.659420078340943",
+      "geolocation_lng": "-40.49489196082917",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.676056945157498",
+      "geolocation_lng": "-41.01228549915531",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.675690722341706",
+      "geolocation_lng": "-40.504057914817544",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.730591772155435",
+      "geolocation_lng": "-40.52947486772463",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64639524577286",
+      "geolocation_lng": "-40.476535131435675",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6517077184489",
+      "geolocation_lng": "-40.48865678515433",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.623375678415545",
+      "geolocation_lng": "-40.46723761622009",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.380349999999964",
+      "geolocation_lng": "-41.03006999999997",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.362547540708782",
+      "geolocation_lng": "-40.661957843389914",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67225778145992",
+      "geolocation_lng": "-40.5010134792405",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.716608357639892",
+      "geolocation_lng": "-41.01401250267512",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6557764189178",
+      "geolocation_lng": "-40.49275558174366",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.644129450555898",
+      "geolocation_lng": "-40.51113881341655",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67457264399085",
+      "geolocation_lng": "-40.50077107161599",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.67263482416504",
+      "geolocation_lng": "-41.00984581173383",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.852029754799318",
+      "geolocation_lng": "-40.750825475095034",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83882449708581",
+      "geolocation_lng": "-40.727993108373305",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41465164180085",
+      "geolocation_lng": "-40.67441264053191",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.811895713280375",
+      "geolocation_lng": "-40.63308283246189",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.674166762413027",
+      "geolocation_lng": "-40.5099670841482",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.407454489156027",
+      "geolocation_lng": "-40.66937003013906",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.670801379313765",
+      "geolocation_lng": "-41.008198568709055",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.362574842366506",
+      "geolocation_lng": "-40.65885519027607",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.844658270436746",
+      "geolocation_lng": "-40.74229085355007",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.67367384498701",
+      "geolocation_lng": "-41.01180937103124",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842913346278998",
+      "geolocation_lng": "-40.744374784631226",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794829889159356",
+      "geolocation_lng": "-40.81242116525189",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.61690978308131",
+      "geolocation_lng": "-40.45500083384886",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.793348592065893",
+      "geolocation_lng": "-40.81262413435453",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651036865402855",
+      "geolocation_lng": "-40.475374103033005",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837315000836714",
+      "geolocation_lng": "-40.72420683166945",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842431919680017",
+      "geolocation_lng": "-40.74568430669773",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.435735999999945",
+      "geolocation_lng": "-40.769863999999956",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.655031014521416",
+      "geolocation_lng": "-40.49255150959162",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64592554579791",
+      "geolocation_lng": "-40.488758711323015",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65277419433426",
+      "geolocation_lng": "-40.48604929590287",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.615291630985933",
+      "geolocation_lng": "-40.45777184328382",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650907357510356",
+      "geolocation_lng": "-40.48548896560827",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.65680833733977",
+      "geolocation_lng": "-40.50690078642189",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.674927884308463",
+      "geolocation_lng": "-41.01038133022632",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.795140499090266",
+      "geolocation_lng": "-40.81021554702393",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.804492279005903",
+      "geolocation_lng": "-40.649926295405265",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651383320199287",
+      "geolocation_lng": "-40.48101653975965",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.72659268341003",
+      "geolocation_lng": "-40.52483295266228",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673230403187414",
+      "geolocation_lng": "-40.5045137542028",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652263155146493",
+      "geolocation_lng": "-40.48979051090381",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.670931442336947",
+      "geolocation_lng": "-41.00899032690865",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862360983331392",
+      "geolocation_lng": "-40.933297619798886",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672542249225483",
+      "geolocation_lng": "-40.49729902319374",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.6406572952404",
+      "geolocation_lng": "-40.48269144095191",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63644292164809",
+      "geolocation_lng": "-40.7471439447385",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.653029999999944",
+      "geolocation_lng": "-40.48512999999997",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29209",
+      "geolocation_lat": "-20.731312355466837",
+      "geolocation_lng": "-40.55274900722035",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65209824919781",
+      "geolocation_lng": "-40.48136147167346",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.673160100900564",
+      "geolocation_lng": "-40.50053273608861",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.641950718669737",
+      "geolocation_lng": "-40.48459653302641",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.792713288959927",
+      "geolocation_lng": "-40.812172304333664",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64520098081195",
+      "geolocation_lng": "-40.489152011512815",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.654539805660185",
+      "geolocation_lng": "-40.49452781617673",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794497536083192",
+      "geolocation_lng": "-40.81172824274774",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862170542068174",
+      "geolocation_lng": "-40.93419889294556",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.674609458334892",
+      "geolocation_lng": "-40.50080955933931",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664311758847205",
+      "geolocation_lng": "-40.50600271658959",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66898702604244",
+      "geolocation_lng": "-40.49868474166744",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.798580048406595",
+      "geolocation_lng": "-40.810568835336916",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.679040856104383",
+      "geolocation_lng": "-40.503947848835004",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.366288801683083",
+      "geolocation_lng": "-40.66119723966338",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41265558289595",
+      "geolocation_lng": "-40.68299947507852",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29297",
+      "geolocation_lat": "-20.711227849943672",
+      "geolocation_lng": "-41.01616261431388",
+      "geolocation_city": "jacigua",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.841764979037904",
+      "geolocation_lng": "-40.72861400240382",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36377971113652",
+      "geolocation_lng": "-40.660172581173526",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63619708644115",
+      "geolocation_lng": "-40.74772714953794",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.817824660953175",
+      "geolocation_lng": "-40.62326547064974",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.778723",
+      "geolocation_lng": "-40.77999",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.615430581751603",
+      "geolocation_lng": "-40.460446162494534",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.42188904507497",
+      "geolocation_lng": "-40.68038020217855",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84284735971483",
+      "geolocation_lng": "-40.73695421634257",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36286063299624",
+      "geolocation_lng": "-40.65797025618848",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86351684562879",
+      "geolocation_lng": "-40.93603284297824",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64809886506211",
+      "geolocation_lng": "-40.48014661681377",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412855917589273",
+      "geolocation_lng": "-40.680989917559735",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842407355819688",
+      "geolocation_lng": "-40.742354734664445",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838604431040384",
+      "geolocation_lng": "-40.72353199417162",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.8070290027216",
+      "geolocation_lng": "-40.6413980075895",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.784380311230368",
+      "geolocation_lng": "-40.81382356626388",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.678309999999996",
+      "geolocation_lng": "-40.503474",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64631837155722",
+      "geolocation_lng": "-40.489089502797775",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.660741541234067",
+      "geolocation_lng": "-40.50329803386285",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.843473390501515",
+      "geolocation_lng": "-40.74471871663103",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.635068842623326",
+      "geolocation_lng": "-40.74871620793706",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.805432767608316",
+      "geolocation_lng": "-40.742700989145106",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.834715031572145",
+      "geolocation_lng": "-40.71466088946157",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.660163780892912",
+      "geolocation_lng": "-40.49926496156322",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650309359722872",
+      "geolocation_lng": "-40.49332007633601",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.426808092800027",
+      "geolocation_lng": "-40.68073943571605",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672788349607277",
+      "geolocation_lng": "-40.500382245067925",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67015482139382",
+      "geolocation_lng": "-40.49862553907327",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.581591310718157",
+      "geolocation_lng": "-40.69832233310663",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.644703803623457",
+      "geolocation_lng": "-40.51148269523046",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.674333699624057",
+      "geolocation_lng": "-41.009132556911936",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.79339377423292",
+      "geolocation_lng": "-40.80603755317087",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.356391047959203",
+      "geolocation_lng": "-40.657617149744894",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.675209419110264",
+      "geolocation_lng": "-40.50054746309514",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29222",
+      "geolocation_lat": "-20.646450079128865",
+      "geolocation_lng": "-40.48920657619479",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65225964589445",
+      "geolocation_lng": "-40.48224464537729",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840414070777292",
+      "geolocation_lng": "-40.7291312663165",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36122102732533",
+      "geolocation_lng": "-40.6621391801918",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.386278000000004",
+      "geolocation_lng": "-41.017842",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.843455784503423",
+      "geolocation_lng": "-40.7441120124973",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    }
+  ]
+}

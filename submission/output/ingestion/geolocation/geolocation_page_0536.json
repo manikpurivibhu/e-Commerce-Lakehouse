@@ -1,0 +1,5502 @@
+{
+  "endpoint": "geolocation",
+  "page": 536,
+  "record_count": 785,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83625375740099",
+      "geolocation_lng": "-40.71797680180696",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.410216661273573",
+      "geolocation_lng": "-40.673736380212176",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.665427531588225",
+      "geolocation_lng": "-40.50398680839787",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652129460280996",
+      "geolocation_lng": "-40.477460284740914",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.676688167612067",
+      "geolocation_lng": "-41.014068016268794",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.677101766327464",
+      "geolocation_lng": "-40.504768072367426",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.722428882366838",
+      "geolocation_lng": "-40.525527371181404",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.407458427835596",
+      "geolocation_lng": "-40.66957453725526",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.639066032126074",
+      "geolocation_lng": "-40.748474722984874",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.683137938195244",
+      "geolocation_lng": "-40.50658096471732",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.672123899678",
+      "geolocation_lng": "-40.50148973116114",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.799431167049377",
+      "geolocation_lng": "-40.58539778487352",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.6819445962775",
+      "geolocation_lng": "-40.5054209638015",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.841012963644737",
+      "geolocation_lng": "-40.73214935330951",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840481534826054",
+      "geolocation_lng": "-40.73836898112989",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651796",
+      "geolocation_lng": "-40.47660449999998",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794514108509635",
+      "geolocation_lng": "-40.81031908250712",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657011120190614",
+      "geolocation_lng": "-40.494089284658465",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.425974363902622",
+      "geolocation_lng": "-40.68214945561047",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84559560921002",
+      "geolocation_lng": "-40.74924711019098",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.723068919239424",
+      "geolocation_lng": "-40.52805225146953",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.61999020781542",
+      "geolocation_lng": "-40.45853669681644",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.633319787023915",
+      "geolocation_lng": "-40.747303738061355",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412441",
+      "geolocation_lng": "-40.699952999999994",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.680743466696157",
+      "geolocation_lng": "-40.50756608638176",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862969302048455",
+      "geolocation_lng": "-40.932131727425954",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.637119692919935",
+      "geolocation_lng": "-40.74552707124157",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.8623248907543",
+      "geolocation_lng": "-40.933274020806174",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.805290392695742",
+      "geolocation_lng": "-40.653752588659295",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.788601398298113",
+      "geolocation_lng": "-40.802024699149044",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.655750961327307",
+      "geolocation_lng": "-40.490476198825284",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29297",
+      "geolocation_lat": "-20.70193999999998",
+      "geolocation_lng": "-41.017499999999984",
+      "geolocation_city": "jacigua",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.367666108469457",
+      "geolocation_lng": "-40.65431459296177",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.31664354532068",
+      "geolocation_lng": "-40.80281388172446",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.620760487958922",
+      "geolocation_lng": "-40.45616621506353",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.679209976586368",
+      "geolocation_lng": "-40.50502436327121",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.657431464160776",
+      "geolocation_lng": "-40.49845366500323",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.636041703055085",
+      "geolocation_lng": "-40.75062957189244",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6570117838083",
+      "geolocation_lng": "-40.494090125863984",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.81099715259367",
+      "geolocation_lng": "-40.63737467559714",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86525344398345",
+      "geolocation_lng": "-40.93651013680677",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.806964999999995",
+      "geolocation_lng": "-40.63776299999999",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.35869618788139",
+      "geolocation_lng": "-40.659280951877946",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.360779997423602",
+      "geolocation_lng": "-40.65957877846204",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29297",
+      "geolocation_lat": "-20.710875411759922",
+      "geolocation_lng": "-41.01613611095996",
+      "geolocation_city": "jacigua",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.65969034228068",
+      "geolocation_lng": "-40.502030248270714",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.624122760499247",
+      "geolocation_lng": "-40.474412563821126",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.839040781422913",
+      "geolocation_lng": "-40.727014537350044",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.657258905226126",
+      "geolocation_lng": "-40.49968459127755",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41627288297558",
+      "geolocation_lng": "-40.67663071762754",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363450479774627",
+      "geolocation_lng": "-40.65948576522197",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65561749298392",
+      "geolocation_lng": "-40.493478384802756",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.656505918811686",
+      "geolocation_lng": "-40.49627181089123",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.66031720739682",
+      "geolocation_lng": "-40.49910793583902",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.839744953812115",
+      "geolocation_lng": "-40.73019672246915",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.7927362536136",
+      "geolocation_lng": "-40.63940495308668",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.861928062825307",
+      "geolocation_lng": "-40.934428657620074",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.663778508063572",
+      "geolocation_lng": "-40.500314361936084",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.669205083775196",
+      "geolocation_lng": "-40.49889956038319",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.65658217655485",
+      "geolocation_lng": "-40.49656210036597",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.804353059937014",
+      "geolocation_lng": "-40.650320999908516",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.658576349950327",
+      "geolocation_lng": "-40.49878701873286",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.867378378204275",
+      "geolocation_lng": "-40.94288609317216",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.617706965660027",
+      "geolocation_lng": "-40.45823216271822",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67288393912845",
+      "geolocation_lng": "-40.49906141322978",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.795783739323824",
+      "geolocation_lng": "-40.81008245120805",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.798071151432833",
+      "geolocation_lng": "-40.81068609623906",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.648748043404844",
+      "geolocation_lng": "-40.50000738380339",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.810373453935043",
+      "geolocation_lng": "-40.63876731239851",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.79908406628305",
+      "geolocation_lng": "-40.64228259806611",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.658678216113056",
+      "geolocation_lng": "-40.49416198947654",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664270551363877",
+      "geolocation_lng": "-40.50076130631326",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862083263147955",
+      "geolocation_lng": "-40.93410004376793",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.39759795666021",
+      "geolocation_lng": "-40.88822520536787",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64634337655158",
+      "geolocation_lng": "-40.48392678953797",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.360591670537413",
+      "geolocation_lng": "-40.65868069676544",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.650597825251538",
+      "geolocation_lng": "-40.49001039142507",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.411298000000002",
+      "geolocation_lng": "-40.674915",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.839210321180612",
+      "geolocation_lng": "-40.712399044174255",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83713514847948",
+      "geolocation_lng": "-40.727677662502174",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652151271190444",
+      "geolocation_lng": "-40.48165896080672",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67308302094251",
+      "geolocation_lng": "-40.497656665204964",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.67564151804902",
+      "geolocation_lng": "-40.507642409326145",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64809886506211",
+      "geolocation_lng": "-40.48000609193997",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65137596993694",
+      "geolocation_lng": "-40.478000370074604",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.864589999999964",
+      "geolocation_lng": "-40.93324999999993",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794116382225095",
+      "geolocation_lng": "-40.8117092551615",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.674223404556017",
+      "geolocation_lng": "-41.016274600570384",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86729035977102",
+      "geolocation_lng": "-40.94257838980806",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65220206936535",
+      "geolocation_lng": "-40.47747009677934",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.40982575249151",
+      "geolocation_lng": "-40.674446856934296",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.64631082144165",
+      "geolocation_lng": "-40.48908279158393",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.655335352293402",
+      "geolocation_lng": "-40.48987735385004",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.806842007468966",
+      "geolocation_lng": "-40.64109492293735",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.6752217943229",
+      "geolocation_lng": "-40.50151758391488",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363524137773528",
+      "geolocation_lng": "-40.658031867873945",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.651866449877247",
+      "geolocation_lng": "-40.492651364422514",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.833789907385082",
+      "geolocation_lng": "-40.72170871758555",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.804208998118735",
+      "geolocation_lng": "-40.65320095331774",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.62437923308733",
+      "geolocation_lng": "-40.4481028121404",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.676518654783376",
+      "geolocation_lng": "-40.5089182023935",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.491996764778232",
+      "geolocation_lng": "-40.772353579392465",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84498981181838",
+      "geolocation_lng": "-40.740250986958266",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.724418971317554",
+      "geolocation_lng": "-40.52590070209819",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29273",
+      "geolocation_lat": "-20.362529999999936",
+      "geolocation_lng": "-40.658979999999985",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652452382903657",
+      "geolocation_lng": "-40.48565807334278",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63686729437935",
+      "geolocation_lng": "-40.74843989603297",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.663002166477344",
+      "geolocation_lng": "-40.5090005401968",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.676831789122957",
+      "geolocation_lng": "-40.52053110148518",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.66568784865488",
+      "geolocation_lng": "-40.655326001402734",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.675908834878893",
+      "geolocation_lng": "-40.509202364842366",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.380015489760797",
+      "geolocation_lng": "-41.02942535127866",
+      "geolocation_city": "arace",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.3625981409139",
+      "geolocation_lng": "-40.658080700360294",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36290116877983",
+      "geolocation_lng": "-40.659932786290256",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29217",
+      "geolocation_lat": "-20.673245858487135",
+      "geolocation_lng": "-40.52076220696881",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668713655036886",
+      "geolocation_lng": "-40.49691429872407",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.653288051694126",
+      "geolocation_lng": "-40.487119832069254",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.66051636984175",
+      "geolocation_lng": "-40.496625077962086",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.636681129663497",
+      "geolocation_lng": "-40.74896454205038",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.288385179288362",
+      "geolocation_lng": "-40.34547953086614",
+      "geolocation_city": "arace",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.415902245822853",
+      "geolocation_lng": "-40.67750866324239",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.641000898093477",
+      "geolocation_lng": "-40.51172205542091",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.793923787667694",
+      "geolocation_lng": "-40.810721981712675",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.70602177594046",
+      "geolocation_lng": "-41.018853603593456",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664079713153917",
+      "geolocation_lng": "-40.505040774239006",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.674536607536194",
+      "geolocation_lng": "-40.500561691344096",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84111263474525",
+      "geolocation_lng": "-40.74621058465575",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.667183567281345",
+      "geolocation_lng": "-40.49722703832877",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842730630962144",
+      "geolocation_lng": "-40.731841501487075",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.669186479581033",
+      "geolocation_lng": "-40.49285151141577",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838315126398868",
+      "geolocation_lng": "-40.7265204079986",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.36416293136877",
+      "geolocation_lng": "-40.65719626470558",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-18.715221572704582",
+      "geolocation_lng": "-40.4028927347358",
+      "geolocation_city": "arace",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.422214999999994",
+      "geolocation_lng": "-40.770972",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.644696842011516",
+      "geolocation_lng": "-40.51071088442159",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.676154897418172",
+      "geolocation_lng": "-40.509826822709314",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.843265562034723",
+      "geolocation_lng": "-40.73373976923068",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.636182931671588",
+      "geolocation_lng": "-40.75028851191094",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656095825140284",
+      "geolocation_lng": "-40.49410285784501",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29214",
+      "geolocation_lat": "-20.675654164896333",
+      "geolocation_lng": "-40.50577366858045",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65686280163818",
+      "geolocation_lng": "-40.4939012752258",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86323201538775",
+      "geolocation_lng": "-40.938646530148944",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842602376809914",
+      "geolocation_lng": "-40.73176983004906",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6482211349379",
+      "geolocation_lng": "-40.4800373196897",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.634511712012507",
+      "geolocation_lng": "-40.75184134513563",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.811504516240436",
+      "geolocation_lng": "-40.632750339464025",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.862961240474604",
+      "geolocation_lng": "-40.935380324359485",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.793633859199787",
+      "geolocation_lng": "-40.808735493440935",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29258",
+      "geolocation_lat": "-20.491939999999943",
+      "geolocation_lng": "-40.77055999999993",
+      "geolocation_city": "araguaia",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.414654999999996",
+      "geolocation_lng": "-40.74247349999999",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.634699261840677",
+      "geolocation_lng": "-40.749015104211495",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412012876399505",
+      "geolocation_lng": "-40.67701249665233",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29212",
+      "geolocation_lat": "-20.659719059140578",
+      "geolocation_lng": "-40.502022765708624",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84100359990765",
+      "geolocation_lng": "-40.72963728123862",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.617878394068487",
+      "geolocation_lng": "-40.456049758472",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.818808393004545",
+      "geolocation_lng": "-40.62429322882677",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.61703310276906",
+      "geolocation_lng": "-40.44770542323201",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.35909832820561",
+      "geolocation_lng": "-40.66300122600134",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.662880250396782",
+      "geolocation_lng": "-40.499470908777106",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.67613445446792",
+      "geolocation_lng": "-41.01077349478753",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.675825574299058",
+      "geolocation_lng": "-41.01326138228993",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29211",
+      "geolocation_lat": "-20.63020458635878",
+      "geolocation_lng": "-40.523201664007146",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.865707999999998",
+      "geolocation_lng": "-40.913793",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.656479495439477",
+      "geolocation_lng": "-40.49685178450883",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.67868044572099",
+      "geolocation_lng": "-40.5081015540343",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.8402811559813",
+      "geolocation_lng": "-40.72729417776561",
+      "geolocation_city": "pi\u00fama",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.839868999999993",
+      "geolocation_lng": "-41.13492075",
+      "geolocation_city": "arace",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.645046862908483",
+      "geolocation_lng": "-40.489040398041595",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.66927045849832",
+      "geolocation_lng": "-40.49692982041785",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.3821857555852",
+      "geolocation_lng": "-40.621239084750414",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86468022550528",
+      "geolocation_lng": "-40.93321860871209",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.656752641102592",
+      "geolocation_lng": "-40.49376163511027",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.735389479690106",
+      "geolocation_lng": "-40.54327370698889",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84327429851938",
+      "geolocation_lng": "-40.732608461327814",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.682010315222676",
+      "geolocation_lng": "-40.507967789529",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29297",
+      "geolocation_lat": "-20.703246146512903",
+      "geolocation_lng": "-41.01871273178351",
+      "geolocation_city": "jacigua",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.676913765995334",
+      "geolocation_lng": "-40.506806179014",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29202",
+      "geolocation_lat": "-20.67041717812007",
+      "geolocation_lng": "-40.51626415177165",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.848217029690165",
+      "geolocation_lng": "-40.74459777200066",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.810960569013233",
+      "geolocation_lng": "-40.636826370916275",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.728143871499007",
+      "geolocation_lng": "-40.530331521646964",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.369411167395775",
+      "geolocation_lng": "-40.66157495780893",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.67090945095926",
+      "geolocation_lng": "-40.50231619572339",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.673920400918217",
+      "geolocation_lng": "-41.01260480742834",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.841327213265917",
+      "geolocation_lng": "-40.74490748258671",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.734633069251966",
+      "geolocation_lng": "-40.54533837878861",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.723699999999944",
+      "geolocation_lng": "-40.53523849999996",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.635016722527414",
+      "geolocation_lng": "-40.75025764419739",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86496728172551",
+      "geolocation_lng": "-40.939258785550585",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.861961141512747",
+      "geolocation_lng": "-40.937090982310906",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80438131335509",
+      "geolocation_lng": "-40.6550899442521",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.419566292976175",
+      "geolocation_lng": "-40.679274489949435",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.8397968215419",
+      "geolocation_lng": "-40.73077774395528",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.671113527648963",
+      "geolocation_lng": "-40.503488947965906",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.704778589606175",
+      "geolocation_lng": "-41.019557656618886",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65314987314702",
+      "geolocation_lng": "-40.474419005924545",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83972418290151",
+      "geolocation_lng": "-40.748178530671105",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.812692440103664",
+      "geolocation_lng": "-40.63508884095992",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.366959507800022",
+      "geolocation_lng": "-40.656609378279526",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.659916549473483",
+      "geolocation_lng": "-40.51699140388288",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63854839037649",
+      "geolocation_lng": "-40.74756097137486",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.671336600551374",
+      "geolocation_lng": "-40.5022391063345",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.407624942046212",
+      "geolocation_lng": "-40.67327564968357",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86342439078189",
+      "geolocation_lng": "-40.93595732263389",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.864258998613654",
+      "geolocation_lng": "-40.93736085129742",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.7940446558038",
+      "geolocation_lng": "-40.810693136752334",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.575299264938888",
+      "geolocation_lng": "-40.697874589181396",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.652866768964646",
+      "geolocation_lng": "-40.49108610406808",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.663747443417137",
+      "geolocation_lng": "-40.500203046953025",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.676112243185397",
+      "geolocation_lng": "-40.503418531088",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.652882701317864",
+      "geolocation_lng": "-40.49789603026278",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.6363123216944",
+      "geolocation_lng": "-40.747453772288196",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29278",
+      "geolocation_lat": "-20.380832999999996",
+      "geolocation_lng": "-41.0256225",
+      "geolocation_city": "arace",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.863427474447327",
+      "geolocation_lng": "-40.93458519977365",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.792857098093453",
+      "geolocation_lng": "-40.809853771022816",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.795433670989556",
+      "geolocation_lng": "-40.810503686483976",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29263",
+      "geolocation_lat": "-20.351750379471106",
+      "geolocation_lng": "-40.38911782049506",
+      "geolocation_city": "isabel",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.670549254497153",
+      "geolocation_lng": "-40.501034416931994",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80635930965212",
+      "geolocation_lng": "-40.647798722977505",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.795031530801268",
+      "geolocation_lng": "-40.81241652981185",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.621444315188107",
+      "geolocation_lng": "-40.45351311132769",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29211",
+      "geolocation_lat": "-20.662663727245373",
+      "geolocation_lng": "-40.50120940131344",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837709607276782",
+      "geolocation_lng": "-40.728690843326206",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.677947925078016",
+      "geolocation_lng": "-40.506665102063145",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6510292187117",
+      "geolocation_lng": "-40.48854542202225",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.850342150933844",
+      "geolocation_lng": "-40.748807296413",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.742101134021958",
+      "geolocation_lng": "-40.86815857142919",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.679459204554373",
+      "geolocation_lng": "-40.51206591871281",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.809425765018194",
+      "geolocation_lng": "-40.63550315003848",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63641730243799",
+      "geolocation_lng": "-40.748627164240716",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.835858650079082",
+      "geolocation_lng": "-40.7193581358242",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.681483525932055",
+      "geolocation_lng": "-40.51100705657475",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.848820839113326",
+      "geolocation_lng": "-40.74820294396091",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80564357606309",
+      "geolocation_lng": "-40.65325290513292",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.663964759745962",
+      "geolocation_lng": "-40.504060717555376",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.61789699546262",
+      "geolocation_lng": "-40.460258070526855",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.673379366050753",
+      "geolocation_lng": "-41.01032915699832",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.67367930545341",
+      "geolocation_lng": "-41.009067364933436",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.362346552155646",
+      "geolocation_lng": "-40.65910423414247",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.649999999999977",
+      "geolocation_lng": "-41.03332999999998",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83736719954993",
+      "geolocation_lng": "-40.72673330169082",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29220",
+      "geolocation_lat": "-20.625881977260438",
+      "geolocation_lng": "-40.470090487880405",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.649949322394097",
+      "geolocation_lng": "-40.477434060812776",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.644958572846406",
+      "geolocation_lng": "-40.52193777324343",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41217832729393",
+      "geolocation_lng": "-40.67568326914054",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29208",
+      "geolocation_lat": "-20.67782165259628",
+      "geolocation_lng": "-40.503198063756805",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.660984782249013",
+      "geolocation_lng": "-40.49679335302472",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84803874770618",
+      "geolocation_lng": "-40.74582105522539",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65677719495691",
+      "geolocation_lng": "-40.49379275971433",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.412433412957306",
+      "geolocation_lng": "-40.674004191549166",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.659331940951283",
+      "geolocation_lng": "-40.502123634532595",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86470061825204",
+      "geolocation_lng": "-40.93890952691719",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.659274230608894",
+      "geolocation_lng": "-40.49651151848607",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.84468091923938",
+      "geolocation_lng": "-40.746324169715514",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.833340180851373",
+      "geolocation_lng": "-40.72258684473431",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29295",
+      "geolocation_lat": "-20.67412609761359",
+      "geolocation_lng": "-41.00859605106852",
+      "geolocation_city": "vargem alta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.367122754301157",
+      "geolocation_lng": "-40.66037164843525",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.836539999999957",
+      "geolocation_lng": "-40.72766999999993",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.644734283175715",
+      "geolocation_lng": "-40.48875535509481",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.635614447013154",
+      "geolocation_lng": "-40.750594550790396",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.6487482146567",
+      "geolocation_lng": "-40.49218840989494",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.67516199997983",
+      "geolocation_lng": "-40.509518381365496",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.6432578540733",
+      "geolocation_lng": "-40.48022271078978",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.842471763020594",
+      "geolocation_lng": "-40.7406952634387",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.860761518783793",
+      "geolocation_lng": "-40.93310745965756",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.840236826533555",
+      "geolocation_lng": "-40.728533108373306",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.788136999999992",
+      "geolocation_lng": "-40.80127049999999",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.675291588980915",
+      "geolocation_lng": "-40.509687529643486",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29203",
+      "geolocation_lat": "-20.676861866650874",
+      "geolocation_lng": "-40.5204882410079",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.645365742758262",
+      "geolocation_lng": "-40.51982104001387",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65804628684449",
+      "geolocation_lng": "-40.49558062869758",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.641932675695216",
+      "geolocation_lng": "-40.518350794878245",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.671244140634876",
+      "geolocation_lng": "-40.49602053934359",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.670332584835023",
+      "geolocation_lng": "-40.49700393868665",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.415036543704282",
+      "geolocation_lng": "-40.67498954797497",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.649792745264236",
+      "geolocation_lng": "-40.482944238468406",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29263",
+      "geolocation_lat": "-20.381120073963896",
+      "geolocation_lng": "-40.621642616048476",
+      "geolocation_city": "isabel",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29280",
+      "geolocation_lat": "-20.794810167767036",
+      "geolocation_lng": "-40.81164199671023",
+      "geolocation_city": "iconha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.86056003676767",
+      "geolocation_lng": "-40.93329540495669",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63375982364124",
+      "geolocation_lng": "-40.74670384858349",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.664876152175",
+      "geolocation_lng": "-40.505858270542745",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.621845981195005",
+      "geolocation_lng": "-40.454344511282976",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.41574694341561",
+      "geolocation_lng": "-40.6765882858532",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.657180010891263",
+      "geolocation_lng": "-40.4943033714621",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.368801793201996",
+      "geolocation_lng": "-40.65447856824422",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29200",
+      "geolocation_lat": "-20.668812240876886",
+      "geolocation_lng": "-40.4969098678998",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29215",
+      "geolocation_lat": "-20.664484727312832",
+      "geolocation_lng": "-40.50060714071747",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.646452818418496",
+      "geolocation_lng": "-40.48407404490149",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.805521565967886",
+      "geolocation_lng": "-40.65009272455654",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.63496358611386",
+      "geolocation_lng": "-40.74934564888556",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29260",
+      "geolocation_lat": "-20.363569916904286",
+      "geolocation_lng": "-40.66014081075727",
+      "geolocation_city": "domingos martins",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29263",
+      "geolocation_lat": "-20.38127523223065",
+      "geolocation_lng": "-40.62138542453075",
+      "geolocation_city": "isabel",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29221",
+      "geolocation_lat": "-20.625183701876573",
+      "geolocation_lng": "-40.449251930602806",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.66479009822122",
+      "geolocation_lng": "-40.50804973604064",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29290",
+      "geolocation_lat": "-20.863461603662003",
+      "geolocation_lng": "-40.93462366285685",
+      "geolocation_city": "rio novo do sul",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.65308434763755",
+      "geolocation_lng": "-40.49149469379258",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.838333499307506",
+      "geolocation_lng": "-40.72415237039063",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29201",
+      "geolocation_lat": "-20.678765642167377",
+      "geolocation_lng": "-40.50399716638958",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29255",
+      "geolocation_lat": "-20.429499696690844",
+      "geolocation_lng": "-40.683150280182794",
+      "geolocation_city": "marechal floriano",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29206",
+      "geolocation_lat": "-20.683286171133176",
+      "geolocation_lng": "-40.506670715900576",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.837493031911862",
+      "geolocation_lng": "-40.72617524923538",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29240",
+      "geolocation_lat": "-20.639385893260965",
+      "geolocation_lng": "-40.74674241938446",
+      "geolocation_city": "alfredo chaves",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29285",
+      "geolocation_lat": "-20.83847241862927",
+      "geolocation_lng": "-40.72665755744997",
+      "geolocation_city": "piuma",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29213",
+      "geolocation_lat": "-20.642375899852723",
+      "geolocation_lng": "-40.521744966617575",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29210",
+      "geolocation_lat": "-20.656734794245693",
+      "geolocation_lng": "-40.506772503037794",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29216",
+      "geolocation_lat": "-20.646276636196145",
+      "geolocation_lng": "-40.48905240469904",
+      "geolocation_city": "guarapari",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.80578058631832",
+      "geolocation_lng": "-40.649016771099106",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29230",
+      "geolocation_lat": "-20.810206331054893",
+      "geolocation_lng": "-40.63500095220983",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.825998802613153",
+      "geolocation_lng": "-41.13645175016037",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.6037876686058",
+      "geolocation_lng": "-41.202503863396664",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.604779538180804",
+      "geolocation_lng": "-41.20188409529621",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.23522317591383",
+      "geolocation_lng": "-41.510972911180374",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.156005999999948",
+      "geolocation_lng": "-41.075823499999956",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.849362595227838",
+      "geolocation_lng": "-41.11521241330253",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.102241586134177",
+      "geolocation_lng": "-41.043657202208344",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.344478452537647",
+      "geolocation_lng": "-41.13135804746236",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.609809119601152",
+      "geolocation_lng": "-41.20217843541143",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.836521623392187",
+      "geolocation_lng": "-41.126260048936714",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.845442726895108",
+      "geolocation_lng": "-41.105302267860836",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.844349681468003",
+      "geolocation_lng": "-41.12231400197572",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.905689827232024",
+      "geolocation_lng": "-40.79055880599556",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.345542857381478",
+      "geolocation_lng": "-41.64174562247486",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.047594069222693",
+      "geolocation_lng": "-40.83195691152214",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.011803235258657",
+      "geolocation_lng": "-40.81102352968362",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.34944203508066",
+      "geolocation_lng": "-41.63740391806724",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.832592499999993",
+      "geolocation_lng": "-41.18073075000001",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.029555363158654",
+      "geolocation_lng": "-40.81730146676341",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84993232073949",
+      "geolocation_lng": "-41.11433959090398",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.35668830902301",
+      "geolocation_lng": "-41.24370686119767",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.228226914728484",
+      "geolocation_lng": "-41.510573215947005",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.257703",
+      "geolocation_lng": "-40.97904525",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.855567929891905",
+      "geolocation_lng": "-41.11471169782581",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.032475889373647",
+      "geolocation_lng": "-40.818335835179965",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.23700186570327",
+      "geolocation_lng": "-41.512271036330986",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83314512856674",
+      "geolocation_lng": "-41.149887945051326",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84640404690386",
+      "geolocation_lng": "-41.13120865263209",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.33847376749217",
+      "geolocation_lng": "-41.13029312425075",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29316",
+      "geolocation_lat": "-20.858488289900567",
+      "geolocation_lng": "-41.0984056958219",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.347608763449266",
+      "geolocation_lng": "-41.53608997220348",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.59999385868497",
+      "geolocation_lng": "-41.20702633843372",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847661215133297",
+      "geolocation_lng": "-41.117176344310046",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.821744147465374",
+      "geolocation_lng": "-41.12001429761453",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.82872492995764",
+      "geolocation_lng": "-41.116273849385394",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.90423092754143",
+      "geolocation_lng": "-40.7816089154237",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.85994140630161",
+      "geolocation_lng": "-41.10689951005736",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.322895486274593",
+      "geolocation_lng": "-41.13528835009602",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.345292907198488",
+      "geolocation_lng": "-41.64252285679857",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.84800429049323",
+      "geolocation_lng": "-41.09208749231039",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.3383894080831",
+      "geolocation_lng": "-41.13293059729428",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.84763253977531",
+      "geolocation_lng": "-41.10798034374526",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.846500676810646",
+      "geolocation_lng": "-41.11457944426757",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83284344673223",
+      "geolocation_lng": "-41.154228519184855",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.042375749218365",
+      "geolocation_lng": "-40.83248816597416",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.853054",
+      "geolocation_lng": "-41.11575914344432",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.841470858981015",
+      "geolocation_lng": "-41.11553563956234",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.857421781780207",
+      "geolocation_lng": "-41.11593494475232",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.840371048914584",
+      "geolocation_lng": "-41.11056188297926",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.327536464251086",
+      "geolocation_lng": "-41.135030374503835",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.595233920357764",
+      "geolocation_lng": "-41.21331664409923",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32204557379868",
+      "geolocation_lng": "-41.13408658992895",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32671890736725",
+      "geolocation_lng": "-41.134436070539124",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.341879736448156",
+      "geolocation_lng": "-41.13166903605073",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.043929934569505",
+      "geolocation_lng": "-40.838341082198674",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.384210999999944",
+      "geolocation_lng": "-41.262820999999974",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.855165381581465",
+      "geolocation_lng": "-41.11554295329299",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.849163847970647",
+      "geolocation_lng": "-41.11532265749489",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.848315602744776",
+      "geolocation_lng": "-41.12980028604675",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.82775165084159",
+      "geolocation_lng": "-41.17864836666839",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.343908497922065",
+      "geolocation_lng": "-41.640102120881764",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.352501491360325",
+      "geolocation_lng": "-41.53256094034825",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847679592027493",
+      "geolocation_lng": "-41.12676404332761",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.849791965482627",
+      "geolocation_lng": "-41.11335140485404",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.342659854260262",
+      "geolocation_lng": "-41.13056135350043",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.845065794453827",
+      "geolocation_lng": "-41.10745160654409",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.029809545173745",
+      "geolocation_lng": "-40.82359414210765",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.841121261225453",
+      "geolocation_lng": "-41.12858864101956",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.335237592416508",
+      "geolocation_lng": "-41.130211455988174",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.84352837144875",
+      "geolocation_lng": "-41.11331767810962",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847464191585765",
+      "geolocation_lng": "-41.115991491046366",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.84896085693218",
+      "geolocation_lng": "-41.12361165389535",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.850053784562483",
+      "geolocation_lng": "-41.108604071234176",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.346022710700684",
+      "geolocation_lng": "-41.13226585890432",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.83919078519033",
+      "geolocation_lng": "-41.12438162489765",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.850663690890983",
+      "geolocation_lng": "-41.110969793984836",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.837109912679594",
+      "geolocation_lng": "-41.11617316597405",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.01838613875198",
+      "geolocation_lng": "-40.81106839030968",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.856459195536633",
+      "geolocation_lng": "-41.12184911450593",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.85179271305047",
+      "geolocation_lng": "-41.11188169838737",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.840166",
+      "geolocation_lng": "-41.183239499999985",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.854403365755072",
+      "geolocation_lng": "-41.11707058759276",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.333655683463732",
+      "geolocation_lng": "-41.12987504923122",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.89085590601894",
+      "geolocation_lng": "-40.78359105250613",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.607321397257895",
+      "geolocation_lng": "-41.20458978181974",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.854566432782452",
+      "geolocation_lng": "-41.10306594799263",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.04748125500986",
+      "geolocation_lng": "-40.83229484207811",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.35365711092208",
+      "geolocation_lng": "-41.53172292461257",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29311",
+      "geolocation_lat": "-20.847943020150158",
+      "geolocation_lng": "-41.146180998853126",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.065085705402957",
+      "geolocation_lng": "-40.83672115341069",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.846060643475077",
+      "geolocation_lng": "-41.129761806333406",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.348560384407463",
+      "geolocation_lng": "-41.532641529699504",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.011255999999996",
+      "geolocation_lng": "-40.8312405",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29312",
+      "geolocation_lat": "-20.84690797645403",
+      "geolocation_lng": "-41.15385277169649",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.84742678096677",
+      "geolocation_lng": "-41.15473910842672",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.338934297354008",
+      "geolocation_lng": "-41.13022393705436",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.893979380709514",
+      "geolocation_lng": "-40.7807685191896",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.342199999999934",
+      "geolocation_lng": "-41.13014999999996",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.33510156847011",
+      "geolocation_lng": "-41.12904361910435",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.856384773999615",
+      "geolocation_lng": "-41.10182783620152",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.85733871325847",
+      "geolocation_lng": "-41.107460904609205",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.02609175042453",
+      "geolocation_lng": "-40.81237157448658",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.849192070843472",
+      "geolocation_lng": "-41.14173467176527",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.337289227422637",
+      "geolocation_lng": "-41.12057144962927",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.617496205819926",
+      "geolocation_lng": "-41.20259663058884",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.848502999999944",
+      "geolocation_lng": "-41.108916499999964",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.826327140032905",
+      "geolocation_lng": "-41.17924982555373",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.329186753143254",
+      "geolocation_lng": "-41.128410802362076",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.6095517165949",
+      "geolocation_lng": "-41.20179707920559",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29312",
+      "geolocation_lat": "-20.83736987156064",
+      "geolocation_lng": "-41.14748217234521",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.009993077421793",
+      "geolocation_lng": "-40.812684560239624",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.339063514443755",
+      "geolocation_lng": "-41.130324400414416",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.603118108166957",
+      "geolocation_lng": "-41.20997487319295",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.839147773826337",
+      "geolocation_lng": "-41.1250077114105",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.83997255931524",
+      "geolocation_lng": "-41.16453141255711",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.85327275478704",
+      "geolocation_lng": "-41.15277800248759",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.359046070488827",
+      "geolocation_lng": "-41.248461417290486",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.22997002488022",
+      "geolocation_lng": "-41.49994494430531",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.01950744588415",
+      "geolocation_lng": "-40.81116340900451",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.009828113436892",
+      "geolocation_lng": "-40.83379353434423",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.35394975624003",
+      "geolocation_lng": "-41.53194690372938",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.602417731027526",
+      "geolocation_lng": "-41.213209235460674",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.099932637215943",
+      "geolocation_lng": "-41.043306687200634",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84442648218717",
+      "geolocation_lng": "-41.12539056487022",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32684540469092",
+      "geolocation_lng": "-41.12855661906182",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.344499515256715",
+      "geolocation_lng": "-41.53776475632422",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.41112400053",
+      "geolocation_lng": "-41.0832585",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.908455787486005",
+      "geolocation_lng": "-40.795038166253995",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.852011283054345",
+      "geolocation_lng": "-41.09782418022112",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.83559813125429",
+      "geolocation_lng": "-41.123238543437274",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.861599999999953",
+      "geolocation_lng": "-41.08502058099998",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.84814291323958",
+      "geolocation_lng": "-41.12320467630672",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.851710628931947",
+      "geolocation_lng": "-41.11707202973495",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.020239714654334",
+      "geolocation_lng": "-40.815055852763",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.910119411840792",
+      "geolocation_lng": "-40.78570143741205",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.842794141340686",
+      "geolocation_lng": "-41.11694464188095",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.351787279380304",
+      "geolocation_lng": "-41.53282984774253",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.825895288962563",
+      "geolocation_lng": "-41.13619781823626",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.362709902658203",
+      "geolocation_lng": "-41.25023824430111",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83381707121585",
+      "geolocation_lng": "-41.154877544925675",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.033110616469962",
+      "geolocation_lng": "-40.816425686491286",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.331334374895512",
+      "geolocation_lng": "-41.12921245071564",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.837443090355055",
+      "geolocation_lng": "-41.11223270575063",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.854210686377414",
+      "geolocation_lng": "-41.098495388173546",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.83787983266648",
+      "geolocation_lng": "-41.1160557076532",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.370656999999945",
+      "geolocation_lng": "-41.13410299999995",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.602843015159888",
+      "geolocation_lng": "-41.20442892618139",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29329",
+      "geolocation_lat": "-20.68770402723946",
+      "geolocation_lng": "-41.20195222593812",
+      "geolocation_city": "conduru",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.845548777291643",
+      "geolocation_lng": "-41.125528768914734",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60004604581",
+      "geolocation_lng": "-41.20474878108454",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.347020723481062",
+      "geolocation_lng": "-41.64318714798935",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.849631940455065",
+      "geolocation_lng": "-41.11649465774818",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.032884586444123",
+      "geolocation_lng": "-40.817895334123",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.010098028332116",
+      "geolocation_lng": "-40.83394390766202",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.91001848260479",
+      "geolocation_lng": "-40.785608582514925",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.838071857541035",
+      "geolocation_lng": "-41.14746473603798",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29312",
+      "geolocation_lat": "-20.852676377643583",
+      "geolocation_lng": "-41.15255696126169",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.851147962444543",
+      "geolocation_lng": "-41.10218576707999",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.462560161062456",
+      "geolocation_lng": "-41.41300627669933",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.852048292498445",
+      "geolocation_lng": "-41.09758361883448",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.03283858708443",
+      "geolocation_lng": "-40.81788766756305",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.35915681140922",
+      "geolocation_lng": "-41.24527237300813",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.88202993733744",
+      "geolocation_lng": "-40.77621652904712",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.011161126879763",
+      "geolocation_lng": "-40.81202603753147",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.844320805999928",
+      "geolocation_lng": "-41.11636499999997",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.332485975351453",
+      "geolocation_lng": "-41.129218950702914",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.326766051773994",
+      "geolocation_lng": "-41.13447594088748",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84970075473014",
+      "geolocation_lng": "-41.14324694850945",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.36200702831568",
+      "geolocation_lng": "-41.250092070660365",
+      "geolocation_city": "concei\u00e7\u00e3o do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.88495588228399",
+      "geolocation_lng": "-40.76306200507886",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.463918602356266",
+      "geolocation_lng": "-41.41570120473391",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.830698177819386",
+      "geolocation_lng": "-41.15313990407998",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.847851534966264",
+      "geolocation_lng": "-41.14111359491154",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.16534856675299",
+      "geolocation_lng": "-40.907299620566356",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.84700658198992",
+      "geolocation_lng": "-41.107849199771415",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84842908598149",
+      "geolocation_lng": "-41.114051171521595",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.910112251144092",
+      "geolocation_lng": "-40.78569484957109",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.62354489322771",
+      "geolocation_lng": "-41.20163293126134",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.34193609321878",
+      "geolocation_lng": "-41.53285482136431",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.86118747983065",
+      "geolocation_lng": "-41.12376412225698",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.35649937199561",
+      "geolocation_lng": "-41.245268927249136",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.844858332954807",
+      "geolocation_lng": "-41.14997503587621",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60165469054946",
+      "geolocation_lng": "-41.20742434656267",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.843288101999974",
+      "geolocation_lng": "-41.131831499999976",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.831687648759896",
+      "geolocation_lng": "-41.15383713481319",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29398",
+      "geolocation_lat": "-20.347429721115965",
+      "geolocation_lng": "-41.64236795576305",
+      "geolocation_city": "irupi",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84554791704164",
+      "geolocation_lng": "-41.123839126687365",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29311",
+      "geolocation_lat": "-20.848053770575593",
+      "geolocation_lng": "-41.14686432119416",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.848030830695897",
+      "geolocation_lng": "-41.10714976035431",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.354577763120616",
+      "geolocation_lng": "-41.24300268161543",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.84524125582895",
+      "geolocation_lng": "-41.11667618639551",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.34660441360167",
+      "geolocation_lng": "-41.5360551374661",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.010402472044635",
+      "geolocation_lng": "-40.81222907025612",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.856534001999933",
+      "geolocation_lng": "-41.21828692199995",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.348079624638277",
+      "geolocation_lng": "-41.53415242346159",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.012608853553925",
+      "geolocation_lng": "-40.837920866990025",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.844021474851253",
+      "geolocation_lng": "-41.109435884112905",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.853114562372696",
+      "geolocation_lng": "-41.115095979322255",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.35014613624663",
+      "geolocation_lng": "-41.5302620159365",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.46410093345165",
+      "geolocation_lng": "-41.41305397556001",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.840150716048488",
+      "geolocation_lng": "-41.115824124682845",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.824432205743985",
+      "geolocation_lng": "-41.12024927920701",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32745449686676",
+      "geolocation_lng": "-41.13142734756859",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.904869017009496",
+      "geolocation_lng": "-40.78285304054013",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.85163216491334",
+      "geolocation_lng": "-41.09654132341371",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.904729778433317",
+      "geolocation_lng": "-40.78846112678893",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60652693567632",
+      "geolocation_lng": "-41.20369070345003",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.10040080066087",
+      "geolocation_lng": "-41.04406263092383",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.888427654599557",
+      "geolocation_lng": "-40.77756727273676",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.34824789654686",
+      "geolocation_lng": "-41.52962748067299",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.841798033601304",
+      "geolocation_lng": "-41.12370434445455",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84982973181354",
+      "geolocation_lng": "-41.11280158040075",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.356502570118966",
+      "geolocation_lng": "-41.241062518378946",
+      "geolocation_city": "concei\u00e7\u00e3o do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.833237932389466",
+      "geolocation_lng": "-41.15500093660459",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.874203508639315",
+      "geolocation_lng": "-41.12332732945079",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.342997616272807",
+      "geolocation_lng": "-41.53354824660983",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.011959376598213",
+      "geolocation_lng": "-40.810885472491385",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.85129178788894",
+      "geolocation_lng": "-41.10579034849098",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.8496302101882",
+      "geolocation_lng": "-41.111523171103194",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.358763453200382",
+      "geolocation_lng": "-41.24636546618552",
+      "geolocation_city": "concei\u00e7\u00e3o do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.597976127721534",
+      "geolocation_lng": "-41.20559223857881",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.3390163472581",
+      "geolocation_lng": "-41.1315173664582",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.848585500000002",
+      "geolocation_lng": "-41.10727725000001",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.237771343660743",
+      "geolocation_lng": "-41.512472294331424",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.855349425008665",
+      "geolocation_lng": "-41.12591742999654",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.843710957083818",
+      "geolocation_lng": "-41.1234585472754",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.041305913357494",
+      "geolocation_lng": "-40.82524635548599",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.843288999999995",
+      "geolocation_lng": "-41.15414925",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32449408143927",
+      "geolocation_lng": "-41.13867713936539",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.855565087032492",
+      "geolocation_lng": "-41.148628430996006",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.840354131215353",
+      "geolocation_lng": "-41.12051537839551",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.606072001059943",
+      "geolocation_lng": "-41.205597637617025",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.858555999999947",
+      "geolocation_lng": "-41.145415999999955",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.856300618240365",
+      "geolocation_lng": "-41.12753393462451",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.032819521560352",
+      "geolocation_lng": "-40.817884489975704",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.235326117996742",
+      "geolocation_lng": "-41.50929816359651",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.895460633586413",
+      "geolocation_lng": "-40.77591987182378",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.346691442367483",
+      "geolocation_lng": "-41.53104229451986",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.854628592243394",
+      "geolocation_lng": "-41.1168560228756",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.837161678739562",
+      "geolocation_lng": "-41.12774396996093",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.84850372177079",
+      "geolocation_lng": "-41.14462863363494",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.601632317382755",
+      "geolocation_lng": "-41.206952290283574",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.85069640615092",
+      "geolocation_lng": "-41.11923705415852",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.462661652965537",
+      "geolocation_lng": "-41.417226550168735",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83035180932754",
+      "geolocation_lng": "-41.15253610566304",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.842173039889737",
+      "geolocation_lng": "-41.121458044154366",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.3276634662241",
+      "geolocation_lng": "-41.13232334825429",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.850695809184124",
+      "geolocation_lng": "-41.10781576558134",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.848546554748783",
+      "geolocation_lng": "-41.112434830975054",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.337175645545543",
+      "geolocation_lng": "-41.12905968534918",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.846655967429097",
+      "geolocation_lng": "-41.13148758970986",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60808758965916",
+      "geolocation_lng": "-41.203951150276744",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.854397753959223",
+      "geolocation_lng": "-41.11084619622025",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.00802953716005",
+      "geolocation_lng": "-40.8082996589612",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.0025580213879",
+      "geolocation_lng": "-40.80663705085399",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.83573682913055",
+      "geolocation_lng": "-41.112348525529704",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.392694785718522",
+      "geolocation_lng": "-41.140639361609885",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.836711235012327",
+      "geolocation_lng": "-41.12698804174408",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847243890659747",
+      "geolocation_lng": "-41.11837354714722",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.89375115322723",
+      "geolocation_lng": "-40.776926252887705",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.03392437294509",
+      "geolocation_lng": "-40.814516575047335",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.02910840996278",
+      "geolocation_lng": "-40.82139585456626",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29325",
+      "geolocation_lat": "-20.723370016635258",
+      "geolocation_lng": "-41.13636480419918",
+      "geolocation_city": "itaoca",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32688305354435",
+      "geolocation_lng": "-41.1356135827292",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.84597856854684",
+      "geolocation_lng": "-41.1381179918256",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.011163843795824",
+      "geolocation_lng": "-40.812013301987434",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.847851165724595",
+      "geolocation_lng": "-41.141151811424066",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.911732981999933",
+      "geolocation_lng": "-41.11879499999998",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.844676512791665",
+      "geolocation_lng": "-41.11621560737429",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.463347246249338",
+      "geolocation_lng": "-41.41385853904322",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.837718000000002",
+      "geolocation_lng": "-41.17805775000001",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.03281014011199",
+      "geolocation_lng": "-40.817882926400976",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.058753499999995",
+      "geolocation_lng": "-40.85809199999999",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.845107107412353",
+      "geolocation_lng": "-41.11360925649213",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.88840357926681",
+      "geolocation_lng": "-40.77451610192268",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.90416894940512",
+      "geolocation_lng": "-40.78300240923678",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29311",
+      "geolocation_lat": "-20.8464795",
+      "geolocation_lng": "-41.148396",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.851990216151197",
+      "geolocation_lng": "-41.10841330179456",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.856241941396778",
+      "geolocation_lng": "-41.106803389337166",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.842823055630873",
+      "geolocation_lng": "-41.11474856500448",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.852631869553914",
+      "geolocation_lng": "-41.11749441104507",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.8410301378047",
+      "geolocation_lng": "-41.114591606757024",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.851387751351243",
+      "geolocation_lng": "-41.105496251351234",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.84540417076952",
+      "geolocation_lng": "-41.12301275284258",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.325175166264753",
+      "geolocation_lng": "-41.13865242467497",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.321377139398635",
+      "geolocation_lng": "-41.13633129405704",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.841106536477994",
+      "geolocation_lng": "-41.11471879318472",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.021869120270903",
+      "geolocation_lng": "-40.818551842032974",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.83808670290173",
+      "geolocation_lng": "-41.1235301739982",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.773361714718344",
+      "geolocation_lng": "-41.16086933611663",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.8456690486074",
+      "geolocation_lng": "-41.125204036362184",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84111587107257",
+      "geolocation_lng": "-41.13395146413871",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.045494533262566",
+      "geolocation_lng": "-40.83590366750127",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.854854940202724",
+      "geolocation_lng": "-41.11659037939645",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.823226745394745",
+      "geolocation_lng": "-41.12995613100262",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.835258260611827",
+      "geolocation_lng": "-41.11542032592945",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847831619800896",
+      "geolocation_lng": "-41.128289041540114",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.067142649506216",
+      "geolocation_lng": "-40.83638702970336",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.85405402846058",
+      "geolocation_lng": "-41.11815400459464",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.910318131399787",
+      "geolocation_lng": "-40.79188443086588",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.031227",
+      "geolocation_lng": "-40.817650499999985",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.342557750610624",
+      "geolocation_lng": "-41.52886685012213",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.874465095169764",
+      "geolocation_lng": "-41.125187030065696",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.0893625",
+      "geolocation_lng": "-40.843683",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29350",
+      "geolocation_lat": "-21.103429833466933",
+      "geolocation_lng": "-41.04278511891905",
+      "geolocation_city": "presidente kennedy",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29311",
+      "geolocation_lat": "-20.84802874282885",
+      "geolocation_lng": "-41.14506760630093",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.04832791741833",
+      "geolocation_lng": "-40.832630100767446",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.826620182006252",
+      "geolocation_lng": "-41.16127840818548",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.6078414046613",
+      "geolocation_lng": "-41.20463073572264",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.858201278849755",
+      "geolocation_lng": "-41.0979685738131",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.83872182049946",
+      "geolocation_lng": "-41.11729979768133",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.013293317228925",
+      "geolocation_lng": "-40.835994158614476",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.851136758546538",
+      "geolocation_lng": "-41.09485985388042",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.853708134737698",
+      "geolocation_lng": "-41.109647783209105",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.85763171916297",
+      "geolocation_lng": "-41.10094264396861",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.850583362376355",
+      "geolocation_lng": "-41.10747855526253",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.232529770929983",
+      "geolocation_lng": "-41.50204753376054",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.008834880389923",
+      "geolocation_lng": "-40.80881468022746",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.86415993827371",
+      "geolocation_lng": "-41.12179969692534",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.606465816076945",
+      "geolocation_lng": "-41.203801069425985",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.3454893083532",
+      "geolocation_lng": "-41.53205470818668",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.907562499999997",
+      "geolocation_lng": "-40.78464524999998",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.845870693976224",
+      "geolocation_lng": "-41.1129672852584",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.006890026027637",
+      "geolocation_lng": "-40.80992643493091",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.043205878706452",
+      "geolocation_lng": "-40.83457680804167",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.604403472645476",
+      "geolocation_lng": "-41.20614794908631",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.029681999347936",
+      "geolocation_lng": "-40.8173252110489",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.462962946712988",
+      "geolocation_lng": "-41.42219635025729",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.008315728362692",
+      "geolocation_lng": "-40.80789617291118",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.839854814782854",
+      "geolocation_lng": "-41.118927894928554",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.02278381637608",
+      "geolocation_lng": "-40.820701289316034",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29321",
+      "geolocation_lat": "-21.823092246762894",
+      "geolocation_lng": "-46.89759644823931",
+      "geolocation_city": "vargem grande do soturno",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29321",
+      "geolocation_lat": "-20.766770192546048",
+      "geolocation_lng": "-41.06092955900332",
+      "geolocation_city": "vargem grande do soturno",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84694076505151",
+      "geolocation_lng": "-41.13697002254104",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.461548480109926",
+      "geolocation_lng": "-41.415995897563",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.609809119601152",
+      "geolocation_lng": "-41.202194009576004",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.349413045428417",
+      "geolocation_lng": "-41.52871090890521",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.356123449872744",
+      "geolocation_lng": "-41.243320325400774",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.327217882756603",
+      "geolocation_lng": "-41.13346947586244",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.235446691928544",
+      "geolocation_lng": "-41.50915834914368",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.014283860141468",
+      "geolocation_lng": "-40.80940637324814",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.04805567364953",
+      "geolocation_lng": "-40.83053586354911",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.847776433406857",
+      "geolocation_lng": "-41.13875992668587",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.846814084360314",
+      "geolocation_lng": "-41.10415161972749",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.233994734718628",
+      "geolocation_lng": "-41.51117429921656",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.020239714654334",
+      "geolocation_lng": "-40.815699214654344",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60671094083756",
+      "geolocation_lng": "-41.20088748605167",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29316",
+      "geolocation_lat": "-20.862062767403025",
+      "geolocation_lng": "-41.10551154322857",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.363878807520425",
+      "geolocation_lng": "-41.245662577438694",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.841411719555275",
+      "geolocation_lng": "-41.13067368802859",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29316",
+      "geolocation_lat": "-20.773361714718344",
+      "geolocation_lng": "-41.16086933611663",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.85319269891786",
+      "geolocation_lng": "-41.114106618939275",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.606055331226695",
+      "geolocation_lng": "-41.202680430654",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.32655930363633",
+      "geolocation_lng": "-41.13473715817894",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.848492547936626",
+      "geolocation_lng": "-41.11376392223239",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.854697391264676",
+      "geolocation_lng": "-41.1165917012301",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.350060240150405",
+      "geolocation_lng": "-41.53014064101792",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.84961004423173",
+      "geolocation_lng": "-41.109004535824035",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.043278227551927",
+      "geolocation_lng": "-40.82699215492056",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.35292244443871",
+      "geolocation_lng": "-41.530774323336054",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.841156",
+      "geolocation_lng": "-41.18376149999999",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.023723940156657",
+      "geolocation_lng": "-40.81757013571798",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.33558988738747",
+      "geolocation_lng": "-41.13145363438202",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.606931541021968",
+      "geolocation_lng": "-41.202583949139736",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.347535125308273",
+      "geolocation_lng": "-41.537389381286395",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.351059142701775",
+      "geolocation_lng": "-41.5297009640381",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29328",
+      "geolocation_lat": "-20.883329999999944",
+      "geolocation_lng": "-41.19999999999993",
+      "geolocation_city": "c\u00f3rrego dos monos",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.90115",
+      "geolocation_lng": "-40.7790675",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.322113864070698",
+      "geolocation_lng": "-41.1354232438092",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.85188921905845",
+      "geolocation_lng": "-41.108342137676075",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.876115996105277",
+      "geolocation_lng": "-41.123419866327716",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29338",
+      "geolocation_lat": "-20.894939217890183",
+      "geolocation_lng": "-40.77635977108557",
+      "geolocation_city": "itaipava",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.016585294729204",
+      "geolocation_lng": "-40.81497168116284",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.045047685639982",
+      "geolocation_lng": "-40.83764928339675",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.045020355252976",
+      "geolocation_lng": "-40.836626777662175",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.347245545062044",
+      "geolocation_lng": "-41.536409252882564",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.027914999999993",
+      "geolocation_lng": "-40.81827599999999",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.85179240462101",
+      "geolocation_lng": "-41.11597030071511",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.8491836491971",
+      "geolocation_lng": "-41.14202585107652",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.33175047237025",
+      "geolocation_lng": "-41.131163482198446",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.604510036333707",
+      "geolocation_lng": "-41.20245867782887",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.84008737219666",
+      "geolocation_lng": "-41.16116507070876",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29378",
+      "geolocation_lat": "-20.336687999999995",
+      "geolocation_lng": "-41.185111500000005",
+      "geolocation_city": "sao joao de vicosa",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.850335158678817",
+      "geolocation_lng": "-41.12569284761161",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.341270203202967",
+      "geolocation_lng": "-41.52901466917138",
+      "geolocation_city": "i\u00fana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84138375011158",
+      "geolocation_lng": "-41.125882092736205",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.849300059635468",
+      "geolocation_lng": "-41.111768213020355",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.013466084992476",
+      "geolocation_lng": "-40.81060365620484",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.609875428264555",
+      "geolocation_lng": "-41.204106408076164",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.847830099126885",
+      "geolocation_lng": "-41.127086461069766",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.344831250872673",
+      "geolocation_lng": "-41.53092821149378",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.606467543885163",
+      "geolocation_lng": "-41.20201136041344",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.328641714594163",
+      "geolocation_lng": "-41.13498799419743",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29310",
+      "geolocation_lat": "-20.844349213793777",
+      "geolocation_lng": "-41.148037773637654",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.83916403538684",
+      "geolocation_lng": "-41.11131525835411",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.853961872358507",
+      "geolocation_lng": "-41.11488899999999",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.863445972061555",
+      "geolocation_lng": "-41.12786901862564",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.031048557669028",
+      "geolocation_lng": "-40.815211373539924",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.85366629545964",
+      "geolocation_lng": "-41.12040365369215",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.465934400347297",
+      "geolocation_lng": "-41.41427770897386",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.092294999999947",
+      "geolocation_lng": "-40.87280149999995",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.034552214907038",
+      "geolocation_lng": "-40.82262544928495",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.837826",
+      "geolocation_lng": "-41.17488524999999",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.029499135744356",
+      "geolocation_lng": "-40.813251791244134",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83804009238834",
+      "geolocation_lng": "-41.15575760647837",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.338825500000002",
+      "geolocation_lng": "-41.12997299999999",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.329449895489258",
+      "geolocation_lng": "-41.1292696697414",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.843843844627646",
+      "geolocation_lng": "-41.126137438242125",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.019424344482815",
+      "geolocation_lng": "-40.811750312651455",
+      "geolocation_city": "marata\u00edzes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29302",
+      "geolocation_lat": "-20.84773772590139",
+      "geolocation_lng": "-41.129648690274784",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.847969897359317",
+      "geolocation_lng": "-41.141535159390465",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29323",
+      "geolocation_lat": "-20.762852343243164",
+      "geolocation_lng": "-41.27240989569933",
+      "geolocation_city": "pacotuba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.639936866905483",
+      "geolocation_lng": "-41.20913965287702",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.846295515877056",
+      "geolocation_lng": "-41.11567865735643",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.8485867147504",
+      "geolocation_lng": "-41.11783527034126",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84515550438628",
+      "geolocation_lng": "-41.13342515477493",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60489144652071",
+      "geolocation_lng": "-41.20081671227476",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.83329949035003",
+      "geolocation_lng": "-41.15446450294823",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.608224949151474",
+      "geolocation_lng": "-41.20127436942343",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.841164084555857",
+      "geolocation_lng": "-41.107251779336515",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.853869373840375",
+      "geolocation_lng": "-41.1515502211066",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.602591865360004",
+      "geolocation_lng": "-41.21119504444155",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29304",
+      "geolocation_lat": "-20.83777152439175",
+      "geolocation_lng": "-41.11591829313665",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.010794388749737",
+      "geolocation_lng": "-40.83402366860539",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84858597408897",
+      "geolocation_lng": "-41.112276935920015",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.03296096115452",
+      "geolocation_lng": "-40.81882721763843",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.826323585649707",
+      "geolocation_lng": "-41.11511585663027",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84654878526712",
+      "geolocation_lng": "-41.1241303506664",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.600314716264577",
+      "geolocation_lng": "-41.210634061376986",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.84517696637117",
+      "geolocation_lng": "-41.12788424810946",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29300",
+      "geolocation_lat": "-20.850776638074716",
+      "geolocation_lng": "-41.11160505978583",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.349491982740087",
+      "geolocation_lng": "-41.534052662447145",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.009277629080056",
+      "geolocation_lng": "-40.81368515355728",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.23825087419322",
+      "geolocation_lng": "-41.50757698353012",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.03466192995603",
+      "geolocation_lng": "-40.81939207838992",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.836893517084114",
+      "geolocation_lng": "-41.12732660915821",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29314",
+      "geolocation_lat": "-20.829026817973823",
+      "geolocation_lng": "-41.173767391276364",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29301",
+      "geolocation_lat": "-20.84645232145714",
+      "geolocation_lng": "-41.13661748369614",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29370",
+      "geolocation_lat": "-20.354371663731907",
+      "geolocation_lng": "-41.24709623449219",
+      "geolocation_city": "conceicao do castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.84155767632711",
+      "geolocation_lng": "-41.10912145213806",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.351976342810932",
+      "geolocation_lng": "-41.53158126429585",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.88780813914549",
+      "geolocation_lng": "-40.7796198493274",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.23389387754608",
+      "geolocation_lng": "-41.50604316933694",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29313",
+      "geolocation_lat": "-20.838629835240702",
+      "geolocation_lng": "-41.156155739388495",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.040770086668374",
+      "geolocation_lng": "-40.82260123902248",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29316",
+      "geolocation_lat": "-20.860768781638512",
+      "geolocation_lng": "-41.102788616340476",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.839782351386923",
+      "geolocation_lng": "-41.18424905383175",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.344573985296567",
+      "geolocation_lng": "-41.530753455883286",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29308",
+      "geolocation_lat": "-20.837371713628954",
+      "geolocation_lng": "-41.18259502519364",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29309",
+      "geolocation_lat": "-20.837882086449",
+      "geolocation_lng": "-41.117209957542194",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-21.005846256621943",
+      "geolocation_lng": "-40.832530086702825",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29312",
+      "geolocation_lat": "-20.849679699669874",
+      "geolocation_lng": "-41.1520213444436",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29306",
+      "geolocation_lat": "-20.85000738728155",
+      "geolocation_lng": "-41.10939206865272",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29380",
+      "geolocation_lat": "-20.4627038589646",
+      "geolocation_lng": "-41.418735986316314",
+      "geolocation_city": "muniz freire",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.232655861049004",
+      "geolocation_lng": "-41.50660074990676",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29321",
+      "geolocation_lat": "-20.76499999999993",
+      "geolocation_lng": "-41.06027999999998",
+      "geolocation_city": "vargem grande do soturno",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.855921058205013",
+      "geolocation_lng": "-41.10533342609115",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.345740132274976",
+      "geolocation_lng": "-41.53068090372724",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.045977144654035",
+      "geolocation_lng": "-40.84065543081525",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29317",
+      "geolocation_lat": "-20.845316298421718",
+      "geolocation_lng": "-41.144827885242165",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29330",
+      "geolocation_lat": "-20.911344128075033",
+      "geolocation_lng": "-40.78612669061493",
+      "geolocation_city": "itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29307",
+      "geolocation_lat": "-20.845350567693803",
+      "geolocation_lng": "-41.112519350670404",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.233816503839556",
+      "geolocation_lng": "-41.50941528389817",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29390",
+      "geolocation_lat": "-20.34456954899271",
+      "geolocation_lng": "-41.53726579121882",
+      "geolocation_city": "iuna",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29305",
+      "geolocation_lat": "-20.849003429391683",
+      "geolocation_lng": "-41.12716043559585",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.014616945339217",
+      "geolocation_lng": "-40.8149165447198",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.325452411551026",
+      "geolocation_lng": "-41.136390286685355",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.60690532318067",
+      "geolocation_lng": "-41.20300315852744",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.132036217793036",
+      "geolocation_lng": "-40.871078895019316",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29395",
+      "geolocation_lat": "-20.23820808516458",
+      "geolocation_lng": "-41.51318853029183",
+      "geolocation_city": "ibatiba",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.332882687564084",
+      "geolocation_lng": "-41.12979359010835",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29360",
+      "geolocation_lat": "-20.526635999999947",
+      "geolocation_lng": "-41.22145249999997",
+      "geolocation_city": "castelo",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29315",
+      "geolocation_lat": "-20.85246233831764",
+      "geolocation_lng": "-41.14756640970751",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29345",
+      "geolocation_lat": "-21.014145309333497",
+      "geolocation_lng": "-40.814722189222934",
+      "geolocation_city": "marataizes",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29311",
+      "geolocation_lat": "-20.847409717202055",
+      "geolocation_lng": "-41.14907333624699",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29375",
+      "geolocation_lat": "-20.344412790171408",
+      "geolocation_lng": "-41.131242952537654",
+      "geolocation_city": "venda nova do imigrante",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29303",
+      "geolocation_lat": "-20.85501402424663",
+      "geolocation_lng": "-41.122488685478636",
+      "geolocation_city": "cachoeiro de itapemirim",
+      "geolocation_state": "ES"
+    }
+  ]
+}

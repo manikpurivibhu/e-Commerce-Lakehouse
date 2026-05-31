@@ -1,0 +1,3094 @@
+{
+  "endpoint": "customers",
+  "page": 100,
+  "record_count": 441,
+  "records": [
+    {
+      "customer_id": "977266784cc0e1045bdd7f7ea2a085ab",
+      "customer_unique_id": "7750817bc39f117b78361cb7e91215eb",
+      "customer_zip_code_prefix": "55790",
+      "customer_city": "taquaritinga do norte",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "85ee5acfe5205d648daea1ffc5f7fac1",
+      "customer_unique_id": "bc5acd756fdd66c534d089b7805f5387",
+      "customer_zip_code_prefix": "09260",
+      "customer_city": "santo andre",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e319a29c050e39145b04672558a1c559",
+      "customer_unique_id": "14fe1fe097374529fbfeaa1a3968a193",
+      "customer_zip_code_prefix": "35660",
+      "customer_city": "para de minas",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "377b2cc53afa03ea26f0a70208ec4bf7",
+      "customer_unique_id": "399f873e67cd88941acef492f2e7b6a7",
+      "customer_zip_code_prefix": "32370",
+      "customer_city": "contagem",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "294741bfaf620181357e0e7306681698",
+      "customer_unique_id": "5ffbc70da7ad1808b6899421caa84fbe",
+      "customer_zip_code_prefix": "50670",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "0f8a4cf0986a8a2c8a432fc6f54fbd2b",
+      "customer_unique_id": "7870e27d88fb3347f46119b17065c581",
+      "customer_zip_code_prefix": "05453",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "53af593135de84d2427c4439178400a2",
+      "customer_unique_id": "a0d0af697bbb9d91d8c3bf370410d45d",
+      "customer_zip_code_prefix": "18460",
+      "customer_city": "itarare",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2034cc6d6d517007a9ba3e22ba643344",
+      "customer_unique_id": "cb47d51801e7379766c5cd8ff623f37f",
+      "customer_zip_code_prefix": "13052",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "01c013b2259ff571bb7481d62fd96e67",
+      "customer_unique_id": "d2727a1a6f02df0ed8cf0255234b4ada",
+      "customer_zip_code_prefix": "74650",
+      "customer_city": "goiania",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "6e03753c9af0fee7dd32d8ccb6a202db",
+      "customer_unique_id": "f7a5c87d48a257302a24cc51e1962d99",
+      "customer_zip_code_prefix": "60425",
+      "customer_city": "fortaleza",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "a408804c2ca25f708718ea11750de00f",
+      "customer_unique_id": "dbab7e7f2f9001c2afd509d4116ca726",
+      "customer_zip_code_prefix": "22790",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "84c17812858f1155ffcb307ef1ece533",
+      "customer_unique_id": "a029899dd8534557a81c369475ff80c8",
+      "customer_zip_code_prefix": "75650",
+      "customer_city": "morrinhos",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "67b9fe15483a807b6a35c1a934631655",
+      "customer_unique_id": "15fbd44ecdc6b3d60f1839c8a85df7ee",
+      "customer_zip_code_prefix": "17208",
+      "customer_city": "jau",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "85c4b419d1e841e9a1304a5a21a2f021",
+      "customer_unique_id": "e2d989178053ec2981a55641cab8283a",
+      "customer_zip_code_prefix": "70340",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "683c9c1fe268212d92bf51fa976d136a",
+      "customer_unique_id": "74e47c7359894ed69d32ce004a3ebd2f",
+      "customer_zip_code_prefix": "36880",
+      "customer_city": "muriae",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "282cb5fd8f77b5adc7a04bbf77f8ae52",
+      "customer_unique_id": "9414464151c017ded4b6340991c447ee",
+      "customer_zip_code_prefix": "65065",
+      "customer_city": "sao luis",
+      "customer_state": "MA"
+    },
+    {
+      "customer_id": "bac45e356238b5c7f36adfaae8a23c8b",
+      "customer_unique_id": "139c7c613b6d284a020dfee1635284c5",
+      "customer_zip_code_prefix": "06663",
+      "customer_city": "itapevi",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a457aae7193e4218a13c99e0130bbcc6",
+      "customer_unique_id": "d46450eeeea08ca8dcd8125246058683",
+      "customer_zip_code_prefix": "16052",
+      "customer_city": "aracatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1a8b306bb6065747acf856fd94d1632b",
+      "customer_unique_id": "03daf3183493e2be42de099dd42689d2",
+      "customer_zip_code_prefix": "28890",
+      "customer_city": "rio das ostras",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "a9340c77279c300e226d96888814317a",
+      "customer_unique_id": "74d0e9005b47074a409995cfc9c106d2",
+      "customer_zip_code_prefix": "06703",
+      "customer_city": "cotia",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "23c7424729eb57ba864ff773fd1d0111",
+      "customer_unique_id": "70d702206149f821623272ac49636774",
+      "customer_zip_code_prefix": "78652",
+      "customer_city": "confresa",
+      "customer_state": "MT"
+    },
+    {
+      "customer_id": "f8ead8fa77e496442ea34c58340a7f5a",
+      "customer_unique_id": "c6df3869c263531ebd51f0454a353605",
+      "customer_zip_code_prefix": "96020",
+      "customer_city": "pelotas",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "5357ad0a6bff8952e5326bb9be330842",
+      "customer_unique_id": "377fde5a2ed15f559c2eb21a438d7a32",
+      "customer_zip_code_prefix": "26525",
+      "customer_city": "nilopolis",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "9b8ae065f700e052b0c4c89160cbf54b",
+      "customer_unique_id": "4ee6159321f9dcd173bef9045ce66fb4",
+      "customer_zip_code_prefix": "80250",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "8d4958b500ee23ac8441f07a1a672e30",
+      "customer_unique_id": "ce60ceaf2d12ac87fa2119a364c89e81",
+      "customer_zip_code_prefix": "05006",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2932d241d1f31e6df6c701d52370ae02",
+      "customer_unique_id": "f7603d34c795584792a484186233e6e5",
+      "customer_zip_code_prefix": "03942",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "995ff88564ad4b448082f8b9e7d9af68",
+      "customer_unique_id": "6d7a18f90abb894e378a51500101ea1a",
+      "customer_zip_code_prefix": "89130",
+      "customer_city": "indaial",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "7bdb3efd72dc6a577b3f155442919872",
+      "customer_unique_id": "26dc89c9859432057153824b8191db2d",
+      "customer_zip_code_prefix": "72329",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "8fdafdac83e635a280d3d86ca5f68611",
+      "customer_unique_id": "578e94aaff0062c2610b08f6aa0cb705",
+      "customer_zip_code_prefix": "03279",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7d118844fb2bc2f03cae5ed0e7327b62",
+      "customer_unique_id": "ad9fb1806c3a819b09745af024790126",
+      "customer_zip_code_prefix": "13561",
+      "customer_city": "sao carlos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "437603511404b384fd51217b8f4672da",
+      "customer_unique_id": "54d24fb4f1e85b12e1b1894ab719316d",
+      "customer_zip_code_prefix": "95590",
+      "customer_city": "tramandai",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "2451db6c90e7c206d648b5136b715433",
+      "customer_unique_id": "3d9a62d9ff035daaccfa893766a92de3",
+      "customer_zip_code_prefix": "11523",
+      "customer_city": "cubatao",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "8d73e655c88b5d3fdd1f25b2aec2cf1b",
+      "customer_unique_id": "89e570dfc41cf1131fa292bae78f727b",
+      "customer_zip_code_prefix": "81200",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "219819dc0d3df55657865808c63e2ca2",
+      "customer_unique_id": "31d562e27aaee4736c97f6d4981ee6f9",
+      "customer_zip_code_prefix": "02472",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a10ac8211963018da06d9d60748e325f",
+      "customer_unique_id": "5cc34337f24fd6e17593326dd7ed5d53",
+      "customer_zip_code_prefix": "16015",
+      "customer_city": "aracatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c9869e8666697b9bd971ae4910f37ce6",
+      "customer_unique_id": "07d38b1e8d7ffb4531908882b38f5dd6",
+      "customer_zip_code_prefix": "11701",
+      "customer_city": "praia grande",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9b689a53cb49a96c7ca5f1559644951c",
+      "customer_unique_id": "9a127b1ea5cdf03171fe5bccfd3db28e",
+      "customer_zip_code_prefix": "78048",
+      "customer_city": "cuiaba",
+      "customer_state": "MT"
+    },
+    {
+      "customer_id": "29da34100ffab96f07b2ffe86c8a9712",
+      "customer_unique_id": "3fe5b106203678800ce9f58dbdcfba02",
+      "customer_zip_code_prefix": "93700",
+      "customer_city": "campo bom",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "d4d2af2131029c90e9e447e97da69a79",
+      "customer_unique_id": "f898e7cd83510e72ef5b30a1008e55ea",
+      "customer_zip_code_prefix": "23033",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "47274ab84d1b20ca707a3d849699e0b4",
+      "customer_unique_id": "cab23f00ab20c1f547d5fbb69659ba4d",
+      "customer_zip_code_prefix": "52070",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "283780488ad64b059d626bfe2f5539b5",
+      "customer_unique_id": "eda7c817b739896f37f525031faeb1ac",
+      "customer_zip_code_prefix": "13218",
+      "customer_city": "jundiai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "48c3e8e784086fd4b26b9929625373d6",
+      "customer_unique_id": "1abc36c4380241b8d24c8191195fdcd7",
+      "customer_zip_code_prefix": "32187",
+      "customer_city": "contagem",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "b7984401569369a9695e7d3f5c66c4d1",
+      "customer_unique_id": "352edc42ddf92161e32abb07872de623",
+      "customer_zip_code_prefix": "28630",
+      "customer_city": "nova friburgo",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "20b927d23e84dfaa333eb4aea6615084",
+      "customer_unique_id": "0cc2c169569fd06473481e06325a5321",
+      "customer_zip_code_prefix": "31744",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "c46720f5a60dadde920c6d90014317b3",
+      "customer_unique_id": "89a830372aaa7e88e564bd757e53a516",
+      "customer_zip_code_prefix": "44610",
+      "customer_city": "pintadas",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "896b6dbcf9dbb72a1a2a5c4ba2308eb3",
+      "customer_unique_id": "65eb842bca2b9de966e0666e0ae4963a",
+      "customer_zip_code_prefix": "29700",
+      "customer_city": "colatina",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "315f814caff07be0d7cf52346a07adf1",
+      "customer_unique_id": "a3a53af62bbe94c89dd9f99b63283e6b",
+      "customer_zip_code_prefix": "30730",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "1e44951cea9cac0d305ae89e6b2247ee",
+      "customer_unique_id": "bd7287fdad74d4d53c8d2b6e1cfd644d",
+      "customer_zip_code_prefix": "89082",
+      "customer_city": "indaial",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "e82aa49c904185344fbfbbe025433ba5",
+      "customer_unique_id": "b2f4ca50352ef05b755693d159d82147",
+      "customer_zip_code_prefix": "11370",
+      "customer_city": "sao vicente",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7df479fc612c759bcdda62339fbf65dd",
+      "customer_unique_id": "fcdb6edf8d140075cd5d7ef869ab4795",
+      "customer_zip_code_prefix": "04173",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "057db29b6b62733f807c88f2faeb1f39",
+      "customer_unique_id": "250b54f7aa491c79f6c93b9b26d26c25",
+      "customer_zip_code_prefix": "29215",
+      "customer_city": "guarapari",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "9d62ab31ead5388eb52f3f285d5d3a39",
+      "customer_unique_id": "657e052d73bd797f2bebba4996558e12",
+      "customer_zip_code_prefix": "21615",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "69b38855459d81b0595cade99bc1706e",
+      "customer_unique_id": "1a13743254d9c8e6360106295947932f",
+      "customer_zip_code_prefix": "59920",
+      "customer_city": "sao miguel",
+      "customer_state": "RN"
+    },
+    {
+      "customer_id": "59b1ec87fa0a8d2c630672eee38b8ce2",
+      "customer_unique_id": "de4ebdb29ae674d7576e5bdc19a0a828",
+      "customer_zip_code_prefix": "70344",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "19d3b62fd05150ebe80dad6ee659471e",
+      "customer_unique_id": "c6e699ba5f1afadd08deaa3bcf509954",
+      "customer_zip_code_prefix": "22750",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "88dc5c43f74b840f951227bbdbeb1d8a",
+      "customer_unique_id": "afd298f910efb99d602e27b71e1e8ae9",
+      "customer_zip_code_prefix": "23895",
+      "customer_city": "seropedica",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "05929b58add0a2e46bb430439b7130a9",
+      "customer_unique_id": "3cb7760625ccc233fab4e975e0a9c5c1",
+      "customer_zip_code_prefix": "18210",
+      "customer_city": "itapetininga",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "3403d734bd655535fa240066328de632",
+      "customer_unique_id": "68497ce04e9b12cb402671a29acdf6a2",
+      "customer_zip_code_prefix": "89825",
+      "customer_city": "xaxim",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "05e86ce92eb1b627c2296627078d237c",
+      "customer_unique_id": "480ca1a9f688a4c482177efdeeb5c3a3",
+      "customer_zip_code_prefix": "21330",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "4065220eed89fd8ea2f1ba0f8986e445",
+      "customer_unique_id": "288bd41dfd87f8bbf23ef5d5bff8293c",
+      "customer_zip_code_prefix": "29167",
+      "customer_city": "serra",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "971928f2e125b0d9b0d51e24b0c682eb",
+      "customer_unique_id": "7dded2afe09a43ede9f5521e1e564f89",
+      "customer_zip_code_prefix": "89885",
+      "customer_city": "sao carlos",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "5cc6b88d94db4f81637649570a0b2b91",
+      "customer_unique_id": "5a0bc0697fe1c45538c3d834182ca653",
+      "customer_zip_code_prefix": "15500",
+      "customer_city": "votuporanga",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5da482ec6bdfb14e5eee98fb3e445280",
+      "customer_unique_id": "dc450fdb03562a6d52752858f7855348",
+      "customer_zip_code_prefix": "31540",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "5efe3366bf17528c3b0e5afea2e33809",
+      "customer_unique_id": "845242d03a9bf44fb38894d7465c407e",
+      "customer_zip_code_prefix": "05596",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1e730a96d690e79c6c7f148ed0510bdd",
+      "customer_unique_id": "78326d14127295580b604e29643d9421",
+      "customer_zip_code_prefix": "95700",
+      "customer_city": "bento goncalves",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "4be3b1cf113336d33a890541de5f892b",
+      "customer_unique_id": "740b08c7336227fc78a2e744b9548f23",
+      "customer_zip_code_prefix": "08735",
+      "customer_city": "mogi das cruzes",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d91e4fe979aeb231f2696fd3712a86d7",
+      "customer_unique_id": "465e2a2637ee0b09e3f40974315a5b93",
+      "customer_zip_code_prefix": "09271",
+      "customer_city": "santo andre",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2e7f1714b75fd474ed388fb5d6b543d7",
+      "customer_unique_id": "889ee9d5f625b585feead12f91ddaac4",
+      "customer_zip_code_prefix": "98130",
+      "customer_city": "julio de castilhos",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "77d7671f7d3cf078a7425fc3e3890b86",
+      "customer_unique_id": "9c84075902d2c7cc0a2392856bc5f884",
+      "customer_zip_code_prefix": "03522",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "55cfd643760b0684490f43423cb21c4a",
+      "customer_unique_id": "44e088218c7acc74f92b1adee3ee8afc",
+      "customer_zip_code_prefix": "29216",
+      "customer_city": "guarapari",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "89bd3cf6475e5036e8e417aa3851e548",
+      "customer_unique_id": "24e41e128621c84e494ed29699cacf7a",
+      "customer_zip_code_prefix": "28024",
+      "customer_city": "campos dos goytacazes",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "1612f32963e9825da1018976d1c9e8fc",
+      "customer_unique_id": "0e2cdea5b5c9dc617ad5a66dea978812",
+      "customer_zip_code_prefix": "40375",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "18e56af97c2f24afcfaf7aa97ad2b969",
+      "customer_unique_id": "d9ff7e37d7bf448abb783a6e56462d93",
+      "customer_zip_code_prefix": "63765",
+      "customer_city": "sucesso",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "a1882adbacee1e44d96f0635e70d7b2a",
+      "customer_unique_id": "28cb2105de0e24c2dd3e21e364510937",
+      "customer_zip_code_prefix": "17013",
+      "customer_city": "bauru",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "24d5a276278a805c85d3ee4677142da2",
+      "customer_unique_id": "878892fe5c724342e3d002cb01e3b8dd",
+      "customer_zip_code_prefix": "50730",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "fa8df58dde47182121d2737ac7b8968f",
+      "customer_unique_id": "6b443674142ce1d8d0d31c555c71de87",
+      "customer_zip_code_prefix": "31555",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "91de39cfb08223e17c91d3ccd49b4387",
+      "customer_unique_id": "177d0b48c7bdcbeaf1d65a76bcf09373",
+      "customer_zip_code_prefix": "03178",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "fb72b7779e168d8e34a6400ff4c30c29",
+      "customer_unique_id": "ae5e8e05539e7be6b2a0b16241879f7d",
+      "customer_zip_code_prefix": "30520",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "052451bf64a77a9180aef297df1f2020",
+      "customer_unique_id": "d6a99105f5450823125a2ad741a581b4",
+      "customer_zip_code_prefix": "16074",
+      "customer_city": "aracatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ff04d958186bab54872637cc6f097898",
+      "customer_unique_id": "e7e8995e1bd3d16660d38a6629ed34cb",
+      "customer_zip_code_prefix": "03222",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a2591f825643f634e74804d71261369c",
+      "customer_unique_id": "2ce0650b500ba0f95e44b3481d435520",
+      "customer_zip_code_prefix": "22010",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "6bd7a25730098901b7bfbf872410d4b8",
+      "customer_unique_id": "65447e533394d2842e4b069aa9366f8c",
+      "customer_zip_code_prefix": "22411",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "d5e32f4d48eefeadfbcb1b8e068369fe",
+      "customer_unique_id": "64208944003497c4736cf507b46268dd",
+      "customer_zip_code_prefix": "93056",
+      "customer_city": "sao leopoldo",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "ec5f9c9dd3ff056f05411979267887a5",
+      "customer_unique_id": "640ac18151727c99757e30b92253dbc0",
+      "customer_zip_code_prefix": "05315",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7fa80efb1ef15ca4104627910c29791c",
+      "customer_unique_id": "205d5aa158338f2b733a07326aae8c87",
+      "customer_zip_code_prefix": "42804",
+      "customer_city": "camacari",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "67991d4b892a4fd507c46e42e256a041",
+      "customer_unique_id": "793b11a5b927a84255954ed767754d1e",
+      "customer_zip_code_prefix": "20540",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "ff1201e402a4b1a1bfae1d0abf857014",
+      "customer_unique_id": "efe8f87089ec28b1a681c20afa307784",
+      "customer_zip_code_prefix": "26551",
+      "customer_city": "mesquita",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "99a9947c5c954fa3ea64dd9114e0f532",
+      "customer_unique_id": "acdb729157837a904d393ed571aa60cd",
+      "customer_zip_code_prefix": "04777",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "51c6634a751f310a82dd49551c475c82",
+      "customer_unique_id": "4b27c5a0892e73bfd924861aeebe8eff",
+      "customer_zip_code_prefix": "73850",
+      "customer_city": "cristalina",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "b433290fdbd7a32a08cc233d445c4692",
+      "customer_unique_id": "a0361c0779cda9416bf7aba3a0f7884b",
+      "customer_zip_code_prefix": "91910",
+      "customer_city": "porto alegre",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "bc34e7d3f5c7efe151681204a0057b7c",
+      "customer_unique_id": "cf795c78f7d812fbaaa16629fc7e35ee",
+      "customer_zip_code_prefix": "52091",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "379c4e1106a6441fbd8d283f0cd4a645",
+      "customer_unique_id": "73d3ddee12b0c26c050b9f8ffef6146f",
+      "customer_zip_code_prefix": "13256",
+      "customer_city": "itatiba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "3a3091df564663f3de7a01b0b200411c",
+      "customer_unique_id": "8185345e57f36be27b5bbd13f006ac96",
+      "customer_zip_code_prefix": "86420",
+      "customer_city": "carlopolis",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "548f6f80c5fc00a45fde0a80b87b7955",
+      "customer_unique_id": "4eb57395b615d5f5b1b67d08e3e3eea0",
+      "customer_zip_code_prefix": "09330",
+      "customer_city": "maua",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "af7fb1aecf06b1415f21521ac9a8c13e",
+      "customer_unique_id": "b6b82bdcc537078c30b507632309e9e1",
+      "customer_zip_code_prefix": "96070",
+      "customer_city": "pelotas",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "8390bc1e3e8bb0980eeed9113b18ad33",
+      "customer_unique_id": "04c8f10e74b113ab86550eab24b89855",
+      "customer_zip_code_prefix": "13172",
+      "customer_city": "sumare",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4f928b8251b656808a61dc113d912888",
+      "customer_unique_id": "96cdc1ea3aa898de11cf8823cf6e1524",
+      "customer_zip_code_prefix": "28930",
+      "customer_city": "arraial do cabo",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "88e9130b2f120b245d2bf74f8be17b49",
+      "customer_unique_id": "27928ff0f459ae39dc4d30c6658aff24",
+      "customer_zip_code_prefix": "07417",
+      "customer_city": "aruja",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d3f8e795d5282ebf466fd3d59b17ede3",
+      "customer_unique_id": "4734fd2edba523ebe48a3ea2b4681efa",
+      "customer_zip_code_prefix": "11670",
+      "customer_city": "caraguatatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "0b8dc09e81f7b523bc035c545cd46c4b",
+      "customer_unique_id": "b027a5e64b72907d4a6498caeb2e2fde",
+      "customer_zip_code_prefix": "31030",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "1e0665b5e6d0179aa3465a016dd49b48",
+      "customer_unique_id": "8ee2c84bb387d1e4fbac648a5d964581",
+      "customer_zip_code_prefix": "20771",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "b9311705b7ea9001f8f6f501b854e944",
+      "customer_unique_id": "1323b0f3cfb72f7b7163193a228ab92c",
+      "customer_zip_code_prefix": "21775",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "ca8c954d9a1f49a7c8677a4c033fc913",
+      "customer_unique_id": "f4a43aed10040450d0bde1c43026befe",
+      "customer_zip_code_prefix": "29020",
+      "customer_city": "vitoria",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "43add858d3ace93c297c7b5843b8ec70",
+      "customer_unique_id": "fb25e8d76dcf97d168111563a8b7e4a3",
+      "customer_zip_code_prefix": "02566",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b90b857a277b080d8078332b3636ab58",
+      "customer_unique_id": "7f5f43a9394964ac51bc5d1e0204ead4",
+      "customer_zip_code_prefix": "76400",
+      "customer_city": "uruacu",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "882b44646ab3f186597b1622a9443ff9",
+      "customer_unique_id": "639b4096a4e5c96549a9bb495ca4871e",
+      "customer_zip_code_prefix": "13972",
+      "customer_city": "itapira",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ca980f1536ad94c1a6b7e27b7dad6b59",
+      "customer_unique_id": "5f8d84aea2399aed6e5707f462366019",
+      "customer_zip_code_prefix": "52051",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "bf7ccf3f1fb5ff1cc9130f8f2985017e",
+      "customer_unique_id": "c3984f4e489785965fc2397f9fed8dd3",
+      "customer_zip_code_prefix": "05012",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "66666db1d1d248143aa09864faf1d31d",
+      "customer_unique_id": "e814d35af834efb0d5902c3b1b214816",
+      "customer_zip_code_prefix": "13212",
+      "customer_city": "jundiai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5fb8085de28030617a63b8c24dcb3ab9",
+      "customer_unique_id": "dd8857733709a21c5f014fa907ef30fd",
+      "customer_zip_code_prefix": "20271",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "d57859ffa4eb04b3847a118bcc5284ff",
+      "customer_unique_id": "0329fc1a5c3519ff9d894a49698269e6",
+      "customer_zip_code_prefix": "45260",
+      "customer_city": "pocoes",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "3695710584daf1fc82ae88317e1649e8",
+      "customer_unique_id": "02ce431b0797023384d47edad5dd7284",
+      "customer_zip_code_prefix": "04438",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2a79bd6b8619530d1d3cc667733b9254",
+      "customer_unique_id": "0470bf3136b0be2cd577ab2d42f718cd",
+      "customer_zip_code_prefix": "76450",
+      "customer_city": "minacu",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "27982915123a800b423be0df3ffd8352",
+      "customer_unique_id": "2f03be5e4c6fb7a4dee6f9b4b029a21a",
+      "customer_zip_code_prefix": "18046",
+      "customer_city": "sorocaba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c2c75371ac7de122517db15e9765379b",
+      "customer_unique_id": "56b479a26c2aafeba20e05b7e1fc2bee",
+      "customer_zip_code_prefix": "12180",
+      "customer_city": "natividade da serra",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "18becbca2304b0e3031d1841a8b8b5c4",
+      "customer_unique_id": "70f0fca2435f0fa72fe85699630791fc",
+      "customer_zip_code_prefix": "85415",
+      "customer_city": "cafelandia",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "7a74aa94eccd47b6c280dd22bdfaa5d2",
+      "customer_unique_id": "b7ab841c62e1ac37c5784b4bcb675b39",
+      "customer_zip_code_prefix": "04763",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "cec800e76b1cc898de17926aa9e1e146",
+      "customer_unique_id": "001928b561575b2821c92254a2327d06",
+      "customer_zip_code_prefix": "04757",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "fd636f2e6a579b3241357a76b71b88e6",
+      "customer_unique_id": "43edb847a2edc6849200624355f20159",
+      "customer_zip_code_prefix": "22790",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "28d7d6495ae4ce3db7fa5edb5f74e781",
+      "customer_unique_id": "6a326dfff2d6435236a10e7ead26d1b1",
+      "customer_zip_code_prefix": "02992",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c9eeaea4b6584bad78925309aa79ba46",
+      "customer_unique_id": "99d77e2a8eae6867fb4e50b1fca4a33d",
+      "customer_zip_code_prefix": "32400",
+      "customer_city": "ibirite",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "9b2ba3e7bd5a92f404fff86ff301a07f",
+      "customer_unique_id": "da29b8a3970adddb9ed2dc8a492065af",
+      "customer_zip_code_prefix": "29027",
+      "customer_city": "vitoria",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "33dde4e12f42caa841c4686f7f04eac1",
+      "customer_unique_id": "ed6656660ab96a9ccb13277219024335",
+      "customer_zip_code_prefix": "24060",
+      "customer_city": "niteroi",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "52bd7ca97f7ad5da8b25ddda59eb33f8",
+      "customer_unique_id": "773be09978771b203928da3b2091ec2d",
+      "customer_zip_code_prefix": "13213",
+      "customer_city": "jundiai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "57b2460e5de27f86aae44617c16fb7ca",
+      "customer_unique_id": "83bbd85b71fae0581d2b69e380e35171",
+      "customer_zip_code_prefix": "38700",
+      "customer_city": "patos de minas",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "5255f7cefc8d0ae4717a714b4484b5e5",
+      "customer_unique_id": "e67246fbe2968bed4a44a0df5dbe3867",
+      "customer_zip_code_prefix": "46500",
+      "customer_city": "macaubas",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "371e25352587a8bf2f77b6739406281d",
+      "customer_unique_id": "366ca9eb02963d8e425c103a9a23a7d2",
+      "customer_zip_code_prefix": "83900",
+      "customer_city": "sao mateus do sul",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "be961156244f41bb0728342afdc122e2",
+      "customer_unique_id": "fa0d24dd602c76038e9c0614d1620cec",
+      "customer_zip_code_prefix": "77490",
+      "customer_city": "cristalandia",
+      "customer_state": "TO"
+    },
+    {
+      "customer_id": "5edb0664a3b86763a254e4ebde592f21",
+      "customer_unique_id": "9cddd676a8bc6d15f3c0c464d382fd2a",
+      "customer_zip_code_prefix": "38160",
+      "customer_city": "nova ponte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "b098d962a6848a2321d0fcdf11b006e6",
+      "customer_unique_id": "20c83e8a5bf555973c157804dd0de4b7",
+      "customer_zip_code_prefix": "03215",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a0402041f21126e553b1a0ca676d95c8",
+      "customer_unique_id": "08a91887595ace500082dcccdf8aaa3c",
+      "customer_zip_code_prefix": "14900",
+      "customer_city": "itapolis",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "117e0eb0f33e6f97d50644712ab63969",
+      "customer_unique_id": "77346eadf042b77d025571708ab3d61b",
+      "customer_zip_code_prefix": "75835",
+      "customer_city": "portelandia",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "35082f1c97a2d1c0d85ff7ca8c5cfe3f",
+      "customer_unique_id": "69ed7192627bd0650dccb15cdf3e5ddb",
+      "customer_zip_code_prefix": "38400",
+      "customer_city": "uberlandia",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "f1d1239bf0cad23368e7729702967983",
+      "customer_unique_id": "2e9baa1b5454091a7581b9c4d6e615bd",
+      "customer_zip_code_prefix": "09972",
+      "customer_city": "diadema",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "30bc1c0507caea656fbffdcea453c250",
+      "customer_unique_id": "968ca7d54afbf973815b9d332584b825",
+      "customer_zip_code_prefix": "22220",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "2ed1b5c01561bcf39cc2f1566a8ac9f1",
+      "customer_unique_id": "ed05a1bbf9f8816af23fcc68084bb87d",
+      "customer_zip_code_prefix": "06806",
+      "customer_city": "embu",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "20e47a8830fa291c2be8179e9e6af0ca",
+      "customer_unique_id": "8c663c472657b90519b851bd8d779796",
+      "customer_zip_code_prefix": "02227",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "116e61267da6ef3a47bccb205a073257",
+      "customer_unique_id": "2178127f99d6c2f5dd2e038ad2df804d",
+      "customer_zip_code_prefix": "28640",
+      "customer_city": "carmo",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "faa299ecd22a2998858efc7cb87011bc",
+      "customer_unique_id": "cad2c7327ff2add52d6f2579e541ccc7",
+      "customer_zip_code_prefix": "04542",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "482219f5f0168b95b1349a6142fb3acc",
+      "customer_unique_id": "1800cb1026698d371e0b8e6fda26e750",
+      "customer_zip_code_prefix": "41250",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "b63e59e7dc8d01607c4765255d9bee9c",
+      "customer_unique_id": "a74c2397b7a0efa25b2e7a22f4843075",
+      "customer_zip_code_prefix": "09910",
+      "customer_city": "diadema",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4ab60901050d2b4b877596c2edc24a6e",
+      "customer_unique_id": "62fe3c4ffefb1c3462cb546598df78f8",
+      "customer_zip_code_prefix": "21215",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "0129ed0b91663e92e982965f3a6245f6",
+      "customer_unique_id": "74ec77145a467b1a96152aac1c3ab137",
+      "customer_zip_code_prefix": "22461",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "f6a623ccb7b0dac8b9c9c74594f2c041",
+      "customer_unique_id": "3290c55d91fa90ad3eccc922f8174046",
+      "customer_zip_code_prefix": "18050",
+      "customer_city": "sorocaba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7308c3369ae037a966d083e24201f698",
+      "customer_unique_id": "ed4a2d895a3ce9ec6296edd3fd6b3339",
+      "customer_zip_code_prefix": "99250",
+      "customer_city": "serafina correa",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "5b30f5a19fb29264a538243d78caea18",
+      "customer_unique_id": "d20381d4f0606d4b381e971904ec455e",
+      "customer_zip_code_prefix": "36512",
+      "customer_city": "tocantins",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "37710b7e3cc24bbf318f4c61a5079131",
+      "customer_unique_id": "693b3203dcd4cef5288c5fd8d53f0efe",
+      "customer_zip_code_prefix": "12720",
+      "customer_city": "cruzeiro",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e28117caedd6c34372b929a1d1e7952c",
+      "customer_unique_id": "7a2cdb3f95e4feedfae45b4f5f498126",
+      "customer_zip_code_prefix": "17920",
+      "customer_city": "ouro verde",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4f4c1fc9acea17a745dbd2a0eed70403",
+      "customer_unique_id": "a8d6e32507de96713d398ba0fe214d7e",
+      "customer_zip_code_prefix": "72800",
+      "customer_city": "luziania",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "23cf16e10ad548a78ffd4dba478365da",
+      "customer_unique_id": "f0da25f39f83930897383b641a5187de",
+      "customer_zip_code_prefix": "05625",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "212139e70b7c0f24120cfd148bb4cd4f",
+      "customer_unique_id": "61644c8d7f95d41710462b575fbd11ee",
+      "customer_zip_code_prefix": "37200",
+      "customer_city": "lavras",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "b0790158897607011071ef91f76d2002",
+      "customer_unique_id": "13c1818938b618d8ed50b46bfb3efddb",
+      "customer_zip_code_prefix": "13181",
+      "customer_city": "sumare",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5251b14c470c7fa8aa20ae3493d14faf",
+      "customer_unique_id": "4196223cc93f2df717d33eddaa8a5687",
+      "customer_zip_code_prefix": "16025",
+      "customer_city": "aracatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a1344b860cab384242be3c0ba0a5e4cd",
+      "customer_unique_id": "b4a76bacd02c4823afd23c34e8ea92e4",
+      "customer_zip_code_prefix": "89022",
+      "customer_city": "blumenau",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "91073b46719d2d11b2f3a2cc46409bea",
+      "customer_unique_id": "06a658203d4a7e5a4d8542dd075ce402",
+      "customer_zip_code_prefix": "37470",
+      "customer_city": "sao lourenco",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "ff0839c962e0de1cee0a782bda352401",
+      "customer_unique_id": "fded144b430f0ddb8a143e32f2939764",
+      "customer_zip_code_prefix": "35180",
+      "customer_city": "timoteo",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "a947822e31f502d0f6297cdee1448a73",
+      "customer_unique_id": "da42590d5fb158dedc2996e0cdf95a58",
+      "customer_zip_code_prefix": "89520",
+      "customer_city": "curitibanos",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "917c477d3c63db7af7578b82bb101559",
+      "customer_unique_id": "871ca3b66113e2831103e55c820e3472",
+      "customer_zip_code_prefix": "05069",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "446e5d4f61445564a962e11953a4d5ec",
+      "customer_unique_id": "7e676e17afba65f46a52fdfb9f382d72",
+      "customer_zip_code_prefix": "17207",
+      "customer_city": "jau",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "6d134f9f8bf77b2e7da24b15754cbf28",
+      "customer_unique_id": "4a25960170e665848bf0c39a21577c14",
+      "customer_zip_code_prefix": "06020",
+      "customer_city": "osasco",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7bf976a7045a4d8032c71199ee5b3adc",
+      "customer_unique_id": "3cb6f7e969608dbb256f71633578e5f2",
+      "customer_zip_code_prefix": "05717",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4fefa5680397eaaf3813a589b34ec0d2",
+      "customer_unique_id": "9bab4772c790be2269300fe0d3a0ed69",
+      "customer_zip_code_prefix": "26525",
+      "customer_city": "nilopolis",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "a8f1702557985daedcce507ea3061a8d",
+      "customer_unique_id": "4b9d939efeb17c57739ab873b2dd8b44",
+      "customer_zip_code_prefix": "88160",
+      "customer_city": "biguacu",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "becc4df7209ba4c554f456b3c35b0dd7",
+      "customer_unique_id": "474cb0c8b2a121c177772005f6a27cde",
+      "customer_zip_code_prefix": "36503",
+      "customer_city": "uba",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "d38229647c61a836c961b3c045c42a2b",
+      "customer_unique_id": "c934fab4932181463850ca7b164f1d81",
+      "customer_zip_code_prefix": "31140",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "5e3dcbc26aa4f9e4395c0d41a953af5f",
+      "customer_unique_id": "37f8e7062a53c1a0fca4f59f4c6b1429",
+      "customer_zip_code_prefix": "38380",
+      "customer_city": "canapolis",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "4a8ce9a8cb458c67086e351552936cd2",
+      "customer_unique_id": "abd388edf0df9d046ec7236bc00e89ce",
+      "customer_zip_code_prefix": "95020",
+      "customer_city": "caxias do sul",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "1ba27dd3d21d68e40a49916af05cafef",
+      "customer_unique_id": "59bba92de9b8f6be0808e4d9d64b4b43",
+      "customer_zip_code_prefix": "94435",
+      "customer_city": "viamao",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "50900ea3519ead20da341b41081736e9",
+      "customer_unique_id": "59c85e232ff7794ad797092e757c6c65",
+      "customer_zip_code_prefix": "38742",
+      "customer_city": "patrocinio",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "917d3161154899b08b3b1a58bd6637c7",
+      "customer_unique_id": "4fb28170158ccac4252f5d7572487bae",
+      "customer_zip_code_prefix": "07223",
+      "customer_city": "guarulhos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b6317eb78e7d6d293e62bb1c60f3c979",
+      "customer_unique_id": "156283b6ca35ef976a0265903145fd5e",
+      "customer_zip_code_prefix": "40290",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "3218724bc18c442e58bd39608b0f100a",
+      "customer_unique_id": "d9151698fc7193669598995a4c6f494f",
+      "customer_zip_code_prefix": "62800",
+      "customer_city": "aracati",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "dbf31702420415660be9a8a9f33f3c3a",
+      "customer_unique_id": "351a0e8f58d932eac460f4b7a8321d64",
+      "customer_zip_code_prefix": "54310",
+      "customer_city": "jaboatao dos guararapes",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "0f4f8f1c93fa4e87b000dde5ce03ffdd",
+      "customer_unique_id": "aa45ad6fcba95488ece6beda576c7106",
+      "customer_zip_code_prefix": "90480",
+      "customer_city": "porto alegre",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "3c843cbca15a4f5fd38e2877b695a8d7",
+      "customer_unique_id": "97722c2b6012cb98f10d39ba6fa6e1e9",
+      "customer_zip_code_prefix": "13335",
+      "customer_city": "indaiatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4138cbe661da10a8a2428754495ab8fb",
+      "customer_unique_id": "d6e3f8ffe22be51ff7df0880477577a9",
+      "customer_zip_code_prefix": "13065",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "da231380834f900e3fc3a958a1533a33",
+      "customer_unique_id": "e3626c985901df173504f3d285ac823f",
+      "customer_zip_code_prefix": "24937",
+      "customer_city": "marica",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "eb0e488592359ee385d18b209e4911b6",
+      "customer_unique_id": "69a67928e55cbef75ba434ab0a4ff540",
+      "customer_zip_code_prefix": "12060",
+      "customer_city": "taubate",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a10afcc34f66a704819e459a8f524ffa",
+      "customer_unique_id": "6a65df7b3e532c05f3b312bb7e77ff33",
+      "customer_zip_code_prefix": "37160",
+      "customer_city": "campos gerais",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "b0fdd38d459d6c7fc8118dd3ed73d096",
+      "customer_unique_id": "6b8f49efa9b867eb0643ce5cf91aea61",
+      "customer_zip_code_prefix": "36180",
+      "customer_city": "rio pomba",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "15de0ec010b2ebd460855dfffeaa9845",
+      "customer_unique_id": "edb762368abb7a40b070e821c3322a60",
+      "customer_zip_code_prefix": "39600",
+      "customer_city": "aracuai",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "2921205fc9fe78f1556eac1ebc0fcef3",
+      "customer_unique_id": "ad487bf153e34949be96341c6698cd66",
+      "customer_zip_code_prefix": "03978",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "bafd51862cb88bd42d499170c2ac35fd",
+      "customer_unique_id": "408aee96c75632a92e5079eee61da399",
+      "customer_zip_code_prefix": "22260",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "72121723bc54405da6fd53fda50dac24",
+      "customer_unique_id": "5b930155d89c36a3961cb875cf8ecf35",
+      "customer_zip_code_prefix": "05819",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "8300b253882166d54df794107d32f0bc",
+      "customer_unique_id": "a09a3b1eec6b18cc3e3235d93ceeed29",
+      "customer_zip_code_prefix": "01205",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b7efe309d1615673c7e5de5b6a7cac82",
+      "customer_unique_id": "f25d8575129b5291eaec45ee1fe4a60f",
+      "customer_zip_code_prefix": "37503",
+      "customer_city": "itajuba",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "01961d1b276640f460e6061e7f28873f",
+      "customer_unique_id": "60dce986762313a6e0b5d1ff0ecde379",
+      "customer_zip_code_prefix": "02936",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "82ede4a5f9432aca3513ee6ca3f162e1",
+      "customer_unique_id": "6316d662bf2427ba040e17b59e860600",
+      "customer_zip_code_prefix": "90460",
+      "customer_city": "porto alegre",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "6010134991a5c1a1d48ad3b34b1f3307",
+      "customer_unique_id": "891bc63d0e2d66187153168edc28a8e3",
+      "customer_zip_code_prefix": "38412",
+      "customer_city": "uberlandia",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "5aa74c879595083359ded75778c85a3b",
+      "customer_unique_id": "cc0472ed54d7ef34d66a4cad6bf2e666",
+      "customer_zip_code_prefix": "81935",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "92b8cf3a3401ec888202af5cbf218819",
+      "customer_unique_id": "e5e6951ea48de3bf57fbf84aacbe4299",
+      "customer_zip_code_prefix": "40290",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "c447c5e0a10dfabee87e3d41dc0250eb",
+      "customer_unique_id": "7a167e835e9a0aa46714fdce78a7ecb4",
+      "customer_zip_code_prefix": "13160",
+      "customer_city": "artur nogueira",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "dade98c46f47b797913babfbda567f24",
+      "customer_unique_id": "e1b59a2032b34097d0c1c8d320f40832",
+      "customer_zip_code_prefix": "30150",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "83ec2d588690ad4dffcd98fc9565478a",
+      "customer_unique_id": "497d7d98c6a7402c8014f15d15afbd5a",
+      "customer_zip_code_prefix": "02859",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1b6d9168534fafc4d2bab71ae7641bc9",
+      "customer_unique_id": "4c0dc4c1650460e296cf9e51ea06c993",
+      "customer_zip_code_prefix": "47850",
+      "customer_city": "luis eduardo magalhaes",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "9b393f101c2a58389bc8c804e560b284",
+      "customer_unique_id": "8b658cda92ee9a3972c756bd9069ef24",
+      "customer_zip_code_prefix": "49480",
+      "customer_city": "simao dias",
+      "customer_state": "SE"
+    },
+    {
+      "customer_id": "7714501cf5996832cd4c4b165876f8c5",
+      "customer_unique_id": "2dc40a711263d0661f2e1e4fe8983091",
+      "customer_zip_code_prefix": "03871",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "739b7ba21659b8da269022378fd86391",
+      "customer_unique_id": "f6f5fa8f4fd75fcf51e10181aa2ece4e",
+      "customer_zip_code_prefix": "27660",
+      "customer_city": "rio das flores",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "86a1b4e2bb98478774726fae917521e2",
+      "customer_unique_id": "a8d9996df2746151fe72bc5beca5ae24",
+      "customer_zip_code_prefix": "02461",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a4555d257db29ef5f838cec4101c5208",
+      "customer_unique_id": "f7be9bec658c62ab6240b44cd26c0b84",
+      "customer_zip_code_prefix": "80030",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "ac7e033c3e1a25cfb8b46c50134804e9",
+      "customer_unique_id": "98155f54fc6b0201c86091b19e295942",
+      "customer_zip_code_prefix": "29144",
+      "customer_city": "cariacica",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "be83655f09f037c4a80e2590e64e9777",
+      "customer_unique_id": "8f8ef959704b5639f47e6be89553f9ba",
+      "customer_zip_code_prefix": "15025",
+      "customer_city": "sao jose do rio preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c4acd09d0272bf794475310d5a14981f",
+      "customer_unique_id": "ba6f3f709c113bd3f20d316a0f0d0aa4",
+      "customer_zip_code_prefix": "07402",
+      "customer_city": "aruja",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "31916c2ef56e3981ee1aa02ce0bec4b2",
+      "customer_unique_id": "5033efbf8c4c2ca17bcb3a2fe3b5b9db",
+      "customer_zip_code_prefix": "06753",
+      "customer_city": "taboao da serra",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e24fceba7ac4b1b1cd1884f05ba68e9d",
+      "customer_unique_id": "7410c7ed56c93d4eee17a7b7b3a75b3e",
+      "customer_zip_code_prefix": "13056",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "caffbdf4d70c0457c26b7f2c62c1fa8a",
+      "customer_unique_id": "7a372481bc2f6b080c0c860d6836b39b",
+      "customer_zip_code_prefix": "37757",
+      "customer_city": "poco fundo",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "82750cc54b85f69aa3d33e87bcbfd55c",
+      "customer_unique_id": "8bd394096fe3c0b6536a35812de0f403",
+      "customer_zip_code_prefix": "15150",
+      "customer_city": "monte aprazivel",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "0ec522c4497afe657106a823242c5f16",
+      "customer_unique_id": "ed96c39e0968372baa4b1b00ff169dd0",
+      "customer_zip_code_prefix": "88104",
+      "customer_city": "sao jose",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "91ee1e782c3e581c09b679fbf19224ea",
+      "customer_unique_id": "80cd449260daad10832de001429d6908",
+      "customer_zip_code_prefix": "06385",
+      "customer_city": "carapicuiba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "14186c553b29f6df953ead9fff17bd4d",
+      "customer_unique_id": "35e9d2caa31b87cc3d1ad10d72271140",
+      "customer_zip_code_prefix": "07252",
+      "customer_city": "guarulhos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1790ea7644578180c232ae2249ee4486",
+      "customer_unique_id": "bbf65e7823171a84e70a495dd6c34ceb",
+      "customer_zip_code_prefix": "11030",
+      "customer_city": "santos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2988ca565aa083419bccc7de500e6365",
+      "customer_unique_id": "269c311c118f391dcfa4803a030a90ee",
+      "customer_zip_code_prefix": "13424",
+      "customer_city": "piracicaba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ca5c7d66da557d5c557b5bf6e1ef2eca",
+      "customer_unique_id": "7aacfddaea379541015b24732ed85ad4",
+      "customer_zip_code_prefix": "13213",
+      "customer_city": "jundiai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "953d151252d1305b272923cb0776a79b",
+      "customer_unique_id": "c8f4f0e903ec33304d2c7a5301a94c7e",
+      "customer_zip_code_prefix": "22753",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "a717d4cccf6200ea92a5047cb00364db",
+      "customer_unique_id": "9824bf31431205c6c2e87f32c0fd0258",
+      "customer_zip_code_prefix": "01547",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9a742779321ef50e42cabb09ea58bfe7",
+      "customer_unique_id": "203443313490c84f08aadead1dbde82f",
+      "customer_zip_code_prefix": "13042",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "94411d511cb2997df74f9984543492e9",
+      "customer_unique_id": "b77a6fda8d224e6c228f95918b1d0855",
+      "customer_zip_code_prefix": "13840",
+      "customer_city": "mogi-guacu",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "495a15eb160b6c85259f568b9042ef5d",
+      "customer_unique_id": "1a6518cb5f8ac63190d03072e48efcdd",
+      "customer_zip_code_prefix": "40296",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "b5ea961a84207096ad869de1b301bc22",
+      "customer_unique_id": "42c837a3d7df8cfa87de63fbc1aade2f",
+      "customer_zip_code_prefix": "08021",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "391e5723fbe91b2ed053106d5c3dd6fe",
+      "customer_unique_id": "5570e312bd641ceba38f678cf62ca055",
+      "customer_zip_code_prefix": "12710",
+      "customer_city": "cruzeiro",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d51f638a65200d003b9e510ff57352d5",
+      "customer_unique_id": "8c8268a2915979efa64b481617356861",
+      "customer_zip_code_prefix": "04641",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "092ad782532d523d228cc922f044ef7a",
+      "customer_unique_id": "9e663beb35e5b7bbe980b5768dbf0898",
+      "customer_zip_code_prefix": "19400",
+      "customer_city": "presidente venceslau",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a50ac73cc4bf43b142096a436514c282",
+      "customer_unique_id": "763d19266fad3c4720da38d5764b5317",
+      "customer_zip_code_prefix": "17211",
+      "customer_city": "jau",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9662a6e2918ac93d63f687e51219d027",
+      "customer_unique_id": "2444e57c718501efe5dcdcc6576f57c4",
+      "customer_zip_code_prefix": "17700",
+      "customer_city": "osvaldo cruz",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1f7d089d663f7a5be55536aa0a49bbbc",
+      "customer_unique_id": "a6d1eaa6d3f0a8f5440b3ba9d6331890",
+      "customer_zip_code_prefix": "96115",
+      "customer_city": "monte bonito",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "97e2d4f46c1eedca1005f8a981f906fc",
+      "customer_unique_id": "8483bc5a480ea8769823bd5e723afef6",
+      "customer_zip_code_prefix": "24472",
+      "customer_city": "sao goncalo",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "e91aaba52c45b2044c6dc4319af54a5c",
+      "customer_unique_id": "595e86ccb5e139b87f2585257597b82a",
+      "customer_zip_code_prefix": "13050",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1bd05d9a0031e8461d15550893d9b85a",
+      "customer_unique_id": "13abc50b97af7425b5066e405d7cd760",
+      "customer_zip_code_prefix": "07793",
+      "customer_city": "cajamar",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "0e240f6e253b7d7646700ce3b28fe413",
+      "customer_unique_id": "6d443b75cff956bb73dce7385033e266",
+      "customer_zip_code_prefix": "13215",
+      "customer_city": "jundiai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "734f7b3685cc131dd8f6843e53321d91",
+      "customer_unique_id": "1d08ccbcc1879346028fcb1d639a9e37",
+      "customer_zip_code_prefix": "87303",
+      "customer_city": "campo mourao",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "7017fa825bd6001972c6e406b05e6cb6",
+      "customer_unique_id": "29290cdbc0b7174a6f480487e2041430",
+      "customer_zip_code_prefix": "03024",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9bcdb996f5ba9d3b959e33b416825425",
+      "customer_unique_id": "d5e42c09b75303c5b3a170b72e8a21f0",
+      "customer_zip_code_prefix": "09434",
+      "customer_city": "ribeirao pires",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "38c97666e962d4fea7fd6a83e69f20cd",
+      "customer_unique_id": "b6108acc674ae5c99e29adc1047d1049",
+      "customer_zip_code_prefix": "59650",
+      "customer_city": "acu",
+      "customer_state": "RN"
+    },
+    {
+      "customer_id": "df4c766338ff657c085016f56ba362a5",
+      "customer_unique_id": "afb1904c9b0ca47a823192b156877374",
+      "customer_zip_code_prefix": "08710",
+      "customer_city": "mogi das cruzes",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ed06079dced62dbfd744b48a2dd8e789",
+      "customer_unique_id": "30918014dcdd61ccbeb79c2fd3bc8d6e",
+      "customer_zip_code_prefix": "41720",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "7723aefb1cc03ddd767e37438d62039e",
+      "customer_unique_id": "dc619431181a89321092789edd83fe91",
+      "customer_zip_code_prefix": "07941",
+      "customer_city": "francisco morato",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c2732a928751eaab8cb1e80e6d0a05a1",
+      "customer_unique_id": "e5f54c5adf3d924359f93f0285661e7b",
+      "customer_zip_code_prefix": "82560",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "02dc555ff9dbfd338f0206448408c8cf",
+      "customer_unique_id": "2fb1dd4f2ed092c36907a880bc0c77ec",
+      "customer_zip_code_prefix": "13031",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2424c00ea6127a5ec31e5141af0df386",
+      "customer_unique_id": "619afef63cac796174ed2a8a5ba9a7b1",
+      "customer_zip_code_prefix": "11950",
+      "customer_city": "cajati",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "21b90719d24eb01136a753197b79bb3b",
+      "customer_unique_id": "9121f592f90cedc51e357b735f9bdbb0",
+      "customer_zip_code_prefix": "09040",
+      "customer_city": "santo andre",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e2e2357a373755fe5504b59a4751ad44",
+      "customer_unique_id": "944c20afe3359df4c4a1f060b6c7c88e",
+      "customer_zip_code_prefix": "30870",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "0171c99239a82a0794fe3e4016a0e629",
+      "customer_unique_id": "c27c0dc7daf5a28528dbde632b120c11",
+      "customer_zip_code_prefix": "13573",
+      "customer_city": "sao carlos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "df0eade4c5dfac02b7554d2d4a86f422",
+      "customer_unique_id": "d11fadbe16c1187867708bf468944ee4",
+      "customer_zip_code_prefix": "13609",
+      "customer_city": "araras",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "059e416e49b3c93b9e222bd2f39f0ed1",
+      "customer_unique_id": "3eef62e7b4cc22b21cc054ca4a505ba8",
+      "customer_zip_code_prefix": "30210",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "98b8e49c0cf885f1da80403205b422a6",
+      "customer_unique_id": "7218da49ef6bca3a8d862b83e6112cf5",
+      "customer_zip_code_prefix": "14066",
+      "customer_city": "ribeirao preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2284564a4718c89d79019e76e9df4b54",
+      "customer_unique_id": "07304e464701f53015ce6d6b1378b6af",
+      "customer_zip_code_prefix": "95200",
+      "customer_city": "vacaria",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "818c378ba7cd2f369e62b855795e8392",
+      "customer_unique_id": "b2969db5acdbf95765a2bbdc2699e30f",
+      "customer_zip_code_prefix": "69010",
+      "customer_city": "manaus",
+      "customer_state": "AM"
+    },
+    {
+      "customer_id": "98e766a9ea72fd17df6d0a773c5bdb52",
+      "customer_unique_id": "c2e971c4b49f34cd0dd4c155c1d541a5",
+      "customer_zip_code_prefix": "13650",
+      "customer_city": "santa cruz das palmeiras",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "6a65b5d6d4f4c9dfda93798cf014ee47",
+      "customer_unique_id": "5b66137675c164a7df3b639bf1e86134",
+      "customer_zip_code_prefix": "03959",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "82c9ee00043a08853ffa97cf3cc9b289",
+      "customer_unique_id": "a886c71d8148ca0e5991123be2079145",
+      "customer_zip_code_prefix": "85630",
+      "customer_city": "eneas marques",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "5cd8eeeb16e8db00d36b21d29b616276",
+      "customer_unique_id": "112fe1722ea4543bebe60b77552b9dd4",
+      "customer_zip_code_prefix": "03640",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f9a232e21b669e5a1063711f040cd360",
+      "customer_unique_id": "5565d43d43220145dcdcde6cef348434",
+      "customer_zip_code_prefix": "59518",
+      "customer_city": "sao rafael",
+      "customer_state": "RN"
+    },
+    {
+      "customer_id": "08dc68ad9ab343289844fa36f6963b8f",
+      "customer_unique_id": "0de97ff655abfc142ba6fc83e86bf082",
+      "customer_zip_code_prefix": "15063",
+      "customer_city": "sao jose do rio preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "12aad5eb819f277ffb7fd13f3656a4d5",
+      "customer_unique_id": "6ad411d86c0f4dabae27f152fc1a5787",
+      "customer_zip_code_prefix": "22240",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "2db50dfe7ae7fcd6f6c1be67f24704cd",
+      "customer_unique_id": "334d0235ca6f2f09dd55804a26efe952",
+      "customer_zip_code_prefix": "85303",
+      "customer_city": "laranjeiras do sul",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "604117cb8b10acf6a4558e7ac8a17d7b",
+      "customer_unique_id": "dd4d20c4fb1f0f3706d0e1e66b049a3f",
+      "customer_zip_code_prefix": "05512",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d84fed1d60d32319a7006df034d24a34",
+      "customer_unique_id": "dd6430fc2abd9bac4519a73948937154",
+      "customer_zip_code_prefix": "03122",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "436bb7ba9296d93ab5e8eb0ead3b2bb6",
+      "customer_unique_id": "1d5eeeeaa1f95d8e8eddf7e4427f543b",
+      "customer_zip_code_prefix": "34600",
+      "customer_city": "sabara",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "d9195d0325ce43bed923ee3edd6547e4",
+      "customer_unique_id": "b9adc8737de57264a2899e33dbb78dc0",
+      "customer_zip_code_prefix": "04469",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e625d447d6605488f6e7b8bba3024e08",
+      "customer_unique_id": "0e3c753956e35026b965d9ac3590c5af",
+      "customer_zip_code_prefix": "28013",
+      "customer_city": "campos dos goytacazes",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "7e717f19f1be475d462d048552c7e0fe",
+      "customer_unique_id": "25ee64833b4517bbd910f6f981859626",
+      "customer_zip_code_prefix": "09683",
+      "customer_city": "sao bernardo do campo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7f4ca5e104cea64afdf3d68d84d4b520",
+      "customer_unique_id": "7a2dccc8809863ca2438039abc2ecf58",
+      "customer_zip_code_prefix": "35930",
+      "customer_city": "joao monlevade",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "33d55044ada18b94de8ae67b5d39b43c",
+      "customer_unique_id": "d075250e3b5439ee646c93cc79e164e3",
+      "customer_zip_code_prefix": "22041",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "34d1179b8485fd694eaeaf5ba3ec0664",
+      "customer_unique_id": "0512ef7a58b99718b43889612e947bce",
+      "customer_zip_code_prefix": "29102",
+      "customer_city": "vila velha",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "ff09fd7b29e7488a8d8a20badcd8befe",
+      "customer_unique_id": "8c21dd8c37144807c601f99f2a209dfb",
+      "customer_zip_code_prefix": "72587",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "6a294ec7a846579c0f959db8704e0d91",
+      "customer_unique_id": "9ba9cbeb0e65c0fc310bd985c4ad7a05",
+      "customer_zip_code_prefix": "99713",
+      "customer_city": "erechim",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "10ee14e89676c9f43e64a67cae62823b",
+      "customer_unique_id": "67172368edf401478f187d09180a1671",
+      "customer_zip_code_prefix": "54735",
+      "customer_city": "sao lourenco da mata",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "f068db01b58c44524e54a0a0315b6dc3",
+      "customer_unique_id": "7139d062a8bf1437539fa7bb236efc97",
+      "customer_zip_code_prefix": "30855",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "f8eebb1348f680433fe47d8ed5c595b3",
+      "customer_unique_id": "7f6b0883d50738296c75dba682da3a3c",
+      "customer_zip_code_prefix": "64053",
+      "customer_city": "teresina",
+      "customer_state": "PI"
+    },
+    {
+      "customer_id": "269241d3dcdfa33840108eff894f180c",
+      "customer_unique_id": "6602e7e0fd01e2fe3e09e73782847478",
+      "customer_zip_code_prefix": "26700",
+      "customer_city": "mendes",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "59ff2a7b48eecca51957c440128ea697",
+      "customer_unique_id": "99ff6f6a7510ff6b7d004a11098c5e5f",
+      "customer_zip_code_prefix": "85877",
+      "customer_city": "sao miguel do iguacu",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "efa4298ce90363aa0f3d29d4f49cdcf0",
+      "customer_unique_id": "492ff9ba61bfa86e0bd841ca197b788d",
+      "customer_zip_code_prefix": "81630",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "b78d867ad941805df6bc294c46c1f04a",
+      "customer_unique_id": "d0f64066b1e499611ce01edcc9eaa495",
+      "customer_zip_code_prefix": "05835",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "df0ec86a6c614ee79015aca7cb821316",
+      "customer_unique_id": "a2fd4291f10d19ae29da6126c6f08ad0",
+      "customer_zip_code_prefix": "14403",
+      "customer_city": "franca",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "30f851d3aa42ea5880019d1b5b8ce304",
+      "customer_unique_id": "61822b79a64d7d39a10d565b4ba64017",
+      "customer_zip_code_prefix": "35032",
+      "customer_city": "governador valadares",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "fb944ca3fae591b47729c008b3cb1aa4",
+      "customer_unique_id": "888187ceef448600ddb3020c3a4f4133",
+      "customer_zip_code_prefix": "19360",
+      "customer_city": "santo anastacio",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "96c128001eb80c129f9356e856f17446",
+      "customer_unique_id": "698ded466b27adf5e02289db9fb07765",
+      "customer_zip_code_prefix": "35490",
+      "customer_city": "entre rios de minas",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "7f3751bed6fa577d36ce3a74179e992a",
+      "customer_unique_id": "74fb95244fc51cd2b2ba1870c8b97aa1",
+      "customer_zip_code_prefix": "75084",
+      "customer_city": "anapolis",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "77ffb9a3ea5446ccfa121c32a4692029",
+      "customer_unique_id": "500e7eb862f666f1b2d9072ae9678e69",
+      "customer_zip_code_prefix": "02035",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5f8bdf6ba12ce75e7360ad82b17eaa03",
+      "customer_unique_id": "96f626c76bca2216aef93572361333b1",
+      "customer_zip_code_prefix": "88390",
+      "customer_city": "barra velha",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "9ce70b8dafe76524f3d5e5e68cbf29f5",
+      "customer_unique_id": "6edd9e4a22b7ab02db2a87f13bfd2d2a",
+      "customer_zip_code_prefix": "14093",
+      "customer_city": "ribeirao preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "053050ee241c66cf7b2c7d91926547bc",
+      "customer_unique_id": "30f1735f7cea347c2b5a9ece8353d6ef",
+      "customer_zip_code_prefix": "13423",
+      "customer_city": "piracicaba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4306191b03c176021796f003c6d66c11",
+      "customer_unique_id": "24c1bbbecb16d2be7ff3b7939afe7ecc",
+      "customer_zip_code_prefix": "02844",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "93bbd148ee409937dec05943e6c27573",
+      "customer_unique_id": "f158b6b76209320a440a4ecaf8f47aef",
+      "customer_zip_code_prefix": "31010",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "7bd91fc37caa0e8981ede1e43b09bb3b",
+      "customer_unique_id": "8dc8e61003ca132fb2b9800293e9cbb8",
+      "customer_zip_code_prefix": "21725",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "82e281923401bbece2a90eb6f90ffcc4",
+      "customer_unique_id": "616277cacac20fcdaeceb8b876c80d8b",
+      "customer_zip_code_prefix": "72220",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "54383e6aababa529019a76c722f0945c",
+      "customer_unique_id": "970bfe197225f8054e683079d1a771da",
+      "customer_zip_code_prefix": "12916",
+      "customer_city": "braganca paulista",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a24c81f5fecf3ffa0229b20a87ff1166",
+      "customer_unique_id": "69bd478104998670e8c4881bd3bc2cc1",
+      "customer_zip_code_prefix": "84062",
+      "customer_city": "ponta grossa",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "2a6fc1968c4a29c9c258bb1994afbc7f",
+      "customer_unique_id": "205a1c797b2c6e626d560900a3ebde6b",
+      "customer_zip_code_prefix": "27210",
+      "customer_city": "volta redonda",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "6c86de0c2e4fa95590515416bf98c3e9",
+      "customer_unique_id": "f66a163433ed427c034147689e9c3415",
+      "customer_zip_code_prefix": "93334",
+      "customer_city": "novo hamburgo",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "afd73acdd42405b032d0128e5e2f271a",
+      "customer_unique_id": "1dfd2a6a5da29b716d514aad237a2b09",
+      "customer_zip_code_prefix": "52041",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "fcab992f275f6be6560db89992f93701",
+      "customer_unique_id": "770be8981d9f2d66bc74ae7e96180caf",
+      "customer_zip_code_prefix": "66083",
+      "customer_city": "belem",
+      "customer_state": "PA"
+    },
+    {
+      "customer_id": "f8632d63578cbb03bf05ac11ece8b238",
+      "customer_unique_id": "69265054c8f3bbe54909219e9b2e6af7",
+      "customer_zip_code_prefix": "64077",
+      "customer_city": "teresina",
+      "customer_state": "PI"
+    },
+    {
+      "customer_id": "30ec61f9cd0da982b4905051e0faa785",
+      "customer_unique_id": "5b3619dbe8789d4d059f8e5725d77a13",
+      "customer_zip_code_prefix": "09220",
+      "customer_city": "santo andre",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2f38c3926fb8ba143f2741e9e7adc93f",
+      "customer_unique_id": "5179b7b48c149156cb51eddfaf06b712",
+      "customer_zip_code_prefix": "13020",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4a07364efc6beeb55df6dd72f15088a9",
+      "customer_unique_id": "1e87a5884d54659f918bece1cf475a30",
+      "customer_zip_code_prefix": "93226",
+      "customer_city": "sapucaia do sul",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "f1def85ade6e5b754d5f84a958fd48c2",
+      "customer_unique_id": "8c91e8afd08b46578668f58c6f28745b",
+      "customer_zip_code_prefix": "88034",
+      "customer_city": "florianopolis",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "8b9f55ee19f0356ba6b3f03485e6922d",
+      "customer_unique_id": "bc7b9e0d078c0c01f622b38cfcd7ee9c",
+      "customer_zip_code_prefix": "20521",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "6941bac1a71978b2d64de3e966331582",
+      "customer_unique_id": "ee2b763c56ab856bee0314f113462791",
+      "customer_zip_code_prefix": "31140",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "20899a98f69e29ac34d852719a64f431",
+      "customer_unique_id": "52832e2d43e2afc66377c52f26dacfc4",
+      "customer_zip_code_prefix": "98400",
+      "customer_city": "frederico westphalen",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "1f59c9e6b19ba3dad43015a93678f878",
+      "customer_unique_id": "60d3d1d1175afab5aef0ea91dc882669",
+      "customer_zip_code_prefix": "11704",
+      "customer_city": "praia grande",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "45f03f88bd8f121c974acbc79549be7c",
+      "customer_unique_id": "91c85345f4a64761cab837e0157488d4",
+      "customer_zip_code_prefix": "73801",
+      "customer_city": "formosa",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "790cbac97e71291719b52249d721519f",
+      "customer_unique_id": "fe612e4c139f4350d17f1b9f5cbbe3f0",
+      "customer_zip_code_prefix": "22750",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "6df3e1d2f32e019f4bad7640293ba4d3",
+      "customer_unique_id": "c1a9251508def21d0924f9eb2ed8d3bc",
+      "customer_zip_code_prefix": "14095",
+      "customer_city": "ribeirao preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c9eb9435ff687d924d0ea1741bd1a5a6",
+      "customer_unique_id": "0d5cc93aefe2e66255f969fdd179c8b5",
+      "customer_zip_code_prefix": "34000",
+      "customer_city": "nova lima",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "ff83b1b9ffb0f2f60273867bb26f671e",
+      "customer_unique_id": "e84ac1e802114860d63efeff52694d38",
+      "customer_zip_code_prefix": "35680",
+      "customer_city": "itauna",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "2f04d3db6495e1a45b6d8473469522a7",
+      "customer_unique_id": "d4720687c47a65b47afddb6086b1d100",
+      "customer_zip_code_prefix": "29101",
+      "customer_city": "vila velha",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "fd43bb238544ec8d68e39d4ced14da43",
+      "customer_unique_id": "9ed65d09d07d00e6c5ee661ad771b680",
+      "customer_zip_code_prefix": "13500",
+      "customer_city": "rio claro",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "72a06cb6380fb74e2ad5c3ec0347304b",
+      "customer_unique_id": "0c257341aa7ac67855772c6d70386a7b",
+      "customer_zip_code_prefix": "56306",
+      "customer_city": "petrolina",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "5b97e86cf344fc8159321fe9a84dbef9",
+      "customer_unique_id": "a9e6d0d21cc9aaaf243efcb3251a953b",
+      "customer_zip_code_prefix": "02404",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5323a8b4980e72ece631b3f3e77642a5",
+      "customer_unique_id": "c11e03f932a26afd062d3916ae0c85fc",
+      "customer_zip_code_prefix": "03557",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "adad0151d1c1f4c056b59dd6f9146d58",
+      "customer_unique_id": "95fc0e6f6939f521e44a588ff18eacb9",
+      "customer_zip_code_prefix": "12960",
+      "customer_city": "nazare paulista",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4d9205387c3f51e4de2547ed1ba62a52",
+      "customer_unique_id": "72cca764d90d1bca6be6ab9ab34d3cd6",
+      "customer_zip_code_prefix": "25961",
+      "customer_city": "teresopolis",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "4407dddca7b3871ab10fc818835140a5",
+      "customer_unique_id": "187fd255c185720c740bbcd1efaa5714",
+      "customer_zip_code_prefix": "05590",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9cb64d5848fb5911adb3b50bacb0b051",
+      "customer_unique_id": "1990af267e5300ecf794b03e463b87b2",
+      "customer_zip_code_prefix": "71505",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "a7f39661552152d1c00359ad2fb5fb48",
+      "customer_unique_id": "1b6d1a3328b7a0a981e184cfa7f79fcd",
+      "customer_zip_code_prefix": "95702",
+      "customer_city": "bento goncalves",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "36cf561d6c23f010a6944f0908ee6bdc",
+      "customer_unique_id": "4c238e06836176bcacf75f445cd4876b",
+      "customer_zip_code_prefix": "89500",
+      "customer_city": "cacador",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "abb5f1e317829843b87cefa88f6bfa08",
+      "customer_unique_id": "574bbaf52ff075f495bf66c24bbdcb92",
+      "customer_zip_code_prefix": "07012",
+      "customer_city": "guarulhos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f1497d68a89361282297041502917ad9",
+      "customer_unique_id": "4c116f8ddec984371284ab7bc860001a",
+      "customer_zip_code_prefix": "79500",
+      "customer_city": "paranaiba",
+      "customer_state": "MS"
+    },
+    {
+      "customer_id": "df221f459bbece19d08e7a78db54b308",
+      "customer_unique_id": "b051093d307f2181aaf8a94f73853958",
+      "customer_zip_code_prefix": "04005",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "4740044a9390cc45b2c213e8714129e7",
+      "customer_unique_id": "08f7cf00ed9ff3e0a08fc136ec272974",
+      "customer_zip_code_prefix": "71900",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "b0adfd770ceda84fe1bb05e724cccea1",
+      "customer_unique_id": "84948505177126fc3996e9f1ef83e631",
+      "customer_zip_code_prefix": "85040",
+      "customer_city": "guarapuava",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "10f6413b5b1071b6b46c72c05df6f4d6",
+      "customer_unique_id": "baefaec72794d54a0aeaf7bb6203704b",
+      "customer_zip_code_prefix": "13451",
+      "customer_city": "santa barbara d'oeste",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "92870209c9c8b251ee171e1a7362ae57",
+      "customer_unique_id": "f427987793d5f8ba8a928af16674820b",
+      "customer_zip_code_prefix": "04853",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5b46a0d983eec8c97363bea78d4a69dd",
+      "customer_unique_id": "8bab3162259edfaadd1ea2e1fe7f58dc",
+      "customer_zip_code_prefix": "31565",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "0c2454abafe19b2fed0ffb128f23aa63",
+      "customer_unique_id": "9b4f9870718fc9f864d7d5494d91f477",
+      "customer_zip_code_prefix": "22611",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "0dcb15a53acff7313554506cdf66b6ae",
+      "customer_unique_id": "473c779638bdbefee9d8b81d441b8bda",
+      "customer_zip_code_prefix": "12490",
+      "customer_city": "sao bento do sapucai",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c1affa46f9f3b514555259049a0307b9",
+      "customer_unique_id": "12ab9334b1240d6d037f2b0102a49571",
+      "customer_zip_code_prefix": "38050",
+      "customer_city": "uberaba",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "1e03a2aa5714007700c8e727849cf123",
+      "customer_unique_id": "54a2d9cbeb08a11268085529cfe2524f",
+      "customer_zip_code_prefix": "60440",
+      "customer_city": "fortaleza",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "58d54b1ff5f21bb5fe6928646949ff4c",
+      "customer_unique_id": "8adff52976579b096284ce43e65d6160",
+      "customer_zip_code_prefix": "25040",
+      "customer_city": "duque de caxias",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "6867289e8e6ebb7d6ccc25ab8e8f30df",
+      "customer_unique_id": "adc5def00980baefc876eb8023fb053d",
+      "customer_zip_code_prefix": "05468",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "17635f40f800086f9e8990bd43d9aee7",
+      "customer_unique_id": "311095a4ee35aef6817083718f97e1c4",
+      "customer_zip_code_prefix": "05001",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7fb62e47282b83f023cf1fef8d8309c9",
+      "customer_unique_id": "48f2f72862e37acc97f50b4484ee2af4",
+      "customer_zip_code_prefix": "04319",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "93ada7a24817edda9f4ab998fa823d16",
+      "customer_unique_id": "cd148470c375939669971e8a032b16b4",
+      "customer_zip_code_prefix": "14091",
+      "customer_city": "ribeirao preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "95c3787dd85f9d218c94a47d6a9fd288",
+      "customer_unique_id": "54795167137a9242b5f13793c78f99aa",
+      "customer_zip_code_prefix": "81020",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "765eefa1f38830e39b90cd18cf60a11d",
+      "customer_unique_id": "9bb1e05a18492dfc74d3d44490ac8547",
+      "customer_zip_code_prefix": "15081",
+      "customer_city": "sao jose do rio preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ebf46ff530343a129926adc1f831dea4",
+      "customer_unique_id": "0ee57f62666561b72f2ceacad0230cbf",
+      "customer_zip_code_prefix": "09530",
+      "customer_city": "sao caetano do sul",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e01d5f8990870a514c5a86cce2de155e",
+      "customer_unique_id": "d5f2fa89cdc594e8ea58a0c630a95c65",
+      "customer_zip_code_prefix": "13033",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "61999ea0577a957d34dfa9728c1ba783",
+      "customer_unique_id": "7abf56cce374378793ed6118bb4eb9d9",
+      "customer_zip_code_prefix": "89770",
+      "customer_city": "seara",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "05eed8fdd7dd068fc2b7c073fe3762c7",
+      "customer_unique_id": "5c77c31e6a63b5d3366d4b514743f145",
+      "customer_zip_code_prefix": "92410",
+      "customer_city": "canoas",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "ee3dd5769faf8ff6cde4f3120f191d4f",
+      "customer_unique_id": "87d97bfaa311b3e3911a709d8be1c7b9",
+      "customer_zip_code_prefix": "86045",
+      "customer_city": "londrina",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "c1721aef018416169d2775808130c68a",
+      "customer_unique_id": "5e11d75692add978f3a35d2ce9dee416",
+      "customer_zip_code_prefix": "13185",
+      "customer_city": "hortolandia",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e3a4128a53cbd4ff83c47fdfcad702f6",
+      "customer_unique_id": "744d867e8a1423f736e0ca88f9f3fc23",
+      "customer_zip_code_prefix": "30170",
+      "customer_city": "belo horizonte",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "9289d8bcd95805bc1ac27c949a99da98",
+      "customer_unique_id": "ec8aaeb3869352e348097f26f4c49ee3",
+      "customer_zip_code_prefix": "60864",
+      "customer_city": "fortaleza",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "54dcf06632be05abeb6ed726b761c022",
+      "customer_unique_id": "297fba4fefb787db6b29178b7622e0a4",
+      "customer_zip_code_prefix": "08710",
+      "customer_city": "mogi das cruzes",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e7b72a7e6f6364b5ff0830ef7ee799e4",
+      "customer_unique_id": "f67f3c9e6a9c9ceff20b4a5700baeb53",
+      "customer_zip_code_prefix": "35690",
+      "customer_city": "florestal",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "16113da7eb5959b1085b146216d09bca",
+      "customer_unique_id": "2268a3851575e0ab1a7578c25eab79c1",
+      "customer_zip_code_prefix": "29650",
+      "customer_city": "santa teresa",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "3d86355baeb91ee332daa6a7299b4280",
+      "customer_unique_id": "f60fe3cb5de099b3055c4cefada6c1c7",
+      "customer_zip_code_prefix": "04542",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "3f931d144d542e7e7ca9fa5aaefdc28f",
+      "customer_unique_id": "1df2e75b69db2b96a79542957c763bd4",
+      "customer_zip_code_prefix": "25685",
+      "customer_city": "petropolis",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "0b59665de8b9b2f0a3dd51fd1466300a",
+      "customer_unique_id": "7dc0dfe8b96d050f7189970017a693e8",
+      "customer_zip_code_prefix": "11430",
+      "customer_city": "guaruja",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9229b64a5b32e5a03c5f13463f2e256f",
+      "customer_unique_id": "450afb6ff577e71b561b1aaf4072c8d2",
+      "customer_zip_code_prefix": "07600",
+      "customer_city": "mairipora",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f83083fcbc51d12f8279b5713c2d4b4d",
+      "customer_unique_id": "0465f164e35aba70f70e911b252513a9",
+      "customer_zip_code_prefix": "77807",
+      "customer_city": "araguaina",
+      "customer_state": "TO"
+    },
+    {
+      "customer_id": "d3a6b2cfce40a4817ca0224808197e58",
+      "customer_unique_id": "514f2a78d07928478ac9212b21b7acbc",
+      "customer_zip_code_prefix": "11671",
+      "customer_city": "caraguatatuba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "282fbce48e4d2077aad602dd125c9225",
+      "customer_unique_id": "0ceb502fc33a2ad327b08288c5310e2e",
+      "customer_zip_code_prefix": "29134",
+      "customer_city": "viana",
+      "customer_state": "ES"
+    },
+    {
+      "customer_id": "3bcd26c92459f7ba8e0c6fd3e15dca06",
+      "customer_unique_id": "75cb100fdf544ec67bcfc2a771551ac0",
+      "customer_zip_code_prefix": "11420",
+      "customer_city": "guaruja",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "78ff86215b532fdca282b2530c7c2de7",
+      "customer_unique_id": "137d09ae9e41e9c1035cdfde4ab2925a",
+      "customer_zip_code_prefix": "07434",
+      "customer_city": "aruja",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b83e8501d86fac2f64fe681076e8fe01",
+      "customer_unique_id": "30823f04e0dd2001b64a678dbf86a949",
+      "customer_zip_code_prefix": "07197",
+      "customer_city": "guarulhos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f9212cd382c1a1ff756884fba22217af",
+      "customer_unique_id": "4756cdfaa2f859fb9459ce92f4ae1ac2",
+      "customer_zip_code_prefix": "96503",
+      "customer_city": "cachoeira do sul",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "69f774928b3541289743181082f07ea7",
+      "customer_unique_id": "215f5dec9071a9a69ce68c5abb45fe6f",
+      "customer_zip_code_prefix": "88960",
+      "customer_city": "sombrio",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "800ae98df618c84cf1dae67ea96644c5",
+      "customer_unique_id": "a7941a8ddbfe8fde0bd23ae272484043",
+      "customer_zip_code_prefix": "26381",
+      "customer_city": "queimados",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "770d6e5d00352cbaef765742ab1ca211",
+      "customer_unique_id": "81978a4296d6dfda023d617d7695a9f5",
+      "customer_zip_code_prefix": "11055",
+      "customer_city": "santos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9384cf5d0f851996fe73d99440add186",
+      "customer_unique_id": "cad23192ddc7d98303b035f2a0151673",
+      "customer_zip_code_prefix": "02968",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "2304a16c6f87e1596b00b5bfedf72fba",
+      "customer_unique_id": "c41b29a1f1a375636331f2cec739bc34",
+      "customer_zip_code_prefix": "78035",
+      "customer_city": "cuiaba",
+      "customer_state": "MT"
+    },
+    {
+      "customer_id": "bf9a4770691ff9b2ddb07f4beb77d4ad",
+      "customer_unique_id": "95a3dcd03d8086e8510d9fe16f875ec7",
+      "customer_zip_code_prefix": "76105",
+      "customer_city": "firminopolis",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "c735eb0078030fe24d1ab1390468c19d",
+      "customer_unique_id": "127f0ff2f4e52925f03388b3937c09b6",
+      "customer_zip_code_prefix": "06414",
+      "customer_city": "barueri",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "784c48fe06146504e45dbeb7601142ac",
+      "customer_unique_id": "83aafc33dbc4dec03dfe9318c298d552",
+      "customer_zip_code_prefix": "03727",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "643851ccb6d55c6d549393aac4aaa4b2",
+      "customer_unique_id": "24c3223c7a70060b70168a0d8594c8a7",
+      "customer_zip_code_prefix": "02962",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "a072679ac4ac4d56f1aaff9e763836ed",
+      "customer_unique_id": "d632eddd34f00aa9d19613ba9cef6294",
+      "customer_zip_code_prefix": "73060",
+      "customer_city": "brasilia",
+      "customer_state": "DF"
+    },
+    {
+      "customer_id": "ec126b0b2593214b75ec14893b15d9e5",
+      "customer_unique_id": "78f3a4a5fd7af366fb49942756be9a1d",
+      "customer_zip_code_prefix": "89300",
+      "customer_city": "mafra",
+      "customer_state": "SC"
+    },
+    {
+      "customer_id": "b928a0080b89749b0b35f574ec9975a9",
+      "customer_unique_id": "40eeaec8ded23f98865c1ebdb041f6ea",
+      "customer_zip_code_prefix": "06216",
+      "customer_city": "osasco",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e5f5462d1fc4d04da9427f0ef274ec32",
+      "customer_unique_id": "640e495d067507f00505a6faf48e527f",
+      "customer_zip_code_prefix": "08490",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "59f8f1c3c80bd5f4c57ffbcb291c0307",
+      "customer_unique_id": "778245e76882be06eb951d90c0927bf1",
+      "customer_zip_code_prefix": "06170",
+      "customer_city": "osasco",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7ba8bdd359b397be54d6e280b75b0987",
+      "customer_unique_id": "9b03f2721fb73962781bae9322b0c071",
+      "customer_zip_code_prefix": "35650",
+      "customer_city": "pitangui",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "39794761aa663d624636cdc242f1950f",
+      "customer_unique_id": "057583d44728a47f6f223414b7e6cc83",
+      "customer_zip_code_prefix": "11730",
+      "customer_city": "mongagua",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "abdaafe64479e307e9ee94472e1a77ee",
+      "customer_unique_id": "5f3c00815858edfb034def7fcccb098d",
+      "customer_zip_code_prefix": "08771",
+      "customer_city": "mogi das cruzes",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "48162cf58a63fec5ad05f501a6726a35",
+      "customer_unique_id": "81c2c1ea07891c508d676e0a9546fb50",
+      "customer_zip_code_prefix": "12327",
+      "customer_city": "jacarei",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "0b7a30ba373aeb55cf28add5b5477956",
+      "customer_unique_id": "8c8173e547e020f411aa55b2fceed861",
+      "customer_zip_code_prefix": "87145",
+      "customer_city": "paicandu",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "2ef522c87ac1508af9b31a67f36d4f3b",
+      "customer_unique_id": "ca16b60eec34dd3ad011825ff421add5",
+      "customer_zip_code_prefix": "11624",
+      "customer_city": "sao sebastiao",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b9133ddeb2aa090e1ec0b645f1a2e9a0",
+      "customer_unique_id": "01413c132b54b9b7dfadc2ee71ef78c8",
+      "customer_zip_code_prefix": "55370",
+      "customer_city": "sao bento do una",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "ff6b440b2465bfaef05c675efb48cd15",
+      "customer_unique_id": "e38a27b979a552e019e297ecc22dc67b",
+      "customer_zip_code_prefix": "98860",
+      "customer_city": "eugenio de castro",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "9113d7df5ef31cbc1cea9dec01e132c1",
+      "customer_unique_id": "b39a84ce277d7ca095b2072bfc2dedc0",
+      "customer_zip_code_prefix": "41515",
+      "customer_city": "salvador",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "661ab54307d752dcc15fd85d731c0999",
+      "customer_unique_id": "a10c0d1e68e919e3d91ed940a0ba6aed",
+      "customer_zip_code_prefix": "20751",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "3f7029d9b98a47370cd5f3a97adcbccd",
+      "customer_unique_id": "5894d202cc869b4ec460fce3c6ed8cb5",
+      "customer_zip_code_prefix": "05538",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b7fefe142962b04fa4d97b8bec20f8a1",
+      "customer_unique_id": "9ef4905006f939a993f4794df18564c7",
+      "customer_zip_code_prefix": "64056",
+      "customer_city": "teresina",
+      "customer_state": "PI"
+    },
+    {
+      "customer_id": "0d7da1d5507a67dbb512b53744e775e9",
+      "customer_unique_id": "a5ba329297100ea689fa263768b35b8b",
+      "customer_zip_code_prefix": "95020",
+      "customer_city": "caxias do sul",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "33ecb8be5f6e1620440c60711fc34c02",
+      "customer_unique_id": "2c07381b6d9aef0d1624dd670ec70bee",
+      "customer_zip_code_prefix": "05544",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c7f397d8574d2a4a48fcaa7d6cd7a0a7",
+      "customer_unique_id": "e99bcd86a7d27f3c7eb57ca29ed9f831",
+      "customer_zip_code_prefix": "08683",
+      "customer_city": "suzano",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "cb38d00c9e5573f32758d4d3dfa382ab",
+      "customer_unique_id": "2dec450164b26f0f45ccbee550cd9091",
+      "customer_zip_code_prefix": "05363",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "99750744559bca1f62c527b1a7781167",
+      "customer_unique_id": "a662a415dbbb5a154b3d38aa4fc86e57",
+      "customer_zip_code_prefix": "23042",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "d2a592f7064d3ef0f34bd7a8d95e4458",
+      "customer_unique_id": "54038fdafde7c49533a306f961281d9c",
+      "customer_zip_code_prefix": "24350",
+      "customer_city": "niteroi",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "847401f6c0587e1f78ac1104e3879cb2",
+      "customer_unique_id": "5854a3b6b55a5a77abc18d59772cc3bc",
+      "customer_zip_code_prefix": "13040",
+      "customer_city": "campinas",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "9200809926659b3ce4e213bee21c889c",
+      "customer_unique_id": "cb643654a9fa39dd79bd173df126e304",
+      "customer_zip_code_prefix": "17021",
+      "customer_city": "bauru",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "94747b8a0c77eb8947fecdfa5b717435",
+      "customer_unique_id": "81720bfb69887fe95390723af9748e9f",
+      "customer_zip_code_prefix": "22780",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "22b3090d10a556a6c2e9ad753161ef14",
+      "customer_unique_id": "b80c1a7b76e8104245be223374df5fd9",
+      "customer_zip_code_prefix": "05361",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1aef425f81d7df80fbd462da5aef53f4",
+      "customer_unique_id": "5221426e476019d482465b4319d8e8b6",
+      "customer_zip_code_prefix": "02120",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "de10ff4100545d244951898150f9aad1",
+      "customer_unique_id": "64aa56502b9ea3886fb356a259434201",
+      "customer_zip_code_prefix": "73801",
+      "customer_city": "formosa",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "907abd9d16df0ca30fc8c855031da045",
+      "customer_unique_id": "e7122d936e3c5028c45df3228671cda9",
+      "customer_zip_code_prefix": "95670",
+      "customer_city": "gramado",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "a3a29adf6701f67bcd871855b7a739da",
+      "customer_unique_id": "5c47a11698cdcede9a8b2335e5a71d9f",
+      "customer_zip_code_prefix": "18010",
+      "customer_city": "sorocaba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "059f60d3b37627f51e73eec500dfa1a8",
+      "customer_unique_id": "db634985638ec4b6abf8734d7adde1ab",
+      "customer_zip_code_prefix": "82800",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "f52cd6ef242b7b7a48f5823b7dbb5758",
+      "customer_unique_id": "c6f8e1db66045b7e49203b47b5ce816f",
+      "customer_zip_code_prefix": "59082",
+      "customer_city": "natal",
+      "customer_state": "RN"
+    },
+    {
+      "customer_id": "b6ab7cabd5b094d098e1a1557a6d3f0d",
+      "customer_unique_id": "a2325193ac2e95b805642e3100f80af3",
+      "customer_zip_code_prefix": "11630",
+      "customer_city": "ilhabela",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f9c989b75558c119a7ce8e9f3c2b8f45",
+      "customer_unique_id": "ce13190d9ef1e855dc50ecea9a1ef809",
+      "customer_zip_code_prefix": "22790",
+      "customer_city": "rio de janeiro",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "cf1ec2659f4b1f34f858a0c25e1d5d1a",
+      "customer_unique_id": "592134387e7f13de6a9e38eb7d412b3d",
+      "customer_zip_code_prefix": "59151",
+      "customer_city": "parnamirim",
+      "customer_state": "RN"
+    },
+    {
+      "customer_id": "4951ae40c746cbd07eecef33fc053e89",
+      "customer_unique_id": "e18e1db417f0bc97f9065c4aeae3f9d3",
+      "customer_zip_code_prefix": "46500",
+      "customer_city": "macaubas",
+      "customer_state": "BA"
+    },
+    {
+      "customer_id": "21087ff65fd587817c856257e50f2840",
+      "customer_unique_id": "3c8d75c7b0acfda04e92d3dca43ccee7",
+      "customer_zip_code_prefix": "14711",
+      "customer_city": "bebedouro",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d2d1149622911b7c1702c20c92b8ed38",
+      "customer_unique_id": "10674cc49bd68773d186d496d8ed071d",
+      "customer_zip_code_prefix": "15063",
+      "customer_city": "sao jose do rio preto",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "d9110683c7a282144e9fc97660026a28",
+      "customer_unique_id": "5cbfdb85ec130898108b32c50d619c39",
+      "customer_zip_code_prefix": "74980",
+      "customer_city": "aparecida de goiania",
+      "customer_state": "GO"
+    },
+    {
+      "customer_id": "e98998055b4804137a020830903f93f2",
+      "customer_unique_id": "e097d846931763789c3fd00b27f3c325",
+      "customer_zip_code_prefix": "03057",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "f6c6d3e1e20969a5eed982163f959719",
+      "customer_unique_id": "fb354969e06f2093c0083cbfbb91864e",
+      "customer_zip_code_prefix": "01521",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "330786b82d1da4f900da3f8124a9f4f0",
+      "customer_unique_id": "ff2331f4155cedbbbca83885595b1208",
+      "customer_zip_code_prefix": "06950",
+      "customer_city": "juquitiba",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "35de8ab44ecc9a65225a5ef51294d204",
+      "customer_unique_id": "3011394a1b8d1b04e425dd5dc77cbaaf",
+      "customer_zip_code_prefix": "09616",
+      "customer_city": "sao bernardo do campo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "da37711b17efd5f2539e8196ab215f04",
+      "customer_unique_id": "5f2971f9805e3ccb030226e30c8e8390",
+      "customer_zip_code_prefix": "04313",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "6fb4f2354f36e554ac80141e9128f528",
+      "customer_unique_id": "3cc6f2e1b9199837fabb35ff4bf24884",
+      "customer_zip_code_prefix": "99043",
+      "customer_city": "passo fundo",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "6928be51d9496f1aab5da8f15a21aba6",
+      "customer_unique_id": "6667649dc575c65058507349be078d4f",
+      "customer_zip_code_prefix": "13630",
+      "customer_city": "pirassununga",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "eabf770240659f7a6d09b11f12f10f89",
+      "customer_unique_id": "065b9e6198f11dbdf7fc1250f9e08afc",
+      "customer_zip_code_prefix": "19905",
+      "customer_city": "ourinhos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "184e0c2cfc746789643521df0e9ff904",
+      "customer_unique_id": "c64ede6d0ae8901b1b6fb03528c1b7e6",
+      "customer_zip_code_prefix": "68660",
+      "customer_city": "sao miguel do guama",
+      "customer_state": "PA"
+    },
+    {
+      "customer_id": "c156d63bdfce1d456bd43cf1c4dadfca",
+      "customer_unique_id": "e5cf9da72b751849b7b217f7a943d0fa",
+      "customer_zip_code_prefix": "09060",
+      "customer_city": "santo andre",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "b7c889215de76857c7967c1011125d2d",
+      "customer_unique_id": "522e244a96d13876c5bac4985a8d5075",
+      "customer_zip_code_prefix": "82410",
+      "customer_city": "curitiba",
+      "customer_state": "PR"
+    },
+    {
+      "customer_id": "30c96385d694acb8aa2dc0df1770120b",
+      "customer_unique_id": "b96d6a178adbabf269fd843b37327798",
+      "customer_zip_code_prefix": "26112",
+      "customer_city": "belford roxo",
+      "customer_state": "RJ"
+    },
+    {
+      "customer_id": "a1b5ca506b592bb72d4caadcbfe71385",
+      "customer_unique_id": "c811311629fd3d76f5ca5eeb2abfa7e8",
+      "customer_zip_code_prefix": "17511",
+      "customer_city": "marilia",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "be631308cb609ff74d0e0fb54815e18c",
+      "customer_unique_id": "1c137fe37df712015f6488edafe8ece4",
+      "customer_zip_code_prefix": "36255",
+      "customer_city": "aracitaba",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "5eef6cce1f34954c9e7004332388ccc7",
+      "customer_unique_id": "5a1680640123fc80e801301a2fb57395",
+      "customer_zip_code_prefix": "11045",
+      "customer_city": "santos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "821a7275a08f32975caceff2e08ea262",
+      "customer_unique_id": "046470763123d3d6364f89095b4e47ab",
+      "customer_zip_code_prefix": "05734",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "c6ece8a5137f3c9c3a3a12302a19a2ac",
+      "customer_unique_id": "aaf22868003377e859049dcf5f0b3fdf",
+      "customer_zip_code_prefix": "01323",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e5ed7280cd1a3ac2ba29fd6650d8867c",
+      "customer_unique_id": "206e64e8af2633a2ebe158a7fcb860db",
+      "customer_zip_code_prefix": "08560",
+      "customer_city": "poa",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "0a7db3996b88954c7aa763b5dd621d5b",
+      "customer_unique_id": "15637b62dfa4c5a9df846b22beef0994",
+      "customer_zip_code_prefix": "52090",
+      "customer_city": "recife",
+      "customer_state": "PE"
+    },
+    {
+      "customer_id": "935993f47af1ed7d0715c26b686341c5",
+      "customer_unique_id": "4452b8ef472646c4cc042cb31a291f3b",
+      "customer_zip_code_prefix": "12236",
+      "customer_city": "sao jose dos campos",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "592b8900e0e8325027d885e6d30d0283",
+      "customer_unique_id": "57c2cfb4a80b13ed19b5fb258d29c19d",
+      "customer_zip_code_prefix": "15720",
+      "customer_city": "palmeira d'oeste",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "ffa6d90c36a9c7004692ca50761c69d6",
+      "customer_unique_id": "874c93d867b18eb09a5e2f071ee89458",
+      "customer_zip_code_prefix": "13140",
+      "customer_city": "paulinia",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "1ed0c832c2dd99570a59260e71768bdf",
+      "customer_unique_id": "82d46759af0369aad49084bacf85a6c3",
+      "customer_zip_code_prefix": "37610",
+      "customer_city": "bom repouso",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "27b9b32173455ef32167540451749d0b",
+      "customer_unique_id": "277490f0d435b602fe4475d4b89e9181",
+      "customer_zip_code_prefix": "06727",
+      "customer_city": "cotia",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "be842c57a8c5a62e9585dd72f22b6338",
+      "customer_unique_id": "ca186065de6e2d01cfc99763e6d62048",
+      "customer_zip_code_prefix": "99150",
+      "customer_city": "marau",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "f255d679c7c86c24ef4861320d5b7675",
+      "customer_unique_id": "d111b06b6f3a2add0d2241325f65b5ca",
+      "customer_zip_code_prefix": "13500",
+      "customer_city": "rio claro",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "14308d2303a3e2bdf4939b86c46d2679",
+      "customer_unique_id": "e7f8760e2bbd2f1986bebd99596c088e",
+      "customer_zip_code_prefix": "66033",
+      "customer_city": "belem",
+      "customer_state": "PA"
+    },
+    {
+      "customer_id": "f5a0b560f9e9427792a88bec97710212",
+      "customer_unique_id": "b3e53d18a997f27a3ffd16da497eaf58",
+      "customer_zip_code_prefix": "07790",
+      "customer_city": "cajamar",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "7fe2e80252a9ea476f950ae8f85b0f8f",
+      "customer_unique_id": "4b5820135d360a45552b5163835b1d89",
+      "customer_zip_code_prefix": "35500",
+      "customer_city": "divinopolis",
+      "customer_state": "MG"
+    },
+    {
+      "customer_id": "17ddf5dd5d51696bb3d7c6291687be6f",
+      "customer_unique_id": "1a29b476fee25c95fbafc67c5ac95cf8",
+      "customer_zip_code_prefix": "03937",
+      "customer_city": "sao paulo",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "e7b71a9017aa05c9a7fd292d714858e8",
+      "customer_unique_id": "d52a67c98be1cf6a5c84435bd38d095d",
+      "customer_zip_code_prefix": "06764",
+      "customer_city": "taboao da serra",
+      "customer_state": "SP"
+    },
+    {
+      "customer_id": "5e28dfe12db7fb50a4b2f691faecea5e",
+      "customer_unique_id": "e9f50caf99f032f0bf3c55141f019d99",
+      "customer_zip_code_prefix": "60115",
+      "customer_city": "fortaleza",
+      "customer_state": "CE"
+    },
+    {
+      "customer_id": "56b18e2166679b8a959d72dd06da27f9",
+      "customer_unique_id": "73c2643a0a458b49f58cea58833b192e",
+      "customer_zip_code_prefix": "92120",
+      "customer_city": "canoas",
+      "customer_state": "RS"
+    },
+    {
+      "customer_id": "274fa6071e5e17fe303b9748641082c8",
+      "customer_unique_id": "84732c5050c01db9b23e19ba39899398",
+      "customer_zip_code_prefix": "06703",
+      "customer_city": "cotia",
+      "customer_state": "SP"
+    }
+  ]
+}

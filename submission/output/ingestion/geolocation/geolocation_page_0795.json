@@ -1,0 +1,5817 @@
+{
+  "endpoint": "geolocation",
+  "page": 795,
+  "record_count": 830,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53558223426419",
+      "geolocation_lng": "-47.3459951638798",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.775490338430547",
+      "geolocation_lng": "-47.61915452750644",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.56350767708539",
+      "geolocation_lng": "-47.332960895895965",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.288653612135748",
+      "geolocation_lng": "-46.39936882065889",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53931475044332",
+      "geolocation_lng": "-47.35035556793424",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541242317790989",
+      "geolocation_lng": "-47.34394886747644",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532443051907165",
+      "geolocation_lng": "-47.345189112960924",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.5378038928403",
+      "geolocation_lng": "-47.34461270672606",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.545188725616102",
+      "geolocation_lng": "-47.31839203434262",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.542437725229375",
+      "geolocation_lng": "-47.32298010935426",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.26063939163882",
+      "geolocation_lng": "-46.897058288803606",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.536664492561695",
+      "geolocation_lng": "-47.319999358205465",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.557000282795649",
+      "geolocation_lng": "-47.342196428036075",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.530517339831082",
+      "geolocation_lng": "-47.33449070227531",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532124940331206",
+      "geolocation_lng": "-47.34112048404406",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.522718339335285",
+      "geolocation_lng": "-47.35115655054413",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.529357875382301",
+      "geolocation_lng": "-47.32093864432454",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038575553598275",
+      "geolocation_lng": "-46.7681574936608",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.769974529154144",
+      "geolocation_lng": "-47.61522430687493",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77050682303307",
+      "geolocation_lng": "-47.610297624706696",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036949968293953",
+      "geolocation_lng": "-46.77048466672255",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.544797337943685",
+      "geolocation_lng": "-47.327561070105055",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54771065667379",
+      "geolocation_lng": "-47.340419898695814",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532765186796647",
+      "geolocation_lng": "-47.34706831626176",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.39954720649338",
+      "geolocation_lng": "-46.317188232985984",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.761479746637384",
+      "geolocation_lng": "-47.60616788214194",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.530378331495918",
+      "geolocation_lng": "-47.33900997598545",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541572890746384",
+      "geolocation_lng": "-47.33353051189079",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.760491910992272",
+      "geolocation_lng": "-47.60492092635882",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.544366909804321",
+      "geolocation_lng": "-47.34541627629982",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550601482309773",
+      "geolocation_lng": "-47.33257831281155",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.761500719809007",
+      "geolocation_lng": "-47.58938095370948",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759538262612278",
+      "geolocation_lng": "-47.60941644868417",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.53049164419911",
+      "geolocation_lng": "-47.3221901470673",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771084225998056",
+      "geolocation_lng": "-47.61241609274267",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77053267965896",
+      "geolocation_lng": "-47.60329996282908",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.78349786822414",
+      "geolocation_lng": "-47.619043090075515",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038069468441964",
+      "geolocation_lng": "-46.76436566788479",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.528531876569529",
+      "geolocation_lng": "-47.31617330164873",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.546131192472057",
+      "geolocation_lng": "-47.322801646022356",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036987842087443",
+      "geolocation_lng": "-46.771121602338184",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.555231104910849",
+      "geolocation_lng": "-47.331868185267425",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.577654268816177",
+      "geolocation_lng": "-47.33882155734682",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.539169855675455",
+      "geolocation_lng": "-47.336042435887805",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.741808291483107",
+      "geolocation_lng": "-46.87725966552395",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.54146933971952",
+      "geolocation_lng": "-47.317626885509846",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76967756684791",
+      "geolocation_lng": "-47.60748516038692",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.5418104980939",
+      "geolocation_lng": "-47.339583413786194",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535792445467097",
+      "geolocation_lng": "-47.33639220483005",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545395215286488",
+      "geolocation_lng": "-47.32857072188534",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.528801300305842",
+      "geolocation_lng": "-47.322220871775606",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032529625999347",
+      "geolocation_lng": "-46.7671291559839",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.549196307615393",
+      "geolocation_lng": "-47.276537091081124",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.776444721720136",
+      "geolocation_lng": "-47.61774070201036",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.78073497169303",
+      "geolocation_lng": "-47.62139525830112",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.5572689276877",
+      "geolocation_lng": "-47.324868341103596",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.042081345480053",
+      "geolocation_lng": "-46.76660478632322",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.544390302142743",
+      "geolocation_lng": "-47.33227961538012",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77513119402837",
+      "geolocation_lng": "-47.61956450681307",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53875438920172",
+      "geolocation_lng": "-47.3513773336663",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.775284800749084",
+      "geolocation_lng": "-47.61496378676837",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76365007266643",
+      "geolocation_lng": "-47.60448327189288",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.534600873160601",
+      "geolocation_lng": "-47.348664894252416",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036298286318655",
+      "geolocation_lng": "-46.77902945997951",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.611790999999947",
+      "geolocation_lng": "-46.808881999999954",
+      "geolocation_city": "flores de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.544050947885017",
+      "geolocation_lng": "-47.34021276481687",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403693098505304",
+      "geolocation_lng": "-46.31375283750406",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.538915590643512",
+      "geolocation_lng": "-47.332423261516766",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77581980782794",
+      "geolocation_lng": "-47.619111330959136",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.543614316117546",
+      "geolocation_lng": "-47.354996975301496",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.764834504417447",
+      "geolocation_lng": "-47.62329228382089",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.541012676380632",
+      "geolocation_lng": "-47.3484092267586",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.40749667309618",
+      "geolocation_lng": "-46.31089951439207",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.546699146546242",
+      "geolocation_lng": "-47.32928641687346",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.551404624940652",
+      "geolocation_lng": "-47.32768261470697",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.805808",
+      "geolocation_lng": "-47.658141",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.400451422850434",
+      "geolocation_lng": "-46.31423571564798",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033512875520724",
+      "geolocation_lng": "-46.76768174284553",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.548826343779492",
+      "geolocation_lng": "-47.33763508938678",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76875970059761",
+      "geolocation_lng": "-47.613413837929606",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.767556772975656",
+      "geolocation_lng": "-47.60757332237445",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.568295989963634",
+      "geolocation_lng": "-47.31650137298667",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.54671100070096",
+      "geolocation_lng": "-47.34255486651977",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.766257812833306",
+      "geolocation_lng": "-47.60967780946161",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.527287040800962",
+      "geolocation_lng": "-47.341542574844325",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550780172818389",
+      "geolocation_lng": "-47.33217955766303",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403146282391775",
+      "geolocation_lng": "-46.31169877534114",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.45704987972274",
+      "geolocation_lng": "-47.035725653247304",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773317127670936",
+      "geolocation_lng": "-47.607307828207375",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.530669999999995",
+      "geolocation_lng": "-47.34445274999999",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.259031002206509",
+      "geolocation_lng": "-46.884023811733165",
+      "geolocation_city": "monte alegre de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.539908013497362",
+      "geolocation_lng": "-47.323239005520364",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.75876696548916",
+      "geolocation_lng": "-47.60896467517327",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.538379469328879",
+      "geolocation_lng": "-47.30379761004673",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.041435928695453",
+      "geolocation_lng": "-46.77412482744446",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771398830503056",
+      "geolocation_lng": "-47.61951937635853",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.801312018318333",
+      "geolocation_lng": "-46.92727214893384",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.542601582551335",
+      "geolocation_lng": "-47.331925138281754",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76331542625129",
+      "geolocation_lng": "-47.60370057227123",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.043164635811669",
+      "geolocation_lng": "-46.77095614792221",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77263736510057",
+      "geolocation_lng": "-47.611098054514315",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.551324674995648",
+      "geolocation_lng": "-47.33147667554392",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.454624074241769",
+      "geolocation_lng": "-47.03812444883299",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.539926727456603",
+      "geolocation_lng": "-47.32842781093702",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.545790335081186",
+      "geolocation_lng": "-47.34571775241551",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543266783513191",
+      "geolocation_lng": "-47.33529024369546",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.553772162088372",
+      "geolocation_lng": "-47.333104171607836",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543330239656022",
+      "geolocation_lng": "-47.34188527061315",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.539881481811726",
+      "geolocation_lng": "-47.346337264294604",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.5500905431646",
+      "geolocation_lng": "-47.33070049570082",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.776558839621426",
+      "geolocation_lng": "-47.6144434218804",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.537020898695829",
+      "geolocation_lng": "-47.33530984194123",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.551846461584615",
+      "geolocation_lng": "-47.333226892436926",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.546784945322871",
+      "geolocation_lng": "-47.35062528573488",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.407202160570867",
+      "geolocation_lng": "-46.31368624594095",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.558649920624369",
+      "geolocation_lng": "-47.330397314732565",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.454628388571114",
+      "geolocation_lng": "-47.03715211701909",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535470572854752",
+      "geolocation_lng": "-47.340209320705185",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.03970242868108",
+      "geolocation_lng": "-47.0563802142638",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.540254851857233",
+      "geolocation_lng": "-47.30534462949777",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76453412616491",
+      "geolocation_lng": "-47.61785920908644",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.52758788259566",
+      "geolocation_lng": "-47.32591561296093",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.538278636737587",
+      "geolocation_lng": "-47.32225318032154",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7848155",
+      "geolocation_lng": "-47.61488474999999",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.550306658038133",
+      "geolocation_lng": "-47.34673744908462",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.044793262289",
+      "geolocation_lng": "-46.77024487674575",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.53122877115035",
+      "geolocation_lng": "-47.294649296762195",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773058240195084",
+      "geolocation_lng": "-47.604332353632834",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.550708159039715",
+      "geolocation_lng": "-47.34705274187781",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.039514745770648",
+      "geolocation_lng": "-46.78178047339249",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.457191438960265",
+      "geolocation_lng": "-47.035792959019744",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.548514881064085",
+      "geolocation_lng": "-47.30313466744862",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.540028091938401",
+      "geolocation_lng": "-47.31915448124663",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.560595847086361",
+      "geolocation_lng": "-47.32749948900346",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.039801079754088",
+      "geolocation_lng": "-46.77503715757131",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549690510675811",
+      "geolocation_lng": "-47.33440199999998",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.030608736431498",
+      "geolocation_lng": "-46.766183719015686",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.544511809513653",
+      "geolocation_lng": "-47.32555237498622",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550648155981307",
+      "geolocation_lng": "-47.32665772522938",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.762111361967374",
+      "geolocation_lng": "-47.606012799202944",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.043124454862417",
+      "geolocation_lng": "-46.770924642405184",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.325573999999946",
+      "geolocation_lng": "-46.79285299999995",
+      "geolocation_city": "monte alegre de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.536746504312735",
+      "geolocation_lng": "-47.33814438309958",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.552326357204672",
+      "geolocation_lng": "-47.32867158243405",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541892496537553",
+      "geolocation_lng": "-47.338852112268455",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.037762133334795",
+      "geolocation_lng": "-46.7684298099363",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033664433189516",
+      "geolocation_lng": "-46.766423190324424",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.551589452792216",
+      "geolocation_lng": "-47.31794148963706",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.755146956675667",
+      "geolocation_lng": "-47.60879162182406",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.805913868730721",
+      "geolocation_lng": "-46.93256596507558",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.694606999999944",
+      "geolocation_lng": "-47.52457999999996",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.045521662050259",
+      "geolocation_lng": "-46.767523276746616",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.548127637723535",
+      "geolocation_lng": "-47.33869189671096",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763878364360313",
+      "geolocation_lng": "-47.60269273825041",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77371655355178",
+      "geolocation_lng": "-47.611692629098265",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.80800838397687",
+      "geolocation_lng": "-46.936547052524084",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.548091090151164",
+      "geolocation_lng": "-47.335983685282834",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.533107275242848",
+      "geolocation_lng": "-47.30183792861351",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772652097392353",
+      "geolocation_lng": "-47.615744326232566",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.540205291731006",
+      "geolocation_lng": "-47.324940417492066",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.539546881210681",
+      "geolocation_lng": "-47.3355642418778",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759906504627793",
+      "geolocation_lng": "-47.604048196800434",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.766053315014105",
+      "geolocation_lng": "-47.601205260524445",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.563542981270682",
+      "geolocation_lng": "-47.333040750600794",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.776533662709237",
+      "geolocation_lng": "-47.61431125450795",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550931118413372",
+      "geolocation_lng": "-47.32371645817188",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.530337573255864",
+      "geolocation_lng": "-47.331924837343934",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.537960110130848",
+      "geolocation_lng": "-47.33427125070429",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.562467000000005",
+      "geolocation_lng": "-47.3326335",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772096073514952",
+      "geolocation_lng": "-47.59812803040693",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.532253004275638",
+      "geolocation_lng": "-47.33198541748217",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.552278868818133",
+      "geolocation_lng": "-47.337986433819225",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549047255900497",
+      "geolocation_lng": "-47.327385924086805",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532817465959198",
+      "geolocation_lng": "-47.342535431897254",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.530723493432017",
+      "geolocation_lng": "-47.33857496025368",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.548460066333888",
+      "geolocation_lng": "-47.32561666403137",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543487913728944",
+      "geolocation_lng": "-47.342262357940506",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.560212725229375",
+      "geolocation_lng": "-47.341529648767924",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.53613573613055",
+      "geolocation_lng": "-47.30694563104725",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53485628864908",
+      "geolocation_lng": "-47.34159556702636",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.544021892867447",
+      "geolocation_lng": "-47.32262058090484",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.552453153211346",
+      "geolocation_lng": "-47.34913251734092",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.546222807527933",
+      "geolocation_lng": "-47.32272835397765",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.55103211685607",
+      "geolocation_lng": "-47.328553052599645",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53264571403886",
+      "geolocation_lng": "-47.34274289461291",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.533934454613703",
+      "geolocation_lng": "-47.33327275200536",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.409447759914329",
+      "geolocation_lng": "-46.30517442389004",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.557494779491263",
+      "geolocation_lng": "-47.3337263361883",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.292619582780697",
+      "geolocation_lng": "-46.39742885017429",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.563664084777946",
+      "geolocation_lng": "-47.32540094474815",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.546978618096828",
+      "geolocation_lng": "-47.33174758159731",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.537456534277792",
+      "geolocation_lng": "-47.33570454870453",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535606631138569",
+      "geolocation_lng": "-47.33809882070517",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.456315827086753",
+      "geolocation_lng": "-47.04109766066894",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763338696163096",
+      "geolocation_lng": "-47.60373935545757",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.543061061342232",
+      "geolocation_lng": "-47.32754693421437",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.546661759390117",
+      "geolocation_lng": "-47.359244918677405",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.552428689422378",
+      "geolocation_lng": "-47.340050898695836",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.806911873933073",
+      "geolocation_lng": "-46.92470273601534",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77293227086828",
+      "geolocation_lng": "-47.60777782924685",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.541455583674804",
+      "geolocation_lng": "-47.31770760727677",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.547489895387997",
+      "geolocation_lng": "-47.34314442474301",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.778803217764544",
+      "geolocation_lng": "-47.623361016463505",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.540344844315749",
+      "geolocation_lng": "-47.34387219159635",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.536460427254854",
+      "geolocation_lng": "-47.342329895104136",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.54178453132546",
+      "geolocation_lng": "-47.32272360258461",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.549571426415453",
+      "geolocation_lng": "-47.358202107646086",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036117099530788",
+      "geolocation_lng": "-46.76285820640521",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.284211137166269",
+      "geolocation_lng": "-46.39279830470211",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77193609914733",
+      "geolocation_lng": "-47.611268833726236",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759393821630113",
+      "geolocation_lng": "-47.61120958835657",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.530022572885416",
+      "geolocation_lng": "-47.31098203618688",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.539954814876793",
+      "geolocation_lng": "-47.33568130919265",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.533620138958113",
+      "geolocation_lng": "-47.30403678219792",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.554290948586635",
+      "geolocation_lng": "-47.32435705006493",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771009108882915",
+      "geolocation_lng": "-47.61251446632317",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.767455927654503",
+      "geolocation_lng": "-47.620138026765794",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.555395010912015",
+      "geolocation_lng": "-47.33271182946245",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.535071051089716",
+      "geolocation_lng": "-47.30615836788654",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.74356959687034",
+      "geolocation_lng": "-46.88739957130217",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.541795332176669",
+      "geolocation_lng": "-47.35642539288789",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.541594340757094",
+      "geolocation_lng": "-47.349897013339536",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7699931922788",
+      "geolocation_lng": "-47.61525110520777",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.540130379908954",
+      "geolocation_lng": "-47.342102976816555",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.035832856137386",
+      "geolocation_lng": "-46.77974666554053",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.7414258953166",
+      "geolocation_lng": "-46.883575031242536",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543436945322869",
+      "geolocation_lng": "-47.336691090484145",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550225701079137",
+      "geolocation_lng": "-47.32995227546312",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.79300555235032",
+      "geolocation_lng": "-47.6202495102481",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.549055480899137",
+      "geolocation_lng": "-47.353624673811574",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.452185951456553",
+      "geolocation_lng": "-47.03935126562032",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77160435050547",
+      "geolocation_lng": "-47.60895240304168",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.462823999999944",
+      "geolocation_lng": "-46.38053149999996",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403818173930174",
+      "geolocation_lng": "-46.31209555970793",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.553035230365264",
+      "geolocation_lng": "-47.32924591687345",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773247379799486",
+      "geolocation_lng": "-47.61774400733675",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547274612816707",
+      "geolocation_lng": "-47.33439948542903",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.55184836804997",
+      "geolocation_lng": "-47.33798301714646",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.781596421188862",
+      "geolocation_lng": "-47.61755107883044",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73804",
+      "geolocation_lat": "-15.555700089099146",
+      "geolocation_lng": "-47.35220140215826",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759551621132836",
+      "geolocation_lng": "-47.61133180315213",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771565673530688",
+      "geolocation_lng": "-47.61727027872385",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547420382739892",
+      "geolocation_lng": "-47.32853305689883",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032325382023338",
+      "geolocation_lng": "-46.76421193460492",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54224947960067",
+      "geolocation_lng": "-47.338242265335566",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036087541414783",
+      "geolocation_lng": "-46.779668845039104",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03924864662609",
+      "geolocation_lng": "-46.758539775933805",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.766120937281347",
+      "geolocation_lng": "-47.60110849892139",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.537164014205274",
+      "geolocation_lng": "-47.34351868536821",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038239027478681",
+      "geolocation_lng": "-46.776188732874516",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.548562899005313",
+      "geolocation_lng": "-47.327122800510864",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.551077547319542",
+      "geolocation_lng": "-47.33848291326677",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.536835065349084",
+      "geolocation_lng": "-47.32008439165297",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.538756016629824",
+      "geolocation_lng": "-47.33369521910675",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768664901350082",
+      "geolocation_lng": "-47.60763110212545",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.753265975288496",
+      "geolocation_lng": "-47.607643392425494",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.04491773419706",
+      "geolocation_lng": "-46.767469986020984",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.554743920624368",
+      "geolocation_lng": "-47.33157631473257",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550225087566487",
+      "geolocation_lng": "-47.3298845841395",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545412565641396",
+      "geolocation_lng": "-47.32915008090484",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.562870676540363",
+      "geolocation_lng": "-47.324708788151554",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550609693865782",
+      "geolocation_lng": "-47.333558032200315",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.53037347100232",
+      "geolocation_lng": "-47.327731491257424",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763111243981815",
+      "geolocation_lng": "-47.6105666050391",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.52978132724312",
+      "geolocation_lng": "-47.33654099471559",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.527967123782886",
+      "geolocation_lng": "-47.32443813014561",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.5335501076199",
+      "geolocation_lng": "-47.3315683241657",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.533426483207354",
+      "geolocation_lng": "-47.342231140717864",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.536051922408323",
+      "geolocation_lng": "-47.319577884058404",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.546168923370558",
+      "geolocation_lng": "-47.32391020402703",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.399432816384167",
+      "geolocation_lng": "-46.314812332957075",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.769667228465337",
+      "geolocation_lng": "-47.60153272897165",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.761847186599432",
+      "geolocation_lng": "-47.6052469936436",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.549583386251188",
+      "geolocation_lng": "-47.276839794429094",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7730661780649",
+      "geolocation_lng": "-47.61419674109519",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.528099865398978",
+      "geolocation_lng": "-47.34330030238332",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.788268675656344",
+      "geolocation_lng": "-47.61407212952742",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038107694388653",
+      "geolocation_lng": "-46.76415983586415",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535880686817988",
+      "geolocation_lng": "-47.34799166328704",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547827635581966",
+      "geolocation_lng": "-47.33302995559466",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76513306463658",
+      "geolocation_lng": "-47.604245435839374",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.547178252552486",
+      "geolocation_lng": "-47.33892987674195",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.805615205955435",
+      "geolocation_lng": "-46.94148173254433",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.547341384124875",
+      "geolocation_lng": "-47.338983351232066",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.257488570879321",
+      "geolocation_lng": "-46.89021165612491",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.806506189735185",
+      "geolocation_lng": "-46.936650478409945",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532505903909488",
+      "geolocation_lng": "-47.337730684890786",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771621869452623",
+      "geolocation_lng": "-47.611036364342645",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.034945811961032",
+      "geolocation_lng": "-46.77201796866017",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.547691919120236",
+      "geolocation_lng": "-47.309826824857375",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.530874663887158",
+      "geolocation_lng": "-47.328126543020375",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.529954867074904",
+      "geolocation_lng": "-47.32160399131473",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.52595581986375",
+      "geolocation_lng": "-47.33538164866212",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.548779382739886",
+      "geolocation_lng": "-47.33361347307979",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763077855836354",
+      "geolocation_lng": "-47.60332859472704",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.044792646699149",
+      "geolocation_lng": "-46.76744725975326",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.534971050510967",
+      "geolocation_lng": "-47.335470614855765",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.764105628863216",
+      "geolocation_lng": "-47.604853266909636",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.537266154493516",
+      "geolocation_lng": "-47.35070109152397",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543331072162275",
+      "geolocation_lng": "-47.33750194408211",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543301500000002",
+      "geolocation_lng": "-47.345247",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038244957735172",
+      "geolocation_lng": "-46.76406365269992",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773877636452003",
+      "geolocation_lng": "-47.61119865725461",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53659380989525",
+      "geolocation_lng": "-47.338748987340544",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.54397950561817",
+      "geolocation_lng": "-47.327224002656656",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.526906191405851",
+      "geolocation_lng": "-47.31545627955917",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77880247149544",
+      "geolocation_lng": "-47.61666371498598",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.54902617513988",
+      "geolocation_lng": "-47.33302235942636",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.563502571247824",
+      "geolocation_lng": "-47.33031284555316",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.528073568000712",
+      "geolocation_lng": "-47.33627799742961",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547455408275116",
+      "geolocation_lng": "-47.32844305689883",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.40802779880927",
+      "geolocation_lng": "-46.31127675681165",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.780822714159854",
+      "geolocation_lng": "-47.62564764063623",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.530362270615678",
+      "geolocation_lng": "-47.329287071469786",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.527931428869618",
+      "geolocation_lng": "-47.32381517494711",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77146889903571",
+      "geolocation_lng": "-47.61295832886837",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.527598872612343",
+      "geolocation_lng": "-47.34226891173757",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77279146724233",
+      "geolocation_lng": "-47.60829000622873",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.79356825520097",
+      "geolocation_lng": "-47.62126754413021",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759843041399467",
+      "geolocation_lng": "-47.614265480413934",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.042311066492752",
+      "geolocation_lng": "-47.05721543469751",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.541626017485143",
+      "geolocation_lng": "-47.34503480322002",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.408465320828855",
+      "geolocation_lng": "-46.306472595748296",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.540053294611518",
+      "geolocation_lng": "-47.34811128429423",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76961411969727",
+      "geolocation_lng": "-47.60662872974875",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.528202847077113",
+      "geolocation_lng": "-47.34350076963472",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.551186668330548",
+      "geolocation_lng": "-47.327799577990646",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.529688434358594",
+      "geolocation_lng": "-47.346429363033046",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76553097772029",
+      "geolocation_lng": "-47.61241454148087",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759110476850648",
+      "geolocation_lng": "-47.60300819842581",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.535941286427375",
+      "geolocation_lng": "-47.3351602836574",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771183353941403",
+      "geolocation_lng": "-47.61505700084337",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772706869376417",
+      "geolocation_lng": "-47.60611108892942",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.545609999999993",
+      "geolocation_lng": "-47.34171808349139",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.537955620304626",
+      "geolocation_lng": "-47.33325008956342",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.5441056902591",
+      "geolocation_lng": "-47.32454330169083",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768168197735946",
+      "geolocation_lng": "-47.61833566855039",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773886526309326",
+      "geolocation_lng": "-47.62026030160202",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.805445804361149",
+      "geolocation_lng": "-46.92325210702455",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545106033838067",
+      "geolocation_lng": "-47.32760220610723",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550274393978007",
+      "geolocation_lng": "-47.33257239361469",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.52689920937533",
+      "geolocation_lng": "-47.33620572920651",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.759413186881943",
+      "geolocation_lng": "-47.60858252141874",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.546114830467742",
+      "geolocation_lng": "-47.35952748498386",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.037510879839804",
+      "geolocation_lng": "-46.7694836344951",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.281446093253752",
+      "geolocation_lng": "-46.401002949384676",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.530407301043905",
+      "geolocation_lng": "-47.34700029612108",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.54918154371285",
+      "geolocation_lng": "-47.32671649209416",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.030378768446237",
+      "geolocation_lng": "-46.77076399671928",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.539235138366479",
+      "geolocation_lng": "-47.32465800043625",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.04297365125873",
+      "geolocation_lng": "-46.77050437849062",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033405882382217",
+      "geolocation_lng": "-46.767612625529175",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.537668521784305",
+      "geolocation_lng": "-47.34069132361935",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547748144324542",
+      "geolocation_lng": "-47.334059130446065",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54271389759107",
+      "geolocation_lng": "-47.33974609847965",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03252318291293",
+      "geolocation_lng": "-46.76715895525858",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.54296481709849",
+      "geolocation_lng": "-47.32159211420167",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545626721622705",
+      "geolocation_lng": "-47.33116419525076",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556386111575955",
+      "geolocation_lng": "-47.334940019706835",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.743167999999997",
+      "geolocation_lng": "-47.61380249999999",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.035072149470173",
+      "geolocation_lng": "-46.77883421992936",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.289832007946462",
+      "geolocation_lng": "-46.39707315079464",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.54386038284989",
+      "geolocation_lng": "-47.305391424163375",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.540834054877221",
+      "geolocation_lng": "-47.33992952556949",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.542808427662287",
+      "geolocation_lng": "-47.33096657681788",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.410124930780775",
+      "geolocation_lng": "-46.30862108306307",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545188749379623",
+      "geolocation_lng": "-47.32756667277394",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.765306060225612",
+      "geolocation_lng": "-47.610708343892995",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.040758381916756",
+      "geolocation_lng": "-46.771665576383356",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.544580280598995",
+      "geolocation_lng": "-47.34215010880599",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.55111749653754",
+      "geolocation_lng": "-47.33927094754458",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032548955258596",
+      "geolocation_lng": "-46.767039758159875",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.542774884269107",
+      "geolocation_lng": "-47.34593861157594",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.542468811270108",
+      "geolocation_lng": "-47.327266723700156",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550720062682402",
+      "geolocation_lng": "-47.32374654848768",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-14.971709999999945",
+      "geolocation_lng": "-47.138578999999964",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768769808552616",
+      "geolocation_lng": "-47.613292314325356",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.537751790474395",
+      "geolocation_lng": "-47.33061103769607",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.042552833150436",
+      "geolocation_lng": "-47.057377029660344",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768494793881732",
+      "geolocation_lng": "-47.606782815611155",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.556298762082466",
+      "geolocation_lng": "-47.33792011443566",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7627294109873",
+      "geolocation_lng": "-47.60301229092588",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.802692083952309",
+      "geolocation_lng": "-46.930885239449644",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.80078446081348",
+      "geolocation_lng": "-46.92736400457708",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.553796521784314",
+      "geolocation_lng": "-47.33877941035257",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53457756034077",
+      "geolocation_lng": "-47.341664968386205",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.80689099328529",
+      "geolocation_lng": "-46.924833184352465",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.577656552150673",
+      "geolocation_lng": "-47.33882346012557",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.560139478215682",
+      "geolocation_lng": "-47.345372444630385",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.53908885567546",
+      "geolocation_lng": "-47.335812935887816",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.775371208526188",
+      "geolocation_lng": "-47.61299413416433",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403383566852082",
+      "geolocation_lng": "-46.31149127354425",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54077745664236",
+      "geolocation_lng": "-47.33603568607558",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.550010832361934",
+      "geolocation_lng": "-47.33973345767212",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038272261982808",
+      "geolocation_lng": "-46.76391662982804",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.535089113302842",
+      "geolocation_lng": "-47.333499554911434",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.528040989767339",
+      "geolocation_lng": "-47.33530837594435",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.74159786759205",
+      "geolocation_lng": "-46.885825134443515",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76400201170695",
+      "geolocation_lng": "-47.61837149484668",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.042028278405159",
+      "geolocation_lng": "-46.77209722300644",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76057962915987",
+      "geolocation_lng": "-47.60484015542474",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.547427328899484",
+      "geolocation_lng": "-47.343335568555595",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549366424780722",
+      "geolocation_lng": "-47.33531281387714",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.742022325913243",
+      "geolocation_lng": "-46.881914625901416",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54190547821569",
+      "geolocation_lng": "-47.33857311226845",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.042365642208365",
+      "geolocation_lng": "-46.7800324225331",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.544271607201992",
+      "geolocation_lng": "-47.336448950395216",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.036876746410956",
+      "geolocation_lng": "-46.77337168081484",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032213842796928",
+      "geolocation_lng": "-46.772324689437056",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.756908262606554",
+      "geolocation_lng": "-47.61009702018879",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.52795985651563",
+      "geolocation_lng": "-47.33560645575065",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.767381602919123",
+      "geolocation_lng": "-47.60603207711544",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77272929292376",
+      "geolocation_lng": "-47.618015560614346",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77313542597863",
+      "geolocation_lng": "-47.60426937382172",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.40485825877905",
+      "geolocation_lng": "-46.31447157432253",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.550271025535222",
+      "geolocation_lng": "-47.33884245767212",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7811311132692",
+      "geolocation_lng": "-47.61469502860013",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545382771419577",
+      "geolocation_lng": "-47.328598626314175",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.740470362776694",
+      "geolocation_lng": "-46.88523684196715",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.54197491405116",
+      "geolocation_lng": "-47.32589300492628",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.54567061328736",
+      "geolocation_lng": "-47.321595551766656",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.407461445501031",
+      "geolocation_lng": "-46.31073451675684",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.757354692015024",
+      "geolocation_lng": "-47.607000744602615",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.785704957275463",
+      "geolocation_lng": "-47.6158463820291",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.0336315976223",
+      "geolocation_lng": "-46.76657726490905",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.531902553581336",
+      "geolocation_lng": "-47.33077033575785",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556303204830042",
+      "geolocation_lng": "-47.32779691687344",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.533054999999994",
+      "geolocation_lng": "-47.30309549999998",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77109784616477",
+      "geolocation_lng": "-47.609130038607994",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.741792111390412",
+      "geolocation_lng": "-46.877698228378875",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.561682994171619",
+      "geolocation_lng": "-47.33418911157596",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.454765000000004",
+      "geolocation_lng": "-47.03675399999999",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.555032580904836",
+      "geolocation_lng": "-47.33981900957928",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.536727952221092",
+      "geolocation_lng": "-47.29998306122696",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033672270986402",
+      "geolocation_lng": "-46.772616364054684",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.539463342756793",
+      "geolocation_lng": "-47.33564762699669",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032421355667283",
+      "geolocation_lng": "-46.76707455380793",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.565811745334551",
+      "geolocation_lng": "-47.31210516651455",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.037752554390963",
+      "geolocation_lng": "-46.76846170081028",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.779767760179595",
+      "geolocation_lng": "-47.59665288998222",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.549387114416666",
+      "geolocation_lng": "-47.33523820146666",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.529642639863102",
+      "geolocation_lng": "-47.34620385699314",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.527968731188219",
+      "geolocation_lng": "-47.33000184895939",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.548497056699468",
+      "geolocation_lng": "-47.339266523336114",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54570710297761",
+      "geolocation_lng": "-47.34240891978763",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.552807642795335",
+      "geolocation_lng": "-47.33113046863639",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73809",
+      "geolocation_lat": "-15.550712423538563",
+      "geolocation_lng": "-47.32442500790584",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038891709777513",
+      "geolocation_lng": "-46.7690327829798",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76002271591001",
+      "geolocation_lng": "-47.604217671587",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549461937272785",
+      "geolocation_lng": "-47.329127601448405",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.568226141679752",
+      "geolocation_lng": "-47.32237369155814",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.526336648295771",
+      "geolocation_lng": "-47.312177873514884",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.544888687729498",
+      "geolocation_lng": "-47.34560005902006",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76727123306217",
+      "geolocation_lng": "-47.60611598844503",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.04317802946142",
+      "geolocation_lng": "-46.77096664976122",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.758317046832037",
+      "geolocation_lng": "-47.60407548849846",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.543467591724887",
+      "geolocation_lng": "-47.32580255245543",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.527000968547934",
+      "geolocation_lng": "-47.330391884091235",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.039683280090511",
+      "geolocation_lng": "-47.054790268507645",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.259644403450727",
+      "geolocation_lng": "-46.88855806436618",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.808163462381973",
+      "geolocation_lng": "-46.93385189929401",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773623738500483",
+      "geolocation_lng": "-47.61380434675641",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.554288410208356",
+      "geolocation_lng": "-47.31777865390384",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.547938393663292",
+      "geolocation_lng": "-47.3461953386",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.040555070052093",
+      "geolocation_lng": "-46.761818111187665",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.457191438960265",
+      "geolocation_lng": "-47.035792959019744",
+      "geolocation_city": "flores de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.558975223200667",
+      "geolocation_lng": "-47.32659051110177",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547179635581967",
+      "geolocation_lng": "-47.332901488343225",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.04231905869656",
+      "geolocation_lng": "-47.05722047326078",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.54984393036441",
+      "geolocation_lng": "-47.35183033141903",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771460827660505",
+      "geolocation_lng": "-47.61543852720714",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.25777105371953",
+      "geolocation_lng": "-46.88973628998566",
+      "geolocation_city": "monte alegre de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038253149009462",
+      "geolocation_lng": "-46.76401954583835",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.25849462006129",
+      "geolocation_lng": "-46.88631580389889",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.041607529397126",
+      "geolocation_lng": "-46.77313794281272",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.529701748625431",
+      "geolocation_lng": "-47.328261452192606",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.528030087425709",
+      "geolocation_lng": "-47.343474146546235",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.554069339719526",
+      "geolocation_lng": "-47.33053600790584",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.557098138496157",
+      "geolocation_lng": "-47.32528545045875",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.806978386323664",
+      "geolocation_lng": "-46.92131778572825",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.041646738053078",
+      "geolocation_lng": "-46.77302850994048",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.2549826122619",
+      "geolocation_lng": "-46.892933884811825",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.542957169023047",
+      "geolocation_lng": "-47.3261372647873",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77785807081783",
+      "geolocation_lng": "-47.61948189648004",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.528057480730501",
+      "geolocation_lng": "-47.30501546155255",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535604419931875",
+      "geolocation_lng": "-47.338925201915856",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.548129518867832",
+      "geolocation_lng": "-47.327787447868346",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03615783193262",
+      "geolocation_lng": "-46.76693758372833",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.558354837421364",
+      "geolocation_lng": "-47.333055966724174",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.539174434358603",
+      "geolocation_lng": "-47.316927279214006",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.026067924627043",
+      "geolocation_lng": "-46.76252633830616",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547249122343205",
+      "geolocation_lng": "-47.33256074030743",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.770995245239856",
+      "geolocation_lng": "-47.602544580688814",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.536105553033787",
+      "geolocation_lng": "-47.33355768874876",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77035466064777",
+      "geolocation_lng": "-47.61514265412617",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.55019929808414",
+      "geolocation_lng": "-47.327976827370286",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.78819146987938",
+      "geolocation_lng": "-47.61416002533504",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.535554820705173",
+      "geolocation_lng": "-47.33692092576026",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.762130027829734",
+      "geolocation_lng": "-47.59133372929949",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033307863629334",
+      "geolocation_lng": "-46.779171248871286",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.534936110895401",
+      "geolocation_lng": "-47.33341128210105",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545270007678923",
+      "geolocation_lng": "-47.33363039641372",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532480110190976",
+      "geolocation_lng": "-47.34537811296093",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.54242259025674",
+      "geolocation_lng": "-47.32152432345905",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77415340710455",
+      "geolocation_lng": "-47.61953736859244",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.538009957996685",
+      "geolocation_lng": "-47.33551955834371",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547405975773172",
+      "geolocation_lng": "-47.329874781136965",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.7701367067739",
+      "geolocation_lng": "-47.61525064727817",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.401986761662414",
+      "geolocation_lng": "-46.31270957834563",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77647610554519",
+      "geolocation_lng": "-47.61209126529355",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.40519750520602",
+      "geolocation_lng": "-46.31418730326918",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.552438894252424",
+      "geolocation_lng": "-47.327948381903155",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.568537282488272",
+      "geolocation_lng": "-47.3208584274135",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038359331765346",
+      "geolocation_lng": "-46.77620613394488",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.562902630677641",
+      "geolocation_lng": "-47.34350636324031",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.031534305331242",
+      "geolocation_lng": "-47.050680882119934",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.787991018818488",
+      "geolocation_lng": "-47.613987698564515",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.779337882810434",
+      "geolocation_lng": "-47.610062995444686",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.455522667270612",
+      "geolocation_lng": "-47.041546563941054",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.765287113176665",
+      "geolocation_lng": "-47.60530603751773",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549164927001012",
+      "geolocation_lng": "-47.332332188729886",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535329382965658",
+      "geolocation_lng": "-47.3425038514098",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545394942552905",
+      "geolocation_lng": "-47.32676941840268",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.248488999999946",
+      "geolocation_lng": "-46.61936449999996",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549475693865775",
+      "geolocation_lng": "-47.33334899945173",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.455629720275654",
+      "geolocation_lng": "-47.04149443745235",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541950524831613",
+      "geolocation_lng": "-47.341086654274946",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.528194641152993",
+      "geolocation_lng": "-47.34199618316962",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.548190799618881",
+      "geolocation_lng": "-47.301424466920736",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.547812736886144",
+      "geolocation_lng": "-47.32685899930752",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.530418274722768",
+      "geolocation_lng": "-47.33551279357001",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.540059364122577",
+      "geolocation_lng": "-47.33560864031579",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556525155981305",
+      "geolocation_lng": "-47.3287076924808",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.456132448590013",
+      "geolocation_lng": "-47.04356156386347",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038242227310409",
+      "geolocation_lng": "-46.764078354987106",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.546743988506218",
+      "geolocation_lng": "-47.3591626895613",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.776600224706858",
+      "geolocation_lng": "-47.61449880486238",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.258338409151973",
+      "geolocation_lng": "-46.88455506310061",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.803442272314033",
+      "geolocation_lng": "-46.94610858698326",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.767799999999966",
+      "geolocation_lng": "-47.607219999999984",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.033474103060232",
+      "geolocation_lng": "-46.76729672503203",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.030672006034251",
+      "geolocation_lng": "-46.77883110200847",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.287999966355247",
+      "geolocation_lng": "-46.399903380498436",
+      "geolocation_city": "divin\u00f3polis de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549343155981305",
+      "geolocation_lng": "-47.3283397507646",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.536124114961765",
+      "geolocation_lng": "-47.30693762958677",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.74298962754895",
+      "geolocation_lng": "-46.87783873904718",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.039609021896615",
+      "geolocation_lng": "-46.778613010046925",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.548288662772993",
+      "geolocation_lng": "-47.32324629319879",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.531838406014607",
+      "geolocation_lng": "-47.339029617581794",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.39951154941297",
+      "geolocation_lng": "-46.314657053928045",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76384051610335",
+      "geolocation_lng": "-47.602392911214125",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03041267435889",
+      "geolocation_lng": "-46.77076415083707",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.532406290087014",
+      "geolocation_lng": "-47.33661758704588",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53131896342358",
+      "geolocation_lng": "-47.34290246038199",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489334290868127",
+      "geolocation_lng": "-46.11329914188419",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.097156710887225",
+      "geolocation_lng": "-46.63451587016732",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.464306084633265",
+      "geolocation_lng": "-46.47994928146718",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.50053090473142",
+      "geolocation_lng": "-46.106243500320026",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.078271318010032",
+      "geolocation_lng": "-46.35957202767279",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.461073999999996",
+      "geolocation_lng": "-46.48273875000001",
+      "geolocation_city": "simol\u00e2ndia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.100303620049063",
+      "geolocation_lng": "-46.63167583534659",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.092741608399342",
+      "geolocation_lng": "-46.36296411303754",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.083866579069667",
+      "geolocation_lng": "-46.3573275232512",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.498095989296996",
+      "geolocation_lng": "-46.111957309519305",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.48369105531373",
+      "geolocation_lng": "-46.489396831882395",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091325445547724",
+      "geolocation_lng": "-46.361933588587824",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09194268766436",
+      "geolocation_lng": "-46.36603169666336",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.562437251782914",
+      "geolocation_lng": "-46.170545616380444",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.079253391433904",
+      "geolocation_lng": "-46.34410695997153",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.473888261584873",
+      "geolocation_lng": "-46.489138358311806",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.09680832208499",
+      "geolocation_lng": "-46.63864048822525",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.487266449641812",
+      "geolocation_lng": "-46.11233291069874",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.096266849890677",
+      "geolocation_lng": "-46.36760458759896",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73910",
+      "geolocation_lat": "-13.936720674087585",
+      "geolocation_lng": "-46.47549528684185",
+      "geolocation_city": "guarani de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091926983306466",
+      "geolocation_lng": "-46.367459368871295",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.07647564693359",
+      "geolocation_lng": "-46.343381332433324",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.56057893783005",
+      "geolocation_lng": "-46.17499198517711",
+      "geolocation_city": "damian\u00f3polis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077147688968243",
+      "geolocation_lng": "-46.364462115430264",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089306004951418",
+      "geolocation_lng": "-46.36712910855755",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.093401117662077",
+      "geolocation_lng": "-46.3698401003613",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.483202087108006",
+      "geolocation_lng": "-46.49698223295172",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.094385536217109",
+      "geolocation_lng": "-46.63762244203695",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.085914814704315",
+      "geolocation_lng": "-46.37013736918807",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094310284029795",
+      "geolocation_lng": "-46.36361712356173",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.090677368273958",
+      "geolocation_lng": "-46.364629982847454",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.076595924721381",
+      "geolocation_lng": "-46.343435015948245",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.470259754146388",
+      "geolocation_lng": "-46.481756904383566",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.530691999999945",
+      "geolocation_lng": "-46.62343249999995",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.082652402876018",
+      "geolocation_lng": "-46.358309461031226",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.475493618569207",
+      "geolocation_lng": "-46.485429173656534",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.464230218532824",
+      "geolocation_lng": "-46.480037584633266",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.102348938484797",
+      "geolocation_lng": "-46.633424660287005",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08832902730105",
+      "geolocation_lng": "-46.35794057869742",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.494429999999966",
+      "geolocation_lng": "-46.111429999999984",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.096460684622635",
+      "geolocation_lng": "-46.6318300150411",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.103876501970706",
+      "geolocation_lng": "-46.63611656611844",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.099739634369516",
+      "geolocation_lng": "-46.63333479932166",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09238120745165",
+      "geolocation_lng": "-46.359691523701684",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094400663411397",
+      "geolocation_lng": "-46.36065349133179",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.462388000000002",
+      "geolocation_lng": "-46.48106474999999",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.490243090407859",
+      "geolocation_lng": "-46.10916432157916",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.097612949451085",
+      "geolocation_lng": "-46.63287288376111",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.478394909678313",
+      "geolocation_lng": "-46.495843507563436",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.558175382011779",
+      "geolocation_lng": "-46.17559253512139",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.50053090473142",
+      "geolocation_lng": "-46.106243500320026",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08769190039087",
+      "geolocation_lng": "-46.365610355621016",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.481628081306004",
+      "geolocation_lng": "-46.51552286011299",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.559300895432402",
+      "geolocation_lng": "-46.17290017259648",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.498818333251123",
+      "geolocation_lng": "-46.107606501902346",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.084613331872514",
+      "geolocation_lng": "-46.35924144741063",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.085373994008698",
+      "geolocation_lng": "-46.371032273396104",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088742815228322",
+      "geolocation_lng": "-46.368250640248924",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077401740970823",
+      "geolocation_lng": "-46.35763792313787",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091621837659268",
+      "geolocation_lng": "-46.365763830216885",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09014785575685",
+      "geolocation_lng": "-46.365391524749384",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.491751600328092",
+      "geolocation_lng": "-46.11412853325536",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.492552714270422",
+      "geolocation_lng": "-46.113786280493265",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08566896123907",
+      "geolocation_lng": "-46.353076441550435",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.461073999999996",
+      "geolocation_lng": "-46.48273875000001",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.090694518390393",
+      "geolocation_lng": "-46.366955036234074",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489092424380267",
+      "geolocation_lng": "-46.11349938395003",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.500122886109455",
+      "geolocation_lng": "-46.11109518604462",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.073735510047984",
+      "geolocation_lng": "-46.35379683830797",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.557124979511027",
+      "geolocation_lng": "-46.172677749782515",
+      "geolocation_city": "damian\u00f3polis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.104423803300875",
+      "geolocation_lng": "-46.632663126056485",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.470028184210253",
+      "geolocation_lng": "-46.48240915616387",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09303950121582",
+      "geolocation_lng": "-46.36579239732042",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09477987089132",
+      "geolocation_lng": "-46.36676963328106",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.471989536471336",
+      "geolocation_lng": "-46.4868911802484",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.084702712720876",
+      "geolocation_lng": "-46.368851555140715",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.109516446446845",
+      "geolocation_lng": "-46.639814898028995",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.084649749468992",
+      "geolocation_lng": "-46.3713153120751",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.104232999999992",
+      "geolocation_lng": "-46.626515999999995",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08613373696911",
+      "geolocation_lng": "-46.356540234999514",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08844480826596",
+      "geolocation_lng": "-46.35785409063274",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73990",
+      "geolocation_lat": "-14.803550900154235",
+      "geolocation_lng": "-46.25499816728021",
+      "geolocation_city": "sitio d'abadia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.097708202771239",
+      "geolocation_lng": "-46.6363710330057",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.500371829663527",
+      "geolocation_lng": "-46.1102873620861",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.101043467706342",
+      "geolocation_lng": "-46.63530487178544",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.102511945690999",
+      "geolocation_lng": "-46.63874748383484",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087273785401559",
+      "geolocation_lng": "-46.36727641689304",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.47328403145552",
+      "geolocation_lng": "-46.48113284223374",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.078807751978742",
+      "geolocation_lng": "-46.353538763186855",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.49284362883333",
+      "geolocation_lng": "-46.11076160889287",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.49684111320611",
+      "geolocation_lng": "-46.11184710605256",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.482792567316086",
+      "geolocation_lng": "-46.48847226391053",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489229984485576",
+      "geolocation_lng": "-46.111398481258924",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.497482629002057",
+      "geolocation_lng": "-46.108777749509485",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.474439959656006",
+      "geolocation_lng": "-46.481388485654385",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.561018487302608",
+      "geolocation_lng": "-46.17307215630414",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086275907193572",
+      "geolocation_lng": "-46.353441152493474",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089306004951418",
+      "geolocation_lng": "-46.367275004951416",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.559627592269281",
+      "geolocation_lng": "-46.171508503323054",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087201618538836",
+      "geolocation_lng": "-46.3622263634117",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.092876845088094",
+      "geolocation_lng": "-46.36671004012684",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.085676553796329",
+      "geolocation_lng": "-46.36770886514591",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.491334003740352",
+      "geolocation_lng": "-46.11280176075355",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077205361264785",
+      "geolocation_lng": "-46.3491093014145",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.092386280169107",
+      "geolocation_lng": "-46.3637915830829",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.478807547200107",
+      "geolocation_lng": "-46.51550481119957",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.491741360766305",
+      "geolocation_lng": "-46.11410010499829",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086639432558737",
+      "geolocation_lng": "-46.37141072731733",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088307504434065",
+      "geolocation_lng": "-46.35819138442253",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.492270768299484",
+      "geolocation_lng": "-46.11567231674061",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.104249701364152",
+      "geolocation_lng": "-46.63671159584335",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.48548026254174",
+      "geolocation_lng": "-46.49140064143639",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.093147191100444",
+      "geolocation_lng": "-46.36911309965597",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.107317928428836",
+      "geolocation_lng": "-46.63301018635826",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08724398406979",
+      "geolocation_lng": "-46.36414567773712",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.093171321407542",
+      "geolocation_lng": "-46.366001865763046",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088270747202651",
+      "geolocation_lng": "-46.362064300946784",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.483397061918089",
+      "geolocation_lng": "-46.49226947904259",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.473330276689932",
+      "geolocation_lng": "-46.48242354107677",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089261727158553",
+      "geolocation_lng": "-46.36475711460715",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086244945471849",
+      "geolocation_lng": "-46.36225147595068",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.083412436912715",
+      "geolocation_lng": "-46.36652704849003",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.473264094300157",
+      "geolocation_lng": "-46.48111525062607",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.558802459067506",
+      "geolocation_lng": "-46.173392161858914",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09383300378867",
+      "geolocation_lng": "-46.367653003788654",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.480830100773003",
+      "geolocation_lng": "-46.51088543099674",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.481568645992741",
+      "geolocation_lng": "-46.51596942627007",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094153254807619",
+      "geolocation_lng": "-46.36362334728091",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.097137176635869",
+      "geolocation_lng": "-46.6324977350462",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.479715369788536",
+      "geolocation_lng": "-46.513054517555666",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.493179155227297",
+      "geolocation_lng": "-46.10949257438059",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.497482629002057",
+      "geolocation_lng": "-46.108777749509485",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.475573763943762",
+      "geolocation_lng": "-46.48319010830167",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.499197477724218",
+      "geolocation_lng": "-46.1119085064772",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.078265401777767",
+      "geolocation_lng": "-46.35780618616518",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.493484386827726",
+      "geolocation_lng": "-46.11249051449875",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.562716409696197",
+      "geolocation_lng": "-46.17205565388724",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73975",
+      "geolocation_lat": "-14.455764796962805",
+      "geolocation_lng": "-46.436023511267834",
+      "geolocation_city": "buritinopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.561471794614931",
+      "geolocation_lng": "-46.17438767836786",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091836861527096",
+      "geolocation_lng": "-46.36767919798457",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086268401577792",
+      "geolocation_lng": "-46.363093983212806",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086979874279344",
+      "geolocation_lng": "-46.35048683880757",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.176721999999945",
+      "geolocation_lng": "-46.41021349999997",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.097892320566823",
+      "geolocation_lng": "-46.63468909141696",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.074713164053419",
+      "geolocation_lng": "-46.3428093652074",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087690887119766",
+      "geolocation_lng": "-46.36547660383524",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.461487414943926",
+      "geolocation_lng": "-46.483970896159136",
+      "geolocation_city": "simol\u00e2ndia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.467543396687383",
+      "geolocation_lng": "-46.48103861532093",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.080671351812736",
+      "geolocation_lng": "-46.34977235224601",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.496984031339167",
+      "geolocation_lng": "-46.11202839693609",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08556113882204",
+      "geolocation_lng": "-46.367883386593654",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.076246425464964",
+      "geolocation_lng": "-46.34458737882795",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086039203263145",
+      "geolocation_lng": "-46.355574205177284",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08697169529151",
+      "geolocation_lng": "-46.35720884037886",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086192975068043",
+      "geolocation_lng": "-46.35089290124356",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.072284117593586",
+      "geolocation_lng": "-46.35121971781072",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.103802931053737",
+      "geolocation_lng": "-46.630518773551",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.090061285093423",
+      "geolocation_lng": "-46.36055934519518",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.098953411211376",
+      "geolocation_lng": "-46.63182979839802",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.101594883371186",
+      "geolocation_lng": "-46.62795347468055",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088643467252231",
+      "geolocation_lng": "-46.35295677257112",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73910",
+      "geolocation_lat": "-13.889063999999944",
+      "geolocation_lng": "-46.43385199999997",
+      "geolocation_city": "guarani de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08164223142742",
+      "geolocation_lng": "-46.35855661592365",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.081326245751294",
+      "geolocation_lng": "-46.35593243482094",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.086524666021791",
+      "geolocation_lng": "-46.3662004311197",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.498129648810343",
+      "geolocation_lng": "-46.10909279520648",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.486005499349224",
+      "geolocation_lng": "-46.49177074527783",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.484951000000004",
+      "geolocation_lng": "-46.4973705",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.099875458462838",
+      "geolocation_lng": "-46.63321636513473",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089763632241405",
+      "geolocation_lng": "-46.36213376660175",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09283135497432",
+      "geolocation_lng": "-46.365783397368666",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.492129341745175",
+      "geolocation_lng": "-46.115871818766315",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.079784271146995",
+      "geolocation_lng": "-46.35589820801293",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.0752693645476",
+      "geolocation_lng": "-46.3524226379583",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077606678277608",
+      "geolocation_lng": "-46.3577604064544",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094239183912814",
+      "geolocation_lng": "-46.36052841950765",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.495379311891954",
+      "geolocation_lng": "-46.1146039923789",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087707405992528",
+      "geolocation_lng": "-46.35592645093518",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.561548944730092",
+      "geolocation_lng": "-46.175235508708745",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.084116211255619",
+      "geolocation_lng": "-46.36471690652296",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.498681190622134",
+      "geolocation_lng": "-46.10753688854836",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.468256156186852",
+      "geolocation_lng": "-46.48147922079844",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.099513216087182",
+      "geolocation_lng": "-46.630602916952064",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091827501010895",
+      "geolocation_lng": "-46.36862833683782",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.083030959699514",
+      "geolocation_lng": "-46.37485543596002",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.0901188144274",
+      "geolocation_lng": "-46.36438704639314",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.079632170486342",
+      "geolocation_lng": "-46.34691222638217",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087205060704555",
+      "geolocation_lng": "-46.36254992698923",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.075224920429456",
+      "geolocation_lng": "-46.35093147074605",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077580996396444",
+      "geolocation_lng": "-46.340671250328036",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.48827451701395",
+      "geolocation_lng": "-46.11456322006349",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.092936547917928",
+      "geolocation_lng": "-46.36996609274097",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.56055517497444",
+      "geolocation_lng": "-46.17509930129922",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.561671657809335",
+      "geolocation_lng": "-46.17299192835429",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.078702575582192",
+      "geolocation_lng": "-46.359631821004825",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.493235056157626",
+      "geolocation_lng": "-46.113603816232505",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.46962187873608",
+      "geolocation_lng": "-46.48321451569938",
+      "geolocation_city": "simol\u00e2ndia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.101672866096358",
+      "geolocation_lng": "-46.638178586893694",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.485311240131647",
+      "geolocation_lng": "-46.513709249579954",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.110310889346056",
+      "geolocation_lng": "-46.63951269730243",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088448708631473",
+      "geolocation_lng": "-46.35800425470495",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.50082853827994",
+      "geolocation_lng": "-46.10908295557699",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091004570106438",
+      "geolocation_lng": "-46.359541597182115",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.559275793212526",
+      "geolocation_lng": "-46.17287880178767",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089000869287329",
+      "geolocation_lng": "-46.35426969287328",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.501622239519074",
+      "geolocation_lng": "-46.10679732834243",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.072614558508779",
+      "geolocation_lng": "-46.352867995056286",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.105129252575752",
+      "geolocation_lng": "-46.63361146677995",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087765361878237",
+      "geolocation_lng": "-46.36292813478738",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.098009931343872",
+      "geolocation_lng": "-46.634797264555324",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094373499999993",
+      "geolocation_lng": "-46.36470058307257",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09383452921888",
+      "geolocation_lng": "-46.36669639654963",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.464938012851734",
+      "geolocation_lng": "-46.480645689611485",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489335712047255",
+      "geolocation_lng": "-46.11577631922644",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.099323938160222",
+      "geolocation_lng": "-46.63334469685045",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08653290012645",
+      "geolocation_lng": "-46.35062181532921",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.093064016798149",
+      "geolocation_lng": "-46.36657489859169",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.500723305133208",
+      "geolocation_lng": "-46.10805916847456",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.480610858697025",
+      "geolocation_lng": "-46.51220099512312",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.077008650619796",
+      "geolocation_lng": "-46.344909367365474",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.084007897196917",
+      "geolocation_lng": "-46.36480905599336",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.092941481856139",
+      "geolocation_lng": "-46.36994989655249",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.490686279573131",
+      "geolocation_lng": "-46.11335381942143",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.100095897399152",
+      "geolocation_lng": "-46.63022281621407",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.543795999999947",
+      "geolocation_lng": "-46.19185099999996",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.085554739796999",
+      "geolocation_lng": "-46.36745145240334",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.495361451932531",
+      "geolocation_lng": "-46.11455105035633",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.469428495828938",
+      "geolocation_lng": "-46.48188325392569",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.085672714381305",
+      "geolocation_lng": "-46.36744970463172",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.498775412421613",
+      "geolocation_lng": "-46.107499199828574",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.093026318785046",
+      "geolocation_lng": "-46.36819008450995",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091421435041037",
+      "geolocation_lng": "-46.36467943642948",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.479966221031814",
+      "geolocation_lng": "-46.51432184353741",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.090560463057457",
+      "geolocation_lng": "-46.36176324819094",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08633999999995",
+      "geolocation_lng": "-46.36603999999994",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.104129532165313",
+      "geolocation_lng": "-46.636253678874304",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.083954662330932",
+      "geolocation_lng": "-46.369833284862814",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.09952904495509",
+      "geolocation_lng": "-46.633224613075384",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.46129811412503",
+      "geolocation_lng": "-46.48142832881246",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08635051924885",
+      "geolocation_lng": "-46.36469812048319",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489396289809333",
+      "geolocation_lng": "-46.11574557827255",
+      "geolocation_city": "mamba\u00ed",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.098879055805487",
+      "geolocation_lng": "-46.6364612855762",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08541488318979",
+      "geolocation_lng": "-46.363288349569906",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73980",
+      "geolocation_lat": "-14.562039692085067",
+      "geolocation_lng": "-46.173322869001154",
+      "geolocation_city": "damianopolis",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087712110109196",
+      "geolocation_lng": "-46.35792871167692",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.103585828090221",
+      "geolocation_lng": "-46.63591797977534",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.488716435786564",
+      "geolocation_lng": "-46.11452051542734",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089423995048584",
+      "geolocation_lng": "-46.367143698196934",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.469314248065263",
+      "geolocation_lng": "-46.48418881077342",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088085322252347",
+      "geolocation_lng": "-46.360745584082345",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09426250205625",
+      "geolocation_lng": "-46.363734278209265",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.090711494712204",
+      "geolocation_lng": "-46.368162311135954",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73920",
+      "geolocation_lat": "-14.096452150376265",
+      "geolocation_lng": "-46.63154281949749",
+      "geolocation_city": "iaciara",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.483125954460268",
+      "geolocation_lng": "-46.49565164738899",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091549208204977",
+      "geolocation_lng": "-46.364626998245484",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.475008461517753",
+      "geolocation_lng": "-46.48461239292368",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.486147281690538",
+      "geolocation_lng": "-46.49189021002839",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.494387045136037",
+      "geolocation_lng": "-46.11494411586571",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.089363054846048",
+      "geolocation_lng": "-46.36436667389528",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091015853832767",
+      "geolocation_lng": "-46.363814069415646",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.087611178539019",
+      "geolocation_lng": "-46.35284848652327",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.484547059952446",
+      "geolocation_lng": "-46.49569630245839",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.08955757043064",
+      "geolocation_lng": "-46.36781034686714",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.491741360766305",
+      "geolocation_lng": "-46.11410010499829",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.467858745613912",
+      "geolocation_lng": "-46.48035160103217",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.088177159931247",
+      "geolocation_lng": "-46.35320072523264",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.47474031915893",
+      "geolocation_lng": "-46.48043339647641",
+      "geolocation_city": "simol\u00e2ndia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489305423166215",
+      "geolocation_lng": "-46.115791689703386",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.494416873864273",
+      "geolocation_lng": "-46.115816818838496",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.467429917671957",
+      "geolocation_lng": "-46.482784170331",
+      "geolocation_city": "simolandia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73950",
+      "geolocation_lat": "-14.48604582246139",
+      "geolocation_lng": "-46.49686931089384",
+      "geolocation_city": "alvorada do norte",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.094809464488725",
+      "geolocation_lng": "-46.366769944792615",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73930",
+      "geolocation_lat": "-14.462472581296124",
+      "geolocation_lng": "-46.48443658129611",
+      "geolocation_city": "simol\u00e2ndia",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73970",
+      "geolocation_lat": "-14.489072985295778",
+      "geolocation_lng": "-46.11338429950376",
+      "geolocation_city": "mambai",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.09730200122312",
+      "geolocation_lng": "-46.36674629758057",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73900",
+      "geolocation_lat": "-14.091406845489768",
+      "geolocation_lng": "-46.36248485430606",
+      "geolocation_city": "posse",
+      "geolocation_state": "GO"
+    }
+  ]
+}

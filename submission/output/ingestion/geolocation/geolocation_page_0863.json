@@ -1,0 +1,5859 @@
+{
+  "endpoint": "geolocation",
+  "page": 863,
+  "record_count": 836,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.407287304252684",
+      "geolocation_lng": "-49.183034891494636",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.440665471577976",
+      "geolocation_lng": "-49.15748372898289",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.412227576172985",
+      "geolocation_lng": "-49.17891747902373",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.461706150412724",
+      "geolocation_lng": "-49.186750186363945",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.475732954788732",
+      "geolocation_lng": "-48.82893515030238",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.489330911376562",
+      "geolocation_lng": "-48.82453470615958",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.424633460470748",
+      "geolocation_lng": "-49.15133185928213",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43872666720537",
+      "geolocation_lng": "-49.1704245940908",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.394490630561652",
+      "geolocation_lng": "-49.18502740882338",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.443793823454367",
+      "geolocation_lng": "-49.064298371496726",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.43407420467074",
+      "geolocation_lng": "-48.715462233554796",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.436272803828096",
+      "geolocation_lng": "-49.05996327179218",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.45518783050327",
+      "geolocation_lng": "-49.04628594813033",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42156568475498",
+      "geolocation_lng": "-49.19580386963674",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.441921103719938",
+      "geolocation_lng": "-49.19818673060477",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.529327999999992",
+      "geolocation_lng": "-48.7254825",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.453104490858752",
+      "geolocation_lng": "-49.18771417157022",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.447322633388293",
+      "geolocation_lng": "-49.17573329463742",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.454945336587553",
+      "geolocation_lng": "-49.10357454635631",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.428887531360377",
+      "geolocation_lng": "-49.1923945183008",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.44949843113812",
+      "geolocation_lng": "-49.08588231565364",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.298811804808565",
+      "geolocation_lng": "-48.32334093028877",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.404589667205368",
+      "geolocation_lng": "-49.189260263806354",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.450895670798367",
+      "geolocation_lng": "-49.08525882231095",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43389464167015",
+      "geolocation_lng": "-49.17147740590918",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.459747273716612",
+      "geolocation_lng": "-49.09553474212177",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.405040314472767",
+      "geolocation_lng": "-49.185805594090816",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.46373453952554",
+      "geolocation_lng": "-49.069290794881304",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.431170895329018",
+      "geolocation_lng": "-48.71528704396291",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.445559815586826",
+      "geolocation_lng": "-49.06945545121965",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.410925688845456",
+      "geolocation_lng": "-49.195490296554915",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44933625255361",
+      "geolocation_lng": "-49.1748317345202",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.43232126326743",
+      "geolocation_lng": "-49.15905574993578",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.438343326736465",
+      "geolocation_lng": "-49.182053815868215",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.44731483348712",
+      "geolocation_lng": "-49.19099450620375",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.463115805730194",
+      "geolocation_lng": "-49.187611623376945",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.431443748542904",
+      "geolocation_lng": "-49.158463558687835",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.45815697989751",
+      "geolocation_lng": "-49.185647098689714",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.448189363869773",
+      "geolocation_lng": "-49.18907386329284",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.400475546742616",
+      "geolocation_lng": "-49.17767377990651",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42215668082404",
+      "geolocation_lng": "-49.189182346211744",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.401361024410043",
+      "geolocation_lng": "-49.159454679698854",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.45297303952195",
+      "geolocation_lng": "-49.050306803508526",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.437433496996768",
+      "geolocation_lng": "-49.094945789010005",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.453699330537532",
+      "geolocation_lng": "-49.077807435914735",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.48168680883834",
+      "geolocation_lng": "-48.82975371958358",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.439752308644383",
+      "geolocation_lng": "-49.15786142146108",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.431749005031175",
+      "geolocation_lng": "-48.71988409076846",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.413046512349243",
+      "geolocation_lng": "-49.17594181014494",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41272582292687",
+      "geolocation_lng": "-49.17553011324938",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443629371083127",
+      "geolocation_lng": "-49.16993490714992",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.436588195683452",
+      "geolocation_lng": "-49.19784159726479",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43491340940029",
+      "geolocation_lng": "-49.17425392645276",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46743063223509",
+      "geolocation_lng": "-49.18571963007069",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.427231307259394",
+      "geolocation_lng": "-49.17698609700499",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42943064167015",
+      "geolocation_lng": "-49.18959873827112",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.436688148508146",
+      "geolocation_lng": "-49.19657253508586",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.45950654712805",
+      "geolocation_lng": "-49.11083422697925",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40552769776091",
+      "geolocation_lng": "-49.177957610594994",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.447252641815588",
+      "geolocation_lng": "-49.05760184224793",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41098535443471",
+      "geolocation_lng": "-49.195495152374626",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.462910285302197",
+      "geolocation_lng": "-49.18581270898499",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.43163958342038",
+      "geolocation_lng": "-49.158545097360914",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.411511902850766",
+      "geolocation_lng": "-49.17308957369146",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.425821019408033",
+      "geolocation_lng": "-49.190205087509625",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.4206226705236",
+      "geolocation_lng": "-49.19290746419299",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.460356741386853",
+      "geolocation_lng": "-49.17548167502432",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43369834448004",
+      "geolocation_lng": "-49.18072536095558",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.460913791303465",
+      "geolocation_lng": "-49.186744616163566",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44248030694229",
+      "geolocation_lng": "-49.17523013959269",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.298433899107014",
+      "geolocation_lng": "-48.32624354016317",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.42805727451082",
+      "geolocation_lng": "-49.17576604163539",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.438392062176945",
+      "geolocation_lng": "-49.18776058444113",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.411848884528908",
+      "geolocation_lng": "-49.17263206647813",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.398318637775017",
+      "geolocation_lng": "-49.180527628916856",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.42485842404015",
+      "geolocation_lng": "-49.07933086536887",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.45160821812745",
+      "geolocation_lng": "-49.067701920712366",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44919833833454",
+      "geolocation_lng": "-49.181866356079496",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.47383289006186",
+      "geolocation_lng": "-48.83385121326599",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.444363787408328",
+      "geolocation_lng": "-49.178973572306504",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.394589630561644",
+      "geolocation_lng": "-49.18393824118531",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.406709297247414",
+      "geolocation_lng": "-49.18181513292758",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.414977902071428",
+      "geolocation_lng": "-49.18492729029938",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41192206771887",
+      "geolocation_lng": "-49.19599362435788",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.43599763445679",
+      "geolocation_lng": "-49.1910786829015",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.44853776806321",
+      "geolocation_lng": "-49.08150819082482",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44170035250147",
+      "geolocation_lng": "-49.16246925382303",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.470211711785534",
+      "geolocation_lng": "-49.14124019355339",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.440626439927176",
+      "geolocation_lng": "-49.19645249082474",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.450018710254394",
+      "geolocation_lng": "-49.17541462528154",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.44748361395139",
+      "geolocation_lng": "-49.05489892402194",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.439815860658392",
+      "geolocation_lng": "-49.06580835913234",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.430722345259447",
+      "geolocation_lng": "-49.18021056261164",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83309",
+      "geolocation_lat": "-25.521392071518928",
+      "geolocation_lng": "-49.09215947308062",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.425422151537894",
+      "geolocation_lng": "-49.192993617144545",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.426887841797",
+      "geolocation_lng": "-49.1889130916093",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.446977695421644",
+      "geolocation_lng": "-49.08328738998205",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.4319607319762",
+      "geolocation_lng": "-49.18073939018719",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.407755612268442",
+      "geolocation_lng": "-49.166102926885436",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83310",
+      "geolocation_lat": "-25.46018865841771",
+      "geolocation_lng": "-49.128989712277836",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.439205417159858",
+      "geolocation_lng": "-48.70984572846884",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.432946633903395",
+      "geolocation_lng": "-49.05953557695496",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44108567303375",
+      "geolocation_lng": "-49.156311829996",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.442255376651705",
+      "geolocation_lng": "-49.187389489728226",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.435189655288806",
+      "geolocation_lng": "-49.18015036842875",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.474291571906814",
+      "geolocation_lng": "-48.82997165208044",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.479095835131098",
+      "geolocation_lng": "-48.831878533078424",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.298101847429837",
+      "geolocation_lng": "-48.31925415480761",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.425913269243644",
+      "geolocation_lng": "-48.71111185557802",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.407106754082832",
+      "geolocation_lng": "-49.175954920768596",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.448578904533857",
+      "geolocation_lng": "-49.10513379766558",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.425524725489183",
+      "geolocation_lng": "-49.17914987454558",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.43469987854533",
+      "geolocation_lng": "-48.71004895551362",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.420074586484898",
+      "geolocation_lng": "-49.04919525860753",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46850697501303",
+      "geolocation_lng": "-49.18340406523736",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.423819311154542",
+      "geolocation_lng": "-49.190614228980294",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.441533281724183",
+      "geolocation_lng": "-49.18727606771888",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83310",
+      "geolocation_lat": "-25.444795914747456",
+      "geolocation_lng": "-49.1415021497644",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.43899584821011",
+      "geolocation_lng": "-49.049316617288795",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443468867909136",
+      "geolocation_lng": "-49.172952922990284",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.466029196794217",
+      "geolocation_lng": "-48.845512468610586",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.435532552879323",
+      "geolocation_lng": "-48.7173672047334",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.409459955854455",
+      "geolocation_lng": "-49.1649284815339",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.441302425212005",
+      "geolocation_lng": "-49.166112341941236",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.455866662318105",
+      "geolocation_lng": "-49.18451342278",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46069457536491",
+      "geolocation_lng": "-49.18998402703577",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.452449955867124",
+      "geolocation_lng": "-49.06673499808815",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.432603609661562",
+      "geolocation_lng": "-48.716677976907164",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.43906666263563",
+      "geolocation_lng": "-49.053420813231575",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.426296848462094",
+      "geolocation_lng": "-49.18501984621174",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.489911272046758",
+      "geolocation_lng": "-48.82420497653813",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.411678951987973",
+      "geolocation_lng": "-49.1877137074271",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.441102308644385",
+      "geolocation_lng": "-49.161850202752575",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.442614187484704",
+      "geolocation_lng": "-49.06270471779615",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.445806582810523",
+      "geolocation_lng": "-49.070381793955605",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.451029298372607",
+      "geolocation_lng": "-49.18369735939772",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.405600925875834",
+      "geolocation_lng": "-49.1913761755439",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.467766630748915",
+      "geolocation_lng": "-49.128296131390286",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.47762475310476",
+      "geolocation_lng": "-48.84115519342691",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.458179454186187",
+      "geolocation_lng": "-49.19207670906793",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.441353209821706",
+      "geolocation_lng": "-49.18619237564211",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.462629805730185",
+      "geolocation_lng": "-49.18664043020367",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.439825589214717",
+      "geolocation_lng": "-49.16559549763407",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.399605616134924",
+      "geolocation_lng": "-49.18507135053958",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.45210183847877",
+      "geolocation_lng": "-49.172280930203655",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.433307608921563",
+      "geolocation_lng": "-49.176881182901504",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.45187931145341",
+      "geolocation_lng": "-49.05294571875749",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.40454420318527",
+      "geolocation_lng": "-49.16143435983039",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.44554653174986",
+      "geolocation_lng": "-49.05656377678142",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.455775301400976",
+      "geolocation_lng": "-49.049164416375",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.449029754054287",
+      "geolocation_lng": "-49.179585009147516",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.300833544959932",
+      "geolocation_lng": "-48.32392913836547",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.298174276208474",
+      "geolocation_lng": "-48.325109407182644",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44093468414226",
+      "geolocation_lng": "-49.156763322782645",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.462383673610674",
+      "geolocation_lng": "-49.18624502371756",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.444575317638986",
+      "geolocation_lng": "-49.06526785963843",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.400109372756575",
+      "geolocation_lng": "-49.1869046523746",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.409536833848076",
+      "geolocation_lng": "-49.177295799691144",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83314",
+      "geolocation_lat": "-25.450308854924135",
+      "geolocation_lng": "-49.14933304810103",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.403897641670156",
+      "geolocation_lng": "-49.180073736193656",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.4396906108548",
+      "geolocation_lng": "-49.16333508866645",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.456096786328438",
+      "geolocation_lng": "-49.146703311761044",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.44581981457241",
+      "geolocation_lng": "-49.10453904474996",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.43862491528608",
+      "geolocation_lng": "-49.18911435483125",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.45115285680064",
+      "geolocation_lng": "-49.17898037191984",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.432586656096873",
+      "geolocation_lng": "-49.17713054801201",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.430706974464773",
+      "geolocation_lng": "-49.1543118902417",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.434206656096876",
+      "geolocation_lng": "-49.1754104059092",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.45935780617699",
+      "geolocation_lng": "-49.0630734223856",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.447491558347778",
+      "geolocation_lng": "-49.06372191339982",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.48101554295259",
+      "geolocation_lng": "-48.831785785096734",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.4554383199214",
+      "geolocation_lng": "-49.08228824025676",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.44512908501851",
+      "geolocation_lng": "-49.102064483816854",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.425073751024396",
+      "geolocation_lng": "-49.182159735356926",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.43037142853021",
+      "geolocation_lng": "-49.19126016431983",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443287309324738",
+      "geolocation_lng": "-49.17332661310389",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.48184015991909",
+      "geolocation_lng": "-48.83133923840881",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.447081426347253",
+      "geolocation_lng": "-49.115630496586206",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.439237821541898",
+      "geolocation_lng": "-49.1949740138498",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.427541340363632",
+      "geolocation_lng": "-49.04905738597402",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.434047784161944",
+      "geolocation_lng": "-49.06203473176067",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.299356553600617",
+      "geolocation_lng": "-48.3203671428633",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.46388080189227",
+      "geolocation_lng": "-49.07026509581714",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.45854471098666",
+      "geolocation_lng": "-49.0629953068964",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.455805742947167",
+      "geolocation_lng": "-49.081991363550436",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.391948723455506",
+      "geolocation_lng": "-49.161768525096036",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.45629086065277",
+      "geolocation_lng": "-49.09947966720863",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.454463400513497",
+      "geolocation_lng": "-49.185374906573024",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.463342922297816",
+      "geolocation_lng": "-49.189210737030365",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.433714861547333",
+      "geolocation_lng": "-49.160421346144766",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.463589978619716",
+      "geolocation_lng": "-49.183837782705126",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.452910402306152",
+      "geolocation_lng": "-49.08104932163471",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.49245519562677",
+      "geolocation_lng": "-48.82227156488097",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.470895462010407",
+      "geolocation_lng": "-49.13131211277483",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41191341493783",
+      "geolocation_lng": "-49.18568560892097",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.450049906752746",
+      "geolocation_lng": "-49.10770860506251",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.45664754416864",
+      "geolocation_lng": "-49.0779552797505",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.407885572306498",
+      "geolocation_lng": "-49.166102926885436",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.45534856673791",
+      "geolocation_lng": "-49.18589056789177",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.440327964192996",
+      "geolocation_lng": "-49.17755881155858",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.458916066593687",
+      "geolocation_lng": "-49.17671068636394",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.458325971268557",
+      "geolocation_lng": "-49.066229805405335",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.445853314220777",
+      "geolocation_lng": "-49.181208146200746",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.4441890123227",
+      "geolocation_lng": "-49.05534760116611",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.420245925616033",
+      "geolocation_lng": "-49.18900159882266",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41477632664912",
+      "geolocation_lng": "-49.18269403621104",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.448860863810115",
+      "geolocation_lng": "-49.077065527650674",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.421862792604337",
+      "geolocation_lng": "-49.182075798503064",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.44127414337003",
+      "geolocation_lng": "-49.096394567259466",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.43458626752827",
+      "geolocation_lng": "-48.716353703971784",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.401879618096824",
+      "geolocation_lng": "-49.17816037581498",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.39633253952925",
+      "geolocation_lng": "-49.17963614654624",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.45620084234526",
+      "geolocation_lng": "-49.190879811154524",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.411130656096873",
+      "geolocation_lng": "-49.1936672411853",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.454663328174714",
+      "geolocation_lng": "-49.17781315215131",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.449543606082486",
+      "geolocation_lng": "-49.07701990608783",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.438562538172935",
+      "geolocation_lng": "-49.19724306021706",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44407099215465",
+      "geolocation_lng": "-49.179437185225765",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.456484549841772",
+      "geolocation_lng": "-49.0650077154711",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.440430896049595",
+      "geolocation_lng": "-48.70828786144754",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40101235832985",
+      "geolocation_lng": "-49.18788492936692",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.433143597813068",
+      "geolocation_lng": "-49.17185998972821",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.445702689865314",
+      "geolocation_lng": "-49.07322674179934",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.551137999999945",
+      "geolocation_lng": "-48.833530999999965",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.406118303364266",
+      "geolocation_lng": "-49.186374878296505",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.444444499999992",
+      "geolocation_lng": "-49.18586174999999",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83312",
+      "geolocation_lat": "-25.464642619041186",
+      "geolocation_lng": "-49.15015888135961",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.428044490126826",
+      "geolocation_lng": "-49.192463455539595",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.478224547450125",
+      "geolocation_lng": "-48.8321530903519",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.43672336849224",
+      "geolocation_lng": "-49.156398281757376",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44189565139367",
+      "geolocation_lng": "-49.15923284831786",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.42200983675868",
+      "geolocation_lng": "-49.15233629188535",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.42878954674261",
+      "geolocation_lng": "-49.15660075145709",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.423600674418726",
+      "geolocation_lng": "-49.192060405909196",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.441726504592026",
+      "geolocation_lng": "-49.06883618184939",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83314",
+      "geolocation_lat": "-25.45413300955052",
+      "geolocation_lng": "-49.16428506379951",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.418019434935523",
+      "geolocation_lng": "-49.1528922171793",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.490707577608788",
+      "geolocation_lng": "-48.82363564259204",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.418239597813066",
+      "geolocation_lng": "-49.17976600735758",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.429628295392547",
+      "geolocation_lng": "-48.72307829429841",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.427224583386344",
+      "geolocation_lng": "-49.18526093727278",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.421393584032693",
+      "geolocation_lng": "-48.714053185075365",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.460556099342273",
+      "geolocation_lng": "-49.18745324464776",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46266890922741",
+      "geolocation_lng": "-49.18338977217353",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43200881932436",
+      "geolocation_lng": "-49.17571888075744",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443635824052055",
+      "geolocation_lng": "-49.18076156509313",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.435447394973576",
+      "geolocation_lng": "-49.17603567499565",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.432039542847473",
+      "geolocation_lng": "-49.161042251457104",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.452956138378653",
+      "geolocation_lng": "-48.691284090167876",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.457261559803793",
+      "geolocation_lng": "-49.047527123855474",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.434129791952575",
+      "geolocation_lng": "-48.7160075936526",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.432178114707565",
+      "geolocation_lng": "-49.17420681961009",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.421374527109073",
+      "geolocation_lng": "-49.0483158360966",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.46386802852907",
+      "geolocation_lng": "-49.13421531066334",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.404912796006677",
+      "geolocation_lng": "-49.1887725577069",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40449625863238",
+      "geolocation_lng": "-49.18980806992062",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.45094754509784",
+      "geolocation_lng": "-49.17595956731484",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.448204498108012",
+      "geolocation_lng": "-49.02463288359763",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.444974879597865",
+      "geolocation_lng": "-49.164140366248525",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.45613263788012",
+      "geolocation_lng": "-49.106703464223536",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.404666958624414",
+      "geolocation_lng": "-49.18113860144841",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.450327930806353",
+      "geolocation_lng": "-49.06712370855251",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.444217586862546",
+      "geolocation_lng": "-49.18551763353601",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83312",
+      "geolocation_lat": "-25.473205427773628",
+      "geolocation_lng": "-49.13683720862209",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.476328567829132",
+      "geolocation_lng": "-48.83267580886654",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.477814507802016",
+      "geolocation_lng": "-48.82998436586368",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83314",
+      "geolocation_lat": "-25.453382733165576",
+      "geolocation_lng": "-49.15095301446344",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.451866214553565",
+      "geolocation_lng": "-49.18103574283009",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.43798865743278",
+      "geolocation_lng": "-49.06453298486315",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.420078020416074",
+      "geolocation_lng": "-48.71680359984455",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.444394644676528",
+      "geolocation_lng": "-49.06272662433208",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.400632769589887",
+      "geolocation_lng": "-49.18024947424142",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.44227833279462",
+      "geolocation_lng": "-49.187708015263446",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.425232732442744",
+      "geolocation_lng": "-49.18964306607408",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.46343926056218",
+      "geolocation_lng": "-49.13550153276572",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.42887148250312",
+      "geolocation_lng": "-48.710052283409695",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.426176674158928",
+      "geolocation_lng": "-49.184141515003645",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.449930545341285",
+      "geolocation_lng": "-49.061106709179946",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.467471721911163",
+      "geolocation_lng": "-49.183210707195975",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.399023379969925",
+      "geolocation_lng": "-49.19040573619363",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.422705932281126",
+      "geolocation_lng": "-49.193503838998375",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.426584356367943",
+      "geolocation_lng": "-49.1831523875004",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42505379017829",
+      "geolocation_lng": "-49.1858128206765",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.392546429366938",
+      "geolocation_lng": "-49.154690675428334",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83314",
+      "geolocation_lat": "-25.449350077415367",
+      "geolocation_lng": "-49.14460298304546",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.45701820943053",
+      "geolocation_lng": "-49.14320422532383",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.445244403571916",
+      "geolocation_lng": "-49.16361994408212",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.466341933406312",
+      "geolocation_lng": "-49.185993755352236",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.433592183973786",
+      "geolocation_lng": "-49.092372635044406",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.43499449006134",
+      "geolocation_lng": "-49.199076528827135",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.45287003423385",
+      "geolocation_lng": "-49.07755755845794",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.400698354434706",
+      "geolocation_lng": "-49.18763373619364",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.433632623925206",
+      "geolocation_lng": "-49.201191831957914",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.434882",
+      "geolocation_lng": "-49.15827346684738",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40336965629841",
+      "geolocation_lng": "-49.181483411287594",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.406428082751173",
+      "geolocation_lng": "-49.16025263488947",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42145493228113",
+      "geolocation_lng": "-49.193341838998386",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.40293555395598",
+      "geolocation_lng": "-49.16423955052219",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.441132011945218",
+      "geolocation_lng": "-49.183858801835036",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.436041009435062",
+      "geolocation_lng": "-49.17190414989311",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.45152110294045",
+      "geolocation_lng": "-49.17817263342934",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.4411143563966",
+      "geolocation_lng": "-49.156438713861064",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.417533699953953",
+      "geolocation_lng": "-49.179875180824034",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.449576498237082",
+      "geolocation_lng": "-49.18293519015129",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.438807667205378",
+      "geolocation_lng": "-49.17123476172886",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.433248409400303",
+      "geolocation_lng": "-49.17798531709848",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41540928893754",
+      "geolocation_lng": "-49.1731191515379",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.441509978469725",
+      "geolocation_lng": "-49.06953239812884",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.298174276208474",
+      "geolocation_lng": "-48.325109407182644",
+      "geolocation_city": "guaraque\u00e7aba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.418779457152528",
+      "geolocation_lng": "-49.14976127546311",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.450543298372597",
+      "geolocation_lng": "-49.18345435939771",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.434505325313225",
+      "geolocation_lng": "-49.0586515256445",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.448723949331566",
+      "geolocation_lng": "-49.06037484088455",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.446647275616126",
+      "geolocation_lng": "-49.10724145382504",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.442025066882156",
+      "geolocation_lng": "-49.161599956171585",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83312",
+      "geolocation_lat": "-25.45778716251438",
+      "geolocation_lng": "-49.16447797055338",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43839155780354",
+      "geolocation_lng": "-49.17440874881031",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.42939823442835",
+      "geolocation_lng": "-49.18177257033487",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.409985286975644",
+      "geolocation_lng": "-49.148091511541196",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.393588394973573",
+      "geolocation_lng": "-49.17979768581569",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.449456875122504",
+      "geolocation_lng": "-49.18313175535224",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.432785419095154",
+      "geolocation_lng": "-49.15902442688543",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41679868552723",
+      "geolocation_lng": "-49.17381406855559",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.4297860465833",
+      "geolocation_lng": "-48.717384448487735",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.296944122139816",
+      "geolocation_lng": "-48.32417556727958",
+      "geolocation_city": "guaraque\u00e7aba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.43736271231497",
+      "geolocation_lng": "-49.062465641142865",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42989651373423",
+      "geolocation_lng": "-49.18354299336354",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.402952285302202",
+      "geolocation_lng": "-49.15357281655023",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.399658663310227",
+      "geolocation_lng": "-49.19023684762539",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.44618680245771",
+      "geolocation_lng": "-49.102850422901476",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.47811792201025",
+      "geolocation_lng": "-48.83931313637343",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.4513214878738",
+      "geolocation_lng": "-49.084897116841645",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.435893351116484",
+      "geolocation_lng": "-49.171575535807015",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.430390667171746",
+      "geolocation_lng": "-49.162158732257375",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44158058921472",
+      "geolocation_lng": "-49.154812355531234",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.427948783513187",
+      "geolocation_lng": "-49.19767258050081",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.431991338330473",
+      "geolocation_lng": "-49.157010210852995",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.435808297535885",
+      "geolocation_lng": "-49.18842139630124",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.433594665496827",
+      "geolocation_lng": "-49.16054733450318",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.417952673051015",
+      "geolocation_lng": "-49.14915648026493",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.41392462859975",
+      "geolocation_lng": "-49.150202922182245",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.407853837901854",
+      "geolocation_lng": "-49.17717458840665",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.451410200126848",
+      "geolocation_lng": "-49.18844631164548",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.440661614749953",
+      "geolocation_lng": "-49.165472855531235",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.422988493219332",
+      "geolocation_lng": "-49.152779549541236",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.443133250072115",
+      "geolocation_lng": "-49.156283740896846",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.441132011945218",
+      "geolocation_lng": "-49.183858801835036",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44168274114116",
+      "geolocation_lng": "-49.17125874676828",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.45071716830804",
+      "geolocation_lng": "-49.186258473376675",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83314",
+      "geolocation_lat": "-25.447995166878105",
+      "geolocation_lng": "-49.14231351271569",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.4702057913714",
+      "geolocation_lng": "-48.84475922223481",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.397840987171662",
+      "geolocation_lng": "-49.1798368806933",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.43522611314421",
+      "geolocation_lng": "-49.062798560650606",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.454070805730193",
+      "geolocation_lng": "-49.178233539557915",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.41867873270254",
+      "geolocation_lng": "-49.1723865416354",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.425839648629104",
+      "geolocation_lng": "-48.71112441438873",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.437889667205365",
+      "geolocation_lng": "-49.193580431444424",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.461471875122495",
+      "geolocation_lng": "-49.185363755352235",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.43655113900335",
+      "geolocation_lng": "-48.709619500008884",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.409829718945154",
+      "geolocation_lng": "-49.14805051809973",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.437082302996767",
+      "geolocation_lng": "-49.09660485980697",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.401834848462094",
+      "geolocation_lng": "-49.189471860638456",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.439595628820758",
+      "geolocation_lng": "-49.17682247816069",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.43894664888351",
+      "geolocation_lng": "-49.17237653580701",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.438430460470745",
+      "geolocation_lng": "-49.1757922142651",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.440989052284948",
+      "geolocation_lng": "-49.094334089269935",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.48832504650909",
+      "geolocation_lng": "-48.82516814926515",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40450736663973",
+      "geolocation_lng": "-49.17744135027975",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44437208823377",
+      "geolocation_lng": "-49.18095391949919",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.401913221927906",
+      "geolocation_lng": "-49.18845551542786",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.393605748254444",
+      "geolocation_lng": "-49.190803632119504",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.4323934094003",
+      "geolocation_lng": "-49.195624342633714",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40449002637195",
+      "geolocation_lng": "-49.180015891338236",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.432953095483846",
+      "geolocation_lng": "-49.09127422326168",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.442451334179605",
+      "geolocation_lng": "-49.155030670003995",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40573235137628",
+      "geolocation_lng": "-49.18555196667449",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.461117783615194",
+      "geolocation_lng": "-49.07071485758456",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.418831322598628",
+      "geolocation_lng": "-49.18453704311208",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.450046951348266",
+      "geolocation_lng": "-49.07681693657623",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.442145344999652",
+      "geolocation_lng": "-49.199422242310504",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.448525771434518",
+      "geolocation_lng": "-49.050722333857806",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83306",
+      "geolocation_lat": "-25.45858973951964",
+      "geolocation_lng": "-49.06562538940421",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.449998643015018",
+      "geolocation_lng": "-49.103312513613446",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44475937803669",
+      "geolocation_lng": "-49.160299027901154",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.422377584927244",
+      "geolocation_lng": "-49.17480162613958",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.42633827451081",
+      "geolocation_lng": "-49.17824643228112",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83311",
+      "geolocation_lat": "-25.457743370582854",
+      "geolocation_lng": "-49.14744922551261",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443181310837424",
+      "geolocation_lng": "-49.18173923452021",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.411129354434703",
+      "geolocation_lng": "-49.194137126839394",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.49406485844118",
+      "geolocation_lng": "-48.820257363385444",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46551118901835",
+      "geolocation_lng": "-49.184703242830096",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.434846551938687",
+      "geolocation_lng": "-49.0626993431158",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.45336124258452",
+      "geolocation_lng": "-49.053884827106955",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44453395894153",
+      "geolocation_lng": "-49.18069356217894",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.452396644875535",
+      "geolocation_lng": "-49.070316636563994",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.483811437455206",
+      "geolocation_lng": "-48.829011600756104",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.493162423524566",
+      "geolocation_lng": "-48.81931578231533",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.42849306442038",
+      "geolocation_lng": "-48.71000374167024",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.422855660749537",
+      "geolocation_lng": "-48.7125480282149",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.396126743811042",
+      "geolocation_lng": "-49.184147677073135",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.42622875823776",
+      "geolocation_lng": "-49.17864604218364",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.431042430252656",
+      "geolocation_lng": "-49.18037221317339",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.40583507022902",
+      "geolocation_lng": "-49.190475415488464",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.466022082722514",
+      "geolocation_lng": "-49.18887150819431",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.433963656096864",
+      "geolocation_lng": "-49.17769704509784",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44453725300319",
+      "geolocation_lng": "-49.16250256571076",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.42919346572221",
+      "geolocation_lng": "-49.15329961307651",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.45120921455356",
+      "geolocation_lng": "-49.1807162428301",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.43231598376818",
+      "geolocation_lng": "-49.1581873502633",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.455464250105965",
+      "geolocation_lng": "-49.0996224609599",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42039090008081",
+      "geolocation_lng": "-49.18902409882266",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.446404614446752",
+      "geolocation_lng": "-49.17372707707599",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.450918139799217",
+      "geolocation_lng": "-49.05375532516013",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.43160663056165",
+      "geolocation_lng": "-49.18668723827111",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.425715741646716",
+      "geolocation_lng": "-48.71045145182126",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.475824004224435",
+      "geolocation_lng": "-48.833935149772856",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.46027375465974",
+      "geolocation_lng": "-49.186163681660744",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.43203363582397",
+      "geolocation_lng": "-49.05978199240651",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83350",
+      "geolocation_lat": "-25.49551635959058",
+      "geolocation_lng": "-48.81863582486007",
+      "geolocation_city": "morretes",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.432590372756565",
+      "geolocation_lng": "-49.17763440091752",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.417925474897462",
+      "geolocation_lng": "-49.150170220093486",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.43570226865377",
+      "geolocation_lng": "-49.1955506811125",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.40439323593385",
+      "geolocation_lng": "-49.16098338536562",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.423954180780733",
+      "geolocation_lng": "-49.08290301942222",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.43491631009715",
+      "geolocation_lng": "-49.197678794563075",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.42966311676889",
+      "geolocation_lng": "-49.05506254765618",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.427681391078426",
+      "geolocation_lng": "-49.18753334263371",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.435792250772884",
+      "geolocation_lng": "-48.72842934699858",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.416377634456786",
+      "geolocation_lng": "-49.17406526172888",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.419979016100164",
+      "geolocation_lng": "-49.189850378960315",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.451931909227405",
+      "geolocation_lng": "-49.18571979770876",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.44053068024711",
+      "geolocation_lng": "-49.15205130446079",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.422938706359254",
+      "geolocation_lng": "-49.190221846211735",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.462890491545892",
+      "geolocation_lng": "-49.18496741768153",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83312",
+      "geolocation_lat": "-25.462047212206866",
+      "geolocation_lng": "-49.159341250112895",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83328",
+      "geolocation_lat": "-25.424548590811106",
+      "geolocation_lng": "-49.148246487477174",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.437956731606025",
+      "geolocation_lng": "-49.15688926299828",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.42211932085075",
+      "geolocation_lng": "-49.19641913208507",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.441065784090103",
+      "geolocation_lng": "-49.170562448525516",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.442009630327725",
+      "geolocation_lng": "-49.06685256132196",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.408867119049123",
+      "geolocation_lng": "-49.16000973925206",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.436870409977217",
+      "geolocation_lng": "-49.19315622606611",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.41818195350075",
+      "geolocation_lng": "-49.18335736448443",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.431055647527188",
+      "geolocation_lng": "-49.180282907958",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.444212879594566",
+      "geolocation_lng": "-49.17110188692348",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.44982167609217",
+      "geolocation_lng": "-49.183157658924145",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.426179177888052",
+      "geolocation_lng": "-48.71105532250353",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83309",
+      "geolocation_lat": "-25.521303276058404",
+      "geolocation_lng": "-49.09045650245735",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83370",
+      "geolocation_lat": "-25.454803500000004",
+      "geolocation_lng": "-48.69138149999999",
+      "geolocation_city": "antonina",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.435208574828305",
+      "geolocation_lng": "-49.06292690036071",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.440959673033756",
+      "geolocation_lng": "-49.16210324617698",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.463793225662073",
+      "geolocation_lng": "-49.182354286110254",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83303",
+      "geolocation_lat": "-25.442827360217418",
+      "geolocation_lng": "-49.09519519517491",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.445946281407064",
+      "geolocation_lng": "-49.17068963959267",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.39408670829249",
+      "geolocation_lng": "-49.18215167037937",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.399130782763873",
+      "geolocation_lng": "-49.176327011128684",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.463548792659797",
+      "geolocation_lng": "-49.18992775385169",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.44147503023843",
+      "geolocation_lng": "-49.19870279473726",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83322",
+      "geolocation_lat": "-25.467924657770304",
+      "geolocation_lng": "-49.18596810453549",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.45326543707999",
+      "geolocation_lng": "-49.079622035472056",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.412344892009433",
+      "geolocation_lng": "-49.194046284952414",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.435684297824338",
+      "geolocation_lng": "-49.20101020234854",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.4145336927406",
+      "geolocation_lng": "-49.171793820012674",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83331",
+      "geolocation_lat": "-25.438037940331203",
+      "geolocation_lng": "-49.15842256604543",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.425411408751373",
+      "geolocation_lng": "-49.05042324360897",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.439826117596937",
+      "geolocation_lng": "-49.17873525319793",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83304",
+      "geolocation_lat": "-25.440305222335507",
+      "geolocation_lng": "-49.05861588767444",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.452460400178893",
+      "geolocation_lng": "-49.08309712876764",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.445246245945828",
+      "geolocation_lng": "-49.18608263817903",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83325",
+      "geolocation_lat": "-25.417425699953956",
+      "geolocation_lng": "-49.17901428726409",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.401140298084147",
+      "geolocation_lng": "-49.16369233585303",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.428545559813013",
+      "geolocation_lng": "-49.153390883028344",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.295969051109797",
+      "geolocation_lng": "-48.32349100188725",
+      "geolocation_city": "guaraquecaba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.433941347221353",
+      "geolocation_lng": "-49.171595568555595",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83308",
+      "geolocation_lat": "-25.489671329499533",
+      "geolocation_lng": "-49.12161506789126",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.444345648561427",
+      "geolocation_lng": "-49.0655562250758",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.422265099919194",
+      "geolocation_lng": "-49.19252389728218",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83320",
+      "geolocation_lat": "-25.435296597005",
+      "geolocation_lng": "-49.18171128792793",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.455949905871265",
+      "geolocation_lng": "-49.10007758305394",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83305",
+      "geolocation_lat": "-25.44746597237089",
+      "geolocation_lng": "-49.049215444380245",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83390",
+      "geolocation_lat": "-25.2808434336089",
+      "geolocation_lng": "-48.32139679362931",
+      "geolocation_city": "guaraque\u00e7aba",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83324",
+      "geolocation_lat": "-25.41926190648611",
+      "geolocation_lng": "-49.18230829753587",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.456419759011002",
+      "geolocation_lng": "-49.106432635094855",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83312",
+      "geolocation_lat": "-25.46963932574752",
+      "geolocation_lng": "-49.13463242412486",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83302",
+      "geolocation_lat": "-25.44680625184251",
+      "geolocation_lng": "-49.10186092260421",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83323",
+      "geolocation_lat": "-25.440525407178598",
+      "geolocation_lng": "-49.19574211131616",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.40879713070588",
+      "geolocation_lng": "-49.16186003690353",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.443245670840714",
+      "geolocation_lng": "-49.18170426547978",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83326",
+      "geolocation_lat": "-25.395476615875126",
+      "geolocation_lng": "-49.18725404385707",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83321",
+      "geolocation_lat": "-25.44756982015691",
+      "geolocation_lng": "-49.16695037913321",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83327",
+      "geolocation_lat": "-25.39993428561932",
+      "geolocation_lng": "-49.149687231894475",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83301",
+      "geolocation_lat": "-25.442437645980146",
+      "geolocation_lng": "-49.06096858886949",
+      "geolocation_city": "piraquara",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83330",
+      "geolocation_lat": "-25.4316782514571",
+      "geolocation_lng": "-49.159041452420645",
+      "geolocation_city": "pinhais",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.357121818045123",
+      "geolocation_lng": "-49.16585406200442",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37399580758828",
+      "geolocation_lng": "-49.05631218713979",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.276831719416375",
+      "geolocation_lng": "-49.247750873106014",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.371132577664817",
+      "geolocation_lng": "-49.18125077989034",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.36140092833656",
+      "geolocation_lng": "-49.16682484934332",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.388481651539166",
+      "geolocation_lng": "-49.166168393473825",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.371298736141743",
+      "geolocation_lng": "-49.18823376385825",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.384467887760177",
+      "geolocation_lng": "-49.18356164100038",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.382131749689695",
+      "geolocation_lng": "-49.06394153432365",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.374464853535592",
+      "geolocation_lng": "-49.197266150353094",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.364112926573263",
+      "geolocation_lng": "-49.148503820604596",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.29388622779014",
+      "geolocation_lng": "-49.225293065900594",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.290095529223656",
+      "geolocation_lng": "-49.22236763691006",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.365276263700757",
+      "geolocation_lng": "-49.185646953971144",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.362961044442496",
+      "geolocation_lng": "-49.20591884640265",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.369766155499974",
+      "geolocation_lng": "-49.08356063635707",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.352293531164346",
+      "geolocation_lng": "-49.193949392918206",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.334225927588726",
+      "geolocation_lng": "-49.21121894452015",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83480",
+      "geolocation_lat": "-24.9763055633229",
+      "geolocation_lng": "-49.092264079890164",
+      "geolocation_city": "tunas do parana",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.38168386781287",
+      "geolocation_lng": "-49.18189181821619",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.365855480212275",
+      "geolocation_lng": "-49.10538897664281",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.360584552293467",
+      "geolocation_lng": "-49.17941683824904",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.21439321936113",
+      "geolocation_lng": "-49.11148701241143",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.283357301945813",
+      "geolocation_lng": "-49.21595340412578",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36979957042282",
+      "geolocation_lng": "-49.097673354968705",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.348280230422677",
+      "geolocation_lng": "-49.17886786038601",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.326799865914616",
+      "geolocation_lng": "-49.229978022895395",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.364518181340785",
+      "geolocation_lng": "-49.10191644905363",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.369067999999945",
+      "geolocation_lng": "-49.022301499999955",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.35864711847963",
+      "geolocation_lng": "-49.20692748758001",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.363622356814567",
+      "geolocation_lng": "-49.206385213928215",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.383629355217334",
+      "geolocation_lng": "-49.13513418540253",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35554680975073",
+      "geolocation_lng": "-49.18664376565681",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.371287428340757",
+      "geolocation_lng": "-49.188372264856255",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37754721590726",
+      "geolocation_lng": "-49.07592033128928",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.378835498441358",
+      "geolocation_lng": "-49.1835674331924",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83425",
+      "geolocation_lat": "-25.393691907213622",
+      "geolocation_lng": "-49.02463368543326",
+      "geolocation_city": "borda do campo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.35676609545699",
+      "geolocation_lng": "-49.1320121724526",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.30625483371951",
+      "geolocation_lng": "-49.054909776410206",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.360879676645126",
+      "geolocation_lng": "-49.15818398096962",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.35898120704636",
+      "geolocation_lng": "-49.197384511106165",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.348954647413663",
+      "geolocation_lng": "-49.15429337116633",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.34347077721826",
+      "geolocation_lng": "-49.227809047574894",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.365210621516848",
+      "geolocation_lng": "-49.17458449006379",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35069400010391",
+      "geolocation_lng": "-49.18540549156863",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.28980477627501",
+      "geolocation_lng": "-49.23369325523808",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.358932446502152",
+      "geolocation_lng": "-49.19363676405955",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.352302781733382",
+      "geolocation_lng": "-49.1136278753474",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.34743013959896",
+      "geolocation_lng": "-49.18903848394396",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.34346492470953",
+      "geolocation_lng": "-49.16327640658161",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.355386943890952",
+      "geolocation_lng": "-49.16400527148278",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.322886477605653",
+      "geolocation_lng": "-49.14811706181764",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.339343997581082",
+      "geolocation_lng": "-49.223059185870746",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.361250109918597",
+      "geolocation_lng": "-49.16910616272068",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.30454849189937",
+      "geolocation_lng": "-49.053415401650724",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.367379261536964",
+      "geolocation_lng": "-49.18213892978873",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.357056053708245",
+      "geolocation_lng": "-49.06729888358811",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.327035609941472",
+      "geolocation_lng": "-49.15557015131423",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.361257509280666",
+      "geolocation_lng": "-49.15962926752648",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83480",
+      "geolocation_lat": "-24.95478899999995",
+      "geolocation_lng": "-48.91534999999996",
+      "geolocation_city": "tunas do parana",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.34699187250695",
+      "geolocation_lng": "-49.20588652808624",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.273140542058094",
+      "geolocation_lng": "-49.239294383326005",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.393481938439503",
+      "geolocation_lng": "-49.05307869338928",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.365851732303266",
+      "geolocation_lng": "-49.18582840154509",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.323843915720282",
+      "geolocation_lng": "-49.14781787117102",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.352721541978084",
+      "geolocation_lng": "-49.114661851260244",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36794377512624",
+      "geolocation_lng": "-49.07067886018049",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.32610786948431",
+      "geolocation_lng": "-49.236881859119066",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.358154358458226",
+      "geolocation_lng": "-49.191183009811915",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.342864201051654",
+      "geolocation_lng": "-49.20897806130698",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.353181209787756",
+      "geolocation_lng": "-49.20917047077603",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.358322463915126",
+      "geolocation_lng": "-49.17905687733611",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.383414143786904",
+      "geolocation_lng": "-49.055997857397784",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.2118243700817",
+      "geolocation_lng": "-49.11118314759938",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.354319529342554",
+      "geolocation_lng": "-49.154590839458486",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37446110460454",
+      "geolocation_lng": "-49.18207305794409",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.385299345263427",
+      "geolocation_lng": "-49.16621245236508",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.361017060547752",
+      "geolocation_lng": "-49.15549972175111",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.343812136827424",
+      "geolocation_lng": "-49.09025416913541",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.356340276763756",
+      "geolocation_lng": "-49.110062666813405",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.364175810174935",
+      "geolocation_lng": "-49.20357492818451",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.318409994678007",
+      "geolocation_lng": "-49.23315787244086",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36429461923455",
+      "geolocation_lng": "-49.112445572354666",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.35372290948063",
+      "geolocation_lng": "-49.15953036981227",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.367618503168934",
+      "geolocation_lng": "-49.18521098823486",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.361466084591576",
+      "geolocation_lng": "-49.16408816825142",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.285031677482372",
+      "geolocation_lng": "-49.22992244891029",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36622957100756",
+      "geolocation_lng": "-49.06840889421109",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.374237483809356",
+      "geolocation_lng": "-49.05694952415489",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.280809367250004",
+      "geolocation_lng": "-49.216562158400016",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.345295509568658",
+      "geolocation_lng": "-49.19573705900891",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.366744110077576",
+      "geolocation_lng": "-49.0918966633376",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.361802955142554",
+      "geolocation_lng": "-49.09355684755908",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.361378833609088",
+      "geolocation_lng": "-49.10628219511526",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.3524139042179",
+      "geolocation_lng": "-49.16977682364062",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.374184930711902",
+      "geolocation_lng": "-49.10097464195277",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.386406803870585",
+      "geolocation_lng": "-49.18914265152639",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.3678440732069",
+      "geolocation_lng": "-49.175716824672186",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.345662750118514",
+      "geolocation_lng": "-49.22534970931185",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.354465896212556",
+      "geolocation_lng": "-49.21056307635641",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.352840628213592",
+      "geolocation_lng": "-49.196026003992245",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.39223066426265",
+      "geolocation_lng": "-49.18247188810798",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.345107852694735",
+      "geolocation_lng": "-49.189889470045195",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.294262600881275",
+      "geolocation_lng": "-49.225384123906515",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36469365963543",
+      "geolocation_lng": "-49.10901159012255",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36373401738133",
+      "geolocation_lng": "-49.09860959692539",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.290955256495934",
+      "geolocation_lng": "-49.224927745191934",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.341074573382752",
+      "geolocation_lng": "-49.19238386956198",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.348158226260214",
+      "geolocation_lng": "-49.15671034295654",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.36989675662306",
+      "geolocation_lng": "-49.184660990565746",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.363555297881703",
+      "geolocation_lng": "-49.09761271519107",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.357216237862357",
+      "geolocation_lng": "-49.1823653785294",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35445001981609",
+      "geolocation_lng": "-49.18515001215358",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.373736759894225",
+      "geolocation_lng": "-49.18418496954949",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.321556999999945",
+      "geolocation_lng": "-49.145236999999966",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.314361625277193",
+      "geolocation_lng": "-49.15837643434043",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.360955312189386",
+      "geolocation_lng": "-49.09385972341256",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.361968007327754",
+      "geolocation_lng": "-49.183976783805825",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.3517402214802",
+      "geolocation_lng": "-49.16039420714399",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.371755474112632",
+      "geolocation_lng": "-49.082733835267895",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37105810321722",
+      "geolocation_lng": "-49.075936759594065",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.368642428312782",
+      "geolocation_lng": "-49.06291360360229",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.319127262549586",
+      "geolocation_lng": "-49.23494756680009",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.31632443468969",
+      "geolocation_lng": "-49.235145909285194",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.38850100068982",
+      "geolocation_lng": "-49.1911033491954",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.376804578208787",
+      "geolocation_lng": "-49.182351837595114",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.347557615234518",
+      "geolocation_lng": "-49.21590035485101",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.376137664374504",
+      "geolocation_lng": "-49.20691219921628",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.365142221561015",
+      "geolocation_lng": "-49.165493514277806",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.3868060125709",
+      "geolocation_lng": "-49.16832146321963",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.371018224854808",
+      "geolocation_lng": "-49.10169382108321",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.355778536390165",
+      "geolocation_lng": "-49.153091076144996",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.357434909653648",
+      "geolocation_lng": "-49.192344833540346",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.369921850682587",
+      "geolocation_lng": "-49.18971769817884",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.3475656187099",
+      "geolocation_lng": "-49.190979088974906",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.293332664519166",
+      "geolocation_lng": "-49.23083520906777",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.288814184284234",
+      "geolocation_lng": "-49.22613437040201",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.30485719173481",
+      "geolocation_lng": "-49.04731170551011",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.366078933469026",
+      "geolocation_lng": "-49.07431965493765",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.35950820992749",
+      "geolocation_lng": "-49.0615887046092",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.351107112214212",
+      "geolocation_lng": "-49.1177111331519",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.366079461521103",
+      "geolocation_lng": "-49.18270957257876",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.34595604517343",
+      "geolocation_lng": "-49.22923740322833",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.355999463635182",
+      "geolocation_lng": "-49.16739538012101",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.20998089876961",
+      "geolocation_lng": "-49.108269460670066",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.29291082038982",
+      "geolocation_lng": "-49.22655653427575",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.36005162082515",
+      "geolocation_lng": "-49.217986317908895",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36242542307625",
+      "geolocation_lng": "-49.112092307499694",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.31468420437617",
+      "geolocation_lng": "-49.23216121389969",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.368230066903052",
+      "geolocation_lng": "-49.10967154425891",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83490",
+      "geolocation_lat": "-24.66070923318963",
+      "geolocation_lng": "-48.99201537427053",
+      "geolocation_city": "adrian\u00f3polis",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.308929911605343",
+      "geolocation_lng": "-49.054516447156175",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37018087301885",
+      "geolocation_lng": "-49.180428410559465",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.349149973920756",
+      "geolocation_lng": "-49.22133860649985",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.35486170353447",
+      "geolocation_lng": "-49.16826660344514",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.392594184676753",
+      "geolocation_lng": "-49.03904254641141",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.31411245288449",
+      "geolocation_lng": "-49.05561290654402",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.371385733349",
+      "geolocation_lng": "-49.11384143108968",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.366041421714918",
+      "geolocation_lng": "-49.201175402708884",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.30966473007393",
+      "geolocation_lng": "-49.22070652328129",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.366564920873127",
+      "geolocation_lng": "-49.14870883945616",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.362249021705498",
+      "geolocation_lng": "-49.186952643987205",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37371183726141",
+      "geolocation_lng": "-49.17990295659301",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.356582860555722",
+      "geolocation_lng": "-49.20068538085076",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.361461985965224",
+      "geolocation_lng": "-49.18666642053856",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.212055442213092",
+      "geolocation_lng": "-49.11459305409778",
+      "geolocation_city": "bocai\u00fava do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.287502172731404",
+      "geolocation_lng": "-49.22329839825721",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.350303561396192",
+      "geolocation_lng": "-49.17607128671961",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.3225796489266",
+      "geolocation_lng": "-49.07772916077393",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36571056080391",
+      "geolocation_lng": "-49.0748615049764",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.35847298661767",
+      "geolocation_lng": "-49.19995172622633",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.364541179621657",
+      "geolocation_lng": "-49.10389782905802",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.344923174989788",
+      "geolocation_lng": "-49.084342443306625",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.341422861788026",
+      "geolocation_lng": "-49.19160144996072",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37009383207931",
+      "geolocation_lng": "-49.10402228853504",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.289009365868633",
+      "geolocation_lng": "-49.2284084046297",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.362414641452126",
+      "geolocation_lng": "-49.17045299195609",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37086530169692",
+      "geolocation_lng": "-49.1101294444461",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.35658288901129",
+      "geolocation_lng": "-49.200685392410826",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.364043212960304",
+      "geolocation_lng": "-49.11103876048777",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.32661902286614",
+      "geolocation_lng": "-49.148023313413596",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.34879864197299",
+      "geolocation_lng": "-49.15654499258525",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.378363143921923",
+      "geolocation_lng": "-49.18255894752228",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.34446759214604",
+      "geolocation_lng": "-49.209885665180785",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.377611050829994",
+      "geolocation_lng": "-49.18661919326589",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.357978909894218",
+      "geolocation_lng": "-49.203263484537686",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35232543560026",
+      "geolocation_lng": "-49.18090731936601",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.285848198418883",
+      "geolocation_lng": "-49.215664180457736",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36011599055145",
+      "geolocation_lng": "-49.116273290914485",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36547637841797",
+      "geolocation_lng": "-49.07126612817806",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37065692433059",
+      "geolocation_lng": "-49.179618732009246",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.3159770852736",
+      "geolocation_lng": "-49.236667573071514",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.367850493460786",
+      "geolocation_lng": "-49.17689348630484",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.35258923662566",
+      "geolocation_lng": "-49.108054795572876",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.375777246122148",
+      "geolocation_lng": "-49.12387878432799",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.359404473929768",
+      "geolocation_lng": "-49.19845371334427",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.366124878889302",
+      "geolocation_lng": "-49.10686289386255",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.36183378309898",
+      "geolocation_lng": "-49.16137392425738",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.355205071121468",
+      "geolocation_lng": "-49.171421304076",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35388728654724",
+      "geolocation_lng": "-49.1886063524919",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.30857141830269",
+      "geolocation_lng": "-49.20980446423664",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.324866792544796",
+      "geolocation_lng": "-49.07853122910393",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.358205259560645",
+      "geolocation_lng": "-49.18907955866581",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.21650748262607",
+      "geolocation_lng": "-49.10552043329379",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.212696366203364",
+      "geolocation_lng": "-49.11534552733716",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.365358049570688",
+      "geolocation_lng": "-49.18818132230194",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.29004560751094",
+      "geolocation_lng": "-49.22970790530618",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.351965364664398",
+      "geolocation_lng": "-49.20547719227007",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.374160559343228",
+      "geolocation_lng": "-49.10272860598436",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.370286918033326",
+      "geolocation_lng": "-49.18749592822521",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.34355215707541",
+      "geolocation_lng": "-49.084560981263465",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.356134754865767",
+      "geolocation_lng": "-49.17567315240491",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.346996321848003",
+      "geolocation_lng": "-49.22661730593728",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.350779001492967",
+      "geolocation_lng": "-49.185514847593986",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.367826776376692",
+      "geolocation_lng": "-49.06261556749518",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.343950736328143",
+      "geolocation_lng": "-49.179475608748525",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.378600321290993",
+      "geolocation_lng": "-49.19127930320732",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.33649668285658",
+      "geolocation_lng": "-49.22403531657072",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.36143724056352",
+      "geolocation_lng": "-49.19356379815287",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.363979701824228",
+      "geolocation_lng": "-49.073343075684086",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.352570113999946",
+      "geolocation_lng": "-49.188522011999964",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37279808344366",
+      "geolocation_lng": "-49.081439079338196",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.38885828680424",
+      "geolocation_lng": "-49.168379082804975",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.209684523374175",
+      "geolocation_lng": "-49.11324762420976",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.365062058513004",
+      "geolocation_lng": "-49.09667234995486",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.38983452721364",
+      "geolocation_lng": "-49.1836578413239",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.357388433452368",
+      "geolocation_lng": "-49.161932585039594",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.367862139819497",
+      "geolocation_lng": "-49.07076677512623",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.33825133257209",
+      "geolocation_lng": "-49.17154938777324",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.37862466664488",
+      "geolocation_lng": "-49.12428479899995",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.35315918382672",
+      "geolocation_lng": "-49.21414198651805",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.363782283859354",
+      "geolocation_lng": "-49.09961286638106",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.322012729473453",
+      "geolocation_lng": "-49.231042614791214",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.35769532463624",
+      "geolocation_lng": "-49.20070557943281",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.343977401236195",
+      "geolocation_lng": "-49.210012568169844",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.371524348236477",
+      "geolocation_lng": "-49.175153938884264",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.316369098155608",
+      "geolocation_lng": "-49.057534472702194",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.303945673600513",
+      "geolocation_lng": "-49.04404214391078",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.337357078188827",
+      "geolocation_lng": "-49.16941108762649",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.309676485801894",
+      "geolocation_lng": "-49.22017780169977",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.30717476579415",
+      "geolocation_lng": "-49.2080200365835",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.363178226558528",
+      "geolocation_lng": "-49.15594981172473",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36280972729086",
+      "geolocation_lng": "-49.11349074976307",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.366022229874666",
+      "geolocation_lng": "-49.10199074759849",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.33295800154197",
+      "geolocation_lng": "-49.148298205688235",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35403273488667",
+      "geolocation_lng": "-49.18661656330946",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.369158899079693",
+      "geolocation_lng": "-49.18572817531567",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37489087998198",
+      "geolocation_lng": "-49.18341026779483",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.34210294158667",
+      "geolocation_lng": "-49.18131047460883",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.357914677681944",
+      "geolocation_lng": "-49.12350430288947",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.37037591171133",
+      "geolocation_lng": "-49.080665000742684",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.364006462846614",
+      "geolocation_lng": "-49.06250837526092",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.306447812092966",
+      "geolocation_lng": "-49.05488494878321",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.306456023938644",
+      "geolocation_lng": "-49.054883892288444",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.34719799901211",
+      "geolocation_lng": "-49.21082140578857",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.35068447412337",
+      "geolocation_lng": "-49.20903661973479",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.32427391117405",
+      "geolocation_lng": "-49.145621275751814",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.315456840786073",
+      "geolocation_lng": "-49.221682549218635",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.29330075853726",
+      "geolocation_lng": "-49.22515142011361",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.387520231320487",
+      "geolocation_lng": "-49.19027173440612",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83450",
+      "geolocation_lat": "-25.20784115770999",
+      "geolocation_lng": "-49.11387183965645",
+      "geolocation_city": "bocaiuva do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.3658115",
+      "geolocation_lng": "-49.170678749999986",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.33198088714676",
+      "geolocation_lng": "-49.077646400815375",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.368887225477117",
+      "geolocation_lng": "-49.07580559244819",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83404",
+      "geolocation_lat": "-25.367191663746375",
+      "geolocation_lng": "-49.20419128173274",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.352613126671553",
+      "geolocation_lng": "-49.160202705478405",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.386539053749757",
+      "geolocation_lng": "-49.173093810398264",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.35861810463681",
+      "geolocation_lng": "-49.155063548792725",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.318678980819584",
+      "geolocation_lng": "-49.2322890384935",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.365741501133243",
+      "geolocation_lng": "-49.18503932608033",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.362631044908955",
+      "geolocation_lng": "-49.20092912125383",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.387025222254568",
+      "geolocation_lng": "-49.16756560975011",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.35744016433789",
+      "geolocation_lng": "-49.167298483566206",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.36295101743228",
+      "geolocation_lng": "-49.19529527331732",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.373608449785696",
+      "geolocation_lng": "-49.16412599807613",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.365896541547947",
+      "geolocation_lng": "-49.10561944994626",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.362219239556335",
+      "geolocation_lng": "-49.17440888728287",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.34496903551754",
+      "geolocation_lng": "-49.19000146744226",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.358566895248646",
+      "geolocation_lng": "-49.18760439596221",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.37446387520744",
+      "geolocation_lng": "-49.18428459311338",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.372747221032466",
+      "geolocation_lng": "-49.16060927762188",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.360109420612567",
+      "geolocation_lng": "-49.19730391793573",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.296103099148766",
+      "geolocation_lng": "-49.21636094875191",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.34602471117185",
+      "geolocation_lng": "-49.19718428087187",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.349942337428814",
+      "geolocation_lng": "-49.15306390453701",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.345952560802182",
+      "geolocation_lng": "-49.22922873291911",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.363874338196602",
+      "geolocation_lng": "-49.104415098929294",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.363195638580535",
+      "geolocation_lng": "-49.182270874475606",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.371982431179667",
+      "geolocation_lng": "-49.180527642150594",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.37945703317818",
+      "geolocation_lng": "-49.18938787141249",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.315155884817468",
+      "geolocation_lng": "-49.2373859309934",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.36554505857105",
+      "geolocation_lng": "-49.170035137229064",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.28071135516381",
+      "geolocation_lng": "-49.21647197247072",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.33677247341747",
+      "geolocation_lng": "-49.20652728820479",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83490",
+      "geolocation_lat": "-24.657592131076306",
+      "geolocation_lng": "-48.992521094508774",
+      "geolocation_city": "adrianopolis",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83412",
+      "geolocation_lat": "-25.38159684060175",
+      "geolocation_lng": "-49.14274194569015",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.33982723413149",
+      "geolocation_lng": "-49.168472173268604",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.310209068869245",
+      "geolocation_lng": "-49.00169026710993",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.3548708355207",
+      "geolocation_lng": "-49.21055192484031",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.346034647898332",
+      "geolocation_lng": "-49.22335243939513",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.36340880344068",
+      "geolocation_lng": "-49.09750338429979",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.310359667354827",
+      "geolocation_lng": "-49.079511811627654",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.316941115301344",
+      "geolocation_lng": "-49.15009222019534",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.3707363091848",
+      "geolocation_lng": "-49.08212625028008",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.367717504444077",
+      "geolocation_lng": "-49.191500035306206",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83415",
+      "geolocation_lat": "-25.239189561297035",
+      "geolocation_lng": "-49.25278780342673",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.345519980373897",
+      "geolocation_lng": "-49.206695821269456",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.36351666769426",
+      "geolocation_lng": "-49.16943254254641",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83405",
+      "geolocation_lat": "-25.369098762042764",
+      "geolocation_lng": "-49.192037968327796",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.350471601196958",
+      "geolocation_lng": "-49.198181197705175",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83490",
+      "geolocation_lat": "-24.65723728479025",
+      "geolocation_lng": "-48.99296359854233",
+      "geolocation_city": "adrianopolis",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.363444705586218",
+      "geolocation_lng": "-49.171684030668324",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83414",
+      "geolocation_lat": "-25.286378674662213",
+      "geolocation_lng": "-49.22737487169465",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.344567487590094",
+      "geolocation_lng": "-49.2015279581614",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.366476059858844",
+      "geolocation_lng": "-49.17610583366275",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83411",
+      "geolocation_lat": "-25.34010908929585",
+      "geolocation_lng": "-49.153713248078404",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.375919972261144",
+      "geolocation_lng": "-49.190671173329335",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.36509211363912",
+      "geolocation_lng": "-49.07449288480442",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.36037160874161",
+      "geolocation_lng": "-49.18021752931565",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.39075085346548",
+      "geolocation_lng": "-49.062307754502584",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.378725958094403",
+      "geolocation_lng": "-49.16198023219014",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83409",
+      "geolocation_lat": "-25.385032006549142",
+      "geolocation_lng": "-49.184770805340456",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.32378660283111",
+      "geolocation_lng": "-49.160044500544444",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.317692543595612",
+      "geolocation_lng": "-49.22808329442941",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.355365980047136",
+      "geolocation_lng": "-49.22083313634466",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83402",
+      "geolocation_lat": "-25.33643136097967",
+      "geolocation_lng": "-49.22439576448873",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83406",
+      "geolocation_lat": "-25.35692241174514",
+      "geolocation_lng": "-49.186913375187984",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.318339643104657",
+      "geolocation_lng": "-49.18657194986905",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.33643263992464",
+      "geolocation_lng": "-49.07851038006943",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.361126586389815",
+      "geolocation_lng": "-49.15961229453766",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83480",
+      "geolocation_lat": "-24.974695004756544",
+      "geolocation_lng": "-49.08522306057635",
+      "geolocation_city": "tunas do parana",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83410",
+      "geolocation_lat": "-25.35544234078845",
+      "geolocation_lng": "-49.16459368941846",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.389204656878352",
+      "geolocation_lng": "-49.179665232296166",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.34802398618472",
+      "geolocation_lng": "-49.204804551122095",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83401",
+      "geolocation_lat": "-25.317374410281115",
+      "geolocation_lng": "-49.23575338764674",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.365772485138592",
+      "geolocation_lng": "-49.18244775717899",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.363880193808686",
+      "geolocation_lng": "-49.18315291141617",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83403",
+      "geolocation_lat": "-25.35590893593897",
+      "geolocation_lng": "-49.21395616324136",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83408",
+      "geolocation_lat": "-25.384181120369696",
+      "geolocation_lng": "-49.194110678720705",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83430",
+      "geolocation_lat": "-25.363931089317493",
+      "geolocation_lng": "-49.10950126823032",
+      "geolocation_city": "campina grande do sul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83420",
+      "geolocation_lat": "-25.367246405219248",
+      "geolocation_lng": "-49.077385862468304",
+      "geolocation_city": "quatro barras",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83413",
+      "geolocation_lat": "-25.373252037191325",
+      "geolocation_lng": "-49.16402154844474",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "83407",
+      "geolocation_lat": "-25.348361860386028",
+      "geolocation_lng": "-49.17895576957731",
+      "geolocation_city": "colombo",
+      "geolocation_state": "PR"
+    }
+  ]
+}

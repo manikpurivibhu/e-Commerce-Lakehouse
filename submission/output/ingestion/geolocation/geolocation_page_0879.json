@@ -1,0 +1,5943 @@
+{
+  "endpoint": "geolocation",
+  "page": 879,
+  "record_count": 848,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.237377982478492",
+      "geolocation_lng": "-53.97651101992401",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.97116690091752",
+      "geolocation_lng": "-53.469192878960314",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.959462960874767",
+      "geolocation_lng": "-53.50409836011885",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.946742366379933",
+      "geolocation_lng": "-53.444337428934254",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.307999979801725",
+      "geolocation_lng": "-54.089537576054276",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95044842772215",
+      "geolocation_lng": "-53.46832430835591",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30033399960654",
+      "geolocation_lng": "-54.09205295275561",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.911390872035422",
+      "geolocation_lng": "-53.42040764917197",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.51197741419327",
+      "geolocation_lng": "-54.539194588069755",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98153324562871",
+      "geolocation_lng": "-53.49307131031782",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.9388692650471",
+      "geolocation_lng": "-53.44240649443141",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.982747795169946",
+      "geolocation_lng": "-53.44890078071457",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.950892432194216",
+      "geolocation_lng": "-53.48135452706443",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.5346522976705",
+      "geolocation_lng": "-54.587073546944715",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.937082498730582",
+      "geolocation_lng": "-53.449464210254405",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.932087999999997",
+      "geolocation_lng": "-53.45704124999999",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.298554289801235",
+      "geolocation_lng": "-54.09959301635856",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.533066660837623",
+      "geolocation_lng": "-54.592179275902716",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.94067556174625",
+      "geolocation_lng": "-53.470242869553914",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.952846777996832",
+      "geolocation_lng": "-53.450556259945756",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.963736593665775",
+      "geolocation_lng": "-53.401058891924116",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.950388411794314",
+      "geolocation_lng": "-53.48824280551332",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.509829507208615",
+      "geolocation_lng": "-54.58458038552662",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95239825364133",
+      "geolocation_lng": "-53.448865662284234",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.971598",
+      "geolocation_lng": "-53.39437199999999",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.97657481127011",
+      "geolocation_lng": "-53.45430324796598",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.954203932021322",
+      "geolocation_lng": "-53.45553589563741",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.487490385942905",
+      "geolocation_lng": "-54.56381823215408",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.973000711350924",
+      "geolocation_lng": "-53.453281189855055",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.29737700940989",
+      "geolocation_lng": "-54.09776706229601",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.44338856481912",
+      "geolocation_lng": "-54.39745727853455",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.463292865060648",
+      "geolocation_lng": "-54.58348773202574",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.948977457960588",
+      "geolocation_lng": "-53.43898481530948",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.994545223151906",
+      "geolocation_lng": "-53.46408717236992",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.28587631093871",
+      "geolocation_lng": "-54.1076139811223",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.536484762449785",
+      "geolocation_lng": "-54.535960670990406",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.137386862545767",
+      "geolocation_lng": "-54.30393137921911",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.342574577392245",
+      "geolocation_lng": "-54.24172658801493",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.519373849001322",
+      "geolocation_lng": "-54.5801827852439",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95788705469125",
+      "geolocation_lng": "-53.47057791406284",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.982532445726907",
+      "geolocation_lng": "-53.46879801024311",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.34876779327949",
+      "geolocation_lng": "-54.2459574630306",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.947638893627488",
+      "geolocation_lng": "-53.4508412129324",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.977108704397363",
+      "geolocation_lng": "-53.43855384791383",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.939352361099807",
+      "geolocation_lng": "-53.485308728691834",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.961894836253613",
+      "geolocation_lng": "-53.47104417598505",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.974457442148875",
+      "geolocation_lng": "-53.453164866639725",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.953642694442696",
+      "geolocation_lng": "-53.45399068330554",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.950200528420748",
+      "geolocation_lng": "-53.47179918872988",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.954142461307466",
+      "geolocation_lng": "-53.4498081876047",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.53568954902873",
+      "geolocation_lng": "-54.569798737317",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.95030329808414",
+      "geolocation_lng": "-53.486640726498784",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95646015448469",
+      "geolocation_lng": "-53.472811873215385",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.49579663791053",
+      "geolocation_lng": "-54.54885020829668",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.951488575336256",
+      "geolocation_lng": "-53.450315852357235",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.285051552036247",
+      "geolocation_lng": "-54.09745605504188",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.548998928350294",
+      "geolocation_lng": "-54.569568328534174",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.550616954403687",
+      "geolocation_lng": "-54.58959119574257",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.492980084852483",
+      "geolocation_lng": "-54.56744292228551",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.487350271074583",
+      "geolocation_lng": "-54.561851796384694",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.502128797490823",
+      "geolocation_lng": "-54.58005844360721",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.44783932667577",
+      "geolocation_lng": "-54.56361623307819",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.969221978908177",
+      "geolocation_lng": "-53.465230784032784",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.239065980569897",
+      "geolocation_lng": "-53.977864421596784",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.514128332346584",
+      "geolocation_lng": "-54.53146162949112",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.974430442148886",
+      "geolocation_lng": "-53.47201489508914",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.95854567470719",
+      "geolocation_lng": "-53.47724709965939",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.546619064402023",
+      "geolocation_lng": "-54.58092176451818",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.521447781656875",
+      "geolocation_lng": "-54.590285808697175",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.490177377930433",
+      "geolocation_lng": "-54.51478007465177",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.540651480962016",
+      "geolocation_lng": "-54.58623516497316",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.573956697924967",
+      "geolocation_lng": "-54.579446941822575",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.929275528420757",
+      "geolocation_lng": "-53.4308535",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.938897529863045",
+      "geolocation_lng": "-53.43093963918865",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.498390431515734",
+      "geolocation_lng": "-54.57772542345301",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.304434857671076",
+      "geolocation_lng": "-54.0957283242355",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.936436499567304",
+      "geolocation_lng": "-53.41404175145709",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.275100652713128",
+      "geolocation_lng": "-54.080529537723564",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.956585811270113",
+      "geolocation_lng": "-53.45512224796599",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.430048999999997",
+      "geolocation_lng": "-54.396510750000004",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.061885958535946",
+      "geolocation_lng": "-53.87945783009962",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.24021460105929",
+      "geolocation_lng": "-53.97569882533623",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30089534188043",
+      "geolocation_lng": "-54.08913611289547",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.526962583811756",
+      "geolocation_lng": "-54.58795738441425",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.54144353848918",
+      "geolocation_lng": "-54.57136761547907",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85825",
+      "geolocation_lat": "-25.05524876545595",
+      "geolocation_lng": "-53.61496388400103",
+      "geolocation_city": "santa tereza do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.93757146047074",
+      "geolocation_lng": "-53.43246025145709",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30423292361647",
+      "geolocation_lng": "-54.09432053179768",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.941750919239382",
+      "geolocation_lng": "-53.49011925327476",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.52233097961321",
+      "geolocation_lng": "-54.54734781745542",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.975522234177966",
+      "geolocation_lng": "-53.42775820279369",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.59852308741215",
+      "geolocation_lng": "-54.504308341490834",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30304686828235",
+      "geolocation_lng": "-54.09874060996555",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.281996466802177",
+      "geolocation_lng": "-54.09665671499965",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.503702408502292",
+      "geolocation_lng": "-54.54551653826231",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.527048147966777",
+      "geolocation_lng": "-54.54559809843217",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85860",
+      "geolocation_lat": "-25.50106346548122",
+      "geolocation_lng": "-54.57335542335598",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.568419976981122",
+      "geolocation_lng": "-54.58009272834138",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98913443179174",
+      "geolocation_lng": "-53.50814857596925",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.15209159075546",
+      "geolocation_lng": "-53.85798371863537",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.268007356689044",
+      "geolocation_lng": "-54.05731578748922",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.956578940302553",
+      "geolocation_lng": "-53.50800673382773",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85885",
+      "geolocation_lat": "-25.414457023402804",
+      "geolocation_lng": "-54.03693402256062",
+      "geolocation_city": "serran\u00f3polis do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.304004569533905",
+      "geolocation_lng": "-54.09327810507298",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.958557062727206",
+      "geolocation_lng": "-53.46192378071457",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96367924457576",
+      "geolocation_lng": "-53.45839699578959",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.301866169876053",
+      "geolocation_lng": "-54.10343569249468",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.963690676120834",
+      "geolocation_lng": "-53.48368743326208",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.506313061953893",
+      "geolocation_lng": "-54.58876908506158",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.289507424932957",
+      "geolocation_lng": "-54.09479784671645",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.300865081769057",
+      "geolocation_lng": "-54.0917624345105",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.94753308737519",
+      "geolocation_lng": "-53.45544037270172",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.947552680015978",
+      "geolocation_lng": "-53.44815816498367",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.96839211489417",
+      "geolocation_lng": "-53.418235271279514",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.954331461307458",
+      "geolocation_lng": "-53.45013774588851",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.977519182901506",
+      "geolocation_lng": "-53.44172230624979",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.953447579491204",
+      "geolocation_lng": "-53.47458991173756",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.971737430492112",
+      "geolocation_lng": "-53.408880378008035",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.93474468445937",
+      "geolocation_lng": "-53.4520245866463",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.4956634652164",
+      "geolocation_lng": "-54.52867116304098",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.527540254804684",
+      "geolocation_lng": "-54.55003829918197",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.546269486729127",
+      "geolocation_lng": "-54.58752253749881",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.591230212431142",
+      "geolocation_lng": "-54.53997829115215",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.93419346681872",
+      "geolocation_lng": "-53.42347333236194",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.29788719794383",
+      "geolocation_lng": "-53.319457327148925",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.14276051010609",
+      "geolocation_lng": "-53.84919694695642",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.860026608328983",
+      "geolocation_lng": "-54.335948228633264",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.986424877315535",
+      "geolocation_lng": "-53.47707756676657",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.23719213135944",
+      "geolocation_lng": "-53.976392173362555",
+      "geolocation_city": "matel\u00e2ndia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.931417500000002",
+      "geolocation_lng": "-53.45589375",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.302464886116077",
+      "geolocation_lng": "-54.09165292565024",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.55041714716542",
+      "geolocation_lng": "-54.56202467958709",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.941161581741557",
+      "geolocation_lng": "-53.466426727595305",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.344919172405785",
+      "geolocation_lng": "-54.2299844778342",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85868",
+      "geolocation_lat": "-25.48990330017597",
+      "geolocation_lng": "-54.58068309839108",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.94586406797867",
+      "geolocation_lng": "-53.43512381181837",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30112635334523",
+      "geolocation_lng": "-54.09029080415644",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.986528307259395",
+      "geolocation_lng": "-53.49653618082403",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.969372561169337",
+      "geolocation_lng": "-53.473010747013696",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.53748354404325",
+      "geolocation_lng": "-54.57365629239269",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.495686106366303",
+      "geolocation_lng": "-54.546403451511935",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.49727915470935",
+      "geolocation_lng": "-54.543793274031444",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.452898254743353",
+      "geolocation_lng": "-54.58036518228652",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.980805398003337",
+      "geolocation_lng": "-53.44318070096356",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.538276008460553",
+      "geolocation_lng": "-54.58028912688373",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.297751699869554",
+      "geolocation_lng": "-54.11547527265833",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.946563520947596",
+      "geolocation_lng": "-53.49602470148316",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.927614633360268",
+      "geolocation_lng": "-53.42579174813888",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95741491338235",
+      "geolocation_lng": "-53.47736338966479",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.37744198659334",
+      "geolocation_lng": "-53.38489724574975",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.95892384289352",
+      "geolocation_lng": "-53.4180614054765",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.97010389508915",
+      "geolocation_lng": "-53.45215278792792",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.311314998783207",
+      "geolocation_lng": "-54.08846027787461",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.523166304059433",
+      "geolocation_lng": "-54.543156605886686",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.938025507069135",
+      "geolocation_lng": "-53.494148047608",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.943491261728873",
+      "geolocation_lng": "-53.473180397282185",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.97206344214888",
+      "geolocation_lng": "-53.44362018872989",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.970717121011017",
+      "geolocation_lng": "-53.467841280714566",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.540837406792903",
+      "geolocation_lng": "-54.559911663672054",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.977424447948607",
+      "geolocation_lng": "-53.50542183057292",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54287055272496",
+      "geolocation_lng": "-54.58219475193689",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.956060565064483",
+      "geolocation_lng": "-53.48920904954123",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.298276262209203",
+      "geolocation_lng": "-54.09843170938971",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.544742974788512",
+      "geolocation_lng": "-54.584653228374755",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.356905793416583",
+      "geolocation_lng": "-54.238137880938126",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.95441617208146",
+      "geolocation_lng": "-53.4894927512842",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.944530275318872",
+      "geolocation_lng": "-53.49628468024712",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.98687423593385",
+      "geolocation_lng": "-53.467042469184655",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.93025959781306",
+      "geolocation_lng": "-53.43680642353855",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95863456506448",
+      "geolocation_lng": "-53.46493180099833",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.955946130446083",
+      "geolocation_lng": "-53.48173271928543",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.939410407149932",
+      "geolocation_lng": "-53.437507859541945",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.133409020892834",
+      "geolocation_lng": "-54.30166059799385",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.05681503355005",
+      "geolocation_lng": "-53.87790168405375",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.542743858925206",
+      "geolocation_lng": "-54.53892819994523",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.967040395357646",
+      "geolocation_lng": "-53.453875575438175",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.950385427722154",
+      "geolocation_lng": "-53.469652395089135",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.502320177322947",
+      "geolocation_lng": "-54.555863777320184",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.97508034081605",
+      "geolocation_lng": "-53.45579783086138",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.951247468520823",
+      "geolocation_lng": "-53.452209238675145",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.9418982828207",
+      "geolocation_lng": "-53.46335125517934",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.56446431234525",
+      "geolocation_lng": "-54.56872589386754",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.956146595865302",
+      "geolocation_lng": "-53.449725540384506",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.465969712647933",
+      "geolocation_lng": "-54.56702788880219",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.96131933109252",
+      "geolocation_lng": "-53.487920515667476",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.582030410689484",
+      "geolocation_lng": "-54.57600196839818",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.968261763835006",
+      "geolocation_lng": "-53.445036225662065",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.93715176187501",
+      "geolocation_lng": "-53.48393037172791",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.53652112608432",
+      "geolocation_lng": "-54.55848053682178",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.944294460470747",
+      "geolocation_lng": "-53.48129478573489",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.536049633069453",
+      "geolocation_lng": "-54.58429906039334",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.939368453257384",
+      "geolocation_lng": "-53.47214458826243",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.94511155536961",
+      "geolocation_lng": "-53.417552204108894",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.953639308566878",
+      "geolocation_lng": "-53.449948400651216",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54887832439092",
+      "geolocation_lng": "-54.576802161793125",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.4956634652164",
+      "geolocation_lng": "-54.52867116304098",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98591273659768",
+      "geolocation_lng": "-53.49654734471118",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950234454726836",
+      "geolocation_lng": "-53.447570219648846",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.921715506780675",
+      "geolocation_lng": "-53.41914",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.497272428395597",
+      "geolocation_lng": "-54.579502197574506",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.507879018524168",
+      "geolocation_lng": "-54.540553398670035",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.988155274510817",
+      "geolocation_lng": "-53.492994764643065",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.95378505969745",
+      "geolocation_lng": "-53.50708637552653",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.957065139304223",
+      "geolocation_lng": "-53.47827269357731",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.45198810061045",
+      "geolocation_lng": "-54.40411374452631",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.952390962808014",
+      "geolocation_lng": "-53.460260752034",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-25.00354965145099",
+      "geolocation_lng": "-53.5279541751972",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54445548752613",
+      "geolocation_lng": "-54.58507137449033",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.583870933793897",
+      "geolocation_lng": "-54.55612680264604",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.529593046077338",
+      "geolocation_lng": "-54.57058608209543",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.94792806272721",
+      "geolocation_lng": "-53.47620078792793",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.54304750984124",
+      "geolocation_lng": "-54.579000509841244",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85868",
+      "geolocation_lat": "-25.486861364125826",
+      "geolocation_lng": "-54.575905993801015",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.339349478335713",
+      "geolocation_lng": "-54.24905266724554",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.955090878988987",
+      "geolocation_lng": "-53.4816841937502",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30207524801035",
+      "geolocation_lng": "-54.0924869760289",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.955847937272782",
+      "geolocation_lng": "-53.402272259247376",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.541375378535466",
+      "geolocation_lng": "-54.54269574882673",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.932857684690518",
+      "geolocation_lng": "-53.45717516209814",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.961783778233073",
+      "geolocation_lng": "-53.478749596745196",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.143872763075066",
+      "geolocation_lng": "-54.299057497714834",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.066064627207634",
+      "geolocation_lng": "-53.878560756468694",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.967187769634723",
+      "geolocation_lng": "-53.4559216937502",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.344680039919325",
+      "geolocation_lng": "-54.240028436157985",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.38231624843599",
+      "geolocation_lng": "-53.38233096885139",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.961120576172977",
+      "geolocation_lng": "-53.46246996572221",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.969353467684098",
+      "geolocation_lng": "-53.47417481127011",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.4883751133518",
+      "geolocation_lng": "-54.55766586171614",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.467189707230734",
+      "geolocation_lng": "-54.55857743504094",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.5271813613843",
+      "geolocation_lng": "-54.55737807358222",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.29723839995246",
+      "geolocation_lng": "-53.313639374821705",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.48537570421579",
+      "geolocation_lng": "-54.56039312776855",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.984912616134924",
+      "geolocation_lng": "-53.445893149460424",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.947445724474278",
+      "geolocation_lng": "-53.45990868583101",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.96834341329543",
+      "geolocation_lng": "-53.45147222745107",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.543255294065577",
+      "geolocation_lng": "-54.57399474047873",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.938748000000004",
+      "geolocation_lng": "-53.42420279199595",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95390354954124",
+      "geolocation_lng": "-53.457690733712155",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.342931537812994",
+      "geolocation_lng": "-54.24713430079655",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.970214557851122",
+      "geolocation_lng": "-53.46968299417162",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.93845151154119",
+      "geolocation_lng": "-53.43297227699232",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.938309075565318",
+      "geolocation_lng": "-53.48612090481001",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.057819459535366",
+      "geolocation_lng": "-53.8786518771141",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.293089271825902",
+      "geolocation_lng": "-54.09609760508769",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.547725693773415",
+      "geolocation_lng": "-54.58831724930492",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.514891262826925",
+      "geolocation_lng": "-54.57856221285918",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.949708021351615",
+      "geolocation_lng": "-53.422520904928234",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.54011",
+      "geolocation_lng": "-54.5727105",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.97396248268774",
+      "geolocation_lng": "-53.46676191771018",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.971920962808017",
+      "geolocation_lng": "-53.46548270096357",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.951576626406702",
+      "geolocation_lng": "-53.43826616209813",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.526827029665622",
+      "geolocation_lng": "-54.589153781776666",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.55286714202379",
+      "geolocation_lng": "-54.56992597159524",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.93217729135454",
+      "geolocation_lng": "-53.42277684863841",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.137386862545767",
+      "geolocation_lng": "-54.30393137921911",
+      "geolocation_city": "itaipul\u00e2ndia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.926632333342884",
+      "geolocation_lng": "-53.46653150542434",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.989758514575396",
+      "geolocation_lng": "-53.45325498854375",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85868",
+      "geolocation_lat": "-25.493827977076087",
+      "geolocation_lng": "-54.57535400641258",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.925432641958608",
+      "geolocation_lng": "-53.45569766417562",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.286716644195796",
+      "geolocation_lng": "-54.11782112606153",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.472602577593744",
+      "geolocation_lng": "-54.58882964127954",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.48668796670887",
+      "geolocation_lng": "-54.561453943387015",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.465697999999996",
+      "geolocation_lng": "-54.586507499999996",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.969542543424396",
+      "geolocation_lng": "-53.44914954662704",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85826",
+      "geolocation_lat": "-25.258301986370586",
+      "geolocation_lng": "-53.57525385622262",
+      "geolocation_city": "lindoeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54130910169951",
+      "geolocation_lng": "-54.589764889397046",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.960166733539264",
+      "geolocation_lng": "-53.41821096376031",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.519543788262578",
+      "geolocation_lng": "-54.57472531649979",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94864248684268",
+      "geolocation_lng": "-53.44028813653425",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.576904768684827",
+      "geolocation_lng": "-54.56929480593344",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96844492157734",
+      "geolocation_lng": "-53.46907904288788",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.5546127372195",
+      "geolocation_lng": "-54.57695816579411",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.972655500000002",
+      "geolocation_lng": "-53.49121875",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85826",
+      "geolocation_lat": "-25.257173291542692",
+      "geolocation_lng": "-53.575357189651214",
+      "geolocation_city": "lindoeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.921521999999996",
+      "geolocation_lng": "-53.422632226325895",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.546067782877522",
+      "geolocation_lng": "-54.570148673633376",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.955994460470738",
+      "geolocation_lng": "-53.47117364654624",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.089736247526197",
+      "geolocation_lng": "-54.24325381724944",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.981706540106174",
+      "geolocation_lng": "-53.44483274092551",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.54341260791527",
+      "geolocation_lng": "-54.558230086223425",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.92650785345376",
+      "geolocation_lng": "-53.4434908062498",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.936041074932234",
+      "geolocation_lng": "-53.49450485899368",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85825",
+      "geolocation_lat": "-25.052759862585262",
+      "geolocation_lng": "-53.628506862585255",
+      "geolocation_city": "santa tereza do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.2420845222071",
+      "geolocation_lng": "-53.98494575954641",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.43363467367443",
+      "geolocation_lng": "-54.40150688277486",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.979981265595352",
+      "geolocation_lng": "-53.46509424008879",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.952277955306194",
+      "geolocation_lng": "-53.44611623867515",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98163333527613",
+      "geolocation_lng": "-53.49146182474454",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.986244532315897",
+      "geolocation_lng": "-53.44307556272721",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.956410570604397",
+      "geolocation_lng": "-53.47496246589509",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.300944682085454",
+      "geolocation_lng": "-54.11131057070029",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.52710499999999",
+      "geolocation_lng": "-54.53507276664977",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.968450388924715",
+      "geolocation_lng": "-53.447497629558896",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95202768469052",
+      "geolocation_lng": "-53.45367768763336",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.542553254841728",
+      "geolocation_lng": "-54.54204881373362",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.47972793494033",
+      "geolocation_lng": "-54.583297599167",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96245486955392",
+      "geolocation_lng": "-53.46478223353927",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.951829986409994",
+      "geolocation_lng": "-53.44173733793052",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.953130481822367",
+      "geolocation_lng": "-53.46790332788988",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.53956152325569",
+      "geolocation_lng": "-54.548436212335574",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.242945765026544",
+      "geolocation_lng": "-53.98720267184451",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.14535566558061",
+      "geolocation_lng": "-53.85205146989932",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.961721334150944",
+      "geolocation_lng": "-53.47765996104766",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.094721154430445",
+      "geolocation_lng": "-54.24819073458652",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950880921084682",
+      "geolocation_lng": "-53.44633061189821",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95538899999999",
+      "geolocation_lng": "-53.44354575",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.23792542214576",
+      "geolocation_lng": "-53.97321601158117",
+      "geolocation_city": "matel\u00e2ndia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.556562191009178",
+      "geolocation_lng": "-54.580998017413556",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.946115994431423",
+      "geolocation_lng": "-53.44825479990182",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.280178876548376",
+      "geolocation_lng": "-54.079344557536956",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.968424532315897",
+      "geolocation_lng": "-53.468469303912514",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95398542772216",
+      "geolocation_lng": "-53.46579555981301",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.088069858174435",
+      "geolocation_lng": "-54.249900281436716",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.090994199730527",
+      "geolocation_lng": "-54.2430811916609",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.958170197356882",
+      "geolocation_lng": "-53.42752520151182",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.9610455",
+      "geolocation_lng": "-53.454134249999996",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54082933108627",
+      "geolocation_lng": "-54.584928313191355",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.91470639866965",
+      "geolocation_lng": "-53.43009151559493",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.57272750783555",
+      "geolocation_lng": "-54.582089968013655",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.483075527703704",
+      "geolocation_lng": "-54.57596796718518",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.576904975114317",
+      "geolocation_lng": "-54.565024030027196",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.964006922725922",
+      "geolocation_lng": "-53.4531137710862",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.538721261070332",
+      "geolocation_lng": "-54.55682572758575",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.95910059394658",
+      "geolocation_lng": "-53.51388146099034",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.242498811869368",
+      "geolocation_lng": "-53.99287833001628",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95281455063776",
+      "geolocation_lng": "-53.46758179808414",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85885",
+      "geolocation_lat": "-25.451651999999946",
+      "geolocation_lng": "-54.040791499999955",
+      "geolocation_city": "serranopolis do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.537374809715228",
+      "geolocation_lng": "-54.577629035446556",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.949280597841717",
+      "geolocation_lng": "-53.50806198892015",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.0301384301864",
+      "geolocation_lng": "-54.24141277320504",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.143033485119314",
+      "geolocation_lng": "-54.29899300138354",
+      "geolocation_city": "itaipul\u00e2ndia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.954738001413638",
+      "geolocation_lng": "-53.50730623633788",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.509870846837902",
+      "geolocation_lng": "-54.539492604971024",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.150776715066282",
+      "geolocation_lng": "-53.85800884437625",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.348805690930433",
+      "geolocation_lng": "-54.23543161929118",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95352644152949",
+      "geolocation_lng": "-53.473872197645335",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.964388550637757",
+      "geolocation_lng": "-53.467051940186984",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.57565940029715",
+      "geolocation_lng": "-54.576770926915025",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.53830840499155",
+      "geolocation_lng": "-54.567338068393326",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.385651620509353",
+      "geolocation_lng": "-53.38954382260536",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.85231314240745",
+      "geolocation_lng": "-54.33152228104758",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.160044499999998",
+      "geolocation_lng": "-54.27316125",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.998351910064127",
+      "geolocation_lng": "-53.46123115029715",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.951838831276625",
+      "geolocation_lng": "-53.48378901337185",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.295654240414876",
+      "geolocation_lng": "-53.31240907589311",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.542617651001894",
+      "geolocation_lng": "-54.54107938142636",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.285450499999996",
+      "geolocation_lng": "-54.1175445",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.456035986822663",
+      "geolocation_lng": "-54.57642732665916",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.480308650074114",
+      "geolocation_lng": "-54.51186293394189",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.953519631398372",
+      "geolocation_lng": "-53.4201636130765",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.940169004443398",
+      "geolocation_lng": "-53.46825376902915",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-26.067094484576355",
+      "geolocation_lng": "-53.0738420176687",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.541563703899314",
+      "geolocation_lng": "-54.576223420442574",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.973266945401605",
+      "geolocation_lng": "-53.507029223893916",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.940112784061444",
+      "geolocation_lng": "-53.4935658420568",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.98571835053956",
+      "geolocation_lng": "-53.44441233178502",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.946483168763244",
+      "geolocation_lng": "-53.408272522188334",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.511268939757684",
+      "geolocation_lng": "-54.52892916117216",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.514479121281987",
+      "geolocation_lng": "-54.585345349205504",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.506947448575108",
+      "geolocation_lng": "-54.55081359169516",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.957520221767204",
+      "geolocation_lng": "-53.47775777584437",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.93904384927016",
+      "geolocation_lng": "-53.467665878844755",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.504876118592808",
+      "geolocation_lng": "-54.55655993586504",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54829948913257",
+      "geolocation_lng": "-54.58598350147619",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.97658332027248",
+      "geolocation_lng": "-53.50326367404336",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.281014347549515",
+      "geolocation_lng": "-54.09696687269806",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.973916958448786",
+      "geolocation_lng": "-53.50080847526709",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.942055695783594",
+      "geolocation_lng": "-53.476875970118",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.933339520716448",
+      "geolocation_lng": "-53.43086803609547",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.949658438830667",
+      "geolocation_lng": "-53.46188400152921",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.98288221761199",
+      "geolocation_lng": "-53.46621497962933",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.569807129775658",
+      "geolocation_lng": "-54.57703042050883",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85833",
+      "geolocation_lat": "-24.42984190387513",
+      "geolocation_lng": "-53.3559042403122",
+      "geolocation_city": "iracema do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.502362802085702",
+      "geolocation_lng": "-54.560964499886104",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.97294243493551",
+      "geolocation_lng": "-53.449253895089136",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.549954624955195",
+      "geolocation_lng": "-54.577475279185215",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.346716351680215",
+      "geolocation_lng": "-54.229981795616084",
+      "geolocation_city": "s\u00e3o miguel do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85833",
+      "geolocation_lat": "-24.429099906632054",
+      "geolocation_lng": "-53.35249371007249",
+      "geolocation_city": "iracema do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98577871106245",
+      "geolocation_lng": "-53.49360876089215",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.538290636615965",
+      "geolocation_lng": "-54.57081950988117",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.503491743549578",
+      "geolocation_lng": "-54.52908133500702",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.950217434935517",
+      "geolocation_lng": "-53.49267422745107",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.306136432265497",
+      "geolocation_lng": "-54.11377109078127",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.93894765583707",
+      "geolocation_lng": "-53.485764077702186",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.240296924756162",
+      "geolocation_lng": "-53.99088588658577",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.95315655063775",
+      "geolocation_lng": "-53.48178829808414",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.14843311597711",
+      "geolocation_lng": "-53.85168450393442",
+      "geolocation_city": "c\u00e9u azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.543855424600434",
+      "geolocation_lng": "-54.57899860166945",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85896",
+      "geolocation_lat": "-24.943385362987055",
+      "geolocation_lng": "-54.10324330106733",
+      "geolocation_city": "diamante d  oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.43575574278566",
+      "geolocation_lng": "-54.394862983931056",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.922584",
+      "geolocation_lng": "-53.41868267857367",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.947791942812717",
+      "geolocation_lng": "-53.44923939658969",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.940811000288463",
+      "geolocation_lng": "-53.42554352567946",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.29632802522082",
+      "geolocation_lng": "-53.3183770865071",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.936007506780673",
+      "geolocation_lng": "-53.473112465722195",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.943932785734884",
+      "geolocation_lng": "-53.484773266287846",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.536662901224155",
+      "geolocation_lng": "-54.56551991812986",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.307481982296675",
+      "geolocation_lng": "-54.08294415613274",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.507517481230007",
+      "geolocation_lng": "-54.58513062924127",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-25.000479795458407",
+      "geolocation_lng": "-53.458727833775576",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.508551734324765",
+      "geolocation_lng": "-54.552586569051456",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.448370968009918",
+      "geolocation_lng": "-54.39485162461241",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.952425561169335",
+      "geolocation_lng": "-53.47440952400601",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.851616480141416",
+      "geolocation_lng": "-54.33265879774917",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.952443442148876",
+      "geolocation_lng": "-53.495441779906514",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.532284006902433",
+      "geolocation_lng": "-54.54288549007244",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950528728547596",
+      "geolocation_lng": "-53.448685778665755",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.5065782540577",
+      "geolocation_lng": "-54.53958767994105",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.516651496434523",
+      "geolocation_lng": "-54.538389017662645",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85833",
+      "geolocation_lat": "-24.43194255713962",
+      "geolocation_lng": "-53.35742420475974",
+      "geolocation_city": "iracema do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.51358903794024",
+      "geolocation_lng": "-54.58151774338759",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950666316117537",
+      "geolocation_lng": "-53.447236403399025",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96172544936224",
+      "geolocation_lng": "-53.473374534277795",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.94948859449485",
+      "geolocation_lng": "-53.46371154662704",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94788219152851",
+      "geolocation_lng": "-53.44638654258767",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85868",
+      "geolocation_lat": "-25.493098134458414",
+      "geolocation_lng": "-54.580270261086184",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.149153866419002",
+      "geolocation_lng": "-54.28937655208022",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.97274048845881",
+      "geolocation_lng": "-53.45180980099833",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94957172759626",
+      "geolocation_lng": "-53.447087235224785",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.974031340844704",
+      "geolocation_lng": "-53.45895512934956",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.49019332874917",
+      "geolocation_lng": "-54.53498470377131",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.528453888302696",
+      "geolocation_lng": "-54.57340491513636",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.45302343850553",
+      "geolocation_lng": "-54.56365194687762",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.175001128307212",
+      "geolocation_lng": "-54.186128614895196",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.97471969135562",
+      "geolocation_lng": "-53.46421556422776",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.944097368593184",
+      "geolocation_lng": "-53.47695268095877",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.45422108238569",
+      "geolocation_lng": "-54.57409053936223",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.375675164174684",
+      "geolocation_lng": "-53.38308098468716",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.962426298084143",
+      "geolocation_lng": "-53.45559176314251",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98504291035259",
+      "geolocation_lng": "-53.4923027847826",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.936758485717505",
+      "geolocation_lng": "-53.491486568959616",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.942995213168583",
+      "geolocation_lng": "-53.442726611979985",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.978611149027735",
+      "geolocation_lng": "-53.462495021380285",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.497566401541057",
+      "geolocation_lng": "-54.555728041592786",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950326684690523",
+      "geolocation_lng": "-53.45313768763336",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.518914927049284",
+      "geolocation_lng": "-54.5288690562023",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.957529273679025",
+      "geolocation_lng": "-53.46568781412716",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.95961303967348",
+      "geolocation_lng": "-53.48815137217966",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.34458537661299",
+      "geolocation_lng": "-54.234194614054545",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.485914279573006",
+      "geolocation_lng": "-54.56569624575748",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.50787229004766",
+      "geolocation_lng": "-54.58471239770619",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95816862753189",
+      "geolocation_lng": "-53.45798271539028",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.958439955526405",
+      "geolocation_lng": "-53.428829740774304",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.54232702226189",
+      "geolocation_lng": "-54.555223550090474",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.98709051067581",
+      "geolocation_lng": "-53.457731465722205",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.521134091495707",
+      "geolocation_lng": "-54.55665333152096",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.520120580782976",
+      "geolocation_lng": "-54.58996020698533",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.959173327226043",
+      "geolocation_lng": "-53.48354144269713",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.492901848245236",
+      "geolocation_lng": "-54.53368496629761",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.296010736469842",
+      "geolocation_lng": "-53.312182651727476",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.939232427433694",
+      "geolocation_lng": "-53.492723901321554",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.951069449362244",
+      "geolocation_lng": "-53.47818553719199",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.376830485204497",
+      "geolocation_lng": "-53.38455382387129",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.293611290197926",
+      "geolocation_lng": "-54.098428938980966",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.950142398003333",
+      "geolocation_lng": "-53.46133129514129",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.53571432603363",
+      "geolocation_lng": "-54.589729031115645",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.448069886105433",
+      "geolocation_lng": "-54.55804987048241",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.513513280808585",
+      "geolocation_lng": "-54.58662947625578",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.971826278665752",
+      "geolocation_lng": "-53.410157458941526",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.23986902971905",
+      "geolocation_lng": "-53.9922728846089",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.965100565641404",
+      "geolocation_lng": "-53.464940835103235",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.958629325004345",
+      "geolocation_lng": "-53.456692146574895",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.251362999999998",
+      "geolocation_lng": "-54.00918",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.99321637959111",
+      "geolocation_lng": "-54.21736323371567",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.94598735166475",
+      "geolocation_lng": "-53.43047148346715",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.991753590599703",
+      "geolocation_lng": "-53.44022625590049",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.960308490968966",
+      "geolocation_lng": "-53.496018249812316",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.529048649826848",
+      "geolocation_lng": "-54.58746416763699",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.148719841792847",
+      "geolocation_lng": "-53.855434406856475",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.552632084429334",
+      "geolocation_lng": "-54.56723523316516",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.347864652518673",
+      "geolocation_lng": "-54.240939998191365",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.569824490365185",
+      "geolocation_lng": "-54.5755175096348",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95923951399403",
+      "geolocation_lng": "-53.45438885636795",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.534746523547888",
+      "geolocation_lng": "-54.57597915612624",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.244302553620628",
+      "geolocation_lng": "-53.99396132975935",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.968393389438003",
+      "geolocation_lng": "-53.44460594442884",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.54510403063904",
+      "geolocation_lng": "-54.558690308458644",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.85965921754501",
+      "geolocation_lng": "-54.34181859660447",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.98259518290151",
+      "geolocation_lng": "-53.44806183178501",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.949580383865065",
+      "geolocation_lng": "-53.448074557619975",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.952786513994024",
+      "geolocation_lng": "-53.48836852400601",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.949029928126183",
+      "geolocation_lng": "-53.45002642174954",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.93464972133423",
+      "geolocation_lng": "-53.447635785879115",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.953980904235745",
+      "geolocation_lng": "-53.50576714279533",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.500002543794615",
+      "geolocation_lng": "-54.55284810394675",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.297160844657434",
+      "geolocation_lng": "-53.316060762850256",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.9832484094003",
+      "geolocation_lng": "-53.4434902440995",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.97240454342439",
+      "geolocation_lng": "-53.47228913336026",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.502588023814408",
+      "geolocation_lng": "-54.58242561907201",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.35740843947024",
+      "geolocation_lng": "-54.255148943466494",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.96878227782904",
+      "geolocation_lng": "-53.50300325379436",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.955580460470745",
+      "geolocation_lng": "-53.46010331127011",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96065365858347",
+      "geolocation_lng": "-53.471905166368806",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.511359110054652",
+      "geolocation_lng": "-54.58793764833316",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.36026399840904",
+      "geolocation_lng": "-54.25120973219325",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.43273945590319",
+      "geolocation_lng": "-54.40684494747566",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95299528282069",
+      "geolocation_lng": "-53.461493251861114",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.57062424274818",
+      "geolocation_lng": "-54.57091618572236",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85825",
+      "geolocation_lat": "-25.05619836320415",
+      "geolocation_lng": "-53.620974100245476",
+      "geolocation_city": "santa tereza do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.509860668995195",
+      "geolocation_lng": "-54.584640552563904",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.934279493219332",
+      "geolocation_lng": "-53.420412944630385",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.245446350382686",
+      "geolocation_lng": "-53.97498599699827",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.35682742985052",
+      "geolocation_lng": "-54.252423175151165",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.950082161268895",
+      "geolocation_lng": "-53.4736776046528",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.8623604688443",
+      "geolocation_lng": "-54.34025366194107",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95055249151723",
+      "geolocation_lng": "-53.4559172102544",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.49607410923896",
+      "geolocation_lng": "-54.561642206589354",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.935803859541938",
+      "geolocation_lng": "-53.442407015696126",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.297359901630635",
+      "geolocation_lng": "-54.09874890642137",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.853145813367938",
+      "geolocation_lng": "-54.32659791471108",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.29849963371395",
+      "geolocation_lng": "-54.1184195044527",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85833",
+      "geolocation_lat": "-24.42872436517573",
+      "geolocation_lng": "-53.35420686084266",
+      "geolocation_city": "iracema do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.96245689350411",
+      "geolocation_lng": "-53.40092498563555",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.507828118476198",
+      "geolocation_lng": "-54.5349280440234",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85860",
+      "geolocation_lat": "-25.498118904875113",
+      "geolocation_lng": "-54.568347701858656",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85896",
+      "geolocation_lat": "-24.94320746513976",
+      "geolocation_lng": "-54.10441394262461",
+      "geolocation_city": "diamante d'oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.518225143990744",
+      "geolocation_lng": "-54.555681819795126",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.985746000000002",
+      "geolocation_lng": "-53.43579449999999",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.47983978513873",
+      "geolocation_lng": "-54.512065313943395",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.949472491517227",
+      "geolocation_lng": "-53.4540552685382",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98653385178032",
+      "geolocation_lng": "-53.47714506676657",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.498047264009465",
+      "geolocation_lng": "-54.55344976375413",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.926406139332872",
+      "geolocation_lng": "-53.46222180120081",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.53182126914649",
+      "geolocation_lng": "-54.54927416489549",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.303534794422657",
+      "geolocation_lng": "-54.093412109725975",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.947202434935512",
+      "geolocation_lng": "-53.48398455981302",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.977248936960482",
+      "geolocation_lng": "-53.473060617218124",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.963332496628524",
+      "geolocation_lng": "-53.42704749167513",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.529983787943983",
+      "geolocation_lng": "-54.573433932312234",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.143992873195124",
+      "geolocation_lng": "-53.84990107933465",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.947877510675806",
+      "geolocation_lng": "-53.47119024271453",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.933558518754545",
+      "geolocation_lng": "-53.422852552455424",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.944132460470744",
+      "geolocation_lng": "-53.48407455981302",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.50237742887058",
+      "geolocation_lng": "-54.55613071611052",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.354193859833536",
+      "geolocation_lng": "-54.23601401730524",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.514310302056764",
+      "geolocation_lng": "-54.58668332904282",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.434669901728018",
+      "geolocation_lng": "-54.40321903765057",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.92621102109182",
+      "geolocation_lng": "-53.43131376646073",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.06418258783919",
+      "geolocation_lng": "-53.881051967481",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.519178042619874",
+      "geolocation_lng": "-54.528930550646",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.09497511407685",
+      "geolocation_lng": "-54.24739906212276",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.864325313439696",
+      "geolocation_lng": "-54.33418780316615",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.860645553833454",
+      "geolocation_lng": "-54.333947115582326",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.967193070229033",
+      "geolocation_lng": "-53.5011178827399",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.345335904840166",
+      "geolocation_lng": "-54.24503995737303",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.380071135439245",
+      "geolocation_lng": "-53.38629885308596",
+      "geolocation_city": "jesu\u00edtas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.976497334109805",
+      "geolocation_lng": "-53.44054073200571",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.977269497374266",
+      "geolocation_lng": "-53.46243974978365",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.08908211210072",
+      "geolocation_lng": "-54.24500930896219",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.947901731086418",
+      "geolocation_lng": "-53.44879813944844",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.940413951728164",
+      "geolocation_lng": "-53.4020913867506",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.542261673739798",
+      "geolocation_lng": "-54.587700056382225",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.344937441079022",
+      "geolocation_lng": "-54.242387575346655",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.52577750213696",
+      "geolocation_lng": "-54.53475235531123",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.97481123091353",
+      "geolocation_lng": "-53.465336141814376",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.51647715080434",
+      "geolocation_lng": "-54.58510012129352",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.532182325162207",
+      "geolocation_lng": "-54.58763988094561",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.96306712188603",
+      "geolocation_lng": "-53.40964373065281",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.577665895920344",
+      "geolocation_lng": "-54.58457503920284",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85868",
+      "geolocation_lat": "-25.485880500000004",
+      "geolocation_lng": "-54.574645499999995",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.538374577802173",
+      "geolocation_lng": "-54.581711248640076",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.535758814631038",
+      "geolocation_lng": "-54.56378803905491",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.915301732991004",
+      "geolocation_lng": "-53.43009625921871",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.975638896185657",
+      "geolocation_lng": "-53.41009547887952",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.989015409660094",
+      "geolocation_lng": "-53.49584105049353",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.346856850401906",
+      "geolocation_lng": "-54.23009520981277",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96158887898898",
+      "geolocation_lng": "-53.460891726498794",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.55199758290851",
+      "geolocation_lng": "-54.57445231638166",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.237982288242367",
+      "geolocation_lng": "-53.97787629914086",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.976296773975996",
+      "geolocation_lng": "-53.450002448117495",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.4895333150339",
+      "geolocation_lng": "-54.514631415553275",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.507018757412567",
+      "geolocation_lng": "-54.54170800683661",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.96015140218694",
+      "geolocation_lng": "-53.40188239508914",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.941253475474376",
+      "geolocation_lng": "-53.414073",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.929341500432688",
+      "geolocation_lng": "-53.4192429970858",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.299196945145653",
+      "geolocation_lng": "-54.09085067615784",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.973523436003372",
+      "geolocation_lng": "-53.45735505883207",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.956060886230997",
+      "geolocation_lng": "-53.47779374813888",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.945503740233026",
+      "geolocation_lng": "-53.49607143490686",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.531641647492197",
+      "geolocation_lng": "-54.56891039223323",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.96745317165503",
+      "geolocation_lng": "-53.48681096007352",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.940628728547594",
+      "geolocation_lng": "-53.45311827866576",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.527234801884223",
+      "geolocation_lng": "-54.55833755540648",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.491206561897783",
+      "geolocation_lng": "-54.52734447607759",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.515266988899644",
+      "geolocation_lng": "-54.56281191506735",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.23996950301575",
+      "geolocation_lng": "-53.98302793896236",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.944633015263438",
+      "geolocation_lng": "-53.48490364267976",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.95824993308919",
+      "geolocation_lng": "-53.49978515000869",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.948387311991254",
+      "geolocation_lng": "-53.44965883400672",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.98760125618895",
+      "geolocation_lng": "-53.49289584846209",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.863259300395743",
+      "geolocation_lng": "-54.33682529841702",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.29839196343626",
+      "geolocation_lng": "-54.111263672214974",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.241734119749307",
+      "geolocation_lng": "-53.982997024740584",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.990808719458112",
+      "geolocation_lng": "-53.511933045274276",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.953731911997373",
+      "geolocation_lng": "-53.42371913085011",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.483165478135962",
+      "geolocation_lng": "-54.512294208774385",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.151773025186856",
+      "geolocation_lng": "-53.845383591116224",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.530449106191075",
+      "geolocation_lng": "-54.587892244197185",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.238662193797634",
+      "geolocation_lng": "-54.2300800639553",
+      "geolocation_city": "s\u00e3o miguel do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.48664821474635",
+      "geolocation_lng": "-54.56507919372128",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.987638860118857",
+      "geolocation_lng": "-53.45841239687815",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.94341982682201",
+      "geolocation_lng": "-53.47887922150712",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.382331031338758",
+      "geolocation_lng": "-53.39044412999812",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.49260373837502",
+      "geolocation_lng": "-54.53052487792389",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95529855337906",
+      "geolocation_lng": "-53.45828113627445",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.552789131470483",
+      "geolocation_lng": "-54.572859987164506",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.488767286600975",
+      "geolocation_lng": "-54.563653617747306",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.481609888970013",
+      "geolocation_lng": "-54.562810343448426",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.968264543424397",
+      "geolocation_lng": "-53.45174179808414",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.346202196329713",
+      "geolocation_lng": "-54.23904812941142",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.966456078616968",
+      "geolocation_lng": "-53.47852326773628",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.29605941028856",
+      "geolocation_lng": "-54.09553999787431",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.45284063913724",
+      "geolocation_lng": "-54.57177418596652",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.519887880966177",
+      "geolocation_lng": "-54.58950135919604",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.431524999999993",
+      "geolocation_lng": "-54.3939525",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.95374660196801",
+      "geolocation_lng": "-53.41994014914331",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.265852999999993",
+      "geolocation_lng": "-54.0544005",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.559967059107457",
+      "geolocation_lng": "-54.56469750954727",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.455682748895907",
+      "geolocation_lng": "-54.40107579936911",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.34879829900924",
+      "geolocation_lng": "-54.23841105477174",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.9558132556407",
+      "geolocation_lng": "-53.42606342451951",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.490802906461347",
+      "geolocation_lng": "-54.56879791577539",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.246074588951842",
+      "geolocation_lng": "-53.97659484728329",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.945220932367267",
+      "geolocation_lng": "-53.47612776871248",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.93528115652956",
+      "geolocation_lng": "-53.405315708552294",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.531067670957565",
+      "geolocation_lng": "-54.574363227209545",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.972789434935514",
+      "geolocation_lng": "-53.45182272453689",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.54488170315448",
+      "geolocation_lng": "-54.568286048666096",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.952083465433745",
+      "geolocation_lng": "-53.45415875018768",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.91754383236193",
+      "geolocation_lng": "-53.438102317531175",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.94568775761396",
+      "geolocation_lng": "-53.46103279735087",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.437129027054816",
+      "geolocation_lng": "-54.4013300441199",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.345399939470287",
+      "geolocation_lng": "-54.24136699913064",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.153957350588737",
+      "geolocation_lng": "-53.85953762080288",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.09125837363345",
+      "geolocation_lng": "-54.237099298117805",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.532077778854244",
+      "geolocation_lng": "-54.564379903749085",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.507778520888124",
+      "geolocation_lng": "-54.53495318724514",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.29273863568951",
+      "geolocation_lng": "-54.097827848610756",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.927650999999997",
+      "geolocation_lng": "-53.423671335853044",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.49798568876834",
+      "geolocation_lng": "-54.536500094461026",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.941657574556853",
+      "geolocation_lng": "-53.45240734413427",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.500335709458795",
+      "geolocation_lng": "-54.5568446577028",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.347741137103224",
+      "geolocation_lng": "-54.25502633444212",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.969287168474782",
+      "geolocation_lng": "-53.49481271383242",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.238962148549046",
+      "geolocation_lng": "-53.97331307275128",
+      "geolocation_city": "matel\u00e2ndia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.346366301602675",
+      "geolocation_lng": "-54.23265676713074",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.53691701884061",
+      "geolocation_lng": "-54.591328294221334",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.943331366379933",
+      "geolocation_lng": "-53.44811637065044",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.975971518177634",
+      "geolocation_lng": "-53.44918017542833",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.562947214526947",
+      "geolocation_lng": "-54.58387465196404",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.947798586704565",
+      "geolocation_lng": "-53.47285227254891",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.516568701431293",
+      "geolocation_lng": "-54.53414273564544",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.973541895089138",
+      "geolocation_lng": "-53.46934220742711",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.553198158797244",
+      "geolocation_lng": "-54.567705574367906",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.545413622633582",
+      "geolocation_lng": "-54.55789597317002",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.981176503202647",
+      "geolocation_lng": "-53.47090802971882",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.96225732918795",
+      "geolocation_lng": "-53.477443381441816",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95328898679718",
+      "geolocation_lng": "-53.448520165642314",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.453589934864063",
+      "geolocation_lng": "-54.577101901634045",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.499603542494146",
+      "geolocation_lng": "-54.5807606073386",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.549401538990363",
+      "geolocation_lng": "-54.57180873646461",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.5380250892271",
+      "geolocation_lng": "-54.55722890422628",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.94045133830589",
+      "geolocation_lng": "-53.44565386776491",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.5309861714624",
+      "geolocation_lng": "-54.53892549006167",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.96148676686477",
+      "geolocation_lng": "-53.51017840412017",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.529822038439807",
+      "geolocation_lng": "-54.554570024664834",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.587928855034296",
+      "geolocation_lng": "-54.53882900879083",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.562620278644502",
+      "geolocation_lng": "-54.56412387709029",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.550562031793113",
+      "geolocation_lng": "-54.521475880648936",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.09088583672772",
+      "geolocation_lng": "-54.25438936222833",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.523054729015673",
+      "geolocation_lng": "-54.53535289937437",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.53411396786463",
+      "geolocation_lng": "-54.55932539556626",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.495982115951634",
+      "geolocation_lng": "-54.55011971281916",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.95875385103106",
+      "geolocation_lng": "-53.46448761288649",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.448316110403354",
+      "geolocation_lng": "-54.401086117569186",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.540953018866173",
+      "geolocation_lng": "-54.58500291649433",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.986987182901505",
+      "geolocation_lng": "-53.44349980624979",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.855640336360494",
+      "geolocation_lng": "-54.33423993865913",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.539821156352538",
+      "geolocation_lng": "-54.580538373090235",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85830",
+      "geolocation_lat": "-24.292697711827255",
+      "geolocation_lng": "-53.31559648069429",
+      "geolocation_city": "formosa do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.284586740032125",
+      "geolocation_lng": "-54.09639841027561",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.546976326808036",
+      "geolocation_lng": "-54.58773743958118",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.956020423827024",
+      "geolocation_lng": "-53.47085414654624",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.9572526703113",
+      "geolocation_lng": "-53.47015887758201",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85855",
+      "geolocation_lat": "-25.58045741151795",
+      "geolocation_lng": "-54.57886352063801",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.938350649171973",
+      "geolocation_lng": "-53.49263965696225",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.47680412591014",
+      "geolocation_lng": "-54.58072455030575",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.94792046436589",
+      "geolocation_lng": "-53.47149230835591",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.5212364703339",
+      "geolocation_lng": "-54.55658633835279",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85818",
+      "geolocation_lat": "-24.95733226672053",
+      "geolocation_lng": "-53.40239270096357",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.952425747706183",
+      "geolocation_lng": "-53.502683278954215",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.938050506780673",
+      "geolocation_lng": "-53.41306055245542",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.93484748541897",
+      "geolocation_lng": "-53.433594985418964",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.11755999999997",
+      "geolocation_lng": "-54.24356999999998",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85826",
+      "geolocation_lat": "-25.256256596979338",
+      "geolocation_lng": "-53.57681965947302",
+      "geolocation_city": "lindoeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.054197853880787",
+      "geolocation_lng": "-53.87716859797359",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.348797430828213",
+      "geolocation_lng": "-54.23961227177237",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.953075310360628",
+      "geolocation_lng": "-53.47253134056659",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.931539021091826",
+      "geolocation_lng": "-53.46264220485871",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.126771622220303",
+      "geolocation_lng": "-53.82467480343132",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.916787999999997",
+      "geolocation_lng": "-53.43879127367409",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.539674322594934",
+      "geolocation_lng": "-54.56155916258546",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.939415152374618",
+      "geolocation_lng": "-53.47560985732023",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.43603820390216",
+      "geolocation_lng": "-54.39552759832283",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.502160953264074",
+      "geolocation_lng": "-54.55901893901297",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.464292828431553",
+      "geolocation_lng": "-54.57282944687509",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94740455233985",
+      "geolocation_lng": "-53.45037871313992",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.299727277671256",
+      "geolocation_lng": "-54.09457198245552",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85825",
+      "geolocation_lat": "-25.052753116856703",
+      "geolocation_lng": "-53.62834197007859",
+      "geolocation_city": "santa tereza do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.975394931444402",
+      "geolocation_lng": "-53.479410408390684",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.99010128077981",
+      "geolocation_lng": "-53.456616605172314",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.54192155707943",
+      "geolocation_lng": "-54.58475690962571",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85854",
+      "geolocation_lat": "-25.56314487488708",
+      "geolocation_lng": "-54.56808381257433",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.146620271325762",
+      "geolocation_lng": "-54.2932550544699",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.43833116744782",
+      "geolocation_lng": "-54.398687728103084",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.444535081508416",
+      "geolocation_lng": "-54.39546002519274",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.939630220093495",
+      "geolocation_lng": "-53.415010806422686",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.567075053518483",
+      "geolocation_lng": "-54.557631860122584",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85885",
+      "geolocation_lat": "-25.40936951819012",
+      "geolocation_lng": "-54.04033860482746",
+      "geolocation_city": "serranopolis do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.960960490874857",
+      "geolocation_lng": "-53.45686397290349",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.959889869553916",
+      "geolocation_lng": "-53.458039762392694",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.966377916776395",
+      "geolocation_lng": "-54.388701899508206",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.95302743577224",
+      "geolocation_lng": "-53.44787849443142",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.3584110555738",
+      "geolocation_lng": "-54.24650211379489",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94680166807075",
+      "geolocation_lng": "-53.43850921215898",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.092303321986492",
+      "geolocation_lng": "-54.251368046707455",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.495040937340324",
+      "geolocation_lng": "-54.52734030914804",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.85421554042415",
+      "geolocation_lng": "-54.33636318546366",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.951528546742612",
+      "geolocation_lng": "-53.46967963627445",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.538359257541238",
+      "geolocation_lng": "-54.545838245879175",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.989530590599703",
+      "geolocation_lng": "-53.44208483971952",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.53858107094622",
+      "geolocation_lng": "-54.55328750987591",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.98826714319936",
+      "geolocation_lng": "-53.464691262565594",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.86781875468565",
+      "geolocation_lng": "-54.337828885116814",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.481999614510922",
+      "geolocation_lng": "-54.50852061772051",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.062436623965507",
+      "geolocation_lng": "-53.87804669406809",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.98378314459725",
+      "geolocation_lng": "-53.47233485252412",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.28513868640778",
+      "geolocation_lng": "-54.1123504239029",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.18006990501425",
+      "geolocation_lng": "-54.3479490213645",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.953138853453755",
+      "geolocation_lng": "-53.47262021928543",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85804",
+      "geolocation_lat": "-24.984848891482464",
+      "geolocation_lng": "-53.49850165554861",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94467139191516",
+      "geolocation_lng": "-53.44075895446947",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.298959547643296",
+      "geolocation_lng": "-54.09839712518279",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.949556666368657",
+      "geolocation_lng": "-53.456604012781945",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85870",
+      "geolocation_lat": "-25.461187915457213",
+      "geolocation_lng": "-54.57694460281925",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.481134071802128",
+      "geolocation_lng": "-54.50820088009676",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.348064690153322",
+      "geolocation_lng": "-54.24253793249185",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.303105128823386",
+      "geolocation_lng": "-54.089928157488856",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.51752806193638",
+      "geolocation_lng": "-54.54285428693946",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85815",
+      "geolocation_lat": "-24.930777456575598",
+      "geolocation_lng": "-53.41564341618097",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.943999593341008",
+      "geolocation_lng": "-53.46114136066711",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.143033485119314",
+      "geolocation_lng": "-54.29899300138354",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.957107453257375",
+      "geolocation_lng": "-53.471915559813006",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.91121248514059",
+      "geolocation_lng": "-53.442341916180965",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.54017694091827",
+      "geolocation_lng": "-54.57276757612844",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.960532554149868",
+      "geolocation_lng": "-53.453999277137285",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.964393528420754",
+      "geolocation_lng": "-53.46686849847078",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85859",
+      "geolocation_lat": "-25.515596016747182",
+      "geolocation_lng": "-54.53963978628101",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.945668549541242",
+      "geolocation_lng": "-53.46238025203401",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.55960585342459",
+      "geolocation_lng": "-54.570310986242696",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.5208572266672",
+      "geolocation_lng": "-54.5581903730642",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85880",
+      "geolocation_lat": "-25.177004377328082",
+      "geolocation_lng": "-54.2931615",
+      "geolocation_city": "itaipulandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.384565134208817",
+      "geolocation_lng": "-53.38784530634579",
+      "geolocation_city": "jesu\u00edtas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.476481762451122",
+      "geolocation_lng": "-54.58482114036883",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85866",
+      "geolocation_lat": "-25.502345043200485",
+      "geolocation_lng": "-54.57854871929137",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85845",
+      "geolocation_lat": "-25.060995863042688",
+      "geolocation_lng": "-53.87764357152102",
+      "geolocation_city": "vera cruz do oeste",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.958133559813017",
+      "geolocation_lng": "-53.46569119300039",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85811",
+      "geolocation_lat": "-24.942756510675817",
+      "geolocation_lng": "-53.46236149417162",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.483652758681824",
+      "geolocation_lng": "-54.503454748277775",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85817",
+      "geolocation_lat": "-24.947905169311504",
+      "geolocation_lng": "-53.402376520947584",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94131773659768",
+      "geolocation_lng": "-53.44072038799135",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.859625067584783",
+      "geolocation_lng": "-54.33133327610183",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.953783565064477",
+      "geolocation_lng": "-53.46813113336026",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.304850559759583",
+      "geolocation_lng": "-54.096919520121716",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.342706414789813",
+      "geolocation_lng": "-54.240441309784394",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85802",
+      "geolocation_lat": "-24.96309956116933",
+      "geolocation_lng": "-53.469252440186985",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.34322064625409",
+      "geolocation_lng": "-54.24089355440196",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85863",
+      "geolocation_lat": "-25.532280869919937",
+      "geolocation_lng": "-54.573582130892866",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.923830663598686",
+      "geolocation_lng": "-53.43354485746446",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85853",
+      "geolocation_lat": "-25.55503364636877",
+      "geolocation_lng": "-54.56920528897415",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85803",
+      "geolocation_lat": "-24.990138281724178",
+      "geolocation_lng": "-53.456045599919186",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.032398596577195",
+      "geolocation_lng": "-54.245318018001406",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.51535763869379",
+      "geolocation_lng": "-54.58712594739925",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.242638881574525",
+      "geolocation_lng": "-53.99098000585441",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30569686041063",
+      "geolocation_lng": "-54.117496083401576",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-23.750683692962482",
+      "geolocation_lng": "-51.30405996885578",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.94753361529821",
+      "geolocation_lng": "-53.453067012781936",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.0910370729653",
+      "geolocation_lng": "-54.24297400857398",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.93804578100303",
+      "geolocation_lng": "-53.485783632119514",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.52996257721627",
+      "geolocation_lng": "-54.55148898413675",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.538913335401904",
+      "geolocation_lng": "-54.57124362879444",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.151458162039738",
+      "geolocation_lng": "-53.855247322984",
+      "geolocation_city": "c\u00e9u azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.526826659244772",
+      "geolocation_lng": "-54.58918193376109",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.991353398003337",
+      "geolocation_lng": "-53.44148322649878",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95172356116933",
+      "geolocation_lng": "-53.465972107825046",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.546777838478388",
+      "geolocation_lng": "-54.55512549018777",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85862",
+      "geolocation_lat": "-25.497254985858937",
+      "geolocation_lng": "-54.538711045480945",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.930223697716503",
+      "geolocation_lng": "-53.498675797677805",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.540296178926923",
+      "geolocation_lng": "-54.58326092028655",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.9346346858157",
+      "geolocation_lng": "-53.461583730393926",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85864",
+      "geolocation_lat": "-25.516692616754902",
+      "geolocation_lng": "-54.580168831568805",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.545349402528117",
+      "geolocation_lng": "-54.578529263034994",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.954771339748184",
+      "geolocation_lng": "-53.419472876391914",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.53818083119509",
+      "geolocation_lng": "-54.588392335255946",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.289115424308886",
+      "geolocation_lng": "-54.09890351139577",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.946356815684855",
+      "geolocation_lng": "-53.44141745019897",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.872455451151556",
+      "geolocation_lng": "-54.33377756881013",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.951211164608296",
+      "geolocation_lng": "-53.42681331086607",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.928070815973317",
+      "geolocation_lng": "-53.46894127586713",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.54863606458956",
+      "geolocation_lng": "-54.57858849691219",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85861",
+      "geolocation_lat": "-25.502368275912072",
+      "geolocation_lng": "-54.554890591207965",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.13913668166128",
+      "geolocation_lng": "-53.849050743700445",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.535619211680068",
+      "geolocation_lng": "-54.55464953553763",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85887",
+      "geolocation_lat": "-25.243424930127585",
+      "geolocation_lng": "-53.970327227276584",
+      "geolocation_city": "matelandia",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.95298748600597",
+      "geolocation_lng": "-53.46510239217495",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.299465715882434",
+      "geolocation_lng": "-54.09570602990618",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85852",
+      "geolocation_lat": "-25.53988656493804",
+      "geolocation_lng": "-54.57600672524666",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.94838247157924",
+      "geolocation_lng": "-53.46350400152921",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.289888512871816",
+      "geolocation_lng": "-54.10208311184112",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.928723979744902",
+      "geolocation_lng": "-53.46466293173287",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85805",
+      "geolocation_lat": "-24.967794741041082",
+      "geolocation_lng": "-53.48484523731882",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85807",
+      "geolocation_lat": "-24.956090537748434",
+      "geolocation_lng": "-53.49020653173491",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85810",
+      "geolocation_lat": "-24.948633594494847",
+      "geolocation_lng": "-53.4785887142651",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85816",
+      "geolocation_lat": "-24.95731866584905",
+      "geolocation_lng": "-53.42161435163609",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85851",
+      "geolocation_lat": "-25.535350388497235",
+      "geolocation_lng": "-54.58438456876118",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85858",
+      "geolocation_lat": "-25.531696357955035",
+      "geolocation_lng": "-54.53366192658873",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85865",
+      "geolocation_lat": "-25.505139168140648",
+      "geolocation_lng": "-54.58834741567013",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.495314807897437",
+      "geolocation_lng": "-54.552188041457335",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85819",
+      "geolocation_lat": "-24.973479649460426",
+      "geolocation_lng": "-53.45150980624979",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.282829615215192",
+      "geolocation_lng": "-54.09657292668108",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85857",
+      "geolocation_lat": "-25.531400680223413",
+      "geolocation_lng": "-54.55143146412799",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85877",
+      "geolocation_lat": "-25.345398785284104",
+      "geolocation_lng": "-54.24006503671263",
+      "geolocation_city": "sao miguel do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85856",
+      "geolocation_lat": "-25.541193762701003",
+      "geolocation_lng": "-54.54384912049671",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.092420214607927",
+      "geolocation_lng": "-54.246670903438314",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85884",
+      "geolocation_lat": "-25.30789940026512",
+      "geolocation_lng": "-54.09145848831145",
+      "geolocation_city": "medianeira",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85814",
+      "geolocation_lat": "-24.928630500432693",
+      "geolocation_lng": "-53.424144",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85890",
+      "geolocation_lat": "-25.0895135143096",
+      "geolocation_lng": "-54.24394582856347",
+      "geolocation_city": "missal",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85835",
+      "geolocation_lat": "-24.383878285579883",
+      "geolocation_lng": "-53.38836447555916",
+      "geolocation_city": "jesuitas",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85867",
+      "geolocation_lat": "-25.458864889404115",
+      "geolocation_lng": "-54.58927444833353",
+      "geolocation_city": "foz do iguacu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85812",
+      "geolocation_lat": "-24.950132077442387",
+      "geolocation_lng": "-53.45083776853821",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85869",
+      "geolocation_lat": "-25.49275806222589",
+      "geolocation_lng": "-54.54599495722965",
+      "geolocation_city": "foz do igua\u00e7u",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85892",
+      "geolocation_lat": "-24.964489999999955",
+      "geolocation_lng": "-54.389359999999954",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85875",
+      "geolocation_lat": "-25.434232894717006",
+      "geolocation_lng": "-54.39740854016631",
+      "geolocation_city": "santa terezinha de itaipu",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85801",
+      "geolocation_lat": "-24.96095658670457",
+      "geolocation_lng": "-53.46534185636795",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85806",
+      "geolocation_lat": "-24.97282306691081",
+      "geolocation_lng": "-53.50337854316459",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85840",
+      "geolocation_lat": "-25.145646230463598",
+      "geolocation_lng": "-53.847940833203424",
+      "geolocation_city": "ceu azul",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85813",
+      "geolocation_lat": "-24.92908635877033",
+      "geolocation_lng": "-53.46068088435087",
+      "geolocation_city": "cascavel",
+      "geolocation_state": "PR"
+    },
+    {
+      "geolocation_zip_code_prefix": "85826",
+      "geolocation_lat": "-25.284121021286413",
+      "geolocation_lng": "-53.56862484692963",
+      "geolocation_city": "lindoeste",
+      "geolocation_state": "PR"
+    }
+  ]
+}

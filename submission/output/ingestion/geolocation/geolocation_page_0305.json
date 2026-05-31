@@ -1,0 +1,5075 @@
+{
+  "endpoint": "geolocation",
+  "page": 305,
+  "record_count": 724,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.102506540106177",
+      "geolocation_lng": "-47.22178491104506",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.26862305905724",
+      "geolocation_lng": "-47.2839935583227",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.217643926244744",
+      "geolocation_lng": "-47.26945546520781",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.843191156530864",
+      "geolocation_lng": "-47.6056033641594",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.206513500000003",
+      "geolocation_lng": "-47.29603049999999",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13319",
+      "geolocation_lat": "-23.28867817281418",
+      "geolocation_lng": "-47.0565400118141",
+      "geolocation_city": "bom fim do bom jesus",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.265257447814868",
+      "geolocation_lng": "-47.31536212152444",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.26876681014493",
+      "geolocation_lng": "-47.28665114972024",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13326",
+      "geolocation_lat": "-23.194545663338893",
+      "geolocation_lng": "-47.309076419643404",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.072721338882804",
+      "geolocation_lng": "-47.21218576617228",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.09287463158972",
+      "geolocation_lng": "-47.22012204840733",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.280194713024354",
+      "geolocation_lng": "-47.299553665272114",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.261077696375935",
+      "geolocation_lng": "-47.28829134387446",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21256238292681",
+      "geolocation_lng": "-47.2824529132269",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21421049624909",
+      "geolocation_lng": "-47.28067116180969",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.045035727744597",
+      "geolocation_lng": "-47.37178514210533",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.290424392174952",
+      "geolocation_lng": "-45.948017252293816",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.259960119209996",
+      "geolocation_lng": "-47.2909980861537",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19763499999999",
+      "geolocation_lng": "-47.282121",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.105239145709525",
+      "geolocation_lng": "-47.22650009908248",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.101788436580293",
+      "geolocation_lng": "-47.20605990452421",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.131493775555054",
+      "geolocation_lng": "-47.23604557859958",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.092374719400993",
+      "geolocation_lng": "-47.20301569386578",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.272429421865112",
+      "geolocation_lng": "-47.29388908618496",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.182762924231053",
+      "geolocation_lng": "-47.31781908604074",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.309656984066848",
+      "geolocation_lng": "-45.97422974881902",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.098065674158935",
+      "geolocation_lng": "-47.21870554884873",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.264863458797304",
+      "geolocation_lng": "-47.30257435469451",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.078267591724877",
+      "geolocation_lng": "-47.209861582289825",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.26961656238872",
+      "geolocation_lng": "-47.309138575541894",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21196874645368",
+      "geolocation_lng": "-47.279213739401854",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.07966374569915",
+      "geolocation_lng": "-47.40182779261236",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.12087380045007",
+      "geolocation_lng": "-47.22808878212822",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.27734435055409",
+      "geolocation_lng": "-47.27793610740703",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.994728324167628",
+      "geolocation_lng": "-47.51569259963073",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.203949960874773",
+      "geolocation_lng": "-47.30617644393788",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.075222905357514",
+      "geolocation_lng": "-47.206030254370006",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.78319454764189",
+      "geolocation_lng": "-47.29319887228017",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08910498528482",
+      "geolocation_lng": "-47.215261634745254",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.07311054954123",
+      "geolocation_lng": "-47.19828381556928",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.212652992786637",
+      "geolocation_lng": "-47.27473314265111",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.090240027202647",
+      "geolocation_lng": "-47.22389665637043",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.181682089353533",
+      "geolocation_lng": "-47.26195496140491",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.091078182907232",
+      "geolocation_lng": "-47.20663333372829",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.01840459516124",
+      "geolocation_lng": "-47.52756012381882",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.40265262170351",
+      "geolocation_lng": "-47.352821229240085",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12312208965412",
+      "geolocation_lng": "-47.23817699185776",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.087079942552908",
+      "geolocation_lng": "-47.20328624923539",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.26193626977896",
+      "geolocation_lng": "-47.31216370814826",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.225102182901498",
+      "geolocation_lng": "-47.26960799792254",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13326",
+      "geolocation_lat": "-23.19141036303305",
+      "geolocation_lng": "-47.313159432973606",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.02271209040553",
+      "geolocation_lng": "-47.52742086648546",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.098319714725157",
+      "geolocation_lng": "-47.222488419700845",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.204517118241057",
+      "geolocation_lng": "-47.29111679309249",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.263499243118545",
+      "geolocation_lng": "-47.30757426351789",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.121094152579992",
+      "geolocation_lng": "-47.23434095354199",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.25514559645675",
+      "geolocation_lng": "-47.311571504847414",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.119140268942232",
+      "geolocation_lng": "-47.241597101304166",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.028766762014456",
+      "geolocation_lng": "-47.370186485702",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.293590507775477",
+      "geolocation_lng": "-47.30107261222364",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.08713368849981",
+      "geolocation_lng": "-47.20724635108738",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.13034098515414",
+      "geolocation_lng": "-47.237920614275424",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.841507208816722",
+      "geolocation_lng": "-47.60101547137452",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.248606859352783",
+      "geolocation_lng": "-47.05487077637771",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.102080459345558",
+      "geolocation_lng": "-47.22382175007211",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.09669188968443",
+      "geolocation_lng": "-47.176339173947916",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.181654805077414",
+      "geolocation_lng": "-47.26041425074064",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.005436545824377",
+      "geolocation_lng": "-47.506254782559424",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.197236108517536",
+      "geolocation_lng": "-47.30709456425642",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.205693666397316",
+      "geolocation_lng": "-47.30518529211152",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.77775999615988",
+      "geolocation_lng": "-47.276972798657276",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.285649741923855",
+      "geolocation_lng": "-47.30065678631317",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99947864398423",
+      "geolocation_lng": "-47.500900654681296",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.21511851096427",
+      "geolocation_lng": "-47.30893158090484",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.102773722571094",
+      "geolocation_lng": "-47.21776370216264",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.115933774914854",
+      "geolocation_lng": "-47.23032986594725",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.12848128420568",
+      "geolocation_lng": "-47.25180450054826",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.285206433224417",
+      "geolocation_lng": "-47.2732826965747",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.073240992498178",
+      "geolocation_lng": "-47.19512333250616",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.099398900634185",
+      "geolocation_lng": "-47.20950311365754",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.088882824311856",
+      "geolocation_lng": "-47.18501986317728",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.20520202750203",
+      "geolocation_lng": "-47.28978003278295",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08915768146616",
+      "geolocation_lng": "-47.21313676808308",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.117330592775996",
+      "geolocation_lng": "-47.233882106296434",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.09818041104508",
+      "geolocation_lng": "-47.22971193643606",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.078507196779967",
+      "geolocation_lng": "-47.21517142437527",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.265570174851426",
+      "geolocation_lng": "-47.308898985025024",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.281021152374617",
+      "geolocation_lng": "-47.29711908604074",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.213910510675813",
+      "geolocation_lng": "-47.310281193173296",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99291561503841",
+      "geolocation_lng": "-47.497978728287805",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.258937568549957",
+      "geolocation_lng": "-47.30246914577222",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.20039312822438",
+      "geolocation_lng": "-47.288415200530885",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.990644220641745",
+      "geolocation_lng": "-47.50057018483474",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.078152634745244",
+      "geolocation_lng": "-47.195220394396664",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.194350754919544",
+      "geolocation_lng": "-47.2799372016274",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13312",
+      "geolocation_lat": "-23.265414621386384",
+      "geolocation_lng": "-47.34972393545511",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.13175511653117",
+      "geolocation_lng": "-47.22176728140335",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.38335993856677",
+      "geolocation_lng": "-47.33320969857575",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.27744033611285",
+      "geolocation_lng": "-47.30669213292758",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.26510257175823",
+      "geolocation_lng": "-47.31673406662233",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.089599650008694",
+      "geolocation_lng": "-47.214239998470795",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19395247016561",
+      "geolocation_lng": "-47.26936969692419",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.275969764314517",
+      "geolocation_lng": "-47.27692222748995",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.213902399676773",
+      "geolocation_lng": "-47.27154042576026",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.111258471445208",
+      "geolocation_lng": "-47.21178218684914",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08394751318597",
+      "geolocation_lng": "-47.21466597945643",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.09451629051401",
+      "geolocation_lng": "-47.2046122368993",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.074488681372298",
+      "geolocation_lng": "-47.20147751610016",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.201384773241408",
+      "geolocation_lng": "-47.28916436386977",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.378381464795165",
+      "geolocation_lng": "-47.33013323833695",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.383943267268798",
+      "geolocation_lng": "-47.33397133138097",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.089071144540398",
+      "geolocation_lng": "-47.19335426968093",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13332",
+      "geolocation_lat": "-23.05437199717649",
+      "geolocation_lng": "-47.20733203450724",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.18001820597585",
+      "geolocation_lng": "-47.311672968815024",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.108189941591714",
+      "geolocation_lng": "-47.181032881866635",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.173676528449416",
+      "geolocation_lng": "-47.3062141054591",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.28559324756196",
+      "geolocation_lng": "-47.28450186040731",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.118596568487828",
+      "geolocation_lng": "-47.22103168751797",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.997191499999992",
+      "geolocation_lng": "-47.51110799999999",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.078789901223278",
+      "geolocation_lng": "-47.19706713972736",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.072285437251576",
+      "geolocation_lng": "-47.22040201846805",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.119914791668236",
+      "geolocation_lng": "-47.22013690918531",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.27926412989781",
+      "geolocation_lng": "-47.275925745917164",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13329",
+      "geolocation_lat": "-23.16779181323633",
+      "geolocation_lng": "-47.30732585787297",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.101967441023696",
+      "geolocation_lng": "-47.22265386663972",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.3822147216227",
+      "geolocation_lng": "-47.33384974132954",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.27968083292897",
+      "geolocation_lng": "-47.27350519180484",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.084656784898165",
+      "geolocation_lng": "-47.222231495556606",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.266731907582624",
+      "geolocation_lng": "-47.3146305081943",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.046479052353924",
+      "geolocation_lng": "-47.37300822188282",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.183101361648074",
+      "geolocation_lng": "-47.312673459201335",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.77962991781703",
+      "geolocation_lng": "-47.29452643125506",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.081222962047978",
+      "geolocation_lng": "-47.200679570454035",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99093752178431",
+      "geolocation_lng": "-47.50648957507644",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.20348855176293",
+      "geolocation_lng": "-47.29544076395057",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.389695847913835",
+      "geolocation_lng": "-47.34780924369549",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.10871918914337",
+      "geolocation_lng": "-47.21276683054299",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.085889250793606",
+      "geolocation_lng": "-47.22197400494046",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.073941220930216",
+      "geolocation_lng": "-47.20220711824105",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.089157487249185",
+      "geolocation_lng": "-47.22612969676256",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.097530588118197",
+      "geolocation_lng": "-47.243030102140885",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.11507417547833",
+      "geolocation_lng": "-47.22869540173413",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.256579175947945",
+      "geolocation_lng": "-47.301793628080155",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.196238638351925",
+      "geolocation_lng": "-47.29957321455357",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.18946727441866",
+      "geolocation_lng": "-47.29338653415943",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.836725291058624",
+      "geolocation_lng": "-47.60468704382004",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.20355410851753",
+      "geolocation_lng": "-47.28566361532687",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.19024335283803",
+      "geolocation_lng": "-47.29571838221397",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.213670129061097",
+      "geolocation_lng": "-47.27791580016161",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.0899084679439",
+      "geolocation_lng": "-47.20369511004674",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.22206848043739",
+      "geolocation_lng": "-47.263357634197",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12719675659299",
+      "geolocation_lng": "-47.23672975659298",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.26816985429047",
+      "geolocation_lng": "-47.30751301344578",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.18112084901035",
+      "geolocation_lng": "-47.321599206907514",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12368730169083",
+      "geolocation_lng": "-47.24554440813088",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.06747574731248",
+      "geolocation_lng": "-47.21674747242341",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.396928872612335",
+      "geolocation_lng": "-47.3369467260661",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.11008348044981",
+      "geolocation_lng": "-47.23878570305859",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.244173642785004",
+      "geolocation_lng": "-47.06150947688853",
+      "geolocation_city": "jacar\u00e9",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.085971117420716",
+      "geolocation_lng": "-47.21494029442387",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.18139633833455",
+      "geolocation_lng": "-47.320323884528904",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.099891081597324",
+      "geolocation_lng": "-47.22436350000001",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.255937691095813",
+      "geolocation_lng": "-47.09470529877664",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.278148694990954",
+      "geolocation_lng": "-47.29125391534425",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.043180209834805",
+      "geolocation_lng": "-47.374152200448975",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.092290355819685",
+      "geolocation_lng": "-47.200500874689816",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.104842524591145",
+      "geolocation_lng": "-47.22472992888646",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19005223313523",
+      "geolocation_lng": "-47.276514022188344",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.116446345547907",
+      "geolocation_lng": "-47.23045501748513",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.084947602833388",
+      "geolocation_lng": "-47.20789865000869",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.775257002579007",
+      "geolocation_lng": "-47.306286336554486",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.994956418724044",
+      "geolocation_lng": "-47.505177808751945",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.107655510148334",
+      "geolocation_lng": "-47.21572572228633",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.11052671219305",
+      "geolocation_lng": "-47.217274259023256",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.098474264474977",
+      "geolocation_lng": "-47.23565488672755",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.179681986825244",
+      "geolocation_lng": "-47.301672082417774",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.18170936023532",
+      "geolocation_lng": "-47.264897684821875",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.258367042183643",
+      "geolocation_lng": "-47.050469287812355",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.21686235063268",
+      "geolocation_lng": "-47.31064794955463",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13375",
+      "geolocation_lat": "-5.754127236182977",
+      "geolocation_lng": "-39.62793308384436",
+      "geolocation_city": "mombuca",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.787315101776365",
+      "geolocation_lng": "-47.2845955965163",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.279646016936876",
+      "geolocation_lng": "-47.300100768798",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.38185897530149",
+      "geolocation_lng": "-47.33029303468183",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.786451089475328",
+      "geolocation_lng": "-47.27790738731403",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.119237320012683",
+      "geolocation_lng": "-47.22957654302036",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.085361833005756",
+      "geolocation_lng": "-47.19533807699868",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.102262607825043",
+      "geolocation_lng": "-47.20945380598998",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13305",
+      "geolocation_lat": "-23.284786043857086",
+      "geolocation_lng": "-47.24814033570881",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.195905638351928",
+      "geolocation_lng": "-47.298584189018335",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12924380045007",
+      "geolocation_lng": "-47.245098698309185",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.100475499999995",
+      "geolocation_lng": "-47.1770145",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.382580307230743",
+      "geolocation_lng": "-47.33338326198868",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.11889030169082",
+      "geolocation_lng": "-47.22820590813089",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.252390276444057",
+      "geolocation_lng": "-47.317428598101515",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.390180738819375",
+      "geolocation_lng": "-47.339680965318166",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13385",
+      "geolocation_lat": "-22.788327884527398",
+      "geolocation_lng": "-47.298440470502996",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.278144803346237",
+      "geolocation_lng": "-47.28318183818475",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.182037210891608",
+      "geolocation_lng": "-47.32798293756478",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.27898539272321",
+      "geolocation_lng": "-47.317347826822015",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.256362144334293",
+      "geolocation_lng": "-47.099804173145344",
+      "geolocation_city": "cabre\u00fava",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.26089749191767",
+      "geolocation_lng": "-47.31819342854689",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.078954158203",
+      "geolocation_lng": "-47.207836891338225",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.281245225321648",
+      "geolocation_lng": "-47.304993464807",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.38412768331144",
+      "geolocation_lng": "-47.33540789344997",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13305",
+      "geolocation_lat": "-23.28486651985108",
+      "geolocation_lng": "-47.25024019069177",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.000231137659434",
+      "geolocation_lng": "-47.49631601358998",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.255128445467097",
+      "geolocation_lng": "-47.05896242200936",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.07834802769935",
+      "geolocation_lng": "-47.20761065330624",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.094600087425707",
+      "geolocation_lng": "-47.19903129225577",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.26836354427855",
+      "geolocation_lng": "-47.316616008446374",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.189579077990643",
+      "geolocation_lng": "-47.28240918872988",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12164180766343",
+      "geolocation_lng": "-47.243839505135895",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.067274117067097",
+      "geolocation_lng": "-47.17701132945359",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.29020565660411",
+      "geolocation_lng": "-47.27105796995814",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13337",
+      "geolocation_lat": "-23.06455235172108",
+      "geolocation_lng": "-47.17673929468406",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.081006382588935",
+      "geolocation_lng": "-47.214301308142325",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.19906417707313",
+      "geolocation_lng": "-47.29268587844071",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.192079855102413",
+      "geolocation_lng": "-47.297612568029614",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.27171157844939",
+      "geolocation_lng": "-47.30667837219059",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.22660812738765",
+      "geolocation_lng": "-47.26799132500435",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.108608298920863",
+      "geolocation_lng": "-47.22887912738766",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.281298581453104",
+      "geolocation_lng": "-47.301843734260416",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.022766175860752",
+      "geolocation_lng": "-47.530085426692885",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.104040487548172",
+      "geolocation_lng": "-47.22505706582468",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.124249425099006",
+      "geolocation_lng": "-47.23088714945724",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.09528303593104",
+      "geolocation_lng": "-47.21222342655611",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.13386947756858",
+      "geolocation_lng": "-47.2413040588083",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.133065063416407",
+      "geolocation_lng": "-47.24154436477251",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.08491892700101",
+      "geolocation_lng": "-47.20011013474525",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.25899882617009",
+      "geolocation_lng": "-47.29135095206178",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.12344573688614",
+      "geolocation_lng": "-47.22121998542906",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.2795506017082",
+      "geolocation_lng": "-47.297747876074794",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.080740044693805",
+      "geolocation_lng": "-47.23097622661437",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.20796930474925",
+      "geolocation_lng": "-47.26678690729416",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13388",
+      "geolocation_lat": "-22.764706986163063",
+      "geolocation_lng": "-47.24860116691918",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.26273309154515",
+      "geolocation_lng": "-47.295861909060235",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.099304939494488",
+      "geolocation_lng": "-47.22275397737897",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.101262517629365",
+      "geolocation_lng": "-47.21287233374691",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13336",
+      "geolocation_lat": "-23.037082185419955",
+      "geolocation_lng": "-47.179617703474136",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.071499098534204",
+      "geolocation_lng": "-47.2030046976167",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.840667693188713",
+      "geolocation_lng": "-47.60544838335975",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.78470820046498",
+      "geolocation_lng": "-47.2923685065953",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.09292506399013",
+      "geolocation_lng": "-47.223091321127676",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.10635742698163",
+      "geolocation_lng": "-47.209147685215605",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.093178894252425",
+      "geolocation_lng": "-47.201899269634715",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.259883499999994",
+      "geolocation_lng": "-47.28922200000001",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.251522081052297",
+      "geolocation_lng": "-47.05384318168662",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.082632962971573",
+      "geolocation_lng": "-47.225780814857835",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.387242369409687",
+      "geolocation_lng": "-47.33796318206477",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13305",
+      "geolocation_lat": "-23.283109382739887",
+      "geolocation_lng": "-47.24858081170281",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.28748482930351",
+      "geolocation_lng": "-47.270313724104206",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.00274457868314",
+      "geolocation_lng": "-47.51204493228112",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.783433106236362",
+      "geolocation_lng": "-47.2849186655402",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.243093099082476",
+      "geolocation_lng": "-47.317021792976895",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08584503635526",
+      "geolocation_lng": "-47.21758135053958",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.27758062698362",
+      "geolocation_lng": "-47.277027606728524",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.272520134052762",
+      "geolocation_lng": "-47.30128298364004",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.266121920884167",
+      "geolocation_lng": "-47.29478382318668",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.84363158577807",
+      "geolocation_lng": "-47.600655813682415",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.11013395785725",
+      "geolocation_lng": "-47.23203079382049",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.192278250072114",
+      "geolocation_lng": "-47.28521077061567",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.124151173466444",
+      "geolocation_lng": "-47.23056881640601",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.24728825036058",
+      "geolocation_lng": "-47.297571312106825",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.179828799324888",
+      "geolocation_lng": "-47.316181913411",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.116666014480064",
+      "geolocation_lng": "-47.245476072046735",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.40030664946043",
+      "geolocation_lng": "-47.35187027075991",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.239381117608236",
+      "geolocation_lng": "-47.31894767939712",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.175447610883456",
+      "geolocation_lng": "-47.3168915095793",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.275418432404507",
+      "geolocation_lng": "-47.29305576289519",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.28693040716876",
+      "geolocation_lng": "-47.28775842831245",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.278249745865782",
+      "geolocation_lng": "-47.3001032263049",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.17557358979164",
+      "geolocation_lng": "-47.30461699209416",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.000651360811343",
+      "geolocation_lng": "-47.50729015652955",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.257948608950226",
+      "geolocation_lng": "-47.30455982183036",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.076663477421864",
+      "geolocation_lng": "-47.20487963580517",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.02058104121724",
+      "geolocation_lng": "-47.48879716201686",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.04284569241387",
+      "geolocation_lng": "-47.370265840136156",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.246462765127667",
+      "geolocation_lng": "-47.301289960548054",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.212718036355263",
+      "geolocation_lng": "-47.264539018177636",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.20642641123023",
+      "geolocation_lng": "-47.295250646204444",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.18899179433323",
+      "geolocation_lng": "-47.29182586176363",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.011659659732207",
+      "geolocation_lng": "-47.51875842991519",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.288588258332403",
+      "geolocation_lng": "-47.27050610926572",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.98082947322403",
+      "geolocation_lng": "-47.4998484240868",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.069985796384245",
+      "geolocation_lng": "-47.23298025066878",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.271821937821052",
+      "geolocation_lng": "-47.30872205147449",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.104639237328527",
+      "geolocation_lng": "-47.2325591351474",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.094201572306503",
+      "geolocation_lng": "-47.21527984347044",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21733627254891",
+      "geolocation_lng": "-47.26881905190716",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.117382691095816",
+      "geolocation_lng": "-47.23698994976626",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.130890236128177",
+      "geolocation_lng": "-47.23883982281734",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.778293690785073",
+      "geolocation_lng": "-47.278733114121565",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.403687621703497",
+      "geolocation_lng": "-47.3527142875239",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.117528294477466",
+      "geolocation_lng": "-47.22857329447746",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.285082457123867",
+      "geolocation_lng": "-47.300890840960264",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.03084729300102",
+      "geolocation_lng": "-47.37087212019176",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.27937927560733",
+      "geolocation_lng": "-47.30432670384911",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.179580072978546",
+      "geolocation_lng": "-47.31844855341729",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08567640383171",
+      "geolocation_lng": "-47.213615446707855",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.106243800245338",
+      "geolocation_lng": "-47.227140333802694",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.138609625949094",
+      "geolocation_lng": "-47.232972496918485",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.104415257461273",
+      "geolocation_lng": "-47.20474665038937",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.9929924343586",
+      "geolocation_lng": "-47.506842419095165",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.122959826050923",
+      "geolocation_lng": "-47.231255902228696",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.78502642011939",
+      "geolocation_lng": "-47.312766472386635",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.212330952536227",
+      "geolocation_lng": "-47.281757485284814",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.122599136638758",
+      "geolocation_lng": "-47.24498747221671",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.111466185950572",
+      "geolocation_lng": "-47.20270883544635",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.383026732731203",
+      "geolocation_lng": "-47.335021668619",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.18604486511052",
+      "geolocation_lng": "-47.281514642651096",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.84180587399275",
+      "geolocation_lng": "-47.600590631388734",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.068200476244904",
+      "geolocation_lng": "-47.24276872509367",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.994305187344903",
+      "geolocation_lng": "-47.50976541771018",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.249916",
+      "geolocation_lng": "-47.31801300000001",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.204255866783967",
+      "geolocation_lng": "-47.29690693089616",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.198627671388966",
+      "geolocation_lng": "-47.28985852247679",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.113363311446204",
+      "geolocation_lng": "-47.20227987552325",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.999437583789117",
+      "geolocation_lng": "-47.50724933960347",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.09544745924173",
+      "geolocation_lng": "-47.217238467293285",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.133395358179584",
+      "geolocation_lng": "-47.24027180392263",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.090097084889948",
+      "geolocation_lng": "-47.23351206211731",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.100399091292818",
+      "geolocation_lng": "-47.211837050857646",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.78164154998324",
+      "geolocation_lng": "-47.293978851117906",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.780356969921392",
+      "geolocation_lng": "-47.27920058501545",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.217156671100515",
+      "geolocation_lng": "-47.27572412683941",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.251019485315755",
+      "geolocation_lng": "-47.317283681189295",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.2283274410237",
+      "geolocation_lng": "-47.26664920399333",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.29090261919335",
+      "geolocation_lng": "-47.271265443389616",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.108028255063775",
+      "geolocation_lng": "-47.2261073731606",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.09867151318597",
+      "geolocation_lng": "-47.20990854607878",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.178248559813024",
+      "geolocation_lng": "-47.312867168474774",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.07945177768481",
+      "geolocation_lng": "-47.21097054662704",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13332",
+      "geolocation_lat": "-23.063365593109868",
+      "geolocation_lng": "-47.21904459977495",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12572959840394",
+      "geolocation_lng": "-47.23799177643125",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.12996502792473",
+      "geolocation_lng": "-47.22151877097402",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.28548405190716",
+      "geolocation_lng": "-47.288664916873444",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.089633957871463",
+      "geolocation_lng": "-47.2186953920968",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.1839721997433",
+      "geolocation_lng": "-47.31765026992635",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.07428346211553",
+      "geolocation_lng": "-47.22132263587042",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13388",
+      "geolocation_lat": "-22.76896858478232",
+      "geolocation_lng": "-47.276512556050626",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.189987126839398",
+      "geolocation_lng": "-47.29327361365342",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.29805789531864",
+      "geolocation_lng": "-45.960217461750474",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.241442038743113",
+      "geolocation_lng": "-47.31710326141262",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19493414071786",
+      "geolocation_lng": "-47.27302981057763",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.268178782388002",
+      "geolocation_lng": "-47.31601969845341",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.271353810721855",
+      "geolocation_lng": "-47.293873783801644",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.12248138550985",
+      "geolocation_lng": "-47.22633348903571",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13375",
+      "geolocation_lat": "-22.929096554447312",
+      "geolocation_lng": "-47.56608270611051",
+      "geolocation_city": "mombuca",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.770938451932278",
+      "geolocation_lng": "-47.27984001627303",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.08480020650805",
+      "geolocation_lng": "-47.20464474071581",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.09277202471283",
+      "geolocation_lng": "-47.197607548376396",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12080320068742",
+      "geolocation_lng": "-47.244796446609804",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.2793607018092",
+      "geolocation_lng": "-47.29264850624026",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.279609358737286",
+      "geolocation_lng": "-47.318903935416856",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.206124891482467",
+      "geolocation_lng": "-47.29119638467314",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.262926045333714",
+      "geolocation_lng": "-47.063753522958116",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.17950351067581",
+      "geolocation_lng": "-47.31229019455828",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.131443024483463",
+      "geolocation_lng": "-47.241418277063815",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.29418986474896",
+      "geolocation_lng": "-45.988648281529905",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13312",
+      "geolocation_lat": "-23.264804839295838",
+      "geolocation_lng": "-47.353000158175796",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.28001898779497",
+      "geolocation_lng": "-47.313531350683796",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.850132200542173",
+      "geolocation_lng": "-47.60826656594376",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08881840966009",
+      "geolocation_lng": "-47.219426507905844",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12496069109581",
+      "geolocation_lng": "-47.23605959186912",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.090789126839397",
+      "geolocation_lng": "-47.22160427185642",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.270335706134937",
+      "geolocation_lng": "-47.29265623251562",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.286355389387907",
+      "geolocation_lng": "-47.30315814023085",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.082506948092828",
+      "geolocation_lng": "-47.22823691548848",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.4106047968366",
+      "geolocation_lng": "-47.351160362522926",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.253262093254097",
+      "geolocation_lng": "-47.299892095908476",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.212630875930557",
+      "geolocation_lng": "-47.3086349486411",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.202471027208666",
+      "geolocation_lng": "-47.29627667943906",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13336",
+      "geolocation_lat": "-23.06861673481114",
+      "geolocation_lng": "-47.19666086802839",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.285453962519554",
+      "geolocation_lng": "-47.28878705037794",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.121750185123204",
+      "geolocation_lng": "-47.22677426894222",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.17925203457955",
+      "geolocation_lng": "-47.31780308410394",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.838415496235932",
+      "geolocation_lng": "-47.6066457309521",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.081061359701888",
+      "geolocation_lng": "-47.205820244558176",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.10364747599399",
+      "geolocation_lng": "-47.21618916847478",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.11552932001268",
+      "geolocation_lng": "-47.238676517485146",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.115530294477466",
+      "geolocation_lng": "-47.23401460130418",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.203979371734363",
+      "geolocation_lng": "-47.30219024847755",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.992899476687057",
+      "geolocation_lng": "-47.51190512687078",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.25953799555659",
+      "geolocation_lng": "-47.31121840259096",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.257861081885782",
+      "geolocation_lng": "-47.30157241075662",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08650195253623",
+      "geolocation_lng": "-47.21628126963473",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.2528803322177",
+      "geolocation_lng": "-47.29427757842335",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.114834716631037",
+      "geolocation_lng": "-47.22530909186912",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.113307210658434",
+      "geolocation_lng": "-47.242623771856415",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.122419192336558",
+      "geolocation_lng": "-47.23816499486409",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.077093683045735",
+      "geolocation_lng": "-47.19411496586643",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.154189120780345",
+      "geolocation_lng": "-47.147186826718844",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08003240827512",
+      "geolocation_lng": "-47.213543917710176",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.254172182353244",
+      "geolocation_lng": "-47.29895702524677",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.251653502914195",
+      "geolocation_lng": "-47.05741393450284",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.255519447688798",
+      "geolocation_lng": "-47.302027626983616",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.262177142939557",
+      "geolocation_lng": "-47.31540037428578",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.278591580566417",
+      "geolocation_lng": "-47.27346984595265",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.207401016648415",
+      "geolocation_lng": "-47.29167582056094",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.101569434711138",
+      "geolocation_lng": "-47.18061451289339",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.10713668942237",
+      "geolocation_lng": "-47.21679079655494",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08985782015692",
+      "geolocation_lng": "-47.218041853597974",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.259664822926876",
+      "geolocation_lng": "-47.048528912574284",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.199919999999963",
+      "geolocation_lng": "-47.27915999999993",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.263989195563564",
+      "geolocation_lng": "-47.315277762670554",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.181582733460235",
+      "geolocation_lng": "-47.31786815297833",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.227956240637045",
+      "geolocation_lng": "-47.26440342062437",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.276106",
+      "geolocation_lng": "-47.303093054388654",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.095895867332217",
+      "geolocation_lng": "-47.21394763419698",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.199661090195665",
+      "geolocation_lng": "-47.301686600900155",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.119979217871794",
+      "geolocation_lng": "-47.24529618512321",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.25522039494491",
+      "geolocation_lng": "-47.30835212378098",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.101463357204672",
+      "geolocation_lng": "-47.225222559813",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.182116684430706",
+      "geolocation_lng": "-47.30570990022505",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.260259576749895",
+      "geolocation_lng": "-47.29699054469379",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.408964796248984",
+      "geolocation_lng": "-47.354378181103904",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.09456015946441",
+      "geolocation_lng": "-47.19119906767815",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.38399282376359",
+      "geolocation_lng": "-47.33473200819431",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.131298844969518",
+      "geolocation_lng": "-47.239089372037654",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.11748532722604",
+      "geolocation_lng": "-47.22646334984708",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12700838550986",
+      "geolocation_lng": "-47.241924846932875",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.103474862888824",
+      "geolocation_lng": "-47.23120072883606",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.230183316406006",
+      "geolocation_lng": "-47.2643224793122",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.084846874545583",
+      "geolocation_lng": "-47.20169817805408",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.995673470713864",
+      "geolocation_lng": "-47.50034374854289",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.260410860378666",
+      "geolocation_lng": "-47.291749397166605",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.275628052733634",
+      "geolocation_lng": "-47.29865100257938",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.77964401678974",
+      "geolocation_lng": "-47.28361582331757",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.25053733527612",
+      "geolocation_lng": "-47.05797255828381",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.064487299765368",
+      "geolocation_lng": "-47.21968702332534",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.068163635633507",
+      "geolocation_lng": "-47.23380389170995",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.26578133334289",
+      "geolocation_lng": "-47.30218277950248",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.847748722525083",
+      "geolocation_lng": "-47.605359644990486",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.124620406687704",
+      "geolocation_lng": "-47.18946311025212",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.182485889040088",
+      "geolocation_lng": "-47.26266372657803",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.03205342843786",
+      "geolocation_lng": "-47.36781784162765",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.30361658006812",
+      "geolocation_lng": "-47.13496370774425",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.222709356367947",
+      "geolocation_lng": "-47.26854111019098",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.257430268795023",
+      "geolocation_lng": "-47.28926743982698",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.125649385509853",
+      "geolocation_lng": "-47.25063340521669",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.199382310289156",
+      "geolocation_lng": "-47.28371390481266",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.190364582289824",
+      "geolocation_lng": "-47.27080276213291",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13305",
+      "geolocation_lat": "-23.28387696976157",
+      "geolocation_lng": "-47.25099934445139",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.284129696345584",
+      "geolocation_lng": "-47.2829641078627",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.11302767614792",
+      "geolocation_lng": "-47.173543910619735",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.020880212640296",
+      "geolocation_lng": "-47.53037392716534",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.219875361648068",
+      "geolocation_lng": "-47.26265877823308",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.175472442956934",
+      "geolocation_lng": "-47.30467654065443",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.211105589791643",
+      "geolocation_lng": "-47.26517538273989",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.197501581741566",
+      "geolocation_lng": "-47.29629013321603",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.982269078510242",
+      "geolocation_lng": "-47.5056768679378",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.0967628529055",
+      "geolocation_lng": "-47.22112694630383",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.076550718016016",
+      "geolocation_lng": "-47.197896537336206",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.09175870690752",
+      "geolocation_lng": "-47.1991755431646",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.256405209982667",
+      "geolocation_lng": "-47.315400768334584",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.20292548043739",
+      "geolocation_lng": "-47.285817050377965",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.11953591744854",
+      "geolocation_lng": "-47.23577234369908",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.090611023313514",
+      "geolocation_lng": "-47.209198358589646",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.123527412859254",
+      "geolocation_lng": "-47.22726835423457",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19783754677127",
+      "geolocation_lng": "-47.287025901321556",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.08753412323271",
+      "geolocation_lng": "-47.18584142102841",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.10161686011886",
+      "geolocation_lng": "-47.221803083819026",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13386",
+      "geolocation_lat": "-22.810870964251105",
+      "geolocation_lng": "-47.304037720654605",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.229851171095618",
+      "geolocation_lng": "-47.26427519235458",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.073057437181742",
+      "geolocation_lng": "-47.214506838709376",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.020825638695477",
+      "geolocation_lng": "-47.52998626844717",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.094701811818368",
+      "geolocation_lng": "-47.23549478711988",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.19825726755726",
+      "geolocation_lng": "-47.29790809991919",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.280026667782295",
+      "geolocation_lng": "-47.2989265829823",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19672701915555",
+      "geolocation_lng": "-47.277198073465364",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.851461604426422",
+      "geolocation_lng": "-47.616176559244096",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.11503724340702",
+      "geolocation_lng": "-47.23363307576895",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.206293523137187",
+      "geolocation_lng": "-47.26409980248996",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.26468940096633",
+      "geolocation_lng": "-47.32248690641448",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.857577068963217",
+      "geolocation_lng": "-47.62024093943759",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.182224381066444",
+      "geolocation_lng": "-47.27188557383571",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.244891370246407",
+      "geolocation_lng": "-47.3110331430838",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.142321371663545",
+      "geolocation_lng": "-47.2320343277942",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.207084356268",
+      "geolocation_lng": "-47.30831726020234",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.183365097409034",
+      "geolocation_lng": "-47.31761397224307",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.27977909991919",
+      "geolocation_lng": "-47.293290896878155",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.276856761584646",
+      "geolocation_lng": "-47.305802178198284",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.071391927001013",
+      "geolocation_lng": "-47.20311082791853",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.267214525102528",
+      "geolocation_lng": "-47.31177999708581",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.829552828544607",
+      "geolocation_lng": "-47.59483237780868",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99935463416408",
+      "geolocation_lng": "-47.50201237525363",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.103508414495867",
+      "geolocation_lng": "-47.21353134725805",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.075738455450427",
+      "geolocation_lng": "-47.21085834999131",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.266431880922223",
+      "geolocation_lng": "-47.29443228322472",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.26794497056964",
+      "geolocation_lng": "-47.287462474868796",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99752950346245",
+      "geolocation_lng": "-47.50476249708581",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.101981837353602",
+      "geolocation_lng": "-47.23062128711988",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.26759060753658",
+      "geolocation_lng": "-47.3141399768307",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.266395",
+      "geolocation_lng": "-47.0629215",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.26138363529351",
+      "geolocation_lng": "-47.30096183568014",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08005940827511",
+      "geolocation_lng": "-47.21348189217496",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.115297962201833",
+      "geolocation_lng": "-47.22832370341924",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.839819883718356",
+      "geolocation_lng": "-47.609208870756596",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13318",
+      "geolocation_lat": "-23.301692422078396",
+      "geolocation_lng": "-45.95500848073983",
+      "geolocation_city": "jacare",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21230507299899",
+      "geolocation_lng": "-47.28183906578563",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.111100691095817",
+      "geolocation_lng": "-47.225817508050085",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.042604175531775",
+      "geolocation_lng": "-47.37037799919781",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.280058310837425",
+      "geolocation_lng": "-47.314869318339234",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13336",
+      "geolocation_lat": "-23.070610885654084",
+      "geolocation_lng": "-47.19762178129148",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.214176762023186",
+      "geolocation_lng": "-47.28409033018063",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.2773935656414",
+      "geolocation_lng": "-47.29374267816963",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.000930664723867",
+      "geolocation_lng": "-47.505152656529546",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.010987855675452",
+      "geolocation_lng": "-47.507831596312506",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19082196167769",
+      "geolocation_lng": "-47.273234493343956",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99775604855335",
+      "geolocation_lng": "-47.48582079788755",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.186662839754685",
+      "geolocation_lng": "-47.2719756587257",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.997841903944867",
+      "geolocation_lng": "-47.51442752111867",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.84528300741624",
+      "geolocation_lng": "-47.617213055091945",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.22677832056094",
+      "geolocation_lng": "-47.27087082209014",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.774421069316432",
+      "geolocation_lng": "-47.27918568934964",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.04619733453396",
+      "geolocation_lng": "-47.3662141470891",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.200563133216036",
+      "geolocation_lng": "-47.29921765292288",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.224157978908178",
+      "geolocation_lng": "-47.270213057447094",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.2531080246985",
+      "geolocation_lng": "-47.061598809048405",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.22824375693313",
+      "geolocation_lng": "-47.26585683584528",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99738178406145",
+      "geolocation_lng": "-47.51636441964341",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.2756119999336",
+      "geolocation_lng": "-47.29872680746844",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.117538823432245",
+      "geolocation_lng": "-47.24067770986233",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.206885983351572",
+      "geolocation_lng": "-47.292627095620006",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.015885202020115",
+      "geolocation_lng": "-47.5137779946506",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.07814101471517",
+      "geolocation_lng": "-47.20823403289281",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.27090289898429",
+      "geolocation_lng": "-47.29198431458832",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.098123948929544",
+      "geolocation_lng": "-47.24145199570082",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.190819685527234",
+      "geolocation_lng": "-47.26494501318597",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.00210849180569",
+      "geolocation_lng": "-47.51848359354256",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.073792950915276",
+      "geolocation_lng": "-47.20810603962526",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.180889827323057",
+      "geolocation_lng": "-47.30624234939398",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.186965684142262",
+      "geolocation_lng": "-47.27277278657159",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.252978681660746",
+      "geolocation_lng": "-47.30652325243805",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.255263681045417",
+      "geolocation_lng": "-47.31593273921594",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99499619623171",
+      "geolocation_lng": "-47.50997397945643",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.194303743811037",
+      "geolocation_lng": "-47.26678715820301",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13326",
+      "geolocation_lat": "-23.194406661117196",
+      "geolocation_lng": "-47.30636346823235",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.204842722170962",
+      "geolocation_lng": "-47.291764305585964",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12564031655875",
+      "geolocation_lng": "-47.240659348525135",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.09012717124475",
+      "geolocation_lng": "-47.2160586895666",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.09711928574332",
+      "geolocation_lng": "-47.19353596596425",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.269454643632056",
+      "geolocation_lng": "-47.27894263431255",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.0873580063127",
+      "geolocation_lng": "-47.21471824663074",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.078189986121533",
+      "geolocation_lng": "-47.190803704830046",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13344",
+      "geolocation_lat": "-23.100221758254694",
+      "geolocation_lng": "-47.2091274416032",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.27034167277395",
+      "geolocation_lng": "-47.303382494719884",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.387839879537243",
+      "geolocation_lng": "-47.34076010254491",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.26172587036237",
+      "geolocation_lng": "-47.287422688809926",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.084577429915196",
+      "geolocation_lng": "-47.20775934277794",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.982694607845133",
+      "geolocation_lng": "-47.5082153515044",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.26667720566677",
+      "geolocation_lng": "-47.26563277073124",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.268791143835227",
+      "geolocation_lng": "-47.27530388255888",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.83048324929604",
+      "geolocation_lng": "-47.598339918827044",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.115071996402627",
+      "geolocation_lng": "-47.2361642796574",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.122977497496194",
+      "geolocation_lng": "-47.22934980442435",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.9969151559813",
+      "geolocation_lng": "-47.492823196491514",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.11546480045007",
+      "geolocation_lng": "-47.23019036594723",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13332",
+      "geolocation_lat": "-23.061305504299163",
+      "geolocation_lng": "-47.21827810589179",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.076093808334974",
+      "geolocation_lng": "-47.205024123460824",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.19042227032721",
+      "geolocation_lng": "-47.291452293352286",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.210783182901498",
+      "geolocation_lng": "-47.26863052345776",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.10831765834723",
+      "geolocation_lng": "-47.232859201223356",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.989557986353518",
+      "geolocation_lng": "-47.51228700818787",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.27232716794891",
+      "geolocation_lng": "-47.301153788325195",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.098282366843222",
+      "geolocation_lng": "-47.20622690741539",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.079102946159587",
+      "geolocation_lng": "-47.219204467799685",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.12606775699993",
+      "geolocation_lng": "-47.15136499999994",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13386",
+      "geolocation_lat": "-22.805884885398573",
+      "geolocation_lng": "-47.293907151761445",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.130087335858097",
+      "geolocation_lng": "-47.16311329076983",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.26023450623241",
+      "geolocation_lng": "-47.30720189534894",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.078631631241127",
+      "geolocation_lng": "-47.19817308826855",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.124258523457755",
+      "geolocation_lng": "-47.24852076242138",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.985609123232717",
+      "geolocation_lng": "-47.51105349763405",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.255853873160603",
+      "geolocation_lng": "-47.293691263546535",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.189648510964272",
+      "geolocation_lng": "-47.293312819320185",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.841451239074416",
+      "geolocation_lng": "-47.61331508034755",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.18525807161401",
+      "geolocation_lng": "-47.27128162669517",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.13090048973455",
+      "geolocation_lng": "-47.248073227925246",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13310",
+      "geolocation_lat": "-23.275352135937162",
+      "geolocation_lng": "-47.30023808273722",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.263909207888474",
+      "geolocation_lng": "-47.31681596753987",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.225918503746392",
+      "geolocation_lng": "-47.26185469876671",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.841600898125876",
+      "geolocation_lng": "-47.60593232321994",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.120350001227195",
+      "geolocation_lng": "-47.246523794916946",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.073643246465426",
+      "geolocation_lng": "-47.20210503857695",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.08208704884875",
+      "geolocation_lng": "-47.21842628198397",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.214107870938893",
+      "geolocation_lng": "-47.276072192625016",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.191882438801994",
+      "geolocation_lng": "-47.29831059048413",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.047176581235885",
+      "geolocation_lng": "-47.37237119765449",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.118359508008922",
+      "geolocation_lng": "-47.225267398328334",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.265553431040377",
+      "geolocation_lng": "-47.314649991257426",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.088789628916864",
+      "geolocation_lng": "-47.21531665543303",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.046270418881967",
+      "geolocation_lng": "-47.36954643515917",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13385",
+      "geolocation_lat": "-22.799331826189505",
+      "geolocation_lng": "-47.291761959024214",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.071237607590685",
+      "geolocation_lng": "-47.1976493120381",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.286372704974283",
+      "geolocation_lng": "-47.276065586877436",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.769230127852243",
+      "geolocation_lng": "-47.312885740108946",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.278215154307865",
+      "geolocation_lng": "-47.27143704258766",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.7706805121849",
+      "geolocation_lng": "-47.29264108046813",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13331",
+      "geolocation_lat": "-23.065754937932468",
+      "geolocation_lng": "-47.24538589557761",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13329",
+      "geolocation_lat": "-23.164805686427183",
+      "geolocation_lng": "-47.30948985583844",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.085606590457314",
+      "geolocation_lng": "-47.22047215430025",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.775329990236866",
+      "geolocation_lng": "-47.27844557900362",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.071447121559274",
+      "geolocation_lng": "-47.19845318595991",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.389736667782287",
+      "geolocation_lng": "-47.34614856010148",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.98286724562871",
+      "geolocation_lng": "-47.49667167095629",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13312",
+      "geolocation_lat": "-23.260378974085338",
+      "geolocation_lng": "-47.354013948170675",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.297436798381366",
+      "geolocation_lng": "-47.13852778212424",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.386129986505818",
+      "geolocation_lng": "-47.337920444363405",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.089452577658427",
+      "geolocation_lng": "-47.21672854526558",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13329",
+      "geolocation_lat": "-23.16078608443702",
+      "geolocation_lng": "-47.31240184257492",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.045801459460034",
+      "geolocation_lng": "-47.377399929117",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.099603228143565",
+      "geolocation_lng": "-47.20606513266779",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.000344376074793",
+      "geolocation_lng": "-47.50652249999999",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13343",
+      "geolocation_lat": "-23.100090422701843",
+      "geolocation_lng": "-47.20646390383171",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13382",
+      "geolocation_lat": "-22.79633047623202",
+      "geolocation_lng": "-47.302516677642316",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.2645535523112",
+      "geolocation_lng": "-47.302207626983616",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.381830132379317",
+      "geolocation_lng": "-47.332741506232395",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.1890447776848",
+      "geolocation_lng": "-47.28963165223039",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.21644054731954",
+      "geolocation_lng": "-47.28039216235793",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.285864335500776",
+      "geolocation_lng": "-47.29762983569709",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.215065517889176",
+      "geolocation_lng": "-47.309813329447735",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13313",
+      "geolocation_lat": "-23.251183512897505",
+      "geolocation_lng": "-47.31544486274458",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.21505253621104",
+      "geolocation_lng": "-47.312243580904834",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.011872799613354",
+      "geolocation_lng": "-47.521510805441714",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.108205562582977",
+      "geolocation_lng": "-47.23178003996195",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.12326212747665",
+      "geolocation_lng": "-47.22548732796938",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13340",
+      "geolocation_lat": "-23.09687942534532",
+      "geolocation_lng": "-47.18740669161397",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.272877608661766",
+      "geolocation_lng": "-47.3012926666571",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.840057943386334",
+      "geolocation_lng": "-47.59880553396819",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.07482780914435",
+      "geolocation_lng": "-47.20369693810881",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.088907432418583",
+      "geolocation_lng": "-47.20924525143428",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.071958706907516",
+      "geolocation_lng": "-47.20696848488079",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.274783928462522",
+      "geolocation_lng": "-47.289820672465176",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.175941280050736",
+      "geolocation_lng": "-47.305178852905485",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13334",
+      "geolocation_lat": "-23.084352156818017",
+      "geolocation_lng": "-47.207294004443405",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13370",
+      "geolocation_lat": "-23.009566909447308",
+      "geolocation_lng": "-47.52775794094216",
+      "geolocation_city": "rafard",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.283888205361343",
+      "geolocation_lng": "-47.2545830386711",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.20094718818163",
+      "geolocation_lng": "-47.29388777240469",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.088970687200668",
+      "geolocation_lng": "-47.20560714821969",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19078219732822",
+      "geolocation_lng": "-47.278979800450074",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.18634737304723",
+      "geolocation_lng": "-47.2802227327998",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.128151134052764",
+      "geolocation_lng": "-47.23987427185642",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.271699532315896",
+      "geolocation_lng": "-47.27807921426509",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.17552377593674",
+      "geolocation_lng": "-47.31233629476375",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.09547135858965",
+      "geolocation_lng": "-47.19770561004674",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13306",
+      "geolocation_lat": "-23.286182730509505",
+      "geolocation_lng": "-47.276426645161266",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.08843670107914",
+      "geolocation_lng": "-47.196512811270104",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.992370718625015",
+      "geolocation_lng": "-47.507233499999984",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13315",
+      "geolocation_lat": "-23.24563336638981",
+      "geolocation_lng": "-47.06642676588454",
+      "geolocation_city": "cabreuva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.078628303364255",
+      "geolocation_lng": "-47.213314381210694",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.246541197905152",
+      "geolocation_lng": "-47.31091939716661",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.283030844307152",
+      "geolocation_lng": "-47.272379997922535",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13337",
+      "geolocation_lat": "-23.064958938109505",
+      "geolocation_lng": "-47.17695690146577",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.129602208015918",
+      "geolocation_lng": "-47.164478392444735",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.774415806461796",
+      "geolocation_lng": "-47.27980202518194",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.400250376074794",
+      "geolocation_lng": "-47.3518132292401",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13329",
+      "geolocation_lat": "-23.15298170186973",
+      "geolocation_lng": "-47.31042634158945",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12988417140722",
+      "geolocation_lng": "-47.240458440613374",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.11705421787179",
+      "geolocation_lng": "-47.244964159587965",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.070162834583638",
+      "geolocation_lng": "-47.19479383236194",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.85787409975931",
+      "geolocation_lng": "-47.620714259152194",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.1259832761556",
+      "geolocation_lng": "-47.23430340813087",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.774268583286293",
+      "geolocation_lng": "-47.29135109198163",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13308",
+      "geolocation_lat": "-23.39059258624689",
+      "geolocation_lng": "-47.342055510457534",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.087266952536233",
+      "geolocation_lng": "-47.216807769634734",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.996149035518545",
+      "geolocation_lng": "-47.51887500054825",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.00160180904841",
+      "geolocation_lng": "-47.51609327699231",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13311",
+      "geolocation_lat": "-23.265135525102533",
+      "geolocation_lng": "-47.31992016180968",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13382",
+      "geolocation_lat": "-22.795152874181966",
+      "geolocation_lng": "-47.31312335659229",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.176260984736555",
+      "geolocation_lng": "-47.316160247561946",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.130410009435355",
+      "geolocation_lng": "-47.15723393436371",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.84152899531021",
+      "geolocation_lng": "-47.604833562134985",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.205184745611472",
+      "geolocation_lng": "-47.290567387316784",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.17579466166545",
+      "geolocation_lng": "-47.30529508881069",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.085545919787652",
+      "geolocation_lng": "-47.210470795169954",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.10649947541774",
+      "geolocation_lng": "-47.22282703036436",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-22.99475652899767",
+      "geolocation_lng": "-47.505750852068786",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13341",
+      "geolocation_lat": "-23.128418817048335",
+      "geolocation_lng": "-47.156595087862456",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.77822642100304",
+      "geolocation_lng": "-47.281295219939906",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13322",
+      "geolocation_lat": "-23.19211367332221",
+      "geolocation_lng": "-47.27412625102441",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13321",
+      "geolocation_lat": "-23.196334358589652",
+      "geolocation_lng": "-47.292136213572604",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13304",
+      "geolocation_lat": "-23.27124583236194",
+      "geolocation_lng": "-47.26761138011417",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.264395245150915",
+      "geolocation_lng": "-47.2979564913021",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13326",
+      "geolocation_lat": "-23.19276425007211",
+      "geolocation_lng": "-47.30769419663572",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13326",
+      "geolocation_lat": "-23.1930148754184",
+      "geolocation_lng": "-47.31200503402384",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.259684227306845",
+      "geolocation_lng": "-47.29500256647812",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13347",
+      "geolocation_lat": "-23.14177039372308",
+      "geolocation_lng": "-47.2390716313063",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13300",
+      "geolocation_lat": "-23.267810463212047",
+      "geolocation_lng": "-47.29982967236992",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13349",
+      "geolocation_lat": "-23.121475418258438",
+      "geolocation_lng": "-47.25031373757864",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.04630514235984",
+      "geolocation_lng": "-47.37884010972204",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13305",
+      "geolocation_lat": "-23.281070039413688",
+      "geolocation_lng": "-47.25257456564139",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13323",
+      "geolocation_lat": "-23.20965795198797",
+      "geolocation_lng": "-47.26870606036128",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12157999642043",
+      "geolocation_lng": "-47.244260764949885",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13339",
+      "geolocation_lat": "-23.093926613733338",
+      "geolocation_lng": "-47.196826960533336",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13327",
+      "geolocation_lat": "-23.175705275593977",
+      "geolocation_lng": "-47.30261177925333",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13336",
+      "geolocation_lat": "-23.069556314732566",
+      "geolocation_lng": "-47.19496274715791",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13320",
+      "geolocation_lat": "-23.198959780743227",
+      "geolocation_lng": "-47.304620639044415",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13350",
+      "geolocation_lat": "-23.04634686996084",
+      "geolocation_lng": "-47.37851975094334",
+      "geolocation_city": "elias fausto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.102636333054424",
+      "geolocation_lng": "-47.221936077298146",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13346",
+      "geolocation_lat": "-23.115799749379622",
+      "geolocation_lng": "-47.226249508050074",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.088821175688135",
+      "geolocation_lng": "-47.1849446112875",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13348",
+      "geolocation_lat": "-23.12614720343127",
+      "geolocation_lng": "-47.24276061825436",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.774509651684596",
+      "geolocation_lng": "-47.27841306558539",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13385",
+      "geolocation_lat": "-22.792765914498624",
+      "geolocation_lng": "-47.299331147767326",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13333",
+      "geolocation_lat": "-23.07474062836861",
+      "geolocation_lng": "-47.204896845547914",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13345",
+      "geolocation_lat": "-23.107040808693835",
+      "geolocation_lng": "-47.222713189118224",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13324",
+      "geolocation_lat": "-23.21296152844941",
+      "geolocation_lng": "-47.31088263820769",
+      "geolocation_city": "salto",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13309",
+      "geolocation_lat": "-23.27778685678576",
+      "geolocation_lng": "-47.290113950049076",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13335",
+      "geolocation_lat": "-23.07382721732353",
+      "geolocation_lng": "-47.19937001249348",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13390",
+      "geolocation_lat": "-22.84360726279679",
+      "geolocation_lng": "-47.594275205872044",
+      "geolocation_city": "rio das pedras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.77333649385764",
+      "geolocation_lng": "-47.28203903071182",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.001596413266782",
+      "geolocation_lng": "-47.50302415652955",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13330",
+      "geolocation_lat": "-23.090835666945576",
+      "geolocation_lng": "-47.211781112268454",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.26075426366211",
+      "geolocation_lng": "-47.28795892602006",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.254054658347226",
+      "geolocation_lng": "-47.297798173177995",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.012147441023693",
+      "geolocation_lng": "-47.51692578781235",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13380",
+      "geolocation_lat": "-22.771939567481606",
+      "geolocation_lng": "-47.312295530401414",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.253304651133863",
+      "geolocation_lng": "-47.296318213139934",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13360",
+      "geolocation_lat": "-23.000615664723867",
+      "geolocation_lng": "-47.50516016374291",
+      "geolocation_city": "capivari",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13387",
+      "geolocation_lat": "-22.77637696880055",
+      "geolocation_lng": "-47.278120684536205",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13332",
+      "geolocation_lat": "-23.06163385748897",
+      "geolocation_lng": "-47.21666072745771",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13301",
+      "geolocation_lat": "-23.259707674447387",
+      "geolocation_lng": "-47.28715321968946",
+      "geolocation_city": "itu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13338",
+      "geolocation_lat": "-23.08809903857696",
+      "geolocation_lng": "-47.18411125090883",
+      "geolocation_city": "indaiatuba",
+      "geolocation_state": "SP"
+    }
+  ]
+}

@@ -1,0 +1,5418 @@
+{
+  "endpoint": "geolocation",
+  "page": 925,
+  "record_count": 773,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.912309537925694",
+      "geolocation_lng": "-49.252419068495044",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.940409616592664",
+      "geolocation_lng": "-48.93321329354339",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.813169408823377",
+      "geolocation_lng": "-49.28226456174627",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.676023230818405",
+      "geolocation_lng": "-49.14964786006763",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.0364779458164",
+      "geolocation_lng": "-49.39303950789284",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.94061637893237",
+      "geolocation_lng": "-48.943631712886884",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.958430883170905",
+      "geolocation_lng": "-49.63031169600155",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.12793714801048",
+      "geolocation_lng": "-49.992258511048014",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.98560379697429",
+      "geolocation_lng": "-50.00851476871229",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.924908044991632",
+      "geolocation_lng": "-49.22463384520597",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.98027042463744",
+      "geolocation_lng": "-49.99927051898374",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.036133449616095",
+      "geolocation_lng": "-49.39066923961043",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.065689732324728",
+      "geolocation_lng": "-49.64538292613468",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.780626087994253",
+      "geolocation_lng": "-49.167092392487014",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.856536744072528",
+      "geolocation_lng": "-49.27550906121326",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81063837607479",
+      "geolocation_lng": "-49.25368467346644",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.957851993623354",
+      "geolocation_lng": "-49.3793174439379",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.848160067718872",
+      "geolocation_lng": "-49.26266586718798",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.872931259434974",
+      "geolocation_lng": "-49.24580595209124",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89124",
+      "geolocation_lat": "-26.78232586002734",
+      "geolocation_lng": "-49.36295158981197",
+      "geolocation_city": "benedito novo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89188",
+      "geolocation_lat": "-27.267851737475613",
+      "geolocation_lng": "-49.70972987937401",
+      "geolocation_city": "agron\u00f4mica",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.721829328711678",
+      "geolocation_lng": "-49.16792818053386",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.204278605603342",
+      "geolocation_lng": "-49.665692256333166",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89194",
+      "geolocation_lat": "-27.20178",
+      "geolocation_lng": "-50.06783249999999",
+      "geolocation_city": "mirim doce",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.91920872094867",
+      "geolocation_lng": "-48.98216506292611",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.850049130471493",
+      "geolocation_lng": "-49.22999742391401",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.229537296727816",
+      "geolocation_lng": "-49.65388891020835",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.876929423947868",
+      "geolocation_lng": "-49.23254929354014",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.907328571024575",
+      "geolocation_lng": "-49.246478607118824",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.7646005",
+      "geolocation_lng": "-49.16808675",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89162",
+      "geolocation_lat": "-27.181700999999997",
+      "geolocation_lng": "-49.6024514259045",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.05664801421186",
+      "geolocation_lng": "-49.51207213939062",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.91220114486836",
+      "geolocation_lng": "-49.24623325250674",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.046429464497876",
+      "geolocation_lng": "-49.62253462346297",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89199",
+      "geolocation_lat": "-26.779544523959114",
+      "geolocation_lng": "-50.00628240407996",
+      "geolocation_city": "santa terezinha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.961750072998985",
+      "geolocation_lng": "-49.36962981294355",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.83065567849795",
+      "geolocation_lng": "-49.31471235758181",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.940153196806087",
+      "geolocation_lng": "-48.93389973858417",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.976440470039837",
+      "geolocation_lng": "-50.00266629648036",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89143",
+      "geolocation_lat": "-27.046637225691008",
+      "geolocation_lng": "-49.58696166704483",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.815289196779965",
+      "geolocation_lng": "-49.286050795169956",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.929613001565702",
+      "geolocation_lng": "-48.953996624859315",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.22628752510253",
+      "geolocation_lng": "-49.63589999999999",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.821895471570652",
+      "geolocation_lng": "-49.25970151093218",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.257032487664738",
+      "geolocation_lng": "-49.93835419467737",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.03392683986996",
+      "geolocation_lng": "-49.38699967581794",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.984965491732208",
+      "geolocation_lng": "-50.008898617592195",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89126",
+      "geolocation_lat": "-26.759906031098257",
+      "geolocation_lng": "-49.45517988276164",
+      "geolocation_city": "doutor pedrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.832941999999996",
+      "geolocation_lng": "-49.032454499999986",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.737298283674807",
+      "geolocation_lng": "-49.176487518836744",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.692129158303718",
+      "geolocation_lng": "-49.15689903597694",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.826141232259175",
+      "geolocation_lng": "-49.27899105622213",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.86322850802437",
+      "geolocation_lng": "-49.335430246878595",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.882040083417724",
+      "geolocation_lng": "-49.23496637128257",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.716314037187686",
+      "geolocation_lng": "-49.16717334751918",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.823955222315192",
+      "geolocation_lng": "-49.26562979516996",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.892569843117734",
+      "geolocation_lng": "-49.23810032291233",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.218732492993396",
+      "geolocation_lng": "-49.73264596818358",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.98152727183609",
+      "geolocation_lng": "-50.006453956016166",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.98113316320958",
+      "geolocation_lng": "-50.00960499379126",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21461965641399",
+      "geolocation_lng": "-49.63022538721194",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.202915511711883",
+      "geolocation_lng": "-49.671301939910265",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.821895471570652",
+      "geolocation_lng": "-49.25970151093218",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.90259922031523",
+      "geolocation_lng": "-49.24403241074779",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.73682201102694",
+      "geolocation_lng": "-49.216796599947386",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.976791221481506",
+      "geolocation_lng": "-50.00292364880425",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11661892527225",
+      "geolocation_lng": "-49.999117805390846",
+      "geolocation_city": "tai\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.960167338065542",
+      "geolocation_lng": "-49.628235355208275",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.212669759911208",
+      "geolocation_lng": "-49.654849483495816",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.219023037497365",
+      "geolocation_lng": "-49.63135194399834",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.9848395",
+      "geolocation_lng": "-50.01378974999999",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.218011515185175",
+      "geolocation_lng": "-49.73277957013533",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89180",
+      "geolocation_lat": "-27.195930742264423",
+      "geolocation_lng": "-49.79008454521115",
+      "geolocation_city": "rio do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.22046572938432",
+      "geolocation_lng": "-49.65154424202202",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.047110500000002",
+      "geolocation_lng": "-49.59781300221163",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.926257546899674",
+      "geolocation_lng": "-48.9368579895603",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.04933600456895",
+      "geolocation_lng": "-49.388276855546884",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.824903606440063",
+      "geolocation_lng": "-49.275312852068765",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.057672919885768",
+      "geolocation_lng": "-49.523269417040076",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.255550429380452",
+      "geolocation_lng": "-49.92805990625468",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.03573847258537",
+      "geolocation_lng": "-49.61202389821512",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.816687723815786",
+      "geolocation_lng": "-49.270412024050955",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.12492256209394",
+      "geolocation_lng": "-50.005068591984276",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.816334575756752",
+      "geolocation_lng": "-49.25274736929956",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.601557007804285",
+      "geolocation_lng": "-48.991941593222116",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.900313695518545",
+      "geolocation_lng": "-49.000289501013405",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.95550521948741",
+      "geolocation_lng": "-49.38094323002709",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.741610322448114",
+      "geolocation_lng": "-49.17738890732059",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.05539834822123",
+      "geolocation_lng": "-49.63381388528454",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.726228777073967",
+      "geolocation_lng": "-49.17030450861034",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.70986458234164",
+      "geolocation_lng": "-48.910001805644086",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.977182770974533",
+      "geolocation_lng": "-50.003069259844914",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.719428931098562",
+      "geolocation_lng": "-48.93562693811026",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81110471825971",
+      "geolocation_lng": "-49.26902212875284",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.825210720827926",
+      "geolocation_lng": "-49.27609976714773",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.939105456723272",
+      "geolocation_lng": "-48.941819744592145",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.824121455450424",
+      "geolocation_lng": "-49.267577819031736",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.207813282278764",
+      "geolocation_lng": "-49.62295818146493",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.89922171039366",
+      "geolocation_lng": "-49.225845002813614",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.924974065229748",
+      "geolocation_lng": "-49.25249099246934",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.97732801964319",
+      "geolocation_lng": "-50.00413475230268",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.92279213965811",
+      "geolocation_lng": "-48.96556194137925",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89111",
+      "geolocation_lat": "-26.90054566120617",
+      "geolocation_lng": "-49.00450013102235",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.20595178850485",
+      "geolocation_lng": "-49.62994427503041",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.964275437965277",
+      "geolocation_lng": "-49.38324621703508",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.818823346932888",
+      "geolocation_lng": "-49.27983137607478",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.0530705306791",
+      "geolocation_lng": "-49.51819486412594",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.047809078845106",
+      "geolocation_lng": "-49.597830641351685",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.95634801915858",
+      "geolocation_lng": "-49.377338083126546",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.220571474897465",
+      "geolocation_lng": "-49.644963387731536",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81394777768481",
+      "geolocation_lng": "-49.28816028934156",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.929703897389874",
+      "geolocation_lng": "-48.9483889274113",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.214075004731857",
+      "geolocation_lng": "-49.65575571801602",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.704948259284915",
+      "geolocation_lng": "-49.16215886931852",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.220185134683614",
+      "geolocation_lng": "-49.74362513317683",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.914195078623035",
+      "geolocation_lng": "-48.98778198063883",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81370313349656",
+      "geolocation_lng": "-49.287860733858025",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.92023967894521",
+      "geolocation_lng": "-48.96667185230076",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.208407532315892",
+      "geolocation_lng": "-49.62950111518265",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.69909054291678",
+      "geolocation_lng": "-49.16059588563152",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.84824743798056",
+      "geolocation_lng": "-49.32377850538552",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.852216885790558",
+      "geolocation_lng": "-49.288513491522686",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.724103838392434",
+      "geolocation_lng": "-48.92907188846367",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.895780571479207",
+      "geolocation_lng": "-49.23396272636431",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.812822274770618",
+      "geolocation_lng": "-49.27239972814357",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.92303113422993",
+      "geolocation_lng": "-48.959920864656546",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.06118275141558",
+      "geolocation_lng": "-49.52944453586143",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.231601937244132",
+      "geolocation_lng": "-49.666121656298415",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.05893798373362",
+      "geolocation_lng": "-49.64306601688105",
+      "geolocation_city": "presidente get\u00falio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89148",
+      "geolocation_lat": "-26.885318194586258",
+      "geolocation_lng": "-49.839257813252836",
+      "geolocation_city": "vitor meireles",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.914331940067253",
+      "geolocation_lng": "-48.97343889802979",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.216029515985287",
+      "geolocation_lng": "-49.73184659861966",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.82938252622771",
+      "geolocation_lng": "-49.290737060505506",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.22494713993238",
+      "geolocation_lng": "-49.6554334848494",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.057448710380218",
+      "geolocation_lng": "-49.5221629352333",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.814822209259244",
+      "geolocation_lng": "-49.28050197154885",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.73131021313187",
+      "geolocation_lng": "-48.92986054860504",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.929030280979422",
+      "geolocation_lng": "-48.94151719063756",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.819773519361124",
+      "geolocation_lng": "-49.272544087094985",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.608452116036926",
+      "geolocation_lng": "-49.00239205898705",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.063988743678994",
+      "geolocation_lng": "-49.6465955340544",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.12431530845333",
+      "geolocation_lng": "-50.0003540799315",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.043124228525432",
+      "geolocation_lng": "-49.54181156610973",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.841188766576305",
+      "geolocation_lng": "-49.279965223151905",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.929058057703376",
+      "geolocation_lng": "-48.95791854138534",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.210905417799253",
+      "geolocation_lng": "-49.63157270978276",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.59690692344256",
+      "geolocation_lng": "-48.9921008377341",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.960779833198654",
+      "geolocation_lng": "-49.36818705369617",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11716048761688",
+      "geolocation_lng": "-50.01173435572122",
+      "geolocation_city": "tai\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.2187982758958",
+      "geolocation_lng": "-49.65088158909914",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.927517612186794",
+      "geolocation_lng": "-49.37106156842603",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.053891156579756",
+      "geolocation_lng": "-49.518359120452644",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.750738337445668",
+      "geolocation_lng": "-49.18038169293498",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.958301835340304",
+      "geolocation_lng": "-49.63216838821991",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.94057772837307",
+      "geolocation_lng": "-48.93271756997244",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11491068987113",
+      "geolocation_lng": "-49.987065462015835",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.208855836166666",
+      "geolocation_lng": "-49.637057273278685",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.04728024569717",
+      "geolocation_lng": "-49.542200367963275",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89118",
+      "geolocation_lat": "-26.828556202022252",
+      "geolocation_lng": "-49.032888266225754",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.208871736469312",
+      "geolocation_lng": "-49.727139264531594",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81404622231519",
+      "geolocation_lng": "-49.27898032070516",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.985973023188777",
+      "geolocation_lng": "-50.01112874769929",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.93173293012946",
+      "geolocation_lng": "-48.94080332062648",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.953142019418383",
+      "geolocation_lng": "-49.380160872323884",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.226218968665055",
+      "geolocation_lng": "-49.661790097149215",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.107690202552114",
+      "geolocation_lng": "-50.00594575050827",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.962714026371945",
+      "geolocation_lng": "-49.38316320702308",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.832940642183974",
+      "geolocation_lng": "-49.25957092198333",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.71736391088066",
+      "geolocation_lng": "-48.91907898887649",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89112",
+      "geolocation_lat": "-26.94634538854975",
+      "geolocation_lng": "-48.949567284066525",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.92366913263217",
+      "geolocation_lng": "-49.384440930967685",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81689130539277",
+      "geolocation_lng": "-49.28518817076504",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.986123635082937",
+      "geolocation_lng": "-49.724062603557506",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89199",
+      "geolocation_lat": "-26.774355300080284",
+      "geolocation_lng": "-50.007647740919",
+      "geolocation_city": "santa terezinha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.258381921685462",
+      "geolocation_lng": "-49.93317273037258",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.04593053279327",
+      "geolocation_lng": "-49.62240141354184",
+      "geolocation_city": "presidente get\u00falio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.035901340217283",
+      "geolocation_lng": "-49.38984820072314",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.929229823277037",
+      "geolocation_lng": "-48.961900980952024",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.259449561441958",
+      "geolocation_lng": "-49.93736761940062",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.60095449355122",
+      "geolocation_lng": "-48.990157367459744",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.714585420106893",
+      "geolocation_lng": "-48.91270999505519",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.724110590529463",
+      "geolocation_lng": "-49.171912139737024",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.887436030660925",
+      "geolocation_lng": "-49.24599482740313",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.124640654843237",
+      "geolocation_lng": "-50.0065380898312",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.205073896185667",
+      "geolocation_lng": "-49.65874721842004",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.83119122231519",
+      "geolocation_lng": "-49.2694989045242",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.033589175036862",
+      "geolocation_lng": "-49.63607860246079",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.217526122136196",
+      "geolocation_lng": "-49.64492711627915",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.237957442148883",
+      "geolocation_lng": "-49.638802049541226",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.933517000000002",
+      "geolocation_lng": "-48.939680249999995",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.85875954634946",
+      "geolocation_lng": "-49.034607625307885",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.741850499870633",
+      "geolocation_lng": "-49.27875523567835",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.836704838190315",
+      "geolocation_lng": "-49.256209194558274",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.221364281724178",
+      "geolocation_lng": "-49.65743623535693",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.712068970082363",
+      "geolocation_lng": "-48.9092808817376",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.19195804228267",
+      "geolocation_lng": "-49.60172871712073",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.202971394396656",
+      "geolocation_lng": "-49.66954326920204",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.841389701444513",
+      "geolocation_lng": "-49.32546778068975",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11585947176862",
+      "geolocation_lng": "-49.99484801212543",
+      "geolocation_city": "tai\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.040624515660888",
+      "geolocation_lng": "-49.598817372921594",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89180",
+      "geolocation_lat": "-27.191109716393218",
+      "geolocation_lng": "-49.80311548181171",
+      "geolocation_city": "rio do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.82878914164928",
+      "geolocation_lng": "-49.02864868717082",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.960604108517536",
+      "geolocation_lng": "-49.37710427185641",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.739688103433366",
+      "geolocation_lng": "-49.267641018031576",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.30065008196977",
+      "geolocation_lng": "-49.791585997118716",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.06792728495237",
+      "geolocation_lng": "-49.52110820235224",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.824850843181974",
+      "geolocation_lng": "-49.2763452964107",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.027192363363394",
+      "geolocation_lng": "-49.38251276125488",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.26158408570471",
+      "geolocation_lng": "-49.923117971435325",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.839716293599313",
+      "geolocation_lng": "-49.32492160119489",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.60222767171724",
+      "geolocation_lng": "-48.993924371003075",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.986293573098166",
+      "geolocation_lng": "-49.732766679545584",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.842595556486206",
+      "geolocation_lng": "-49.325997970247",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89188",
+      "geolocation_lat": "-27.263348623451552",
+      "geolocation_lng": "-49.70801485097972",
+      "geolocation_city": "agron\u00f4mica",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.305768309018138",
+      "geolocation_lng": "-49.81282760444498",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.256905587241615",
+      "geolocation_lng": "-49.938335187565535",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89199",
+      "geolocation_lat": "-26.78427679070786",
+      "geolocation_lng": "-50.008727389309534",
+      "geolocation_city": "santa terezinha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.257007184041452",
+      "geolocation_lng": "-49.93852313357402",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.206250853165297",
+      "geolocation_lng": "-49.63301646364473",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.9271269696964",
+      "geolocation_lng": "-49.371000348334256",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89162",
+      "geolocation_lat": "-27.190611",
+      "geolocation_lng": "-49.627840499999984",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.891854867022005",
+      "geolocation_lng": "-49.25225968784491",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.213214485688844",
+      "geolocation_lng": "-49.64399512199196",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81781492783773",
+      "geolocation_lng": "-49.280271736886135",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.211751489007067",
+      "geolocation_lng": "-49.63453346546241",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.717178012852553",
+      "geolocation_lng": "-48.91510253336719",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.943159591698095",
+      "geolocation_lng": "-48.93466080038228",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.161053792302805",
+      "geolocation_lng": "-49.53583815813577",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.22882431638077",
+      "geolocation_lng": "-49.72982110640654",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.872462552324695",
+      "geolocation_lng": "-49.193458715975474",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.215860042760564",
+      "geolocation_lng": "-49.640086360350004",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.75645597728849",
+      "geolocation_lng": "-49.178701959340756",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.894723293270832",
+      "geolocation_lng": "-49.23431795964938",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.86958053565531",
+      "geolocation_lng": "-49.213691231445324",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.714550193684037",
+      "geolocation_lng": "-49.15850508395226",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.90085320085548",
+      "geolocation_lng": "-49.00778198910878",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89148",
+      "geolocation_lat": "-26.88322257250922",
+      "geolocation_lng": "-49.8348452655196",
+      "geolocation_city": "v\u00edtor meireles",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.978955283643398",
+      "geolocation_lng": "-50.00094863878838",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.202426416716538",
+      "geolocation_lng": "-49.671294724583696",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.117413765315277",
+      "geolocation_lng": "-50.002040163713836",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.153859999999952",
+      "geolocation_lng": "-49.68347830299996",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.899081568353132",
+      "geolocation_lng": "-49.22932843097941",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.219308005030776",
+      "geolocation_lng": "-49.72919103509999",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.036387636800438",
+      "geolocation_lng": "-49.387449607347705",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.03921119844357",
+      "geolocation_lng": "-49.39293499443822",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.053399711130723",
+      "geolocation_lng": "-49.5197723469161",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.889388898193648",
+      "geolocation_lng": "-49.239724169742615",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.82827855905039",
+      "geolocation_lng": "-49.270446146984426",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.828581861503835",
+      "geolocation_lng": "-49.26626804079865",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.611854984153602",
+      "geolocation_lng": "-49.00919540027636",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89178",
+      "geolocation_lat": "-27.36903584012023",
+      "geolocation_lng": "-49.89224421870753",
+      "geolocation_city": "braco do trombudo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.924445952249314",
+      "geolocation_lng": "-49.36553783472537",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.934096965414227",
+      "geolocation_lng": "-48.94131971785851",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.823578811597944",
+      "geolocation_lng": "-49.25290087174626",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89188",
+      "geolocation_lat": "-27.277093410508986",
+      "geolocation_lng": "-49.71528169877759",
+      "geolocation_city": "agron\u00f4mica",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.213070860955582",
+      "geolocation_lng": "-49.65631366720537",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.05998767563144",
+      "geolocation_lng": "-49.53633829199263",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.926964044450912",
+      "geolocation_lng": "-48.95849382450214",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89199",
+      "geolocation_lat": "-26.777170335262436",
+      "geolocation_lng": "-50.00690337000672",
+      "geolocation_city": "santa terezinha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.81450828889493",
+      "geolocation_lng": "-49.163961617842965",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.169018159894854",
+      "geolocation_lng": "-49.54317900630732",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89148",
+      "geolocation_lat": "-26.880413513674714",
+      "geolocation_lng": "-49.83389227194124",
+      "geolocation_city": "v\u00edtor meireles",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.216632155590343",
+      "geolocation_lng": "-49.64689403479458",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.121513117242667",
+      "geolocation_lng": "-50.01880655311874",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89180",
+      "geolocation_lat": "-27.198777913023438",
+      "geolocation_lng": "-49.7862716204824",
+      "geolocation_city": "rio do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.983836860665082",
+      "geolocation_lng": "-50.010617918385535",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89180",
+      "geolocation_lat": "-27.206011291352663",
+      "geolocation_lng": "-49.80767273136163",
+      "geolocation_city": "rio do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.615789670925864",
+      "geolocation_lng": "-49.010390127721976",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89126",
+      "geolocation_lat": "-26.717180767329396",
+      "geolocation_lng": "-49.49073552734013",
+      "geolocation_city": "doutor pedrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.22908211563777",
+      "geolocation_lng": "-49.64605115549088",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89113",
+      "geolocation_lat": "-26.92222545306267",
+      "geolocation_lng": "-48.65186382244883",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.902295095593143",
+      "geolocation_lng": "-49.22766311652398",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81266851067581",
+      "geolocation_lng": "-49.26137399999999",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.600665526607237",
+      "geolocation_lng": "-48.99061452298001",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.814529999999934",
+      "geolocation_lng": "-49.281709999999975",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89126",
+      "geolocation_lat": "-26.71559440378445",
+      "geolocation_lng": "-49.48579920468605",
+      "geolocation_city": "doutor pedrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.90820065578017",
+      "geolocation_lng": "-48.98621290414565",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.212241434327947",
+      "geolocation_lng": "-49.64300309006037",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.035604089956994",
+      "geolocation_lng": "-49.385538273543204",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.893349760123222",
+      "geolocation_lng": "-49.234142315639325",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89111",
+      "geolocation_lat": "-26.90107999999998",
+      "geolocation_lng": "-49.01319999999998",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11540991379298",
+      "geolocation_lng": "-50.00461942087243",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.986258439595986",
+      "geolocation_lng": "-49.7183301345454",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.116045011168964",
+      "geolocation_lng": "-50.013197496305374",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.891059188873314",
+      "geolocation_lng": "-49.24491157989377",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.953393255443068",
+      "geolocation_lng": "-48.93153716416215",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.92596873745425",
+      "geolocation_lng": "-49.36436935463124",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.93512823264405",
+      "geolocation_lng": "-48.95483361181692",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.25707184885652",
+      "geolocation_lng": "-49.93809140083813",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.828708364418027",
+      "geolocation_lng": "-49.2688792142651",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.03576577318847",
+      "geolocation_lng": "-49.38995911920126",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.924524294366243",
+      "geolocation_lng": "-49.3764829657362",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.203426999999998",
+      "geolocation_lng": "-49.62912907236476",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.257980208506673",
+      "geolocation_lng": "-49.93085052938333",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.871545999999945",
+      "geolocation_lng": "-49.68412099999996",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.828737770795108",
+      "geolocation_lng": "-49.29904903633191",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.962951500000003",
+      "geolocation_lng": "-49.380383249999994",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.214144962808017",
+      "geolocation_lng": "-49.62915316512789",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.220406517975174",
+      "geolocation_lng": "-49.727254250243",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.967942701915856",
+      "geolocation_lng": "-49.36134296142304",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.72845430712936",
+      "geolocation_lng": "-49.17096906427887",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.704635863546414",
+      "geolocation_lng": "-49.167200224106345",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.04964135558931",
+      "geolocation_lng": "-49.62239033136092",
+      "geolocation_city": "presidente get\u00falio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.299930220189005",
+      "geolocation_lng": "-49.79343437818213",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.29915217449718",
+      "geolocation_lng": "-49.79463655338799",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.16936558794769",
+      "geolocation_lng": "-49.543234793156465",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.212757422090423",
+      "geolocation_lng": "-49.65230034773044",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.726117664065566",
+      "geolocation_lng": "-49.165251147195875",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.8403937485429",
+      "geolocation_lng": "-49.25056283097694",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89186",
+      "geolocation_lat": "-27.313699945546198",
+      "geolocation_lng": "-49.63687052898282",
+      "geolocation_city": "aurora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.049963230092732",
+      "geolocation_lng": "-49.6219156294668",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.9583018353403",
+      "geolocation_lng": "-49.63069483068139",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.211322333371548",
+      "geolocation_lng": "-49.64934308687744",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.825784077702185",
+      "geolocation_lng": "-49.2742708791332",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.912453380358702",
+      "geolocation_lng": "-48.939693871947135",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89124",
+      "geolocation_lat": "-26.78634533358963",
+      "geolocation_lng": "-49.36205837111823",
+      "geolocation_city": "benedito novo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.866974458220383",
+      "geolocation_lng": "-49.25829909048414",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.819965561746255",
+      "geolocation_lng": "-49.262471717179295",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.811211274770613",
+      "geolocation_lng": "-49.27281990507247",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.227550674955822",
+      "geolocation_lng": "-49.61175299734916",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.058740339272013",
+      "geolocation_lng": "-49.51868855692755",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.816243196779965",
+      "geolocation_lng": "-49.283601988343236",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.203063489324183",
+      "geolocation_lng": "-49.663611",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.90774195431257",
+      "geolocation_lng": "-49.365617132413135",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.179367623581545",
+      "geolocation_lng": "-49.52828341189564",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.067025991729842",
+      "geolocation_lng": "-49.65125777164796",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.213246218996968",
+      "geolocation_lng": "-49.63645109088815",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89112",
+      "geolocation_lat": "-26.941742597873837",
+      "geolocation_lng": "-48.96202381424588",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.824747138496157",
+      "geolocation_lng": "-49.276479750764594",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.213365419383614",
+      "geolocation_lng": "-49.63800222869183",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.697137913641505",
+      "geolocation_lng": "-49.160296057748184",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.25729044713318",
+      "geolocation_lng": "-49.932753747860936",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.743272448723264",
+      "geolocation_lng": "-49.17015463650825",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.962537662502175",
+      "geolocation_lng": "-49.367825821541906",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.931068818022542",
+      "geolocation_lng": "-48.95349827113093",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89162",
+      "geolocation_lat": "-27.185883117080742",
+      "geolocation_lng": "-49.607575937048274",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.818070280598995",
+      "geolocation_lng": "-49.28163107216227",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.223182282820698",
+      "geolocation_lng": "-49.64802439705105",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.056037940948144",
+      "geolocation_lng": "-49.615315850382544",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.16825130910447",
+      "geolocation_lng": "-49.54107423946607",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.833126568959617",
+      "geolocation_lng": "-49.257440381903166",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.196989422413928",
+      "geolocation_lng": "-49.613169671635845",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.846417439756173",
+      "geolocation_lng": "-49.03287286981266",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.219782428561498",
+      "geolocation_lng": "-49.65429480879296",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81038338995325",
+      "geolocation_lng": "-49.2675607142651",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.881872828496086",
+      "geolocation_lng": "-49.17765744008378",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.20713382763007",
+      "geolocation_lng": "-49.64123787982569",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.946347147349716",
+      "geolocation_lng": "-48.9165325137327",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.256264213443778",
+      "geolocation_lng": "-49.93032451476102",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.814424631686826",
+      "geolocation_lng": "-49.26478532959196",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.844179280598993",
+      "geolocation_lng": "-49.265450130446084",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.92323231557686",
+      "geolocation_lng": "-48.97333672526276",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.736045111976896",
+      "geolocation_lng": "-49.17654908033467",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.88491389114653",
+      "geolocation_lng": "-49.185005096749904",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.743792862738847",
+      "geolocation_lng": "-49.17689120832015",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.965241759362943",
+      "geolocation_lng": "-49.36466817805408",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89112",
+      "geolocation_lat": "-26.944235949552898",
+      "geolocation_lng": "-48.96636039869933",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.926570503941022",
+      "geolocation_lng": "-49.37847307719025",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.161805917850835",
+      "geolocation_lng": "-49.53682775716502",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.062652798703024",
+      "geolocation_lng": "-49.64433257142222",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21536880341525",
+      "geolocation_lng": "-49.628294816440004",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.058372286254073",
+      "geolocation_lng": "-49.53026940174808",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21316761298421",
+      "geolocation_lng": "-49.63746768019723",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.824170719401003",
+      "geolocation_lng": "-49.272263146402004",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.722933147871323",
+      "geolocation_lng": "-49.17708368411087",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.835723167638065",
+      "geolocation_lng": "-49.247183330976945",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.118804106410852",
+      "geolocation_lng": "-49.998007171999895",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.227607046338584",
+      "geolocation_lng": "-49.63750444670786",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.258175420868877",
+      "geolocation_lng": "-49.93301248731918",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.958301835340304",
+      "geolocation_lng": "-49.632139164659705",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.726825329095778",
+      "geolocation_lng": "-48.9322210876519",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.834960189433197",
+      "geolocation_lng": "-49.02981096317457",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.222360525967915",
+      "geolocation_lng": "-49.64039066472387",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.812074286177126",
+      "geolocation_lng": "-49.29177219929006",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.301529445931003",
+      "geolocation_lng": "-49.797791658708455",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.808995766576306",
+      "geolocation_lng": "-49.284343723151906",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.841277477927225",
+      "geolocation_lng": "-49.252833387731556",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89112",
+      "geolocation_lat": "-26.909898824649243",
+      "geolocation_lng": "-48.94454270397602",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.178600561255635",
+      "geolocation_lng": "-49.54900878945994",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.19490403417562",
+      "geolocation_lng": "-49.67518397599738",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.902526604289044",
+      "geolocation_lng": "-49.00197139755856",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.220499968636393",
+      "geolocation_lng": "-49.64075442979962",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.2612859421037",
+      "geolocation_lng": "-49.93294827666639",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.89032800872362",
+      "geolocation_lng": "-49.24732571564613",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.717561864742",
+      "geolocation_lng": "-48.901282459949755",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.822634736886144",
+      "geolocation_lng": "-49.27045231833925",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.714884083217953",
+      "geolocation_lng": "-49.128271914767694",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.20902418438715",
+      "geolocation_lng": "-49.628285202878565",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.255113764512597",
+      "geolocation_lng": "-49.6937360902265",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.933007460949792",
+      "geolocation_lng": "-48.96967626443299",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.027030495726653",
+      "geolocation_lng": "-49.38413160975049",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.049377998183218",
+      "geolocation_lng": "-49.51695794864146",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89162",
+      "geolocation_lat": "-27.17105500582838",
+      "geolocation_lng": "-49.58640434208545",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.717956370213077",
+      "geolocation_lng": "-48.917309574873514",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.215094343586006",
+      "geolocation_lng": "-49.64194359354256",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89124",
+      "geolocation_lat": "-26.79239883569445",
+      "geolocation_lng": "-49.36031925154585",
+      "geolocation_city": "benedito novo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.189999419643417",
+      "geolocation_lng": "-49.58198017317798",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.856176607163807",
+      "geolocation_lng": "-49.256792343003525",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.20892170073673",
+      "geolocation_lng": "-49.628062031245086",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.977097801588105",
+      "geolocation_lng": "-49.99795219339651",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89124",
+      "geolocation_lat": "-26.78672446637347",
+      "geolocation_lng": "-49.360009828032034",
+      "geolocation_city": "benedito novo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21206744607033",
+      "geolocation_lng": "-49.64562522099765",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.92721189197692",
+      "geolocation_lng": "-49.37101365704986",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.887353256682616",
+      "geolocation_lng": "-49.24580450554455",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.744218023421453",
+      "geolocation_lng": "-49.17151515139652",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.73945346917782",
+      "geolocation_lng": "-49.27683661968988",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81568150874257",
+      "geolocation_lng": "-49.281207988343226",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.109639464953485",
+      "geolocation_lng": "-50.00036687707792",
+      "geolocation_city": "tai\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.73677663952177",
+      "geolocation_lng": "-49.26565395084422",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.89338051168739",
+      "geolocation_lng": "-49.22321909818664",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.931133581051512",
+      "geolocation_lng": "-48.953328383829316",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.835516282820695",
+      "geolocation_lng": "-49.25513025284207",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.74027112200118",
+      "geolocation_lng": "-49.27004895663305",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.213230481562565",
+      "geolocation_lng": "-49.643870852472816",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.956497581722505",
+      "geolocation_lng": "-49.628534841172375",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.03250270851614",
+      "geolocation_lng": "-49.38346504109574",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.60990696854534",
+      "geolocation_lng": "-49.00580655761185",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.225008619750177",
+      "geolocation_lng": "-49.64477695947019",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.92676132160249",
+      "geolocation_lng": "-48.942918096721094",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.22027105073198",
+      "geolocation_lng": "-49.74102518189323",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.817181099770533",
+      "geolocation_lng": "-49.26244681896677",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.610364912578653",
+      "geolocation_lng": "-49.00648508250538",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89178",
+      "geolocation_lat": "-27.35115908778435",
+      "geolocation_lng": "-49.88165212735317",
+      "geolocation_city": "bra\u00e7o do trombudo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.80784309547579",
+      "geolocation_lng": "-49.24491181112587",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.98528535974511",
+      "geolocation_lng": "-50.013235001706235",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.830594792111526",
+      "geolocation_lng": "-49.26498480697093",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.739763428452303",
+      "geolocation_lng": "-49.17975365137098",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.8768587823248",
+      "geolocation_lng": "-49.3417637214618",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.058213683868587",
+      "geolocation_lng": "-49.53801464180642",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.06177226502426",
+      "geolocation_lng": "-49.53193300233219",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.840154510675813",
+      "geolocation_lng": "-49.251703164723864",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.746626847909415",
+      "geolocation_lng": "-49.17402323856093",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.94876859423504",
+      "geolocation_lng": "-49.369136404956905",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89116",
+      "geolocation_lat": "-26.910431812470602",
+      "geolocation_lng": "-48.94513874252421",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.958301835340304",
+      "geolocation_lng": "-49.6320063353403",
+      "geolocation_city": "jos\u00e9 boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.927977982529217",
+      "geolocation_lng": "-48.95183753167111",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.22942311904912",
+      "geolocation_lng": "-49.63997753482606",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.19911451440017",
+      "geolocation_lng": "-49.613431817809",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.73976153864824",
+      "geolocation_lng": "-49.17952970958945",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.222049500663832",
+      "geolocation_lng": "-49.642644836776675",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.212427523234144",
+      "geolocation_lng": "-49.65556758164393",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.20649523490855",
+      "geolocation_lng": "-49.629721689333785",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.22713211606957",
+      "geolocation_lng": "-49.73084744079732",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89178",
+      "geolocation_lat": "-27.358147688271107",
+      "geolocation_lng": "-49.88341491021862",
+      "geolocation_city": "braco do trombudo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.904770999999997",
+      "geolocation_lng": "-49.229162999999986",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.82319022231519",
+      "geolocation_lng": "-49.26403140452422",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.94405843084341",
+      "geolocation_lng": "-48.930091392567455",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.812770906738717",
+      "geolocation_lng": "-49.269675822778154",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.216388363327887",
+      "geolocation_lng": "-49.64148835459145",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.98437465541468",
+      "geolocation_lng": "-49.72614594866958",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.058585499999996",
+      "geolocation_lng": "-49.54369725000001",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.917389856409706",
+      "geolocation_lng": "-49.25111213671662",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.82849038467313",
+      "geolocation_lng": "-49.26763470537831",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.60725207175666",
+      "geolocation_lng": "-48.98601285648668",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.174879422912763",
+      "geolocation_lng": "-49.54539997668736",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.118349908589746",
+      "geolocation_lng": "-50.01350016352963",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.192099456575605",
+      "geolocation_lng": "-49.5945899686364",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.83681307937563",
+      "geolocation_lng": "-49.27295127352986",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.613621796519624",
+      "geolocation_lng": "-49.00829534220519",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.30523340932048",
+      "geolocation_lng": "-49.797103087021874",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.115205778480917",
+      "geolocation_lng": "-50.01185351384195",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.057591574194063",
+      "geolocation_lng": "-49.51826727483299",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.82797981487679",
+      "geolocation_lng": "-49.26857089869583",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.830609776314677",
+      "geolocation_lng": "-49.3141905696747",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.060519702968378",
+      "geolocation_lng": "-49.522842144186775",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89126",
+      "geolocation_lat": "-26.718387800457286",
+      "geolocation_lng": "-49.482005016215126",
+      "geolocation_city": "doutor pedrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89124",
+      "geolocation_lat": "-26.776287280030914",
+      "geolocation_lng": "-49.40669111540271",
+      "geolocation_city": "benedito novo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.742053147316053",
+      "geolocation_lng": "-49.17510303919578",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.917465609171604",
+      "geolocation_lng": "-48.911286735439425",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.079490398232156",
+      "geolocation_lng": "-49.48640166216561",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.87205765364493",
+      "geolocation_lng": "-49.24510230047621",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.818475280598996",
+      "geolocation_lng": "-49.286492046627046",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.204983574944784",
+      "geolocation_lng": "-49.66558065560845",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.960922901465786",
+      "geolocation_lng": "-49.36710519426981",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.212790594494844",
+      "geolocation_lng": "-49.648679350539574",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.889566808844325",
+      "geolocation_lng": "-49.24804529550457",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.913072751050574",
+      "geolocation_lng": "-49.25064341799555",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.028905883606",
+      "geolocation_lng": "-49.38489375609506",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89180",
+      "geolocation_lat": "-27.202401485875402",
+      "geolocation_lng": "-49.80242179125499",
+      "geolocation_city": "rio do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.714546851668523",
+      "geolocation_lng": "-49.18513821624243",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.95081385844542",
+      "geolocation_lng": "-49.382899457700795",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.036269930068492",
+      "geolocation_lng": "-49.38728021528795",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.950241189566604",
+      "geolocation_lng": "-49.38040671080266",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.94251009682711",
+      "geolocation_lng": "-48.936030374916925",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.948446145709518",
+      "geolocation_lng": "-49.37936503774024",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.200798900874357",
+      "geolocation_lng": "-49.671028556828254",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.894155888244843",
+      "geolocation_lng": "-48.99993684482644",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21208117513988",
+      "geolocation_lng": "-49.640378824052036",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89111",
+      "geolocation_lat": "-26.901940403636377",
+      "geolocation_lng": "-49.008841316969445",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.960921800450073",
+      "geolocation_lng": "-49.368287111979974",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.03207951803114",
+      "geolocation_lng": "-49.38475089367591",
+      "geolocation_city": "api\u00fana",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.18566558546634",
+      "geolocation_lng": "-49.590910686172734",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.745975",
+      "geolocation_lng": "-49.17835360108204",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89188",
+      "geolocation_lat": "-27.27308447784713",
+      "geolocation_lng": "-49.72389999626675",
+      "geolocation_city": "agronomica",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.738789200428375",
+      "geolocation_lng": "-49.173386587413354",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.913657424047166",
+      "geolocation_lng": "-48.98799782956637",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89198",
+      "geolocation_lat": "-26.94876703403608",
+      "geolocation_lng": "-50.142907085495224",
+      "geolocation_city": "rio do campo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.807894497085805",
+      "geolocation_lng": "-49.26293070177162",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.837757838190313",
+      "geolocation_lng": "-49.256239720093475",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89164",
+      "geolocation_lat": "-27.252303504876092",
+      "geolocation_lng": "-49.69143916983109",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.85858632706514",
+      "geolocation_lng": "-49.33293574881702",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.12212399271253",
+      "geolocation_lng": "-50.017829597403775",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.203925310577624",
+      "geolocation_lng": "-49.668994185383",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89162",
+      "geolocation_lat": "-27.169491695567874",
+      "geolocation_lng": "-49.58226676934626",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.982889067017105",
+      "geolocation_lng": "-49.72635154972536",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21827737745977",
+      "geolocation_lng": "-49.643148291130565",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.730036339257875",
+      "geolocation_lng": "-49.1848777162928",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.820228415488476",
+      "geolocation_lng": "-49.27916952484272",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.241157062467405",
+      "geolocation_lng": "-49.67989773729016",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.92896648703976",
+      "geolocation_lng": "-48.94397443477542",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.928448265757513",
+      "geolocation_lng": "-48.95510588897843",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.85734456313124",
+      "geolocation_lng": "-49.250620609614046",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.59882771186405",
+      "geolocation_lng": "-48.992289041454356",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.699464624485916",
+      "geolocation_lng": "-49.15916560693053",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.703737999999994",
+      "geolocation_lng": "-49.16891924999999",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.216854852357237",
+      "geolocation_lng": "-49.643888689970645",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.25534916848997",
+      "geolocation_lng": "-49.935235022827136",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.828682958624416",
+      "geolocation_lng": "-49.27743745934556",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89199",
+      "geolocation_lat": "-26.660837999999945",
+      "geolocation_lng": "-49.99534099999997",
+      "geolocation_city": "santa terezinha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89135",
+      "geolocation_lat": "-27.036536069340546",
+      "geolocation_lng": "-49.391482537087896",
+      "geolocation_city": "apiuna",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.218432115471096",
+      "geolocation_lng": "-49.64499265029714",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.045654179044593",
+      "geolocation_lng": "-49.62187348112997",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.212546956879443",
+      "geolocation_lng": "-49.63646588129276",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89167",
+      "geolocation_lat": "-27.245844525387145",
+      "geolocation_lng": "-49.64169601693513",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.03761869831573",
+      "geolocation_lng": "-49.630758800179954",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.837407023012666",
+      "geolocation_lng": "-49.2891697776038",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.963138146585994",
+      "geolocation_lng": "-49.36746335297812",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89148",
+      "geolocation_lat": "-26.884894012550273",
+      "geolocation_lng": "-49.83889878527253",
+      "geolocation_city": "vitor meireles",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.058055996193684",
+      "geolocation_lng": "-49.61304001278169",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89121",
+      "geolocation_lat": "-26.74099790642525",
+      "geolocation_lng": "-49.26710331602461",
+      "geolocation_city": "rio dos cedros",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89182",
+      "geolocation_lat": "-27.16291536794411",
+      "geolocation_lng": "-49.538542124199346",
+      "geolocation_city": "lontras",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.13323654780248",
+      "geolocation_lng": "-49.991189437683154",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89176",
+      "geolocation_lat": "-27.319840919439184",
+      "geolocation_lng": "-49.79666268009347",
+      "geolocation_city": "trombudo central",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.614256634848566",
+      "geolocation_lng": "-49.00679325385313",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.24185622075969",
+      "geolocation_lng": "-49.675710192098535",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.059636484179432",
+      "geolocation_lng": "-49.539335254919834",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89114",
+      "geolocation_lat": "-26.923516613316806",
+      "geolocation_lng": "-48.939401992733806",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.20499569420086",
+      "geolocation_lng": "-49.66493721000317",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.808348573403023",
+      "geolocation_lng": "-49.282952804056734",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89145",
+      "geolocation_lat": "-26.965917498070223",
+      "geolocation_lng": "-49.61328520849414",
+      "geolocation_city": "jose boiteux",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.594549463873644",
+      "geolocation_lng": "-48.99048925813491",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.979957",
+      "geolocation_lng": "-50.006024999999994",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89155",
+      "geolocation_lat": "-26.98575694953532",
+      "geolocation_lng": "-49.7195027079018",
+      "geolocation_city": "dona emma",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.71776833338155",
+      "geolocation_lng": "-49.16754110243426",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.057968535787708",
+      "geolocation_lng": "-49.52822908706605",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.902612096838972",
+      "geolocation_lng": "-49.0024228209865",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.847491606151603",
+      "geolocation_lng": "-49.25634341341102",
+      "geolocation_city": "timb\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89136",
+      "geolocation_lat": "-26.864711366145734",
+      "geolocation_lng": "-49.335537993106556",
+      "geolocation_city": "rodeio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.83692108964741",
+      "geolocation_lng": "-49.26509068013154",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89198",
+      "geolocation_lat": "-26.94860623207073",
+      "geolocation_lng": "-50.13872761109566",
+      "geolocation_city": "rio do campo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.927127594031887",
+      "geolocation_lng": "-48.96496726827105",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.92894487093202",
+      "geolocation_lng": "-48.968969595455206",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.25255112099774",
+      "geolocation_lng": "-49.932818274732604",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89108",
+      "geolocation_lat": "-26.60010840600592",
+      "geolocation_lng": "-48.98826926747194",
+      "geolocation_city": "massaranduba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.212515899532544",
+      "geolocation_lng": "-49.64555059510043",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.934142094465667",
+      "geolocation_lng": "-48.95772798377907",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.118692666927462",
+      "geolocation_lng": "-50.00690008243693",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.25756907147595",
+      "geolocation_lng": "-49.93553981570856",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.739038794851226",
+      "geolocation_lng": "-49.164007986816195",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.05661823196053",
+      "geolocation_lng": "-49.527617751952064",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.838116360811345",
+      "geolocation_lng": "-49.24854322730685",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.833039376074787",
+      "geolocation_lng": "-49.26261158381902",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.846604869975057",
+      "geolocation_lng": "-49.27517746594063",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89128",
+      "geolocation_lat": "-26.711813857299767",
+      "geolocation_lng": "-48.90992027632545",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11355789792178",
+      "geolocation_lng": "-49.98570133306212",
+      "geolocation_city": "taio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.20357127200065",
+      "geolocation_lng": "-49.66267660906578",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81402512101101",
+      "geolocation_lng": "-49.28194917860233",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89170",
+      "geolocation_lat": "-27.217584291810343",
+      "geolocation_lng": "-49.72901687783889",
+      "geolocation_city": "laurentino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.913563999999997",
+      "geolocation_lng": "-48.93997724999999",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.953140961134572",
+      "geolocation_lng": "-49.383463233135224",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.727638334604734",
+      "geolocation_lng": "-49.179486643013576",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.257211070067196",
+      "geolocation_lng": "-49.93055792169567",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89165",
+      "geolocation_lat": "-27.24133756149865",
+      "geolocation_lng": "-49.67622320959502",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.208049816521573",
+      "geolocation_lng": "-49.63528773772287",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.984483186638805",
+      "geolocation_lng": "-50.008040475434804",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89140",
+      "geolocation_lat": "-27.057248580916745",
+      "geolocation_lng": "-49.521640230764376",
+      "geolocation_city": "ibirama",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89196",
+      "geolocation_lat": "-26.978059888964236",
+      "geolocation_lng": "-50.00402994644279",
+      "geolocation_city": "salete",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89138",
+      "geolocation_lat": "-26.950954851232055",
+      "geolocation_lng": "-49.38294149376759",
+      "geolocation_city": "ascurra",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.267819936339734",
+      "geolocation_lng": "-49.92996949598065",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.20964165703032",
+      "geolocation_lng": "-49.62998545631878",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89150",
+      "geolocation_lat": "-27.051168515332783",
+      "geolocation_lng": "-49.62515773434112",
+      "geolocation_city": "presidente getulio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.81126674758478",
+      "geolocation_lng": "-49.252334344920044",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.864719870640098",
+      "geolocation_lng": "-49.19300324724207",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.67459554650333",
+      "geolocation_lng": "-49.15026353242158",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89188",
+      "geolocation_lat": "-27.26833170719223",
+      "geolocation_lng": "-49.71632020231945",
+      "geolocation_city": "agronomica",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.85377051463658",
+      "geolocation_lng": "-49.03533937394451",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.891902075442065",
+      "geolocation_lng": "-49.00870433320666",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89115",
+      "geolocation_lat": "-26.710235898547694",
+      "geolocation_lng": "-48.910643449341066",
+      "geolocation_city": "luiz alves",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89110",
+      "geolocation_lat": "-26.934749866651757",
+      "geolocation_lng": "-48.95296534398634",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89163",
+      "geolocation_lat": "-27.202739773241404",
+      "geolocation_lng": "-49.668012847365574",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89160",
+      "geolocation_lat": "-27.21143277808976",
+      "geolocation_lng": "-49.640645324293054",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89161",
+      "geolocation_lat": "-27.197387497085806",
+      "geolocation_lng": "-49.59919386040732",
+      "geolocation_city": "rio do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89172",
+      "geolocation_lat": "-27.259023857102267",
+      "geolocation_lng": "-49.9317651209442",
+      "geolocation_city": "pouso redondo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89117",
+      "geolocation_lat": "-26.85307378648444",
+      "geolocation_lng": "-49.03502786266751",
+      "geolocation_city": "gaspar",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89190",
+      "geolocation_lat": "-27.11613616965203",
+      "geolocation_lng": "-50.01338628119408",
+      "geolocation_city": "tai\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89130",
+      "geolocation_lat": "-26.88924059385316",
+      "geolocation_lng": "-49.224193911908905",
+      "geolocation_city": "indaial",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.811756104910852",
+      "geolocation_lng": "-49.28289325200534",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.84218550291419",
+      "geolocation_lng": "-49.24861972730685",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89120",
+      "geolocation_lat": "-26.812657220636368",
+      "geolocation_lng": "-49.269579017656596",
+      "geolocation_city": "timbo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89107",
+      "geolocation_lat": "-26.72589493708028",
+      "geolocation_lng": "-49.1661113614346",
+      "geolocation_city": "pomerode",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89219",
+      "geolocation_lat": "-26.25413501236067",
+      "geolocation_lng": "-48.87133423020441",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.280106009435062",
+      "geolocation_lng": "-48.83969902192853",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89286",
+      "geolocation_lat": "-26.242374462882584",
+      "geolocation_lng": "-49.44408726641652",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.261841794823777",
+      "geolocation_lng": "-49.5235885039339",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89223",
+      "geolocation_lat": "-26.254870345495984",
+      "geolocation_lng": "-48.85203074301249",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.287890550358416",
+      "geolocation_lng": "-48.778370341304736",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89245",
+      "geolocation_lat": "-26.417275647222727",
+      "geolocation_lng": "-48.756934054286376",
+      "geolocation_city": "araquari",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.272939910554033",
+      "geolocation_lng": "-48.799240604607284",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89222",
+      "geolocation_lat": "-26.272013820675983",
+      "geolocation_lng": "-48.85081272303685",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89288",
+      "geolocation_lat": "-26.227777499999995",
+      "geolocation_lng": "-49.41558674999999",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89229",
+      "geolocation_lat": "-26.329608",
+      "geolocation_lng": "-48.81747031112588",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89230",
+      "geolocation_lat": "-26.32801293588781",
+      "geolocation_lng": "-48.8059642559005",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89245",
+      "geolocation_lat": "-26.395441938357102",
+      "geolocation_lng": "-48.796978774759864",
+      "geolocation_city": "araquari",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89229",
+      "geolocation_lat": "-26.32351958895492",
+      "geolocation_lng": "-48.814309262421375",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.27254649125743",
+      "geolocation_lng": "-48.875203362196324",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.245495127938263",
+      "geolocation_lng": "-48.634314956564246",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89235",
+      "geolocation_lat": "-26.365439325841063",
+      "geolocation_lng": "-48.82646121189918",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89232",
+      "geolocation_lat": "-26.361880768255034",
+      "geolocation_lng": "-48.839076988494114",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89256",
+      "geolocation_lat": "-26.487035474897464",
+      "geolocation_lng": "-49.071400994171626",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89224",
+      "geolocation_lat": "-26.270134671231133",
+      "geolocation_lng": "-48.80876106346335",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.302574503750908",
+      "geolocation_lng": "-48.85193236372555",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89202",
+      "geolocation_lat": "-26.313496554532893",
+      "geolocation_lng": "-48.848625282820706",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89255",
+      "geolocation_lat": "-26.473490109354255",
+      "geolocation_lng": "-49.094843667234045",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.491731442148883",
+      "geolocation_lng": "-49.07562289508913",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.493818458497316",
+      "geolocation_lng": "-49.07086001211406",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89237",
+      "geolocation_lat": "-26.29225819900166",
+      "geolocation_lng": "-48.91274413780365",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89215",
+      "geolocation_lat": "-26.3367734454671",
+      "geolocation_lng": "-48.906451424923546",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89202",
+      "geolocation_lat": "-26.311185471002325",
+      "geolocation_lng": "-48.842229745628714",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.251261862490168",
+      "geolocation_lng": "-49.51273062335939",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89225",
+      "geolocation_lat": "-26.25351566740153",
+      "geolocation_lng": "-48.80168204279203",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89225",
+      "geolocation_lat": "-26.247466582289817",
+      "geolocation_lng": "-48.80297281986845",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89252",
+      "geolocation_lat": "-26.487658571469776",
+      "geolocation_lng": "-49.104342459634026",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89233",
+      "geolocation_lat": "-26.354144958767428",
+      "geolocation_lng": "-48.84080710505341",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89229",
+      "geolocation_lat": "-26.324747502142387",
+      "geolocation_lng": "-48.81575812345228",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.277051688037396",
+      "geolocation_lng": "-48.838813156529554",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.250925709776737",
+      "geolocation_lng": "-48.63673436822979",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.233829019636133",
+      "geolocation_lng": "-49.50314128251824",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89218",
+      "geolocation_lat": "-26.270855620639093",
+      "geolocation_lng": "-48.86166604614817",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.246589336855475",
+      "geolocation_lng": "-49.521485946961285",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.27381137229781",
+      "geolocation_lng": "-48.80331721398828",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89259",
+      "geolocation_lat": "-26.49816628796401",
+      "geolocation_lng": "-49.08619647149698",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89270",
+      "geolocation_lat": "-26.471191655635046",
+      "geolocation_lng": "-48.998747219317266",
+      "geolocation_city": "guaramirim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89211",
+      "geolocation_lat": "-26.33702051096427",
+      "geolocation_lng": "-48.85493475437127",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89275",
+      "geolocation_lat": "-26.40323432806667",
+      "geolocation_lng": "-49.087597917849614",
+      "geolocation_city": "schroeder",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.320156554532897",
+      "geolocation_lng": "-48.85578108964742",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89223",
+      "geolocation_lat": "-26.260968226758592",
+      "geolocation_lng": "-48.84041803205608",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89207",
+      "geolocation_lat": "-26.322991407438394",
+      "geolocation_lng": "-48.83333579156326",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89237",
+      "geolocation_lat": "-26.292945194598108",
+      "geolocation_lng": "-48.89925712141913",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89210",
+      "geolocation_lat": "-26.332309917017685",
+      "geolocation_lng": "-48.821610195394975",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.28729766971553",
+      "geolocation_lng": "-48.83732229378497",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89256",
+      "geolocation_lat": "-26.48399801194522",
+      "geolocation_lng": "-49.076794891338245",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89210",
+      "geolocation_lat": "-26.332953999163276",
+      "geolocation_lng": "-48.81837569095157",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89245",
+      "geolocation_lat": "-26.392955747616917",
+      "geolocation_lng": "-48.79390244858201",
+      "geolocation_city": "araquari",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89280",
+      "geolocation_lat": "-26.253722757239572",
+      "geolocation_lng": "-49.378805668119995",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89202",
+      "geolocation_lat": "-26.307989329447743",
+      "geolocation_lng": "-48.84296934387446",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89207",
+      "geolocation_lat": "-26.31973573327946",
+      "geolocation_lng": "-48.8239461566738",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89205",
+      "geolocation_lat": "-26.310132157366283",
+      "geolocation_lng": "-48.827497033585296",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89223",
+      "geolocation_lat": "-26.259639831525217",
+      "geolocation_lng": "-48.84205774493623",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.27742608381903",
+      "geolocation_lng": "-48.84628140660167",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89291",
+      "geolocation_lat": "-26.277191525239708",
+      "geolocation_lng": "-49.38302629297094",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89256",
+      "geolocation_lat": "-26.473985580904838",
+      "geolocation_lng": "-49.041562266691884",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89226",
+      "geolocation_lat": "-26.23667608520401",
+      "geolocation_lng": "-48.81094156549717",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89248",
+      "geolocation_lat": "-26.02136726871851",
+      "geolocation_lng": "-48.851805442616914",
+      "geolocation_city": "garuva",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89254",
+      "geolocation_lat": "-26.46850294670808",
+      "geolocation_lng": "-49.109883098307336",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89212",
+      "geolocation_lat": "-26.347572869553918",
+      "geolocation_lng": "-48.84941300291419",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89252",
+      "geolocation_lat": "-26.491367313924503",
+      "geolocation_lng": "-49.09352753012286",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.285519996393315",
+      "geolocation_lng": "-48.783906733279444",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89252",
+      "geolocation_lat": "-26.478969736337884",
+      "geolocation_lng": "-49.08887235651218",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89233",
+      "geolocation_lat": "-26.351610631975287",
+      "geolocation_lng": "-48.84777075382301",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89204",
+      "geolocation_lat": "-26.283149245628714",
+      "geolocation_lng": "-48.851284630590314",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89254",
+      "geolocation_lat": "-26.48127806301567",
+      "geolocation_lng": "-49.116976365803005",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.277199941716187",
+      "geolocation_lng": "-48.84225214071787",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89285",
+      "geolocation_lat": "-26.204199355299167",
+      "geolocation_lng": "-49.39876136228898",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89216",
+      "geolocation_lat": "-26.29479481522135",
+      "geolocation_lng": "-48.88069388426183",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89202",
+      "geolocation_lat": "-26.31009488293487",
+      "geolocation_lng": "-48.85354076551764",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89258",
+      "geolocation_lat": "-26.48928831929638",
+      "geolocation_lng": "-49.06057033406625",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89254",
+      "geolocation_lat": "-26.467770425212",
+      "geolocation_lng": "-49.10826240660166",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.309642521784312",
+      "geolocation_lng": "-48.86272266180967",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89217",
+      "geolocation_lat": "-26.285093458703344",
+      "geolocation_lng": "-48.870102509565115",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89270",
+      "geolocation_lat": "-26.475630957723734",
+      "geolocation_lng": "-49.028345106504126",
+      "geolocation_city": "guaramirim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89270",
+      "geolocation_lat": "-26.46445383568247",
+      "geolocation_lng": "-48.96859756772329",
+      "geolocation_city": "guaramirim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89265",
+      "geolocation_lat": "-26.457354042183646",
+      "geolocation_lng": "-49.16876750903103",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.491488794240777",
+      "geolocation_lng": "-49.08343692248053",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.297897521784314",
+      "geolocation_lng": "-48.84623041326677",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89260",
+      "geolocation_lat": "-26.50713904579032",
+      "geolocation_lng": "-49.13313967470719",
+      "geolocation_city": "jaragu\u00e1 do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.307404496537547",
+      "geolocation_lng": "-48.843292615182634",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89234",
+      "geolocation_lat": "-26.338683352761265",
+      "geolocation_lng": "-48.76818851096428",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89224",
+      "geolocation_lat": "-26.26084954010618",
+      "geolocation_lng": "-48.808722489035716",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89294",
+      "geolocation_lat": "-26.174139979809496",
+      "geolocation_lng": "-49.39196083782136",
+      "geolocation_city": "campo alegre",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.306421024150243",
+      "geolocation_lng": "-48.84868270858097",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89219",
+      "geolocation_lat": "-26.254084620318526",
+      "geolocation_lng": "-48.849425538721185",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89229",
+      "geolocation_lat": "-26.31982553482605",
+      "geolocation_lng": "-48.81739429294826",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.242061824300443",
+      "geolocation_lng": "-48.63698823728461",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89247",
+      "geolocation_lat": "-26.459915918008484",
+      "geolocation_lng": "-48.62031401150022",
+      "geolocation_city": "balneario barra do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89217",
+      "geolocation_lat": "-26.290999372468114",
+      "geolocation_lng": "-48.86963342048015",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89208",
+      "geolocation_lat": "-26.34347496353047",
+      "geolocation_lng": "-48.837514116457605",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.315955778462037",
+      "geolocation_lng": "-48.862675673087395",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.265334709364705",
+      "geolocation_lng": "-48.875634646205825",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.490585706016546",
+      "geolocation_lng": "-49.070701853008266",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89260",
+      "geolocation_lat": "-26.517290218535155",
+      "geolocation_lng": "-49.1191686027195",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.30042554731953",
+      "geolocation_lng": "-48.85013157799065",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89256",
+      "geolocation_lat": "-26.480727",
+      "geolocation_lng": "-49.03758071109111",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.20724215312594",
+      "geolocation_lng": "-48.546310183493944",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89205",
+      "geolocation_lat": "-26.302096657108567",
+      "geolocation_lng": "-48.82237048528025",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.309058139881138",
+      "geolocation_lng": "-48.85116138634657",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.48752065889549",
+      "geolocation_lng": "-49.08085316723404",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.24340034319671",
+      "geolocation_lng": "-49.50623488799765",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89231",
+      "geolocation_lat": "-26.341808944159258",
+      "geolocation_lng": "-48.78914364784285",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.315110815335647",
+      "geolocation_lng": "-48.86601706581412",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89260",
+      "geolocation_lat": "-26.51515485944667",
+      "geolocation_lng": "-49.12942770277312",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89295",
+      "geolocation_lat": "-26.25097149942702",
+      "geolocation_lng": "-49.52434143154531",
+      "geolocation_city": "rio negrinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89219",
+      "geolocation_lat": "-26.245812330452214",
+      "geolocation_lng": "-48.88241516075794",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89248",
+      "geolocation_lat": "-26.034356452307044",
+      "geolocation_lng": "-48.844734127175386",
+      "geolocation_city": "garuva",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89226",
+      "geolocation_lat": "-26.24295572745108",
+      "geolocation_lng": "-48.81426879378497",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89259",
+      "geolocation_lat": "-26.500408722170956",
+      "geolocation_lng": "-49.08607786733222",
+      "geolocation_city": "jaragu\u00e1 do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.283764119705488",
+      "geolocation_lng": "-48.7815489015461",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89225",
+      "geolocation_lat": "-26.257047736886143",
+      "geolocation_lng": "-48.81619943005944",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89213",
+      "geolocation_lat": "-26.43411738903073",
+      "geolocation_lng": "-48.81840775864952",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.269146094639073",
+      "geolocation_lng": "-48.89026790590919",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89208",
+      "geolocation_lat": "-26.337263974365868",
+      "geolocation_lng": "-48.83107317060693",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89256",
+      "geolocation_lat": "-26.480695928368526",
+      "geolocation_lng": "-49.0670396797723",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89266",
+      "geolocation_lat": "-26.426402220869566",
+      "geolocation_lng": "-49.105849382967264",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.306419676448026",
+      "geolocation_lng": "-48.851065461292215",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89285",
+      "geolocation_lat": "-26.21590327426908",
+      "geolocation_lng": "-49.40823249548882",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.3189023173108",
+      "geolocation_lng": "-48.86573161764407",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.27009907799065",
+      "geolocation_lng": "-48.8855813366611",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89247",
+      "geolocation_lat": "-26.453952",
+      "geolocation_lng": "-48.616281",
+      "geolocation_city": "balneario barra do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89280",
+      "geolocation_lat": "-26.250148195963973",
+      "geolocation_lng": "-49.384103873411576",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.280899829897173",
+      "geolocation_lng": "-48.796733988152994",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89210",
+      "geolocation_lat": "-26.33814995633117",
+      "geolocation_lng": "-48.83750803532037",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.487137460470738",
+      "geolocation_lng": "-49.078151056898825",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89218",
+      "geolocation_lat": "-26.27119556924808",
+      "geolocation_lng": "-48.85503155398464",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.2459150072119",
+      "geolocation_lng": "-48.63043425047382",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89204",
+      "geolocation_lat": "-26.28820171357262",
+      "geolocation_lng": "-48.84876234638462",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89201",
+      "geolocation_lat": "-26.303572623925206",
+      "geolocation_lng": "-48.84242282653355",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.27640872799934",
+      "geolocation_lng": "-48.84390940313923",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89237",
+      "geolocation_lat": "-26.29165258006812",
+      "geolocation_lng": "-48.90590186955393",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89213",
+      "geolocation_lat": "-26.334489394396655",
+      "geolocation_lng": "-48.870982121011025",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89204",
+      "geolocation_lat": "-26.293009256975804",
+      "geolocation_lng": "-48.85002741710162",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89204",
+      "geolocation_lat": "-26.27953621817622",
+      "geolocation_lng": "-48.86375202863369",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89218",
+      "geolocation_lat": "-26.26890236081135",
+      "geolocation_lng": "-48.86518108673323",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89213",
+      "geolocation_lat": "-26.33656750375091",
+      "geolocation_lng": "-48.862412580904845",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.269767673789538",
+      "geolocation_lng": "-48.8856849983885",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89208",
+      "geolocation_lat": "-26.347518824014408",
+      "geolocation_lng": "-48.83406360400592",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89245",
+      "geolocation_lat": "-26.406697070484903",
+      "geolocation_lng": "-48.802710952276094",
+      "geolocation_city": "araquari",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.250725600543717",
+      "geolocation_lng": "-48.63673787796585",
+      "geolocation_city": "s\u00e3o francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89218",
+      "geolocation_lat": "-26.283029605603346",
+      "geolocation_lng": "-48.866127401610015",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89221",
+      "geolocation_lat": "-26.271696446852076",
+      "geolocation_lng": "-48.83535837163138",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89253",
+      "geolocation_lat": "-26.490468761584644",
+      "geolocation_lng": "-49.117775009146584",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89245",
+      "geolocation_lat": "-26.380189531247698",
+      "geolocation_lng": "-48.72622211103162",
+      "geolocation_city": "araquari",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89233",
+      "geolocation_lat": "-26.358269521784308",
+      "geolocation_lng": "-48.847832381903174",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89212",
+      "geolocation_lat": "-26.344272489035728",
+      "geolocation_lng": "-48.849952699001676",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89231",
+      "geolocation_lat": "-26.339422364031165",
+      "geolocation_lng": "-48.794456357516516",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89254",
+      "geolocation_lat": "-26.48082777536488",
+      "geolocation_lng": "-49.122365498618386",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89252",
+      "geolocation_lat": "-26.48303016180968",
+      "geolocation_lng": "-49.084354207772904",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89211",
+      "geolocation_lat": "-26.335882540106176",
+      "geolocation_lng": "-48.84760354677128",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.2391754528481",
+      "geolocation_lng": "-48.5939537592527",
+      "geolocation_city": "sao francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89249",
+      "geolocation_lat": "-26.069942999999945",
+      "geolocation_lng": "-48.63236299999997",
+      "geolocation_city": "itapoa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89280",
+      "geolocation_lat": "-26.24731214459362",
+      "geolocation_lng": "-49.381309756059856",
+      "geolocation_city": "sao bento do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89220",
+      "geolocation_lat": "-26.277315580068123",
+      "geolocation_lng": "-48.88086090452421",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89207",
+      "geolocation_lat": "-26.317905452208414",
+      "geolocation_lng": "-48.82555254625065",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.487073499567305",
+      "geolocation_lng": "-49.07860099417161",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89257",
+      "geolocation_lat": "-26.459750145267037",
+      "geolocation_lng": "-49.040365621499596",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89203",
+      "geolocation_lat": "-26.314978991762672",
+      "geolocation_lng": "-48.85146759380693",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89217",
+      "geolocation_lat": "-26.28965352178431",
+      "geolocation_lng": "-48.87069199417161",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89228",
+      "geolocation_lat": "-26.27836952262103",
+      "geolocation_lng": "-48.80100564363203",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89251",
+      "geolocation_lat": "-26.492978638928847",
+      "geolocation_lng": "-49.08310041661365",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89254",
+      "geolocation_lat": "-26.4738640753957",
+      "geolocation_lng": "-49.10168910958495",
+      "geolocation_city": "jaragua do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89249",
+      "geolocation_lat": "-26.176693499999995",
+      "geolocation_lng": "-48.59782200000001",
+      "geolocation_city": "itapoa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89240",
+      "geolocation_lat": "-26.19920434759241",
+      "geolocation_lng": "-48.52924288652873",
+      "geolocation_city": "s\u00e3o francisco do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89207",
+      "geolocation_lat": "-26.32238680534501",
+      "geolocation_lng": "-48.821813747069136",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89210",
+      "geolocation_lat": "-26.337138694820304",
+      "geolocation_lng": "-48.83750467078029",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89209",
+      "geolocation_lat": "-26.358126497835297",
+      "geolocation_lng": "-48.80544104603789",
+      "geolocation_city": "joinville",
+      "geolocation_state": "SC"
+    }
+  ]
+}

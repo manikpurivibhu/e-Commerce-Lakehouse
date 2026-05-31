@@ -1,0 +1,5859 @@
+{
+  "endpoint": "geolocation",
+  "page": 520,
+  "record_count": 836,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.111693455691736",
+      "geolocation_lng": "-41.472987348726726",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.96427367253333",
+      "geolocation_lng": "-42.00884479675323",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08316078049244",
+      "geolocation_lng": "-41.86662251432376",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.064943011172293",
+      "geolocation_lng": "-42.05973824231581",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.082396160648013",
+      "geolocation_lng": "-41.87582421297238",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.1135210421486",
+      "geolocation_lng": "-41.46654797553589",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.96893223283424",
+      "geolocation_lng": "-42.0029568212556",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.095173915385313",
+      "geolocation_lng": "-41.867264331990235",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.090266874033357",
+      "geolocation_lng": "-41.866304614160065",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.108523998037885",
+      "geolocation_lng": "-41.469458739665704",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.103565531619935",
+      "geolocation_lng": "-41.85364035752043",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.083652717664304",
+      "geolocation_lng": "-41.872261911804515",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.964527238399057",
+      "geolocation_lng": "-42.008902646623426",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.970523170992134",
+      "geolocation_lng": "-42.00781801827903",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.071270543524935",
+      "geolocation_lng": "-42.065631595754844",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.076715556663004",
+      "geolocation_lng": "-41.87176231285587",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.103732238778854",
+      "geolocation_lng": "-41.46119819109822",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.10410218172469",
+      "geolocation_lng": "-41.86490967042949",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.076581722984173",
+      "geolocation_lng": "-41.86911849018227",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.114175219732136",
+      "geolocation_lng": "-41.48181803331022",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06318883904858",
+      "geolocation_lng": "-42.060036635678905",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.074700565076668",
+      "geolocation_lng": "-41.87506742992963",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.948378391226402",
+      "geolocation_lng": "-42.00912987437388",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.099659325329274",
+      "geolocation_lng": "-41.45548745960781",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08926572099067",
+      "geolocation_lng": "-41.86693532222574",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.0943328946468",
+      "geolocation_lng": "-41.86765972133019",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10223524992092",
+      "geolocation_lng": "-41.46740922191114",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.082360903288283",
+      "geolocation_lng": "-41.86567326666054",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.07094696898872",
+      "geolocation_lng": "-42.16451825125841",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081741074799666",
+      "geolocation_lng": "-41.86786201603295",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10535572878954",
+      "geolocation_lng": "-41.46999073256007",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.113543924535517",
+      "geolocation_lng": "-41.48083952891383",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.0711869248066",
+      "geolocation_lng": "-42.16020922558021",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.948101616790957",
+      "geolocation_lng": "-42.00897130342492",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.085950879254415",
+      "geolocation_lng": "-41.86672401123851",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09543130709548",
+      "geolocation_lng": "-41.86791385097945",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.074406284987184",
+      "geolocation_lng": "-41.874913053489244",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.954981828652635",
+      "geolocation_lng": "-42.00871524484865",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.94915069739999",
+      "geolocation_lng": "-42.009684871773544",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.949913999999946",
+      "geolocation_lng": "-41.87133349999996",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.957810168006468",
+      "geolocation_lng": "-42.0098254385497",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08370955529686",
+      "geolocation_lng": "-41.868843202755166",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089158214840243",
+      "geolocation_lng": "-41.86185228825101",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081764702471673",
+      "geolocation_lng": "-41.86785712012559",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.083101957174485",
+      "geolocation_lng": "-41.866689742219634",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.091101310554954",
+      "geolocation_lng": "-41.866322620688",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.959644187828655",
+      "geolocation_lng": "-42.0125171806799",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.968834393493086",
+      "geolocation_lng": "-42.00287550048693",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089873167440164",
+      "geolocation_lng": "-41.86757345511639",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081252280937093",
+      "geolocation_lng": "-41.877972750759994",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.109051710772444",
+      "geolocation_lng": "-41.469511510939164",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089105707930457",
+      "geolocation_lng": "-41.861714922900404",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.05990103990044",
+      "geolocation_lng": "-42.055618481788166",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.084298999999994",
+      "geolocation_lng": "-41.87011049999998",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.113389829659315",
+      "geolocation_lng": "-41.48090180199245",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.101786000000004",
+      "geolocation_lng": "-41.456762999999995",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081284030198262",
+      "geolocation_lng": "-41.877065829163556",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.075827136955542",
+      "geolocation_lng": "-41.86885149566556",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.968747911241746",
+      "geolocation_lng": "-42.00273560272741",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.949481999999946",
+      "geolocation_lng": "-41.89180399999995",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95963696087121",
+      "geolocation_lng": "-42.012295047108566",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.96260473735706",
+      "geolocation_lng": "-42.00470314803638",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10795603230844",
+      "geolocation_lng": "-41.4694976824672",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.970526646258286",
+      "geolocation_lng": "-42.00801437081662",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.112723786537238",
+      "geolocation_lng": "-41.46953457534614",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.112725914170664",
+      "geolocation_lng": "-41.479099452945626",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.959793234789284",
+      "geolocation_lng": "-42.012805886406724",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06339842261413",
+      "geolocation_lng": "-42.065465809167705",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089152450901878",
+      "geolocation_lng": "-41.86166135779264",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.153169999999946",
+      "geolocation_lng": "-41.81221249999996",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.106712477152048",
+      "geolocation_lng": "-41.4671290617761",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.093784180168484",
+      "geolocation_lng": "-41.86708782497339",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09345878403405",
+      "geolocation_lng": "-41.867343002541034",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.946894499684767",
+      "geolocation_lng": "-42.011632701134545",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.083191321943566",
+      "geolocation_lng": "-41.869434857403505",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09038695915003",
+      "geolocation_lng": "-41.86714729721295",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.105714500000005",
+      "geolocation_lng": "-41.86533374999999",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95978665074892",
+      "geolocation_lng": "-42.01208728467411",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.9460996359389",
+      "geolocation_lng": "-42.00676078451339",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.082053411885724",
+      "geolocation_lng": "-41.875763131490885",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07651481228025",
+      "geolocation_lng": "-41.8690945935023",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09210389217256",
+      "geolocation_lng": "-41.86642372095735",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.105215078259175",
+      "geolocation_lng": "-41.47014448770177",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.962652922422887",
+      "geolocation_lng": "-42.004844337992296",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.105120784000444",
+      "geolocation_lng": "-41.86591146953098",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.111186328741635",
+      "geolocation_lng": "-41.47073270350142",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.105228155294178",
+      "geolocation_lng": "-41.470023058091016",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95979704161727",
+      "geolocation_lng": "-42.01300626907474",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.111452388952834",
+      "geolocation_lng": "-41.477512997553625",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.948586889284233",
+      "geolocation_lng": "-42.009203119570834",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.951968582451713",
+      "geolocation_lng": "-42.00556209863948",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.107557795264743",
+      "geolocation_lng": "-41.46915518107951",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10898731057401",
+      "geolocation_lng": "-41.465791447113524",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.084875062917906",
+      "geolocation_lng": "-41.86714473554445",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.949574747743938",
+      "geolocation_lng": "-42.01309999758117",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11245138974438",
+      "geolocation_lng": "-41.469084230935884",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.958280259141176",
+      "geolocation_lng": "-42.009990840985985",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.083739453669846",
+      "geolocation_lng": "-41.871705834786866",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95506616169918",
+      "geolocation_lng": "-42.00886755177445",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.955105810377503",
+      "geolocation_lng": "-42.00872475267775",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.065357856752",
+      "geolocation_lng": "-42.0610572393241",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07568536033774",
+      "geolocation_lng": "-41.87906986244863",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.082013941564007",
+      "geolocation_lng": "-41.8716840336884",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95976165538894",
+      "geolocation_lng": "-42.012355300858474",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10801215439015",
+      "geolocation_lng": "-41.466587070704946",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.104133833080947",
+      "geolocation_lng": "-41.865341485361235",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08344196188412",
+      "geolocation_lng": "-41.877696621158734",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06715991149126",
+      "geolocation_lng": "-42.061600875883094",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08904433086945",
+      "geolocation_lng": "-41.866868058883654",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.085492368546625",
+      "geolocation_lng": "-41.86576394041287",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.084950076126624",
+      "geolocation_lng": "-41.86750008256134",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089103896755788",
+      "geolocation_lng": "-41.861174906997476",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.108885731175207",
+      "geolocation_lng": "-41.46319953067905",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.086036692130868",
+      "geolocation_lng": "-41.86771449734561",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09221720848447",
+      "geolocation_lng": "-41.86770948355679",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.959661958363515",
+      "geolocation_lng": "-42.012628881184725",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10511420537233",
+      "geolocation_lng": "-41.47100835775131",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.113129974605624",
+      "geolocation_lng": "-41.478860869196346",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11603465608085",
+      "geolocation_lng": "-41.48683102887809",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06400607645776",
+      "geolocation_lng": "-42.065955766447416",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10951126193842",
+      "geolocation_lng": "-41.47275223843077",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08389768785627",
+      "geolocation_lng": "-41.8715371516502",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081403754071246",
+      "geolocation_lng": "-41.868094408109",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.112180347611154",
+      "geolocation_lng": "-41.46963009369923",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089158768759418",
+      "geolocation_lng": "-41.86244528141223",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11224091671739",
+      "geolocation_lng": "-41.46960547211133",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081994513787034",
+      "geolocation_lng": "-41.87167908510371",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.949019044809027",
+      "geolocation_lng": "-42.00935348827898",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.114586503426597",
+      "geolocation_lng": "-41.48257902297852",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089137848924683",
+      "geolocation_lng": "-41.86117766729813",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08353836469956",
+      "geolocation_lng": "-41.868882649278476",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28779",
+      "geolocation_lat": "-21.95587999999998",
+      "geolocation_lng": "-42.00790999999998",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.063330835378693",
+      "geolocation_lng": "-42.05852092646526",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.094850586177177",
+      "geolocation_lng": "-41.8679600580244",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08109266523316",
+      "geolocation_lng": "-41.86952402377485",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-22.044764951545822",
+      "geolocation_lng": "-41.94630345921971",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08358980999054",
+      "geolocation_lng": "-41.872771783078065",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.114830038282136",
+      "geolocation_lng": "-41.46702044338642",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09341696788808",
+      "geolocation_lng": "-41.867345989408605",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06703348617981",
+      "geolocation_lng": "-42.061717715815945",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10883562665706",
+      "geolocation_lng": "-41.469609507835735",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.085950879254415",
+      "geolocation_lng": "-41.86672401123851",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.955036326240588",
+      "geolocation_lng": "-42.00873431900443",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.109084692818357",
+      "geolocation_lng": "-41.46951480914375",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10803369000994",
+      "geolocation_lng": "-41.46304283086147",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.07031315966874",
+      "geolocation_lng": "-42.160028456006735",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.0624581921986",
+      "geolocation_lng": "-42.05743142698645",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11348665035046",
+      "geolocation_lng": "-41.46695565779325",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.9555039400469",
+      "geolocation_lng": "-42.00793424235415",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.962640496677245",
+      "geolocation_lng": "-41.999157265658624",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.076707224620332",
+      "geolocation_lng": "-41.87185039444985",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.110160276287264",
+      "geolocation_lng": "-41.46884145400405",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10774866832934",
+      "geolocation_lng": "-41.46729051258722",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.9594702481839",
+      "geolocation_lng": "-42.01433354874497",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.109929886192422",
+      "geolocation_lng": "-41.467666837110734",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.0743053889565",
+      "geolocation_lng": "-41.87486012442397",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.068315319809802",
+      "geolocation_lng": "-42.06470698634643",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.063447360713937",
+      "geolocation_lng": "-42.05847497355284",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.10182790966517",
+      "geolocation_lng": "-41.852181485134366",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.970525042289292",
+      "geolocation_lng": "-42.0079237465685",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.089149953195253",
+      "geolocation_lng": "-41.86157862126069",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11727069036191",
+      "geolocation_lng": "-41.466101503719294",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.9571439795715",
+      "geolocation_lng": "-42.01874617618358",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.950831829295403",
+      "geolocation_lng": "-42.0058114928873",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.111851173628608",
+      "geolocation_lng": "-41.47682263775539",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.106368684541778",
+      "geolocation_lng": "-41.47156446599016",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.1137060552231",
+      "geolocation_lng": "-41.47993283778214",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09416749999999",
+      "geolocation_lng": "-41.85393524999999",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.111914819911732",
+      "geolocation_lng": "-41.46678659617917",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.078458389252805",
+      "geolocation_lng": "-41.870750386956054",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06719648960338",
+      "geolocation_lng": "-42.061600367853764",
+      "geolocation_city": "trajano de morais",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.1044365",
+      "geolocation_lng": "-41.45976675",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28750",
+      "geolocation_lat": "-22.06418817143625",
+      "geolocation_lng": "-42.06637109092123",
+      "geolocation_city": "trajano de moraes",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.988919617408182",
+      "geolocation_lng": "-41.87782456998784",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.116046703274126",
+      "geolocation_lng": "-41.46557141929688",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.953267999999994",
+      "geolocation_lng": "-42.008959355650596",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10199644925593",
+      "geolocation_lng": "-41.45918175771671",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.0846005",
+      "geolocation_lng": "-41.86557450000001",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11591513147764",
+      "geolocation_lng": "-41.486735688790404",
+      "geolocation_city": "quissam\u00e3",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.95967183088288",
+      "geolocation_lng": "-42.01269093702074",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.074296980953946",
+      "geolocation_lng": "-41.87485571366852",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.08500282779877",
+      "geolocation_lng": "-41.870088657704684",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07634753552045",
+      "geolocation_lng": "-41.86903485180237",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.106678870685098",
+      "geolocation_lng": "-41.46845008835637",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11012048222284",
+      "geolocation_lng": "-41.47302284732896",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.97052691358645",
+      "geolocation_lng": "-42.00802947485797",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.10131692716806",
+      "geolocation_lng": "-41.46637714326275",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.104100257468584",
+      "geolocation_lng": "-41.8647857425314",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07426858610998",
+      "geolocation_lng": "-41.8754691794182",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.107044735086124",
+      "geolocation_lng": "-41.4684898656465",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.1071209468268",
+      "geolocation_lng": "-41.4733025603576",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.078393104183085",
+      "geolocation_lng": "-41.870638924641895",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.106762442065445",
+      "geolocation_lng": "-41.45954213202314",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.962285097389252",
+      "geolocation_lng": "-42.00531851776378",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.081723641223228",
+      "geolocation_lng": "-41.8678661450379",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09539917306655",
+      "geolocation_lng": "-41.86779799739642",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11228851889809",
+      "geolocation_lng": "-41.46902270678351",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.083841716068118",
+      "geolocation_lng": "-41.87105346513998",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.074894310655967",
+      "geolocation_lng": "-41.87512531527867",
+      "geolocation_city": "concei\u00e7\u00e3o de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28770",
+      "geolocation_lat": "-21.959637781759362",
+      "geolocation_lng": "-42.01233280796335",
+      "geolocation_city": "santa maria madalena",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.112653854955035",
+      "geolocation_lng": "-41.46828560383504",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.10628370429802",
+      "geolocation_lng": "-41.86606666560192",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28735",
+      "geolocation_lat": "-22.11667312050445",
+      "geolocation_lng": "-41.4863877701617",
+      "geolocation_city": "quissama",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.09356679514601",
+      "geolocation_lng": "-41.86735475895936",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07525447509243",
+      "geolocation_lng": "-41.87504439211811",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28740",
+      "geolocation_lat": "-22.07641444622437",
+      "geolocation_lng": "-41.86905874848234",
+      "geolocation_city": "conceicao de macabu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50268855112206",
+      "geolocation_lng": "-41.92488236917089",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55404662402426",
+      "geolocation_lng": "-41.98120292081672",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7072351350913",
+      "geolocation_lng": "-42.62882877464098",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.49065528354817",
+      "geolocation_lng": "-41.923602344744666",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.72053046608036",
+      "geolocation_lng": "-42.64004527907001",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.51460101480287",
+      "geolocation_lng": "-41.91796867389705",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.717621972362846",
+      "geolocation_lng": "-42.64401382195047",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71104562596596",
+      "geolocation_lng": "-42.63161004653491",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70955223148552",
+      "geolocation_lng": "-42.61001907580689",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.493219717159718",
+      "geolocation_lng": "-41.91021028549174",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.556230120182263",
+      "geolocation_lng": "-41.98243804995958",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.538936408888464",
+      "geolocation_lng": "-41.98148874150138",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.49098923813657",
+      "geolocation_lng": "-41.91441804764932",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49029494139157",
+      "geolocation_lng": "-42.20048481554468",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.517432309463462",
+      "geolocation_lng": "-41.9246085526721",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.453011470588784",
+      "geolocation_lng": "-41.94363838235045",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.52109010801289",
+      "geolocation_lng": "-41.922028229967765",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55911335502785",
+      "geolocation_lng": "-41.9822410035003",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.613598464733528",
+      "geolocation_lng": "-42.408195942291094",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.528524968895365",
+      "geolocation_lng": "-41.95010336281519",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50822029240638",
+      "geolocation_lng": "-41.93096183440929",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.488090377760084",
+      "geolocation_lng": "-42.196332532756124",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.492239506304248",
+      "geolocation_lng": "-42.13084296700514",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.51755137231119",
+      "geolocation_lng": "-41.94630600778242",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.719773388993335",
+      "geolocation_lng": "-42.63239356804977",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.653038475696643",
+      "geolocation_lng": "-42.38912377627398",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.646298063869494",
+      "geolocation_lng": "-42.411400028489425",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.48719244112802",
+      "geolocation_lng": "-41.92144424029182",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.497947669048813",
+      "geolocation_lng": "-41.915424008610785",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.504489599276592",
+      "geolocation_lng": "-41.921780688351255",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526219772873254",
+      "geolocation_lng": "-41.94980148490806",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50991544681899",
+      "geolocation_lng": "-41.921349001421795",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.705117120420507",
+      "geolocation_lng": "-42.62751374778148",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.576493693936694",
+      "geolocation_lng": "-41.98699034043617",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70521845338382",
+      "geolocation_lng": "-42.62583234761878",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.505733000000006",
+      "geolocation_lng": "-41.93488574999999",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71035190043892",
+      "geolocation_lng": "-42.610554250517666",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50202867689811",
+      "geolocation_lng": "-41.9380272090614",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.480186071219485",
+      "geolocation_lng": "-42.19945224772273",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70891984140698",
+      "geolocation_lng": "-42.610725141587054",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.47854894182364",
+      "geolocation_lng": "-42.19885646923347",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.569822717147744",
+      "geolocation_lng": "-41.98938257024239",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.58022730532312",
+      "geolocation_lng": "-41.98636137589889",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.50618057043173",
+      "geolocation_lng": "-41.91539113048665",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.486232961962088",
+      "geolocation_lng": "-41.91648471655506",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523349019947016",
+      "geolocation_lng": "-41.93810259796026",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52723234066068",
+      "geolocation_lng": "-41.94025655993589",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.514450286920212",
+      "geolocation_lng": "-41.92196614972295",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.58320634445622",
+      "geolocation_lng": "-41.99060191881872",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718489340480527",
+      "geolocation_lng": "-42.64397710176596",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28810",
+      "geolocation_lat": "-22.717779999999948",
+      "geolocation_lng": "-42.53017499999996",
+      "geolocation_city": "boa esperan\u00e7a",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.510282499999995",
+      "geolocation_lng": "-41.94437174999999",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524563776772734",
+      "geolocation_lng": "-41.961159285818056",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.528687314032304",
+      "geolocation_lng": "-41.96946059400142",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55363646437237",
+      "geolocation_lng": "-41.98068045388196",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52457886080037",
+      "geolocation_lng": "-41.954121377338616",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.491800478353884",
+      "geolocation_lng": "-41.91702326082305",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.42087968277372",
+      "geolocation_lng": "-41.866482785883456",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55380652277353",
+      "geolocation_lng": "-41.97695937852319",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.650575953165717",
+      "geolocation_lng": "-42.39690538522379",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.520757619165966",
+      "geolocation_lng": "-41.94424064095448",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.494416273135446",
+      "geolocation_lng": "-42.197962143302725",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.53141823531368",
+      "geolocation_lng": "-41.9563366671703",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.514408683357868",
+      "geolocation_lng": "-41.92756836135703",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.515100810780552",
+      "geolocation_lng": "-41.93045966750609",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.496379418313886",
+      "geolocation_lng": "-41.9199390357053",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.532956265838795",
+      "geolocation_lng": "-41.968993330705985",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.486755298991266",
+      "geolocation_lng": "-42.198119564009225",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65525706045698",
+      "geolocation_lng": "-42.38156083389182",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.527713343143763",
+      "geolocation_lng": "-41.96242566101333",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.708356083366663",
+      "geolocation_lng": "-42.63333569359834",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52206517843496",
+      "geolocation_lng": "-41.94727593995992",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.719744089862626",
+      "geolocation_lng": "-42.63253869252226",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70949391296089",
+      "geolocation_lng": "-42.61737206689375",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48465231271598",
+      "geolocation_lng": "-42.20359735704912",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56202052160079",
+      "geolocation_lng": "-41.98463378760457",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.51767184383053",
+      "geolocation_lng": "-41.936222424420606",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48262344685896",
+      "geolocation_lng": "-42.2057055872558",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.529523659269035",
+      "geolocation_lng": "-41.95429922109438",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.508327649148004",
+      "geolocation_lng": "-41.95426673311083",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.54025742946339",
+      "geolocation_lng": "-41.98601203945107",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.47556072561273",
+      "geolocation_lng": "-42.203697407256186",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.49375699299101",
+      "geolocation_lng": "-41.92027107416028",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.504906544638427",
+      "geolocation_lng": "-41.92927649219741",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524358620370272",
+      "geolocation_lng": "-41.93800446076205",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.707043041941198",
+      "geolocation_lng": "-42.61702041802371",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523965133629815",
+      "geolocation_lng": "-41.94003571716408",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49157368248652",
+      "geolocation_lng": "-42.12456190435067",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.540131101333674",
+      "geolocation_lng": "-41.977750104063794",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.511619205837565",
+      "geolocation_lng": "-41.9490109647777",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64744052927979",
+      "geolocation_lng": "-42.397867065314934",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71200322275749",
+      "geolocation_lng": "-42.62987996168926",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.655216474124238",
+      "geolocation_lng": "-42.38191819402006",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.508007307328622",
+      "geolocation_lng": "-41.925213450354185",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712839539979274",
+      "geolocation_lng": "-42.62135095149318",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.55400913997671",
+      "geolocation_lng": "-41.98672182417071",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.480840500049645",
+      "geolocation_lng": "-42.19958393393185",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.517501271999993",
+      "geolocation_lng": "-41.92972616261332",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.450970341753976",
+      "geolocation_lng": "-41.85889213524774",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71586366053089",
+      "geolocation_lng": "-42.68417209467676",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.528170190449043",
+      "geolocation_lng": "-41.95144543575908",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51315812106461",
+      "geolocation_lng": "-41.927937792768546",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.506562862245953",
+      "geolocation_lng": "-41.93090595275935",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.503547523904345",
+      "geolocation_lng": "-41.919539165759545",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.504690063905603",
+      "geolocation_lng": "-41.92557475015812",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.5226438034816",
+      "geolocation_lng": "-41.95254327359673",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71051563435405",
+      "geolocation_lng": "-42.623341893440845",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52141821108583",
+      "geolocation_lng": "-41.94435803570859",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.731880493516464",
+      "geolocation_lng": "-42.61180527691019",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50822224318497",
+      "geolocation_lng": "-41.929305246824555",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.558396953377937",
+      "geolocation_lng": "-41.98105327004557",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.489654898493963",
+      "geolocation_lng": "-41.92124063218685",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.482985059516896",
+      "geolocation_lng": "-42.20166907727923",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.48447657448172",
+      "geolocation_lng": "-41.92467681911869",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52549934551409",
+      "geolocation_lng": "-41.945652241987965",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48492526069301",
+      "geolocation_lng": "-42.20256127522739",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71047982453797",
+      "geolocation_lng": "-42.613171094604596",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51195422523165",
+      "geolocation_lng": "-41.928288869106325",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52104780937626",
+      "geolocation_lng": "-41.94397366596102",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.508258731070953",
+      "geolocation_lng": "-41.94706845247243",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.505051537400384",
+      "geolocation_lng": "-41.92318173422915",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70981481805133",
+      "geolocation_lng": "-42.612873721529006",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.53037850934944",
+      "geolocation_lng": "-41.97127515762235",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.482350167609322",
+      "geolocation_lng": "-42.204836890525186",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526650215031918",
+      "geolocation_lng": "-41.958781971896066",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.548848794920133",
+      "geolocation_lng": "-41.97883369578032",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28898",
+      "geolocation_lat": "-22.449015010048154",
+      "geolocation_lng": "-41.87613641165824",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71910270837941",
+      "geolocation_lng": "-42.64181189403889",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7078775",
+      "geolocation_lng": "-42.61899375",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50005092999993",
+      "geolocation_lng": "-41.937352499999974",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70507412251469",
+      "geolocation_lng": "-42.62464124169526",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.507085348798938",
+      "geolocation_lng": "-41.91925368928209",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52194482882868",
+      "geolocation_lng": "-41.93941065715715",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55744664094716",
+      "geolocation_lng": "-41.979905786563045",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.53011344158407",
+      "geolocation_lng": "-41.938987346267375",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70733744361723",
+      "geolocation_lng": "-42.61425121631225",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52363151766499",
+      "geolocation_lng": "-41.94611200471423",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.423484427789898",
+      "geolocation_lng": "-41.86841646164018",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.643801841774426",
+      "geolocation_lng": "-42.40869726335146",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.589144767006726",
+      "geolocation_lng": "-41.99293869554267",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.704498000000005",
+      "geolocation_lng": "-42.62669657272465",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49400180854642",
+      "geolocation_lng": "-42.19762106842514",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.511347455443506",
+      "geolocation_lng": "-41.916597326000904",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.484884229959476",
+      "geolocation_lng": "-42.199671553348985",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50838704135799",
+      "geolocation_lng": "-41.92581447030441",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.558908493114398",
+      "geolocation_lng": "-41.98209396774989",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.48849390992856",
+      "geolocation_lng": "-41.92007846938239",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50812289663415",
+      "geolocation_lng": "-41.92642000948368",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.497704892935808",
+      "geolocation_lng": "-41.92889788462611",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.652558362783378",
+      "geolocation_lng": "-42.38982182896132",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.614949521304194",
+      "geolocation_lng": "-42.47624436443808",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526536145182096",
+      "geolocation_lng": "-41.94761517053691",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52664327887727",
+      "geolocation_lng": "-41.9376917856911",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.517544321960848",
+      "geolocation_lng": "-41.943443954005595",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7199163790197",
+      "geolocation_lng": "-42.69087146975491",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50926124388998",
+      "geolocation_lng": "-41.928408960130184",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.500725876507143",
+      "geolocation_lng": "-41.927385394229674",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.5120111416899",
+      "geolocation_lng": "-41.924113976682484",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.47725179353861",
+      "geolocation_lng": "-41.90829544963058",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.560435",
+      "geolocation_lng": "-41.9817465",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.649494493608767",
+      "geolocation_lng": "-42.39240986336543",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.582569684353373",
+      "geolocation_lng": "-41.98980040615669",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.527622601305733",
+      "geolocation_lng": "-41.963685403121005",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.5361105579846",
+      "geolocation_lng": "-41.97314496736964",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.54118206113154",
+      "geolocation_lng": "-41.97307163671035",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.481005500000002",
+      "geolocation_lng": "-41.916298499999996",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.654184018997228",
+      "geolocation_lng": "-42.38953235302978",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51538498649518",
+      "geolocation_lng": "-41.92059703229969",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.58926596903176",
+      "geolocation_lng": "-41.99148448335617",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64732703381858",
+      "geolocation_lng": "-42.39932340026097",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.5059783781158",
+      "geolocation_lng": "-41.92478371853205",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712611142015163",
+      "geolocation_lng": "-42.62588817440741",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.585233508416618",
+      "geolocation_lng": "-41.98825566283774",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70758498627749",
+      "geolocation_lng": "-42.63574134217706",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.522495499999994",
+      "geolocation_lng": "-41.952620249999995",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.48904008267616",
+      "geolocation_lng": "-41.90617479124328",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.519717330799562",
+      "geolocation_lng": "-41.9198312107614",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.538686762467886",
+      "geolocation_lng": "-41.980820274008074",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.474305",
+      "geolocation_lng": "-42.20449875",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525472908389283",
+      "geolocation_lng": "-41.941559859497275",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55132419005909",
+      "geolocation_lng": "-41.974553667249296",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70561558870695",
+      "geolocation_lng": "-42.62506760078162",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.505910970019524",
+      "geolocation_lng": "-41.91581660048827",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.494102049868147",
+      "geolocation_lng": "-42.200302918722905",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.487828964923203",
+      "geolocation_lng": "-41.91303549166064",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.495499391987945",
+      "geolocation_lng": "-41.92238805063094",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.502816005200962",
+      "geolocation_lng": "-41.932268102700384",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.553018528290114",
+      "geolocation_lng": "-41.97767282008091",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53090474476139",
+      "geolocation_lng": "-41.967015364243196",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.498695835373656",
+      "geolocation_lng": "-41.91805192465163",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.519559529607495",
+      "geolocation_lng": "-41.94391061156801",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55356769558015",
+      "geolocation_lng": "-41.98090983619707",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.710770272444588",
+      "geolocation_lng": "-42.62092140711207",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53215410710887",
+      "geolocation_lng": "-41.96021935538438",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50994897139433",
+      "geolocation_lng": "-41.91867327197262",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28892",
+      "geolocation_lat": "-22.427790377380035",
+      "geolocation_lng": "-42.006687888039046",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.490005427864016",
+      "geolocation_lng": "-42.197813692243415",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.508175285369173",
+      "geolocation_lng": "-41.921017422863486",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525484660169525",
+      "geolocation_lng": "-41.96086477633597",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.490022949562814",
+      "geolocation_lng": "-41.92106746418372",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71236753840023",
+      "geolocation_lng": "-42.6378591909286",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.530198637781268",
+      "geolocation_lng": "-41.97523770601466",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.545159209179662",
+      "geolocation_lng": "-41.97573484021094",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.526684479918437",
+      "geolocation_lng": "-41.92358170084651",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.527785540618567",
+      "geolocation_lng": "-41.9551056479807",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.494048583482257",
+      "geolocation_lng": "-41.90536116736994",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.500989980787143",
+      "geolocation_lng": "-41.921944340935156",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523927623205036",
+      "geolocation_lng": "-41.94130752087972",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.511792124066833",
+      "geolocation_lng": "-41.92582586451364",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.544726045639013",
+      "geolocation_lng": "-41.97721063488792",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70661346691256",
+      "geolocation_lng": "-42.62041232329555",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.49798390460728",
+      "geolocation_lng": "-41.926351404712605",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.57720226983575",
+      "geolocation_lng": "-41.989824882948334",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.542878115845255",
+      "geolocation_lng": "-41.98157653420033",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.716449021569115",
+      "geolocation_lng": "-42.64503453159821",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.53016128503132",
+      "geolocation_lng": "-41.95534717084258",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.616516530208553",
+      "geolocation_lng": "-42.411159996578625",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.511555620579102",
+      "geolocation_lng": "-41.93097178051543",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526722752621517",
+      "geolocation_lng": "-41.94187890515438",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53200859823329",
+      "geolocation_lng": "-41.959716697596726",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.518161889696618",
+      "geolocation_lng": "-41.92559888828601",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51296614759327",
+      "geolocation_lng": "-41.9298637782326",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.510922967966756",
+      "geolocation_lng": "-41.93616413502314",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71258567863345",
+      "geolocation_lng": "-42.62501575266733",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.500486865889552",
+      "geolocation_lng": "-41.928111072586596",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.705536531198074",
+      "geolocation_lng": "-42.63243396880193",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.48605184508161",
+      "geolocation_lng": "-41.92313011644266",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.545895519455026",
+      "geolocation_lng": "-41.97319828639132",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.5037197875328",
+      "geolocation_lng": "-41.92924712094363",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52465539353942",
+      "geolocation_lng": "-41.94049689035545",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.489675234090768",
+      "geolocation_lng": "-41.917628522578525",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.500302889522086",
+      "geolocation_lng": "-41.93050198936474",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.527499500000005",
+      "geolocation_lng": "-41.94951525",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.506247207997898",
+      "geolocation_lng": "-41.92651006067487",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.479179436507327",
+      "geolocation_lng": "-42.20216948096121",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.49640743503762",
+      "geolocation_lng": "-41.917691463292776",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.519409989808864",
+      "geolocation_lng": "-41.94032812447804",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.533171951062148",
+      "geolocation_lng": "-41.972558151226146",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.53419090411687",
+      "geolocation_lng": "-41.96249502846051",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.705758462158098",
+      "geolocation_lng": "-42.618012112337205",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523911082717333",
+      "geolocation_lng": "-41.94906905847804",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.521806416731465",
+      "geolocation_lng": "-41.94966973261998",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.698812089467488",
+      "geolocation_lng": "-42.593794996527315",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.515969814115724",
+      "geolocation_lng": "-41.94811747937765",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48939624055597",
+      "geolocation_lng": "-42.19713226700348",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56285382709039",
+      "geolocation_lng": "-41.98353115598888",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70842016713381",
+      "geolocation_lng": "-42.626741497972574",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.487109769874937",
+      "geolocation_lng": "-42.195634078065865",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.520748978903928",
+      "geolocation_lng": "-41.926203263326755",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.504179754216153",
+      "geolocation_lng": "-41.91983201911949",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.520600179783166",
+      "geolocation_lng": "-41.945947348108",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.499177903118724",
+      "geolocation_lng": "-41.917453196783484",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.526603188995566",
+      "geolocation_lng": "-41.92630546727768",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.649671966285663",
+      "geolocation_lng": "-42.39053787675454",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.489033552230183",
+      "geolocation_lng": "-41.921100687316425",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.713841338303112",
+      "geolocation_lng": "-42.6384709108906",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.557500486010813",
+      "geolocation_lng": "-41.98002514354075",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.57273684313506",
+      "geolocation_lng": "-41.98732401572657",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.525086295167124",
+      "geolocation_lng": "-41.97797089004041",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65970778982703",
+      "geolocation_lng": "-42.39593966752688",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65875862698407",
+      "geolocation_lng": "-42.47299207671978",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.522497876132103",
+      "geolocation_lng": "-41.92135783838596",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.485620820910547",
+      "geolocation_lng": "-41.91176835859319",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.710632606559148",
+      "geolocation_lng": "-42.62338013435405",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48833463835893",
+      "geolocation_lng": "-42.197486278551885",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.502377228885358",
+      "geolocation_lng": "-41.92527370905369",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52777333944973",
+      "geolocation_lng": "-41.94274143725837",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526906626922358",
+      "geolocation_lng": "-41.943634893148236",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.498947938269097",
+      "geolocation_lng": "-41.91778993102758",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.493052478490878",
+      "geolocation_lng": "-41.92090010496397",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50986188853361",
+      "geolocation_lng": "-41.924618377407924",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.714995569453546",
+      "geolocation_lng": "-42.63753068414065",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55134806966797",
+      "geolocation_lng": "-41.974531635467294",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.545226993093436",
+      "geolocation_lng": "-41.97583406242629",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.510988028231566",
+      "geolocation_lng": "-41.9255317142563",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525624836096508",
+      "geolocation_lng": "-41.9408855560674",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.5176904638983",
+      "geolocation_lng": "-41.94615817017268",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70713486511559",
+      "geolocation_lng": "-42.63626016903688",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.514566809649477",
+      "geolocation_lng": "-41.94395629208199",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.507030152664164",
+      "geolocation_lng": "-41.93212738629313",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.538428705530443",
+      "geolocation_lng": "-41.98666299099497",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55139624753033",
+      "geolocation_lng": "-41.97791242463751",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.5544904985927",
+      "geolocation_lng": "-41.98003080265973",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.515486696590077",
+      "geolocation_lng": "-41.94812428834692",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.520799629912936",
+      "geolocation_lng": "-41.94318451670489",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53247171968706",
+      "geolocation_lng": "-41.96201881359332",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.526226626074084",
+      "geolocation_lng": "-41.92263962406783",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50588527066625",
+      "geolocation_lng": "-41.93081040046986",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55011181546906",
+      "geolocation_lng": "-41.97936895108306",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.522400999999995",
+      "geolocation_lng": "-41.95371825000001",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7168234904549",
+      "geolocation_lng": "-42.641506859691674",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.501767364183834",
+      "geolocation_lng": "-41.922173721268955",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.709192221948204",
+      "geolocation_lng": "-42.620838915873925",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.551118244856386",
+      "geolocation_lng": "-41.97490541958465",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.647402191258973",
+      "geolocation_lng": "-42.40165668667768",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.517393753378606",
+      "geolocation_lng": "-41.94353723483291",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.49923201310355",
+      "geolocation_lng": "-41.91852810818428",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.511870538612765",
+      "geolocation_lng": "-41.9459225798597",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28898",
+      "geolocation_lat": "-22.44184802148843",
+      "geolocation_lng": "-41.86002895295434",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.59205306687158",
+      "geolocation_lng": "-41.99220890923062",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.486603195251796",
+      "geolocation_lng": "-42.198470879967346",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.493665884473614",
+      "geolocation_lng": "-41.91138510415416",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51245798884694",
+      "geolocation_lng": "-41.9309202230111",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.522799086951192",
+      "geolocation_lng": "-41.92138397557751",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.5758262016806",
+      "geolocation_lng": "-41.98446906376214",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.54829533200864",
+      "geolocation_lng": "-41.98291090404245",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.490266538709257",
+      "geolocation_lng": "-42.1981587190829",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70726550325835",
+      "geolocation_lng": "-42.6168941335918",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.510684086566542",
+      "geolocation_lng": "-41.932806477151885",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.575083084624037",
+      "geolocation_lng": "-41.988378831172724",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.707772121719646",
+      "geolocation_lng": "-42.60797829015458",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70925754982882",
+      "geolocation_lng": "-42.61495079805445",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.531635450101653",
+      "geolocation_lng": "-41.93824968582771",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.706842120174525",
+      "geolocation_lng": "-42.608196822500055",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.496115422134356",
+      "geolocation_lng": "-41.915907211857764",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.593203453054258",
+      "geolocation_lng": "-41.992539619099766",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.715152046354504",
+      "geolocation_lng": "-42.685150525385",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.616062214255916",
+      "geolocation_lng": "-42.48222578897058",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.713118099061443",
+      "geolocation_lng": "-42.632568417958666",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.48599077734127",
+      "geolocation_lng": "-41.90933339582468",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56590666524838",
+      "geolocation_lng": "-41.987906580264394",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.484922814255135",
+      "geolocation_lng": "-42.20258514582635",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.569835367921428",
+      "geolocation_lng": "-41.98625666695473",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50339958207569",
+      "geolocation_lng": "-41.92095839615849",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.517046000000004",
+      "geolocation_lng": "-41.93846774999999",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.711802625688247",
+      "geolocation_lng": "-42.62260060306316",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52355040514618",
+      "geolocation_lng": "-41.95122783505515",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.648151140999232",
+      "geolocation_lng": "-42.39944748458078",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524595842968658",
+      "geolocation_lng": "-41.9403881357494",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.48806897721234",
+      "geolocation_lng": "-41.91200130718323",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.556087684979452",
+      "geolocation_lng": "-41.979294487141985",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.506215939078082",
+      "geolocation_lng": "-41.934060864336544",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53082941372516",
+      "geolocation_lng": "-41.965117398512014",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.533604133532517",
+      "geolocation_lng": "-41.96918375547244",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52687738753833",
+      "geolocation_lng": "-41.944055568206785",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.505227364412",
+      "geolocation_lng": "-41.93464407224396",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56735312986459",
+      "geolocation_lng": "-41.98620025972917",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.521568029762758",
+      "geolocation_lng": "-41.93725438985735",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.490884543105015",
+      "geolocation_lng": "-41.92102432793439",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.512853485588195",
+      "geolocation_lng": "-41.92050499728439",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.706270743131608",
+      "geolocation_lng": "-42.618446890944384",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51013685334095",
+      "geolocation_lng": "-41.92827752278473",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65707624585483",
+      "geolocation_lng": "-42.39042642503072",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70674878773221",
+      "geolocation_lng": "-42.60717487139175",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.542090243568516",
+      "geolocation_lng": "-41.98520590394163",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.503889848526853",
+      "geolocation_lng": "-41.9255657987555",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526764524702383",
+      "geolocation_lng": "-41.94354437484798",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.616163352860756",
+      "geolocation_lng": "-42.477597522037414",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.476286805387055",
+      "geolocation_lng": "-42.204741300702665",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55130928172744",
+      "geolocation_lng": "-41.97472916532862",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52576082067882",
+      "geolocation_lng": "-41.941988048273664",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.494744098197245",
+      "geolocation_lng": "-42.20044488978138",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.501988844441026",
+      "geolocation_lng": "-41.93812015146127",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.510532361266808",
+      "geolocation_lng": "-41.9362562767027",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.5249536427462",
+      "geolocation_lng": "-41.94018577780601",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48742433276731",
+      "geolocation_lng": "-42.199553212244965",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28892",
+      "geolocation_lat": "-22.4273766116295",
+      "geolocation_lng": "-42.007943824092344",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.48696099200223",
+      "geolocation_lng": "-41.92506601880099",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65055798866635",
+      "geolocation_lng": "-42.39087497286641",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70753925384392",
+      "geolocation_lng": "-42.62718721421297",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64900550871486",
+      "geolocation_lng": "-42.39821834038426",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.5069636018408",
+      "geolocation_lng": "-41.95016150959623",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.553938515960116",
+      "geolocation_lng": "-41.979612980090856",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.519082325169236",
+      "geolocation_lng": "-41.94443018462462",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.533102",
+      "geolocation_lng": "-41.9694435",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525137547130456",
+      "geolocation_lng": "-41.94085624191045",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.4271290775165",
+      "geolocation_lng": "-41.86943372887824",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52289701023887",
+      "geolocation_lng": "-41.94784884995357",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.521206458556183",
+      "geolocation_lng": "-41.942656417378636",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55774910693286",
+      "geolocation_lng": "-41.98262898955125",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525856443571925",
+      "geolocation_lng": "-41.939331854731996",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.495070883341942",
+      "geolocation_lng": "-41.91366257108297",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.709989821682687",
+      "geolocation_lng": "-42.625041946265654",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.503809336333315",
+      "geolocation_lng": "-41.92575734699617",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.710204847210374",
+      "geolocation_lng": "-42.61253813875558",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71174551234466",
+      "geolocation_lng": "-42.62270672135095",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51745624343137",
+      "geolocation_lng": "-41.91956241612311",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50838536372851",
+      "geolocation_lng": "-41.92215051438441",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71657619077132",
+      "geolocation_lng": "-42.64389363053073",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.66180502810386",
+      "geolocation_lng": "-42.39102358359157",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.709638859295328",
+      "geolocation_lng": "-42.63655426992263",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.532203608639644",
+      "geolocation_lng": "-41.97510130046082",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64627242484942",
+      "geolocation_lng": "-42.40344032745169",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.706858747774582",
+      "geolocation_lng": "-42.618099952315774",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.479298889511732",
+      "geolocation_lng": "-42.2070668631202",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.516337821747275",
+      "geolocation_lng": "-41.939701872349815",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50412934899452",
+      "geolocation_lng": "-41.941014583708466",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.507622727039813",
+      "geolocation_lng": "-41.93042510003903",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71199212059052",
+      "geolocation_lng": "-42.62580385520565",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.65067775689113",
+      "geolocation_lng": "-42.39932545100623",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.584618588338923",
+      "geolocation_lng": "-41.9875787973175",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.521549567896077",
+      "geolocation_lng": "-41.95546252513999",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.574322953295994",
+      "geolocation_lng": "-41.98938018377515",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.522408169673586",
+      "geolocation_lng": "-41.947939793970164",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55191560317601",
+      "geolocation_lng": "-41.97765696777411",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50138777299861",
+      "geolocation_lng": "-41.92796199956274",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.502270978877693",
+      "geolocation_lng": "-41.924829851133396",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523562281152326",
+      "geolocation_lng": "-41.94970411216057",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50576757852256",
+      "geolocation_lng": "-41.9160514087181",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.708988415332843",
+      "geolocation_lng": "-42.6328972122729",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718110775910095",
+      "geolocation_lng": "-42.64510397145375",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50964141844923",
+      "geolocation_lng": "-41.927576562433224",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49409454989807",
+      "geolocation_lng": "-42.20030973155152",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.510366913433458",
+      "geolocation_lng": "-41.93386002284813",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.51059748160899",
+      "geolocation_lng": "-41.95056275478647",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524955900050784",
+      "geolocation_lng": "-41.93373663315851",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523330339335573",
+      "geolocation_lng": "-41.932428400963076",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71784957547792",
+      "geolocation_lng": "-42.6428284641657",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56790275951134",
+      "geolocation_lng": "-41.98154950503478",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524559674032602",
+      "geolocation_lng": "-41.96069399898789",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.480880353236525",
+      "geolocation_lng": "-42.19786645083772",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.491265159149552",
+      "geolocation_lng": "-42.19946550933221",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52489047341635",
+      "geolocation_lng": "-41.9391854864533",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.501223723259887",
+      "geolocation_lng": "-41.93024985010792",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.492289800995277",
+      "geolocation_lng": "-41.914653742333996",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28891",
+      "geolocation_lat": "-22.53509158795916",
+      "geolocation_lng": "-41.984537523608566",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.53084323522028",
+      "geolocation_lng": "-41.93835166258529",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.550847479554594",
+      "geolocation_lng": "-41.979734731058485",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.715034708748338",
+      "geolocation_lng": "-42.62904978993585",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.49021517641898",
+      "geolocation_lng": "-41.915486011562514",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.48909946249593",
+      "geolocation_lng": "-41.92104176753341",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.584165503052944",
+      "geolocation_lng": "-41.990991136672285",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71839884635102",
+      "geolocation_lng": "-42.68080676117665",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.5135782628437",
+      "geolocation_lng": "-41.92322863912332",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70629991042016",
+      "geolocation_lng": "-42.62982814852664",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.51543426536966",
+      "geolocation_lng": "-41.93111845636348",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.594569890969268",
+      "geolocation_lng": "-41.9890152894742",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50412507030101",
+      "geolocation_lng": "-41.929436749709026",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.494375468694972",
+      "geolocation_lng": "-41.91299901802893",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.526832027149652",
+      "geolocation_lng": "-41.93733632251188",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.511937911489564",
+      "geolocation_lng": "-41.93299256749979",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.519467851734333",
+      "geolocation_lng": "-41.92615309051249",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.512352989295273",
+      "geolocation_lng": "-41.921459451214425",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.522058714971344",
+      "geolocation_lng": "-41.92490702356896",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.710418504983497",
+      "geolocation_lng": "-42.60999541293798",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.509307189997628",
+      "geolocation_lng": "-41.95230160044611",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.702374254971282",
+      "geolocation_lng": "-42.60143504578445",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.487715919980552",
+      "geolocation_lng": "-42.20007038502518",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.516577120812116",
+      "geolocation_lng": "-41.94561158070902",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50356921078787",
+      "geolocation_lng": "-41.93435843505647",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.511088706624008",
+      "geolocation_lng": "-41.92306963522032",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.486369346130875",
+      "geolocation_lng": "-41.90989723076768",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.511578079304236",
+      "geolocation_lng": "-41.94584788505165",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.523081681524005",
+      "geolocation_lng": "-41.94950878899289",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.507715085034864",
+      "geolocation_lng": "-41.93052168856559",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.593106241002012",
+      "geolocation_lng": "-41.99275472661963",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.514410584816627",
+      "geolocation_lng": "-41.91824556135625",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.527155312160406",
+      "geolocation_lng": "-41.95376880906869",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.503353322858068",
+      "geolocation_lng": "-41.925239059491396",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.529252329157426",
+      "geolocation_lng": "-41.95385328503132",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.566277560993385",
+      "geolocation_lng": "-41.986483045543565",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.505871374455204",
+      "geolocation_lng": "-41.91611416904946",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712716828599234",
+      "geolocation_lng": "-42.622075958776264",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.494880023250396",
+      "geolocation_lng": "-41.91942846952613",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.647261398816678",
+      "geolocation_lng": "-42.39943005692562",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.496282526115372",
+      "geolocation_lng": "-41.920773131634625",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.527890451993343",
+      "geolocation_lng": "-41.960671623806824",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718216562265997",
+      "geolocation_lng": "-42.68003071341198",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.524590806909504",
+      "geolocation_lng": "-41.923187046682095",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.505251582308023",
+      "geolocation_lng": "-41.9233343000312",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.478404107341884",
+      "geolocation_lng": "-42.19936493315696",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.521754614818676",
+      "geolocation_lng": "-41.92460837772802",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71944977501876",
+      "geolocation_lng": "-42.632209808914716",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.53983691510364",
+      "geolocation_lng": "-41.977086245479576",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70700371306179",
+      "geolocation_lng": "-42.63603536737565",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.582706094154865",
+      "geolocation_lng": "-41.98983267479123",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.653112766714614",
+      "geolocation_lng": "-42.3871365630642",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50280079481658",
+      "geolocation_lng": "-41.92182505359553",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51252954868931",
+      "geolocation_lng": "-41.91876084541039",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.708840015409443",
+      "geolocation_lng": "-42.61269623867191",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7105370377698",
+      "geolocation_lng": "-42.62808250773147",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.512245161898846",
+      "geolocation_lng": "-41.94580785916592",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.487359923842238",
+      "geolocation_lng": "-42.2004657804612",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.54094226066591",
+      "geolocation_lng": "-41.97613441839935",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.658015484700247",
+      "geolocation_lng": "-42.39468139274206",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.49820521394071",
+      "geolocation_lng": "-41.93132149098976",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.527212699605336",
+      "geolocation_lng": "-41.949873",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.509708534132134",
+      "geolocation_lng": "-41.922147205389535",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50694593871492",
+      "geolocation_lng": "-41.932012264109645",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.714326067603896",
+      "geolocation_lng": "-42.63762680882437",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.522530657849256",
+      "geolocation_lng": "-41.927797535294914",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70679103101468",
+      "geolocation_lng": "-42.629647541706824",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.556680642312102",
+      "geolocation_lng": "-41.98278023359297",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52692915253551",
+      "geolocation_lng": "-41.94630970897692",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52666840666601",
+      "geolocation_lng": "-41.94361985779974",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.542921359223147",
+      "geolocation_lng": "-41.981535092629855",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50892526290669",
+      "geolocation_lng": "-41.929219061703684",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.493093133055538",
+      "geolocation_lng": "-42.199440265218556",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718308964014415",
+      "geolocation_lng": "-42.642974741855284",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.561056906090997",
+      "geolocation_lng": "-41.98155230850949",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.506490190202516",
+      "geolocation_lng": "-41.9313898638119",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52672794693232",
+      "geolocation_lng": "-41.95658075003036",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.49521888989606",
+      "geolocation_lng": "-41.92136174507712",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.651257396788136",
+      "geolocation_lng": "-42.4720676566345",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55386579697517",
+      "geolocation_lng": "-41.97599777455174",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50469392113539",
+      "geolocation_lng": "-41.93731117645649",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.538424262898108",
+      "geolocation_lng": "-41.98416634390336",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.525269291916974",
+      "geolocation_lng": "-41.943472653068824",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.48326827534686",
+      "geolocation_lng": "-41.91108047402261",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28891",
+      "geolocation_lat": "-22.5229919119689",
+      "geolocation_lng": "-41.98065873937804",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.55057643300388",
+      "geolocation_lng": "-41.98063047406066",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50871340066681",
+      "geolocation_lng": "-41.92145552562437",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.509824983931097",
+      "geolocation_lng": "-41.93133913726215",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52470047747429",
+      "geolocation_lng": "-41.93382363943799",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.505055870632724",
+      "geolocation_lng": "-41.919613214780256",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712757981786805",
+      "geolocation_lng": "-42.62574571777933",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.5700242494447",
+      "geolocation_lng": "-41.98796928200006",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.531990009152615",
+      "geolocation_lng": "-41.9379554531596",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.494822027411992",
+      "geolocation_lng": "-41.91094417773427",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28810",
+      "geolocation_lat": "-22.756799053074296",
+      "geolocation_lng": "-42.54822033006213",
+      "geolocation_city": "boa esperanca",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.507421588270528",
+      "geolocation_lng": "-41.93104377442639",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.51365916223257",
+      "geolocation_lng": "-41.94749223858497",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.509909",
+      "geolocation_lng": "-41.92787699999999",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48716791654133",
+      "geolocation_lng": "-42.204321442716164",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50895253432748",
+      "geolocation_lng": "-41.925207131105175",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.54274755380911",
+      "geolocation_lng": "-41.97629272020682",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524599970664205",
+      "geolocation_lng": "-41.9340866903188",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.53030483213658",
+      "geolocation_lng": "-41.96063620889158",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.500302889522086",
+      "geolocation_lng": "-41.93050198936474",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.5135782628437",
+      "geolocation_lng": "-41.92322863912332",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64715999999993",
+      "geolocation_lng": "-42.39972999999998",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.510097312319992",
+      "geolocation_lng": "-41.950684076639874",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.727125932978677",
+      "geolocation_lng": "-42.65307548576356",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.525811895899746",
+      "geolocation_lng": "-41.93483682847369",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.503169127787203",
+      "geolocation_lng": "-41.92009323514865",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.49601247187611",
+      "geolocation_lng": "-41.92009316202946",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28891",
+      "geolocation_lat": "-22.515619500000007",
+      "geolocation_lng": "-41.983191",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28894",
+      "geolocation_lat": "-22.508631581904126",
+      "geolocation_lng": "-41.9454713346307",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.707068697886005",
+      "geolocation_lng": "-42.62756835325895",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50187070380392",
+      "geolocation_lng": "-41.938085235967215",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.708234352968407",
+      "geolocation_lng": "-42.62555736428166",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.532762376889902",
+      "geolocation_lng": "-41.97588460441901",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.49063590212661",
+      "geolocation_lng": "-41.90823208857685",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.519984001118644",
+      "geolocation_lng": "-41.93984565958189",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.50463128791233",
+      "geolocation_lng": "-41.93179317379369",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.716112059710504",
+      "geolocation_lng": "-42.683161482608114",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.529704882746294",
+      "geolocation_lng": "-41.95540495170154",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.509203018307424",
+      "geolocation_lng": "-41.93556951533218",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51401590315481",
+      "geolocation_lng": "-41.926570225244376",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.485730946647806",
+      "geolocation_lng": "-42.204105826251805",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.619377510788375",
+      "geolocation_lng": "-42.473320541944894",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.658474470704956",
+      "geolocation_lng": "-42.39384718733972",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70852191973239",
+      "geolocation_lng": "-42.613402563384916",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.565880300269395",
+      "geolocation_lng": "-41.98773104638206",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.515512944437468",
+      "geolocation_lng": "-41.94393547936601",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.709644085562275",
+      "geolocation_lng": "-42.614470114430944",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.493362003578582",
+      "geolocation_lng": "-41.91616840138589",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.713026707713237",
+      "geolocation_lng": "-42.63903027755661",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.706029107920347",
+      "geolocation_lng": "-42.630662873609566",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.52775328410057",
+      "geolocation_lng": "-41.942845056562376",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.705584553162264",
+      "geolocation_lng": "-42.611952074522335",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52419512219337",
+      "geolocation_lng": "-41.93910207197519",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.518767657727654",
+      "geolocation_lng": "-41.920685333757085",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.520986550411255",
+      "geolocation_lng": "-41.94667025175736",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.64739002048516",
+      "geolocation_lng": "-42.398389055724515",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.72069775776221",
+      "geolocation_lng": "-42.68005688874754",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51668113105697",
+      "geolocation_lng": "-41.92396971801751",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.49663919269804",
+      "geolocation_lng": "-41.92769532842644",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.531442507889043",
+      "geolocation_lng": "-41.95622617357004",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48310323905823",
+      "geolocation_lng": "-42.205262852701246",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.52806579457613",
+      "geolocation_lng": "-41.950977233758195",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.520727026869213",
+      "geolocation_lng": "-41.93447179840798",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71998372992762",
+      "geolocation_lng": "-42.631476241048915",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.5287097740462",
+      "geolocation_lng": "-41.96160149623775",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28810",
+      "geolocation_lat": "-22.781170222573213",
+      "geolocation_lng": "-42.52226479474495",
+      "geolocation_city": "boa esperanca",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.524130844999945",
+      "geolocation_lng": "-41.94060499999995",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.705977407258157",
+      "geolocation_lng": "-42.63074850651994",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.508624519841277",
+      "geolocation_lng": "-41.92834105991817",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28891",
+      "geolocation_lat": "-22.53280917787426",
+      "geolocation_lng": "-41.98406347141645",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.528478011459356",
+      "geolocation_lng": "-41.956080471691976",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.50951975247537",
+      "geolocation_lng": "-41.927787785501906",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712728874200636",
+      "geolocation_lng": "-42.63351662806084",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.500837295455348",
+      "geolocation_lng": "-41.92696365631466",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.70989683055266",
+      "geolocation_lng": "-42.624014468833245",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.712538901599856",
+      "geolocation_lng": "-42.637220850852344",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49999048772092",
+      "geolocation_lng": "-42.197440273611086",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.48838114684872",
+      "geolocation_lng": "-41.919986208680704",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49056058952479",
+      "geolocation_lng": "-42.198938770551884",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.502461416875924",
+      "geolocation_lng": "-41.93699067789725",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.647700430265964",
+      "geolocation_lng": "-42.40019254308177",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.63799528472226",
+      "geolocation_lng": "-42.47462598099179",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718671461320103",
+      "geolocation_lng": "-42.64193032331654",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.5243082575685",
+      "geolocation_lng": "-41.93805319895732",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.56801229739334",
+      "geolocation_lng": "-41.987326916135544",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.7091195",
+      "geolocation_lng": "-42.621871500000005",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.537771544815406",
+      "geolocation_lng": "-41.977674637356245",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.588702778254095",
+      "geolocation_lng": "-41.99102227668333",
+      "geolocation_city": "barra de s\u00e3o jo\u00e3o",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.518765483402593",
+      "geolocation_lng": "-41.93982711539267",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.52668198786144",
+      "geolocation_lng": "-41.94759343436836",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.647959863420567",
+      "geolocation_lng": "-42.394941875134805",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.483440681131327",
+      "geolocation_lng": "-42.20168301889912",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.71289603444705",
+      "geolocation_lng": "-42.63856510105086",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.72119813687636",
+      "geolocation_lng": "-42.641696897251094",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.718101849018062",
+      "geolocation_lng": "-42.64207595237309",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.509722418027106",
+      "geolocation_lng": "-41.9376414803799",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.510143",
+      "geolocation_lng": "-41.9184945",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.502414533455838",
+      "geolocation_lng": "-41.92097549543663",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48497421965353",
+      "geolocation_lng": "-42.20027725977247",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28899",
+      "geolocation_lat": "-22.484944647077995",
+      "geolocation_lng": "-41.90993789884096",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.513067984456583",
+      "geolocation_lng": "-41.919041648426266",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.48032273994321",
+      "geolocation_lng": "-42.19966686634526",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.49371533706829",
+      "geolocation_lng": "-42.199213695760214",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.478273967983462",
+      "geolocation_lng": "-42.1980705",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.479731530010046",
+      "geolocation_lng": "-42.20069609815476",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.482669089065347",
+      "geolocation_lng": "-42.19987802234165",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.719313796528663",
+      "geolocation_lng": "-42.64668468702811",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.527548534583843",
+      "geolocation_lng": "-41.951170673900464",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.515336592694826",
+      "geolocation_lng": "-41.91927415592635",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.707171927544984",
+      "geolocation_lng": "-42.64321821000099",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.486624836995198",
+      "geolocation_lng": "-42.20144369811338",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.500661899590146",
+      "geolocation_lng": "-42.197222952010634",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.494202047526766",
+      "geolocation_lng": "-42.20192125615702",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.538854489096515",
+      "geolocation_lng": "-41.9815680328508",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.51139493380501",
+      "geolocation_lng": "-41.93273315592889",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28893",
+      "geolocation_lat": "-22.522642705538896",
+      "geolocation_lng": "-41.94407344821778",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.511893140281636",
+      "geolocation_lng": "-41.92450196060256",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28897",
+      "geolocation_lat": "-22.49535735050227",
+      "geolocation_lng": "-41.917926216054006",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.534107139900293",
+      "geolocation_lng": "-41.97489499194513",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.58480910133903",
+      "geolocation_lng": "-41.98956355201954",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.479285325699202",
+      "geolocation_lng": "-42.21026205530532",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.49976009228653",
+      "geolocation_lng": "-41.92787904173819",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28896",
+      "geolocation_lat": "-22.497965316897734",
+      "geolocation_lng": "-41.93224274313373",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28890",
+      "geolocation_lat": "-22.541037796604645",
+      "geolocation_lng": "-41.98610315637913",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.650721230009747",
+      "geolocation_lng": "-42.39921703029863",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28895",
+      "geolocation_lat": "-22.51740974382135",
+      "geolocation_lng": "-41.926379229133474",
+      "geolocation_city": "rio das ostras",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.708211678324304",
+      "geolocation_lng": "-42.627203397008536",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28880",
+      "geolocation_lat": "-22.59094680032834",
+      "geolocation_lng": "-41.98964726309984",
+      "geolocation_city": "barra de sao joao",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28800",
+      "geolocation_lat": "-22.711490531103966",
+      "geolocation_lng": "-42.60264265389345",
+      "geolocation_city": "rio bonito",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28860",
+      "geolocation_lat": "-22.478582183795552",
+      "geolocation_lng": "-42.21130262627376",
+      "geolocation_city": "casimiro de abreu",
+      "geolocation_state": "RJ"
+    },
+    {
+      "geolocation_zip_code_prefix": "28820",
+      "geolocation_lat": "-22.648505324883615",
+      "geolocation_lng": "-42.392375673773074",
+      "geolocation_city": "silva jardim",
+      "geolocation_state": "RJ"
+    }
+  ]
+}

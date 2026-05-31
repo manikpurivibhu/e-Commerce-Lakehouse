@@ -1,0 +1,5817 @@
+{
+  "endpoint": "geolocation",
+  "page": 932,
+  "record_count": 830,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288895830140238",
+      "geolocation_lng": "-50.58519143880201",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286233118789312",
+      "geolocation_lng": "-50.578173801690816",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.782897618214946",
+      "geolocation_lng": "-51.02253025290611",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.959225154831504",
+      "geolocation_lng": "-50.41412786841548",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89501",
+      "geolocation_lat": "-26.790840005264325",
+      "geolocation_lng": "-51.00046871945912",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.023555448617177",
+      "geolocation_lng": "-50.92509781696633",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.008724997327622",
+      "geolocation_lng": "-51.15836026857292",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01003991587407",
+      "geolocation_lng": "-51.15099496902581",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.990863472800505",
+      "geolocation_lng": "-51.17145388474117",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284396002019943",
+      "geolocation_lng": "-50.58020344843726",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00623873859781",
+      "geolocation_lng": "-51.14784078952042",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29456639523337",
+      "geolocation_lng": "-50.56957634416291",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00937121720026",
+      "geolocation_lng": "-51.146901242977236",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.767918016606743",
+      "geolocation_lng": "-51.02102225575923",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.909361026947956",
+      "geolocation_lng": "-51.40942582490305",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.776024311344322",
+      "geolocation_lng": "-51.01269479408814",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.78881873974052",
+      "geolocation_lng": "-51.02059376410528",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02404098727512",
+      "geolocation_lng": "-50.92408110737793",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.044986843058414",
+      "geolocation_lng": "-50.93301233138832",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006037476021756",
+      "geolocation_lng": "-51.14057193432675",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.78154282489635",
+      "geolocation_lng": "-51.00146812064053",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.958988768393795",
+      "geolocation_lng": "-50.41688569922278",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.003921636050073",
+      "geolocation_lng": "-51.1202576475956",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.020620754174427",
+      "geolocation_lng": "-50.92889663521212",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28288480604933",
+      "geolocation_lng": "-50.57991871634688",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.298458104362588",
+      "geolocation_lng": "-50.57632217485142",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.009442252114916",
+      "geolocation_lng": "-51.14827560097194",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775177792444865",
+      "geolocation_lng": "-51.01159196054031",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00691567152367",
+      "geolocation_lng": "-51.14584761933628",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01417428585824",
+      "geolocation_lng": "-51.13833064585687",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288482699694157",
+      "geolocation_lng": "-50.56691600652088",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.92450396898141",
+      "geolocation_lng": "-51.33746624348698",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0098466328378",
+      "geolocation_lng": "-51.14923079724746",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.784939659733475",
+      "geolocation_lng": "-51.01058853180676",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.90455621096463",
+      "geolocation_lng": "-51.40661063552412",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.960003133955908",
+      "geolocation_lng": "-50.4235962170544",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.032542061146895",
+      "geolocation_lng": "-50.91149040554672",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.277407065665525",
+      "geolocation_lng": "-50.579152499470204",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.313537211982975",
+      "geolocation_lng": "-50.577430446740905",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.773379456159276",
+      "geolocation_lng": "-51.012002930647114",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006169275648567",
+      "geolocation_lng": "-51.15863100972878",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.287702129897816",
+      "geolocation_lng": "-50.58178190077329",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286720616711847",
+      "geolocation_lng": "-50.580220514859406",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.300953253749277",
+      "geolocation_lng": "-50.57534047957455",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.904497982902793",
+      "geolocation_lng": "-51.40915291638699",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.932721198308727",
+      "geolocation_lng": "-50.68785736920887",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.932013330604622",
+      "geolocation_lng": "-50.689999645628966",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002979732681",
+      "geolocation_lng": "-51.13121564314786",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.78129714218279",
+      "geolocation_lng": "-51.0298349315355",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.025536875144052",
+      "geolocation_lng": "-50.92320497415276",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.277900795169952",
+      "geolocation_lng": "-50.58403523757863",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.027969218229718",
+      "geolocation_lng": "-50.91195141717591",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.27340251482379",
+      "geolocation_lng": "-50.593523061512045",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.079638955143672",
+      "geolocation_lng": "-50.89372476355677",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00628497008214",
+      "geolocation_lng": "-51.13885661015517",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.616495799779656",
+      "geolocation_lng": "-50.673584720312626",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.283632483415893",
+      "geolocation_lng": "-50.57773835150783",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.7794957300992",
+      "geolocation_lng": "-51.00575561751817",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010643559640766",
+      "geolocation_lng": "-51.147734112387745",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292669648623708",
+      "geolocation_lng": "-50.572659064804675",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.000459747983882",
+      "geolocation_lng": "-51.15584875771581",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.011134305459155",
+      "geolocation_lng": "-51.14124382269486",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028790283048423",
+      "geolocation_lng": "-50.909267348864134",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024901776869914",
+      "geolocation_lng": "-50.91121952693287",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024866540432914",
+      "geolocation_lng": "-50.9071829356025",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.995303505482916",
+      "geolocation_lng": "-51.151492676993826",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.902071479816044",
+      "geolocation_lng": "-51.40362688536876",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.293460646351946",
+      "geolocation_lng": "-50.569141912529226",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.965635754791244",
+      "geolocation_lng": "-50.42139834945975",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.61679791921419",
+      "geolocation_lng": "-50.67381984625105",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77617096926307",
+      "geolocation_lng": "-51.001502557187",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.287617557591318",
+      "geolocation_lng": "-50.587110471550574",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00386076913115",
+      "geolocation_lng": "-51.13470352104088",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.789186325832837",
+      "geolocation_lng": "-50.98772708652972",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.285946742166264",
+      "geolocation_lng": "-50.57131805912052",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.77989437666477",
+      "geolocation_lng": "-50.98432106563387",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005252199632796",
+      "geolocation_lng": "-51.146528047548784",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022419388092477",
+      "geolocation_lng": "-50.917517805953764",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.001436359146304",
+      "geolocation_lng": "-51.1596294208786",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022614478944764",
+      "geolocation_lng": "-50.93253334925495",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89530",
+      "geolocation_lat": "-27.17566510161734",
+      "geolocation_lng": "-50.808372368226955",
+      "geolocation_city": "frei rogerio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89555",
+      "geolocation_lat": "-26.93998450514357",
+      "geolocation_lng": "-51.11094481666518",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.756699276047627",
+      "geolocation_lng": "-51.020108375790215",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.779379343066047",
+      "geolocation_lng": "-51.03216211505243",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.933162336274886",
+      "geolocation_lng": "-50.6950330025165",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.780158049035855",
+      "geolocation_lng": "-50.977303144310525",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.777514801312023",
+      "geolocation_lng": "-50.99834044801957",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002213065828943",
+      "geolocation_lng": "-51.16499408378485",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.794216632986124",
+      "geolocation_lng": "-50.98654284496378",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.009708992578954",
+      "geolocation_lng": "-51.14921197114259",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.786074156213456",
+      "geolocation_lng": "-51.01149875987156",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.001355709925633",
+      "geolocation_lng": "-51.15980165563819",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.007056102691884",
+      "geolocation_lng": "-51.14605445201442",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.293501863656626",
+      "geolocation_lng": "-50.57621107215031",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.986469312278405",
+      "geolocation_lng": "-51.17352236173314",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.26421524196878",
+      "geolocation_lng": "-50.44008905793708",
+      "geolocation_city": "s\u00e3o crist\u00f3v\u00e3o do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78105341436655",
+      "geolocation_lng": "-51.017270054455636",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.281665951199564",
+      "geolocation_lng": "-50.57735533454784",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.03107893669801",
+      "geolocation_lng": "-50.902957638428894",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.05334521959247",
+      "geolocation_lng": "-50.939246310504465",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.91218837652376",
+      "geolocation_lng": "-51.40223999123787",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.277463999999945",
+      "geolocation_lng": "-50.357901499999954",
+      "geolocation_city": "s\u00e3o crist\u00f3v\u00e3o do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.027124581798635",
+      "geolocation_lng": "-50.920528100845864",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77544273232542",
+      "geolocation_lng": "-51.015659798616525",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99134305633376",
+      "geolocation_lng": "-51.18032039111931",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.3001329361592",
+      "geolocation_lng": "-50.57297049277707",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022821374760436",
+      "geolocation_lng": "-50.93511952116575",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.774312617431892",
+      "geolocation_lng": "-51.00369166826234",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028671154834715",
+      "geolocation_lng": "-50.91877895848927",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290635166253082",
+      "geolocation_lng": "-50.58467176923068",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.965961542352165",
+      "geolocation_lng": "-50.421137157708316",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.774851354596795",
+      "geolocation_lng": "-51.01024517214314",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.911913773119277",
+      "geolocation_lng": "-51.40324855135073",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78881873974052",
+      "geolocation_lng": "-51.02059376410528",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.2993725655663",
+      "geolocation_lng": "-50.56800714612401",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006547710388354",
+      "geolocation_lng": "-51.153724292453994",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.7699043621429",
+      "geolocation_lng": "-51.037671908282064",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.008505914749332",
+      "geolocation_lng": "-51.181972160116885",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78178689737261",
+      "geolocation_lng": "-51.006019865713846",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024087647871422",
+      "geolocation_lng": "-50.9160706911784",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89518",
+      "geolocation_lat": "-26.855912252440515",
+      "geolocation_lng": "-51.37545811192968",
+      "geolocation_city": "macieira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775343325509677",
+      "geolocation_lng": "-51.01273344848493",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02158269544572",
+      "geolocation_lng": "-50.93346364606692",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00299880838403",
+      "geolocation_lng": "-51.146570534930575",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01960695088151",
+      "geolocation_lng": "-51.147876007105175",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.988573591127075",
+      "geolocation_lng": "-51.17575395130048",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.020412720119968",
+      "geolocation_lng": "-50.924398562904194",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78044722542858",
+      "geolocation_lng": "-51.02309643838088",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.991958463226535",
+      "geolocation_lng": "-51.17576255178297",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.789846833135265",
+      "geolocation_lng": "-51.00294334708203",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.97384006959626",
+      "geolocation_lng": "-50.394797224510036",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.06011160736301",
+      "geolocation_lng": "-50.93790670886551",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.283945908720575",
+      "geolocation_lng": "-50.58765285403206",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.02669465176296",
+      "geolocation_lng": "-51.15748983496909",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77038504788657",
+      "geolocation_lng": "-51.030228030323656",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.93058854042998",
+      "geolocation_lng": "-51.33424046449185",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004347990495436",
+      "geolocation_lng": "-51.15666019156357",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.929905500954664",
+      "geolocation_lng": "-51.33213243445363",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28912264224707",
+      "geolocation_lng": "-50.57682998211084",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.283631196779965",
+      "geolocation_lng": "-50.57375637829648",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.76722311257226",
+      "geolocation_lng": "-51.01214678758957",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.786283880083086",
+      "geolocation_lng": "-51.00510017871851",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.279499649841952",
+      "geolocation_lng": "-50.58855792898932",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.018332744579375",
+      "geolocation_lng": "-51.14861752267179",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89507",
+      "geolocation_lat": "-26.771838952821486",
+      "geolocation_lng": "-51.004207212932414",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28261815736628",
+      "geolocation_lng": "-50.57481412003008",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89558",
+      "geolocation_lat": "-27.004700559781874",
+      "geolocation_lng": "-51.24596434035446",
+      "geolocation_city": "iomere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290175841796998",
+      "geolocation_lng": "-50.56834675506377",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.003368445869842",
+      "geolocation_lng": "-51.147234995844435",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.276539319654038",
+      "geolocation_lng": "-50.5867043416393",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.782967144564402",
+      "geolocation_lng": "-50.96424229587832",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28737748043739",
+      "geolocation_lng": "-50.5798994536614",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775563470662995",
+      "geolocation_lng": "-51.0152212648803",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.902119458349993",
+      "geolocation_lng": "-51.40707964483636",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.758245522566224",
+      "geolocation_lng": "-51.02058909305751",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77935197210515",
+      "geolocation_lng": "-51.009672326642075",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02174965510445",
+      "geolocation_lng": "-50.93289807022297",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.895722022264835",
+      "geolocation_lng": "-51.07447637486612",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.0465885",
+      "geolocation_lng": "-50.93481824999999",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.777704311636352",
+      "geolocation_lng": "-51.01454046406353",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004113496842745",
+      "geolocation_lng": "-51.14971460483794",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.30724244971464",
+      "geolocation_lng": "-50.56471207731472",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.908389253057127",
+      "geolocation_lng": "-51.39920101542821",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.300807892492994",
+      "geolocation_lng": "-50.56858835382364",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.026789506902798",
+      "geolocation_lng": "-50.9219903140984",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.935152129524383",
+      "geolocation_lng": "-50.69464386681635",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.776599469179168",
+      "geolocation_lng": "-50.97757518326641",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.996825331068983",
+      "geolocation_lng": "-51.1531004268465",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.282325108712573",
+      "geolocation_lng": "-50.59065713294446",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.026425517338332",
+      "geolocation_lng": "-50.92237940639146",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01862869224678",
+      "geolocation_lng": "-51.14672781848988",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.781360030284333",
+      "geolocation_lng": "-51.01667483356641",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.04621394864185",
+      "geolocation_lng": "-51.232221216758525",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.615935983636398",
+      "geolocation_lng": "-50.67627320363476",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78798130550693",
+      "geolocation_lng": "-51.01442270000915",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.322530634094843",
+      "geolocation_lng": "-50.57487338109188",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.612795951752513",
+      "geolocation_lng": "-50.675646670584875",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.031190864777777",
+      "geolocation_lng": "-50.91546182775483",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.971308",
+      "geolocation_lng": "-50.40530100000001",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28650763000516",
+      "geolocation_lng": "-50.58439553526262",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.046112098615627",
+      "geolocation_lng": "-51.23249399387392",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.766162315457546",
+      "geolocation_lng": "-51.016953208567436",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.907627244782248",
+      "geolocation_lng": "-51.40242036065185",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.925469443062955",
+      "geolocation_lng": "-50.67539684362236",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28530494477461",
+      "geolocation_lng": "-50.578678774510806",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.78125539885327",
+      "geolocation_lng": "-50.99351779256287",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.790487934327906",
+      "geolocation_lng": "-51.02557269718576",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02113271831907",
+      "geolocation_lng": "-50.91538832097958",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.618123405418004",
+      "geolocation_lng": "-50.673103743544125",
+      "geolocation_city": "timb\u00f3 grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.782024274177285",
+      "geolocation_lng": "-51.028093911475715",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89558",
+      "geolocation_lat": "-27.000118275623787",
+      "geolocation_lng": "-51.245860145777314",
+      "geolocation_city": "iomer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.906234253876466",
+      "geolocation_lng": "-51.40327629171605",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.893256106987934",
+      "geolocation_lng": "-51.07431387262103",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77934774025616",
+      "geolocation_lng": "-51.004931138449024",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778367858074738",
+      "geolocation_lng": "-51.021597714125036",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.772718397999924",
+      "geolocation_lng": "-51.024322819797845",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.293564792207174",
+      "geolocation_lng": "-50.571344850361605",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02292545641216",
+      "geolocation_lng": "-50.926093835498065",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005906104971345",
+      "geolocation_lng": "-51.15358953959706",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.905824743001563",
+      "geolocation_lng": "-51.40712428329254",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.298419946707853",
+      "geolocation_lng": "-50.57637079961335",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00421588250963",
+      "geolocation_lng": "-51.14915869956664",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028315873013124",
+      "geolocation_lng": "-50.91829371384003",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.014163497919288",
+      "geolocation_lng": "-51.14098020340255",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01278556426734",
+      "geolocation_lng": "-51.15359155658722",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.008835413225743",
+      "geolocation_lng": "-51.16329006090464",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.003744817356555",
+      "geolocation_lng": "-51.14647954119859",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00615719173315",
+      "geolocation_lng": "-51.14931630826686",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.784229974314968",
+      "geolocation_lng": "-51.011145273669214",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00569659807909",
+      "geolocation_lng": "-51.15298395330534",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.994005610107088",
+      "geolocation_lng": "-51.18270635261324",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006894000000003",
+      "geolocation_lng": "-51.07005450000001",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.02822931256332",
+      "geolocation_lng": "-51.147492795657854",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00727698872605",
+      "geolocation_lng": "-51.13905330140632",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00723881261973",
+      "geolocation_lng": "-51.13962715139319",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005913",
+      "geolocation_lng": "-51.141364142482495",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29424970967748",
+      "geolocation_lng": "-50.585260180131534",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77835843759107",
+      "geolocation_lng": "-51.018269713785216",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89535",
+      "geolocation_lat": "-27.16482234814201",
+      "geolocation_lng": "-50.467702847783684",
+      "geolocation_city": "ponte alta do norte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.773946311196678",
+      "geolocation_lng": "-51.00732094968083",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.294494311414343",
+      "geolocation_lng": "-50.56759642798197",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.767873454805546",
+      "geolocation_lng": "-51.015418525727036",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.932171003271698",
+      "geolocation_lng": "-50.69152744438112",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.791952992168024",
+      "geolocation_lng": "-51.0141969763451",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.989400999999944",
+      "geolocation_lng": "-51.121600999999956",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.274876323619367",
+      "geolocation_lng": "-50.58729562101101",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.302873290322516",
+      "geolocation_lng": "-50.57426307132554",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.785226565406802",
+      "geolocation_lng": "-51.03048583202139",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.764012592737703",
+      "geolocation_lng": "-51.01503385616785",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89530",
+      "geolocation_lat": "-27.174724673186063",
+      "geolocation_lng": "-50.80620482468309",
+      "geolocation_city": "frei rogerio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.003251283848517",
+      "geolocation_lng": "-51.15714535644316",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.928804150170564",
+      "geolocation_lng": "-51.33051982309535",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.023036176820433",
+      "geolocation_lng": "-51.15087636295904",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96869794540445",
+      "geolocation_lng": "-50.41858846364316",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.000565161614826",
+      "geolocation_lng": "-51.15603728594037",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.997487630608052",
+      "geolocation_lng": "-51.144828795521796",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77252260455707",
+      "geolocation_lng": "-51.028566088176326",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.007594807377387",
+      "geolocation_lng": "-51.145768192622604",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.78709810722361",
+      "geolocation_lng": "-51.03064648013428",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.058212989304604",
+      "geolocation_lng": "-50.936829526260965",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.93056388354703",
+      "geolocation_lng": "-50.68980423949799",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.894819068648175",
+      "geolocation_lng": "-51.077445380905296",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0139368962667",
+      "geolocation_lng": "-51.136891388103514",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.027760162508425",
+      "geolocation_lng": "-50.907479665669",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002885075130845",
+      "geolocation_lng": "-51.160873409189875",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.75702981810188",
+      "geolocation_lng": "-51.01924682341603",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00558311699152",
+      "geolocation_lng": "-51.154173355428725",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.965569590398502",
+      "geolocation_lng": "-50.416337528674504",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28690317917429",
+      "geolocation_lng": "-50.57172502931216",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291904177073125",
+      "geolocation_lng": "-50.5733884993075",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0061367382651",
+      "geolocation_lng": "-51.15083798163431",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286378616711843",
+      "geolocation_lng": "-50.5803690148594",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29172474271452",
+      "geolocation_lng": "-50.58660176741302",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.989977498254785",
+      "geolocation_lng": "-51.18895450174521",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.294361543712853",
+      "geolocation_lng": "-50.58093490521668",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.768068957704376",
+      "geolocation_lng": "-51.03655925590263",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.906827891566714",
+      "geolocation_lng": "-51.40827644802274",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.786019894169616",
+      "geolocation_lng": "-50.99323752201239",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.012856543738074",
+      "geolocation_lng": "-51.14590199999999",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.283032492642405",
+      "geolocation_lng": "-50.58083644517863",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00296082032688",
+      "geolocation_lng": "-51.15439695397785",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.296524116848992",
+      "geolocation_lng": "-50.582803157391275",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.01086834899455",
+      "geolocation_lng": "-50.950001019091566",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.997938414830962",
+      "geolocation_lng": "-51.15331434624265",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.293460270433894",
+      "geolocation_lng": "-50.57688598000186",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.012012834502187",
+      "geolocation_lng": "-51.14561091265172",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.929079525514297",
+      "geolocation_lng": "-51.32775420137115",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.957952784731404",
+      "geolocation_lng": "-50.417037649633876",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.900918222193987",
+      "geolocation_lng": "-51.406435452481475",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.959418696038576",
+      "geolocation_lng": "-50.41651232578808",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.777212280707243",
+      "geolocation_lng": "-51.02352591397511",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.991927581630026",
+      "geolocation_lng": "-51.15753981967313",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.033488308756702",
+      "geolocation_lng": "-50.931328328322536",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778395380744268",
+      "geolocation_lng": "-51.010682054188244",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.92928735491813",
+      "geolocation_lng": "-51.33544039939242",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02570552947787",
+      "geolocation_lng": "-50.9230858728964",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00618063568381",
+      "geolocation_lng": "-51.15232950982511",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.3006670697534",
+      "geolocation_lng": "-50.567563994395535",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.294823827834836",
+      "geolocation_lng": "-50.58451089901986",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.786385974384245",
+      "geolocation_lng": "-51.01068885472473",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.983899818388483",
+      "geolocation_lng": "-51.18054140093918",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.274502081112914",
+      "geolocation_lng": "-50.584625668684005",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.015544568547426",
+      "geolocation_lng": "-51.15578142528947",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778829714650048",
+      "geolocation_lng": "-51.00552085706999",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.775807010087142",
+      "geolocation_lng": "-51.03344177325795",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010525108699078",
+      "geolocation_lng": "-51.15235421739818",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29071088510582",
+      "geolocation_lng": "-50.56969584277795",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29532436525475",
+      "geolocation_lng": "-50.577250682497464",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.257609241086303",
+      "geolocation_lng": "-50.44730696659272",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.931424948147537",
+      "geolocation_lng": "-50.6905381640232",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.018002044583074",
+      "geolocation_lng": "-51.14675074325001",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89558",
+      "geolocation_lat": "-27.000083623832147",
+      "geolocation_lng": "-51.2380906326012",
+      "geolocation_city": "iomere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.61882943860568",
+      "geolocation_lng": "-50.672550263449295",
+      "geolocation_city": "timb\u00f3 grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77353332905386",
+      "geolocation_lng": "-51.0165944945318",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.929524325791835",
+      "geolocation_lng": "-50.68792343227738",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.984299650719418",
+      "geolocation_lng": "-51.18011100000001",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29805610130417",
+      "geolocation_lng": "-50.580680228143564",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291563302949974",
+      "geolocation_lng": "-50.58863470514542",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.78776768155433",
+      "geolocation_lng": "-50.99942231930817",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.98546592928758",
+      "geolocation_lng": "-51.177063286187995",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78428167409159",
+      "geolocation_lng": "-51.02525909835397",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.776545941249275",
+      "geolocation_lng": "-51.009075591635984",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.9976026901818",
+      "geolocation_lng": "-51.13043631923908",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.000301791261553",
+      "geolocation_lng": "-51.16741080411297",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.287789112412675",
+      "geolocation_lng": "-50.57745919069178",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.047081303622125",
+      "geolocation_lng": "-50.92984993300288",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.031396047102053",
+      "geolocation_lng": "-50.91371590073873",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.78894025639637",
+      "geolocation_lng": "-50.977779097133975",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284007363033048",
+      "geolocation_lng": "-50.5850021132494",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.773011543840717",
+      "geolocation_lng": "-51.01114206935288",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89507",
+      "geolocation_lat": "-26.775895199028273",
+      "geolocation_lng": "-51.00071124486737",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00966438907724",
+      "geolocation_lng": "-51.129352825828455",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28442575513571",
+      "geolocation_lng": "-50.590562114666106",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.766587002093196",
+      "geolocation_lng": "-51.02010017831752",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.776385997989244",
+      "geolocation_lng": "-51.00651048225779",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.776606406894114",
+      "geolocation_lng": "-50.98152552801471",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.796496365687524",
+      "geolocation_lng": "-50.99185186801529",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028979999999933",
+      "geolocation_lng": "-50.910109999999975",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02673462492961",
+      "geolocation_lng": "-50.92092091976821",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004841185459547",
+      "geolocation_lng": "-51.15048561217141",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292999132763935",
+      "geolocation_lng": "-50.57501863076769",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.772616740585676",
+      "geolocation_lng": "-51.02454030637441",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024347816810934",
+      "geolocation_lng": "-50.92490533535558",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.017637963113387",
+      "geolocation_lng": "-51.14509342050592",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.998418931668283",
+      "geolocation_lng": "-51.18574995572979",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292750753534566",
+      "geolocation_lng": "-50.58100962906109",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.987172814468277",
+      "geolocation_lng": "-51.17351853835168",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022527968394368",
+      "geolocation_lng": "-50.92963918995257",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.0269323230427",
+      "geolocation_lng": "-50.92055111378081",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006074999999996",
+      "geolocation_lng": "-51.15871815783743",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.788555201885302",
+      "geolocation_lng": "-51.00235501047056",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.92398467759565",
+      "geolocation_lng": "-51.33770204644784",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.043814746733762",
+      "geolocation_lng": "-51.22972077824859",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.303902213716846",
+      "geolocation_lng": "-50.572942035662784",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005848808369088",
+      "geolocation_lng": "-51.14350469163091",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.778663253059733",
+      "geolocation_lng": "-51.0327104300645",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.962885162573347",
+      "geolocation_lng": "-50.41591640717236",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963673306112383",
+      "geolocation_lng": "-50.41624579579355",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89535",
+      "geolocation_lat": "-27.16598809156325",
+      "geolocation_lng": "-50.468823279622356",
+      "geolocation_city": "ponte alta do norte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.884946999999947",
+      "geolocation_lng": "-50.992482499999966",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77832592945359",
+      "geolocation_lng": "-51.00931676344845",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.78540704804531",
+      "geolocation_lng": "-51.02688993224113",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.034043735303452",
+      "geolocation_lng": "-50.93109734798604",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.98764758085105",
+      "geolocation_lng": "-51.17520504470628",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.277463999999945",
+      "geolocation_lng": "-50.357901499999954",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00315946727484",
+      "geolocation_lng": "-51.154902412371435",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.030538516299544",
+      "geolocation_lng": "-50.90434478272656",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.294586648623714",
+      "geolocation_lng": "-50.56943714862371",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02114244067789",
+      "geolocation_lng": "-50.91751953648668",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002242901710378",
+      "geolocation_lng": "-51.157511576648204",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.047996999999995",
+      "geolocation_lng": "-51.238649249999995",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.7950455115526",
+      "geolocation_lng": "-50.98513791708994",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.930968284753284",
+      "geolocation_lng": "-51.336437746323305",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89501",
+      "geolocation_lat": "-26.797980912675126",
+      "geolocation_lng": "-51.00125229448751",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284736341584868",
+      "geolocation_lng": "-50.58121894282827",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004911728015095",
+      "geolocation_lng": "-51.142332572140035",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028152544385073",
+      "geolocation_lng": "-50.910734539204576",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02992046101214",
+      "geolocation_lng": "-50.91809004759934",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.983857362417172",
+      "geolocation_lng": "-51.16366400910604",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.773919189371036",
+      "geolocation_lng": "-51.01030729461009",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.764375494190663",
+      "geolocation_lng": "-51.01920549990963",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.04795133788246",
+      "geolocation_lng": "-51.15789251364737",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288792623870187",
+      "geolocation_lng": "-50.57439866201993",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.034597865599306",
+      "geolocation_lng": "-50.91161772474367",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.793397891095935",
+      "geolocation_lng": "-50.984335335302006",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.9594146409995",
+      "geolocation_lng": "-50.423912130672534",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.956358543198295",
+      "geolocation_lng": "-50.42271954032262",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00365671084282",
+      "geolocation_lng": "-51.13864960844354",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.279488259834686",
+      "geolocation_lng": "-50.57774286719328",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.777571369798487",
+      "geolocation_lng": "-51.021191280352745",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.789993778180026",
+      "geolocation_lng": "-51.01073731773615",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.934269172953286",
+      "geolocation_lng": "-50.694008773500734",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.790058921515993",
+      "geolocation_lng": "-51.021068650787164",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.782793817538153",
+      "geolocation_lng": "-51.0187761559096",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024461930350594",
+      "geolocation_lng": "-50.9160917924851",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28460210713255",
+      "geolocation_lng": "-50.578033028449426",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.95864036302813",
+      "geolocation_lng": "-50.42246223592762",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89558",
+      "geolocation_lat": "-27.002351084079194",
+      "geolocation_lng": "-51.23863657693046",
+      "geolocation_city": "iomer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.043177585108815",
+      "geolocation_lng": "-51.228797931049925",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.790086869740815",
+      "geolocation_lng": "-50.98563902242565",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.961919241159087",
+      "geolocation_lng": "-50.42188589315642",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.020021144724357",
+      "geolocation_lng": "-50.92949993082358",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99982521795069",
+      "geolocation_lng": "-51.172130722456494",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.767261717796778",
+      "geolocation_lng": "-51.01611576476543",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.032662520393995",
+      "geolocation_lng": "-50.93261635072147",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.926152067354128",
+      "geolocation_lng": "-50.67621980937524",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.009093951121113",
+      "geolocation_lng": "-51.15087295637969",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778358345275425",
+      "geolocation_lng": "-51.01827578834182",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29407019924208",
+      "geolocation_lng": "-50.578626644345924",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005764741655202",
+      "geolocation_lng": "-51.14412593292677",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284733290899442",
+      "geolocation_lng": "-50.58130206743042",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77667883678898",
+      "geolocation_lng": "-51.006538789739515",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.776065742450076",
+      "geolocation_lng": "-51.022924937927634",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99928016246179",
+      "geolocation_lng": "-51.174538998181305",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89501",
+      "geolocation_lat": "-26.799257698818753",
+      "geolocation_lng": "-51.001200233815666",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.2834752940565",
+      "geolocation_lng": "-50.574521664449975",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.90653288906994",
+      "geolocation_lng": "-51.404760803112396",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.771030763968586",
+      "geolocation_lng": "-51.01484039935486",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.045293058332295",
+      "geolocation_lng": "-51.23088796338272",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.89623748709798",
+      "geolocation_lng": "-51.0745990731442",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.055795383702687",
+      "geolocation_lng": "-50.93475533078164",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02086448355613",
+      "geolocation_lng": "-50.92897588245588",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.9043726743549",
+      "geolocation_lng": "-51.40959789828445",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02885520463237",
+      "geolocation_lng": "-50.918284204632364",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291151373564634",
+      "geolocation_lng": "-50.572248364014",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.301720662502174",
+      "geolocation_lng": "-50.57749241035259",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284603768283745",
+      "geolocation_lng": "-50.56776310222732",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00872269008423",
+      "geolocation_lng": "-51.14389593648087",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004001533951005",
+      "geolocation_lng": "-51.144697547838675",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.90662704178319",
+      "geolocation_lng": "-51.40629379293362",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.967835466749445",
+      "geolocation_lng": "-50.41930500693583",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.790945762342634",
+      "geolocation_lng": "-51.0102491283316",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.91155030700669",
+      "geolocation_lng": "-51.404175099527095",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.279744191788307",
+      "geolocation_lng": "-50.583318762017335",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.89380450509434",
+      "geolocation_lng": "-51.070730566430385",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00969698327633",
+      "geolocation_lng": "-51.148705464932725",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775869737578248",
+      "geolocation_lng": "-51.01423241792421",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286439479600666",
+      "geolocation_lng": "-50.57806563405277",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.764284630749916",
+      "geolocation_lng": "-51.01681883415123",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.018870649352486",
+      "geolocation_lng": "-50.92909800801104",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.967835466749445",
+      "geolocation_lng": "-50.41930500693583",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.001741343537248",
+      "geolocation_lng": "-51.15802049999999",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.882363999999946",
+      "geolocation_lng": "-50.991591499999956",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.931945900052597",
+      "geolocation_lng": "-50.69755553064696",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.929524325791835",
+      "geolocation_lng": "-50.68792343227738",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77534680157704",
+      "geolocation_lng": "-51.00864021553609",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.929998692812468",
+      "geolocation_lng": "-50.69479066657325",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.025806722078165",
+      "geolocation_lng": "-50.923014412142585",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010525918418256",
+      "geolocation_lng": "-51.16185387695756",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00224769636929",
+      "geolocation_lng": "-51.14587152503798",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0061105182959",
+      "geolocation_lng": "-51.151650401420085",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.012782998830584",
+      "geolocation_lng": "-51.142300227966004",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290860226661273",
+      "geolocation_lng": "-50.577500175471116",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.019909707126548",
+      "geolocation_lng": "-51.15751812740805",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.965104213820027",
+      "geolocation_lng": "-50.41182605539142",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.01663647745011",
+      "geolocation_lng": "-50.91653816689074",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006372764703805",
+      "geolocation_lng": "-51.13901810101949",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77947618229886",
+      "geolocation_lng": "-50.991807404977344",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29631224868713",
+      "geolocation_lng": "-50.57260172635457",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286905818968325",
+      "geolocation_lng": "-50.57908692854881",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89558",
+      "geolocation_lat": "-27.00115482964266",
+      "geolocation_lng": "-51.23599891884752",
+      "geolocation_city": "iomere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.304803",
+      "geolocation_lng": "-50.57287999567531",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00412692753716",
+      "geolocation_lng": "-51.150099615716535",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.764562596164716",
+      "geolocation_lng": "-51.0195960043795",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.757726205961458",
+      "geolocation_lng": "-51.02185636347821",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778400824331914",
+      "geolocation_lng": "-51.018141271329604",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.300816425708014",
+      "geolocation_lng": "-50.568521582905475",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.518402793683514",
+      "geolocation_lng": "-50.801730068862604",
+      "geolocation_city": "timb\u00f3 grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.934172135561493",
+      "geolocation_lng": "-50.69273963634367",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.014697956665245",
+      "geolocation_lng": "-51.14016133840981",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286059561486457",
+      "geolocation_lng": "-50.577191826677776",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77221354630505",
+      "geolocation_lng": "-51.01656682217991",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.780549929410903",
+      "geolocation_lng": "-51.02319601586613",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01412125668184",
+      "geolocation_lng": "-51.154552848359074",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.289198624207504",
+      "geolocation_lng": "-50.582189521732495",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.780623080926702",
+      "geolocation_lng": "-51.01145581047681",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.296704906197647",
+      "geolocation_lng": "-50.57831793063636",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.772194109950366",
+      "geolocation_lng": "-51.03595009837469",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.995869019415732",
+      "geolocation_lng": "-51.17538657504889",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02087165186876",
+      "geolocation_lng": "-50.92605713901795",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.90242410622036",
+      "geolocation_lng": "-51.07536679798579",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.767370019483195",
+      "geolocation_lng": "-51.023592581878596",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002400089547045",
+      "geolocation_lng": "-51.068487517710544",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77903077988836",
+      "geolocation_lng": "-51.01111420039789",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.05997017223577",
+      "geolocation_lng": "-50.93861280294235",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.787057348379626",
+      "geolocation_lng": "-51.007835131088314",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.906110475068722",
+      "geolocation_lng": "-51.40637065062832",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.98666116675104",
+      "geolocation_lng": "-51.180985092237414",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.776627048653534",
+      "geolocation_lng": "-50.97769760130864",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.90558559035453",
+      "geolocation_lng": "-51.40330955636526",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00602880826685",
+      "geolocation_lng": "-51.148960682249275",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.765739473451557",
+      "geolocation_lng": "-51.01785656032888",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28392251762937",
+      "geolocation_lng": "-50.574242556754605",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.774130732416918",
+      "geolocation_lng": "-51.01500635650808",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.985772180161383",
+      "geolocation_lng": "-51.17454741456806",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28343953336288",
+      "geolocation_lng": "-50.58624797836286",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292999868625635",
+      "geolocation_lng": "-50.5637908110793",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.30075824868713",
+      "geolocation_lng": "-50.56748972635457",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.931018940676093",
+      "geolocation_lng": "-50.69239049433194",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.911804539680457",
+      "geolocation_lng": "-51.403539385381585",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.9076285",
+      "geolocation_lng": "-51.40986074999999",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.068172421507438",
+      "geolocation_lng": "-50.90426655685782",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.299962151404316",
+      "geolocation_lng": "-50.57502337411512",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0043786180919",
+      "geolocation_lng": "-51.143655671013946",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.777363302163117",
+      "geolocation_lng": "-51.01370099113435",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.76582257431367",
+      "geolocation_lng": "-51.02013225102267",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.95830182637962",
+      "geolocation_lng": "-50.42248906323943",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99096560227002",
+      "geolocation_lng": "-51.187138998244684",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284335063490627",
+      "geolocation_lng": "-50.580423667515475",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78922248187186",
+      "geolocation_lng": "-51.0115336148563",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02486515436172",
+      "geolocation_lng": "-50.918499822642794",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89507",
+      "geolocation_lat": "-26.770003528413326",
+      "geolocation_lng": "-51.00996015231643",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00321381334773",
+      "geolocation_lng": "-51.14717893967994",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.931518454506822",
+      "geolocation_lng": "-50.69664712699348",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.783996242914156",
+      "geolocation_lng": "-51.00559634736324",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.27969668050589",
+      "geolocation_lng": "-50.57581179051373",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.998521881712527",
+      "geolocation_lng": "-51.148177132364985",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.936186157986725",
+      "geolocation_lng": "-50.68938852857464",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.98520350105901",
+      "geolocation_lng": "-51.1806454791442",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.973334972734698",
+      "geolocation_lng": "-50.644273773316755",
+      "geolocation_city": "lebon r\u00e9gis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.027323588275333",
+      "geolocation_lng": "-50.92102606701565",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005242174631714",
+      "geolocation_lng": "-51.14850818669948",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.772040586408448",
+      "geolocation_lng": "-51.02487657377515",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.962334906960663",
+      "geolocation_lng": "-50.42402289827103",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28907878434991",
+      "geolocation_lng": "-50.57321940550515",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.998001738812285",
+      "geolocation_lng": "-51.17084108800683",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29393727295226",
+      "geolocation_lng": "-50.577483245219675",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.901519928907838",
+      "geolocation_lng": "-51.07424310230418",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.961486643707293",
+      "geolocation_lng": "-50.41663611650991",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028184444400072",
+      "geolocation_lng": "-50.9081192220137",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00427514190862",
+      "geolocation_lng": "-51.15691010997996",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.875053",
+      "geolocation_lng": "-50.4228105",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.283517486130254",
+      "geolocation_lng": "-50.590579662393544",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.276257278588606",
+      "geolocation_lng": "-50.583653120872945",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.003938114493476",
+      "geolocation_lng": "-51.12487568067535",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.954687884060693",
+      "geolocation_lng": "-50.42268203547566",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006840564354313",
+      "geolocation_lng": "-51.15146407131725",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77998282089446",
+      "geolocation_lng": "-51.02993266042395",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.985772180161383",
+      "geolocation_lng": "-51.17488873033216",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284771725157757",
+      "geolocation_lng": "-50.58764617581994",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.024083892479133",
+      "geolocation_lng": "-50.924943644203026",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00659184608219",
+      "geolocation_lng": "-51.14928184018538",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.831540402608677",
+      "geolocation_lng": "-50.38913751299999",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.296194675437615",
+      "geolocation_lng": "-50.57162740170338",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78824079926084",
+      "geolocation_lng": "-51.013695957996624",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.26333341010921",
+      "geolocation_lng": "-50.439211238398805",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77947242560305",
+      "geolocation_lng": "-51.013328813237486",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.769184311351857",
+      "geolocation_lng": "-51.015926701837024",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77296476933635",
+      "geolocation_lng": "-51.00154973064888",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.92744110641196",
+      "geolocation_lng": "-51.33783017277839",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.7780442664588",
+      "geolocation_lng": "-50.97865814059741",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284973296150902",
+      "geolocation_lng": "-50.58674851234924",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.991882038924476",
+      "geolocation_lng": "-51.18933276240717",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.025992860747753",
+      "geolocation_lng": "-50.90972406937541",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.023821439289918",
+      "geolocation_lng": "-51.14975908886771",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.964809063274412",
+      "geolocation_lng": "-50.416341194782966",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96046873072857",
+      "geolocation_lng": "-50.41765466650196",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77747164126032",
+      "geolocation_lng": "-51.014031841556864",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.018719895154202",
+      "geolocation_lng": "-50.91827015179174",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28315802213789",
+      "geolocation_lng": "-50.58618614093151",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.784007761047537",
+      "geolocation_lng": "-50.97641841648885",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.279214921172628",
+      "geolocation_lng": "-50.57729321579432",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291521609210026",
+      "geolocation_lng": "-50.57711382471587",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.05115161200339",
+      "geolocation_lng": "-50.935893807783685",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.905897424751306",
+      "geolocation_lng": "-51.40819562566224",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.999357580548665",
+      "geolocation_lng": "-51.174424001818664",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.000631377920488",
+      "geolocation_lng": "-51.15452036399197",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.308966364418026",
+      "geolocation_lng": "-50.58160997876394",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.780241554097792",
+      "geolocation_lng": "-51.006507942479644",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778314405324725",
+      "geolocation_lng": "-51.01614097068905",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.774288674994864",
+      "geolocation_lng": "-51.01601513589987",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89511",
+      "geolocation_lat": "-26.79841753513153",
+      "geolocation_lng": "-50.98777754997136",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.964017085100362",
+      "geolocation_lng": "-50.420903211918095",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.962750817125865",
+      "geolocation_lng": "-50.42146921974598",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291166565614766",
+      "geolocation_lng": "-50.58427036486179",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010526658580197",
+      "geolocation_lng": "-51.15150953202419",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.772286117418506",
+      "geolocation_lng": "-51.029570484688236",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.79902474115903",
+      "geolocation_lng": "-50.987458095611004",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.779832463607335",
+      "geolocation_lng": "-51.01152681783865",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78672890078774",
+      "geolocation_lng": "-50.96938020276249",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00529626516974",
+      "geolocation_lng": "-51.15629343083996",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963874727614336",
+      "geolocation_lng": "-50.41884141971766",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.957950308134343",
+      "geolocation_lng": "-50.42438301825963",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.779115258117105",
+      "geolocation_lng": "-51.021289189773924",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.61414223441839",
+      "geolocation_lng": "-50.67267476819946",
+      "geolocation_city": "timb\u00f3 grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78069501338726",
+      "geolocation_lng": "-51.005000549484286",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.789083348673675",
+      "geolocation_lng": "-51.00482587130991",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.779634134346274",
+      "geolocation_lng": "-51.03638853917634",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.784026077293202",
+      "geolocation_lng": "-50.997087461353395",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.91015975539835",
+      "geolocation_lng": "-51.40805125568028",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005584454973768",
+      "geolocation_lng": "-51.14499397991147",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77915992726472",
+      "geolocation_lng": "-51.01114879585799",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775566531154094",
+      "geolocation_lng": "-51.00065954223993",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292083695250753",
+      "geolocation_lng": "-50.57912943588781",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.0464484937464",
+      "geolocation_lng": "-51.22740049693146",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290832757977963",
+      "geolocation_lng": "-50.565085397166605",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.284243000131397",
+      "geolocation_lng": "-50.58681268204593",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00755361912747",
+      "geolocation_lng": "-51.13835930980626",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.764070827522826",
+      "geolocation_lng": "-51.01779781270848",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.967248958713462",
+      "geolocation_lng": "-50.42423753432289",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775779264775885",
+      "geolocation_lng": "-51.0217836668632",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28914170473912",
+      "geolocation_lng": "-50.5742282882101",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.616799628260928",
+      "geolocation_lng": "-50.67272365826942",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.771911204212618",
+      "geolocation_lng": "-51.021282308423245",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290822929511165",
+      "geolocation_lng": "-50.586480120866796",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.78376392461531",
+      "geolocation_lng": "-50.97843013061022",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778686174841738",
+      "geolocation_lng": "-51.00773359570042",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99766316649066",
+      "geolocation_lng": "-51.15415571638144",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005848808369084",
+      "geolocation_lng": "-51.141547191630906",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005427899499427",
+      "geolocation_lng": "-51.14572077789128",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.964007690917644",
+      "geolocation_lng": "-50.413761355081185",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28633161595135",
+      "geolocation_lng": "-50.57150829975806",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.936619551166338",
+      "geolocation_lng": "-50.68897425568236",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.293867641490944",
+      "geolocation_lng": "-50.56964226168405",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.291121759797985",
+      "geolocation_lng": "-50.58375400120832",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.898576048225827",
+      "geolocation_lng": "-51.07489850895158",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01317264045308",
+      "geolocation_lng": "-51.15097028519262",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963051171694858",
+      "geolocation_lng": "-50.41796321785451",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004956827724737",
+      "geolocation_lng": "-51.149830306002",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.022306219009653",
+      "geolocation_lng": "-51.14759369982915",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.777963044464332",
+      "geolocation_lng": "-51.029976940485305",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002871732006138",
+      "geolocation_lng": "-51.137951101915164",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.004899915284813",
+      "geolocation_lng": "-51.067652213310765",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.929853706585888",
+      "geolocation_lng": "-51.33140389119683",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.05534384585563",
+      "geolocation_lng": "-51.22914549900911",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99946713033608",
+      "geolocation_lng": "-51.148792943297295",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96563351512136",
+      "geolocation_lng": "-50.415258865277075",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.783892459388753",
+      "geolocation_lng": "-51.0256401071224",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.771865754157417",
+      "geolocation_lng": "-51.00700244422478",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.299685035599605",
+      "geolocation_lng": "-50.57592807356157",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.770635940354904",
+      "geolocation_lng": "-51.01262958472834",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.618285781251885",
+      "geolocation_lng": "-50.67484117051915",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89530",
+      "geolocation_lat": "-27.182324999999945",
+      "geolocation_lng": "-50.77213099999996",
+      "geolocation_city": "frei rog\u00e9rio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.285575165416365",
+      "geolocation_lng": "-50.58050352844941",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.001030499999995",
+      "geolocation_lng": "-51.14354625",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.781528714062492",
+      "geolocation_lng": "-51.02796388447868",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.31877738646634",
+      "geolocation_lng": "-50.57731114867106",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00236343014839",
+      "geolocation_lng": "-51.15891073266107",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77639223860221",
+      "geolocation_lng": "-51.0336553337235",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.782731049121157",
+      "geolocation_lng": "-50.99408364333995",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.80330361036729",
+      "geolocation_lng": "-50.99405381711748",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.76586703408536",
+      "geolocation_lng": "-51.0182854750268",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00613756231632",
+      "geolocation_lng": "-51.15770474569625",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778563431714478",
+      "geolocation_lng": "-51.011894277009915",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.773457464302105",
+      "geolocation_lng": "-51.032263044001006",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.294034510927716",
+      "geolocation_lng": "-50.562116390024286",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.777596108826014",
+      "geolocation_lng": "-51.00721967392932",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.292731369698153",
+      "geolocation_lng": "-50.572685927981965",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00546583119632",
+      "geolocation_lng": "-51.152367700834304",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.769182542174047",
+      "geolocation_lng": "-51.01810032456648",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.985753381783336",
+      "geolocation_lng": "-51.17585596632793",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.93623112333022",
+      "geolocation_lng": "-50.69387453683958",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.285205347221346",
+      "geolocation_lng": "-50.58881048681403",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77314127903086",
+      "geolocation_lng": "-51.0326339052618",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.057681276181476",
+      "geolocation_lng": "-50.936322692514004",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.019132218570267",
+      "geolocation_lng": "-51.1469631248527",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29073444540106",
+      "geolocation_lng": "-50.58634111350264",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.776362759272978",
+      "geolocation_lng": "-51.0336574638803",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.76994190020648",
+      "geolocation_lng": "-51.01283226014194",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00273206568273",
+      "geolocation_lng": "-51.157218824441834",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.929312990068393",
+      "geolocation_lng": "-51.328471448284795",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29379649213295",
+      "geolocation_lng": "-50.57330498539757",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.048519260671767",
+      "geolocation_lng": "-51.22011482699103",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288851825696835",
+      "geolocation_lng": "-50.57109422176692",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963252376425547",
+      "geolocation_lng": "-50.41828210837107",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.781175586570672",
+      "geolocation_lng": "-51.00401064024222",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.030428999999998",
+      "geolocation_lng": "-50.93050499999998",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00428981467394",
+      "geolocation_lng": "-51.14633080974568",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.011388871845966",
+      "geolocation_lng": "-51.14076048276427",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01064169301153",
+      "geolocation_lng": "-51.15163857139799",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00676889393501",
+      "geolocation_lng": "-51.13996376061432",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.785513615584865",
+      "geolocation_lng": "-51.002387345710204",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77928282415449",
+      "geolocation_lng": "-51.019107446564654",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0044191662371",
+      "geolocation_lng": "-51.137846440518445",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96727369026941",
+      "geolocation_lng": "-50.417900690222424",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.791687420895954",
+      "geolocation_lng": "-51.0058716319599",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022899170480763",
+      "geolocation_lng": "-50.92622866847533",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96843250700301",
+      "geolocation_lng": "-50.417052601287445",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.778400884525638",
+      "geolocation_lng": "-51.01813630913371",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78394954193918",
+      "geolocation_lng": "-51.00141003692002",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.020341597233113",
+      "geolocation_lng": "-50.932568879316165",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.994214184952085",
+      "geolocation_lng": "-51.16439232393276",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.017349516577234",
+      "geolocation_lng": "-51.14790904171001",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.958333361802868",
+      "geolocation_lng": "-50.42427382326677",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.036949730338694",
+      "geolocation_lng": "-50.924234259895314",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.285046113797655",
+      "geolocation_lng": "-50.580009266316495",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29623284639981",
+      "geolocation_lng": "-50.583051922536654",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005312201831817",
+      "geolocation_lng": "-51.16020718829004",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.282820714957598",
+      "geolocation_lng": "-50.58611622814357",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028243881816003",
+      "geolocation_lng": "-50.913574444536295",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.93417278990125",
+      "geolocation_lng": "-50.69410140832297",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.998683536929946",
+      "geolocation_lng": "-51.15881193424389",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77367213480662",
+      "geolocation_lng": "-51.00809888579324",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29233415990613",
+      "geolocation_lng": "-50.57991699048382",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.01037918244831",
+      "geolocation_lng": "-50.94951389692813",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.994358226281747",
+      "geolocation_lng": "-51.17557741509463",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.28054037246811",
+      "geolocation_lng": "-50.57867164585374",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.76448893996105",
+      "geolocation_lng": "-51.04210520552301",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.027379739864713",
+      "geolocation_lng": "-50.93069955515497",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.767918016606743",
+      "geolocation_lng": "-51.02102225575923",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.789932944293096",
+      "geolocation_lng": "-51.01114002062476",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.617579363306973",
+      "geolocation_lng": "-50.67520004826036",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77219641034157",
+      "geolocation_lng": "-51.01110105457068",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.03329062175864",
+      "geolocation_lng": "-50.913556373252725",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290507804056748",
+      "geolocation_lng": "-50.57761841952784",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.280747121011014",
+      "geolocation_lng": "-50.57938978074323",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.927905253485722",
+      "geolocation_lng": "-50.69144649287427",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.770998944377027",
+      "geolocation_lng": "-51.005152049191246",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29490149070917",
+      "geolocation_lng": "-50.580373599774965",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.985755884012335",
+      "geolocation_lng": "-51.175732892675555",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77423381287011",
+      "geolocation_lng": "-51.0095261363401",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.933967295071437",
+      "geolocation_lng": "-50.69277013942985",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288779720785982",
+      "geolocation_lng": "-50.584840187344895",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96742200110819",
+      "geolocation_lng": "-50.416542352411604",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775850789878675",
+      "geolocation_lng": "-51.01427404246398",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.046377355616563",
+      "geolocation_lng": "-51.22209487252377",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00991681964803",
+      "geolocation_lng": "-51.15128293304796",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.028114848129224",
+      "geolocation_lng": "-50.90634808972116",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022444521738528",
+      "geolocation_lng": "-50.91985466481869",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.280898381903175",
+      "geolocation_lng": "-50.585562435051095",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96320434386425",
+      "geolocation_lng": "-50.41959626734204",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.290068155433037",
+      "geolocation_lng": "-50.57701101012754",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.78478933816792",
+      "geolocation_lng": "-51.003272345089066",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.022636372101616",
+      "geolocation_lng": "-50.91903922468597",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02519373781448",
+      "geolocation_lng": "-50.93039867054724",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00700027590325",
+      "geolocation_lng": "-51.14238792277368",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77374619625386",
+      "geolocation_lng": "-51.013506697882605",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.930916196572387",
+      "geolocation_lng": "-51.33639802908537",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77492693583672",
+      "geolocation_lng": "-51.03321482538283",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.619838933124825",
+      "geolocation_lng": "-50.67425955081828",
+      "geolocation_city": "timb\u00f3 grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.988780863381056",
+      "geolocation_lng": "-51.1743368935828",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.91310101868053",
+      "geolocation_lng": "-51.40222548293922",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89530",
+      "geolocation_lat": "-27.172872839169337",
+      "geolocation_lng": "-50.804661778684384",
+      "geolocation_city": "frei rogerio",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00636541330757",
+      "geolocation_lng": "-51.160971678862275",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77837455870716",
+      "geolocation_lng": "-51.02228565723764",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.07896612034777",
+      "geolocation_lng": "-50.89513599962961",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00428810995181",
+      "geolocation_lng": "-51.14686329561763",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.016457497834864",
+      "geolocation_lng": "-51.154917229122226",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.056274254474527",
+      "geolocation_lng": "-50.93755033908374",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.2621745",
+      "geolocation_lng": "-50.447544750000006",
+      "geolocation_city": "s\u00e3o crist\u00f3v\u00e3o do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.783976603277896",
+      "geolocation_lng": "-51.0012897603469",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.790494552566958",
+      "geolocation_lng": "-50.98797804568262",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77340218181338",
+      "geolocation_lng": "-51.00888646979446",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.791345160730426",
+      "geolocation_lng": "-50.99148541279226",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002979414352374",
+      "geolocation_lng": "-51.18458769613208",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.021929247425764",
+      "geolocation_lng": "-50.91979175497685",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.001961922561534",
+      "geolocation_lng": "-51.146547856383",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96271740240273",
+      "geolocation_lng": "-50.41742546988997",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89501",
+      "geolocation_lat": "-26.80631894058442",
+      "geolocation_lng": "-50.99569405037514",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.007633357827117",
+      "geolocation_lng": "-51.06876031613023",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89518",
+      "geolocation_lat": "-26.85325706163106",
+      "geolocation_lng": "-51.375199336480584",
+      "geolocation_city": "macieira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.77756526611622",
+      "geolocation_lng": "-51.03157911569987",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963369745851782",
+      "geolocation_lng": "-50.41846812783907",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89501",
+      "geolocation_lat": "-26.800950271393145",
+      "geolocation_lng": "-51.00245218608972",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.784236069996435",
+      "geolocation_lng": "-50.993730476996085",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.769129652388433",
+      "geolocation_lng": "-51.01518609659627",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99905724455606",
+      "geolocation_lng": "-51.148232529537445",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01092672391156",
+      "geolocation_lng": "-51.14564899908669",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.987692787868014",
+      "geolocation_lng": "-51.17460296699596",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.779891877073176",
+      "geolocation_lng": "-51.00739965940268",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.006663170326057",
+      "geolocation_lng": "-51.15006773987457",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.786492738930548",
+      "geolocation_lng": "-50.96772936295584",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02292766881116",
+      "geolocation_lng": "-50.91415526954172",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.00975492630927",
+      "geolocation_lng": "-50.95150486978036",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.784302512524825",
+      "geolocation_lng": "-51.00284381389235",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.799185101873583",
+      "geolocation_lng": "-50.997494231772805",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.296936125897876",
+      "geolocation_lng": "-50.582771922853226",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.963053307360244",
+      "geolocation_lng": "-50.413628799285554",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.765442223961696",
+      "geolocation_lng": "-51.01954634393331",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.05471921426793",
+      "geolocation_lng": "-50.93744746648415",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77792691393821",
+      "geolocation_lng": "-51.016977044702315",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.76934645270615",
+      "geolocation_lng": "-51.02351460217475",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.78156820298379",
+      "geolocation_lng": "-51.02005266875764",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.89463999999998",
+      "geolocation_lng": "-51.076619999999934",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.258002009716403",
+      "geolocation_lng": "-50.44643331653259",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.017652052346435",
+      "geolocation_lng": "-51.1448349792423",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.002324811362612",
+      "geolocation_lng": "-51.14601287332983",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.905356383640875",
+      "geolocation_lng": "-51.4075677351604",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.046001109887037",
+      "geolocation_lng": "-51.23217835466098",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.774153795758288",
+      "geolocation_lng": "-51.02110115015154",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.279626133504497",
+      "geolocation_lng": "-50.583371787552544",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.934172135561493",
+      "geolocation_lng": "-50.69273963634367",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89550",
+      "geolocation_lat": "-26.8986377781709",
+      "geolocation_lng": "-51.074729608962976",
+      "geolocation_city": "rio das antas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.30300003387376",
+      "geolocation_lng": "-50.570751810750515",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99656776406333",
+      "geolocation_lng": "-51.1611976809244",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.01269686074523",
+      "geolocation_lng": "-51.136371410103166",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00922513865244",
+      "geolocation_lng": "-51.148020299565395",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.0093742032894",
+      "geolocation_lng": "-51.14551937887959",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02302578134289",
+      "geolocation_lng": "-50.92462447771839",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02338912016452",
+      "geolocation_lng": "-50.91928477735125",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29000494615959",
+      "geolocation_lng": "-50.57873135013554",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.78231812221842",
+      "geolocation_lng": "-50.963169816930616",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.030611097232004",
+      "geolocation_lng": "-50.90269367395954",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.974933893687346",
+      "geolocation_lng": "-50.396759282639565",
+      "geolocation_city": "santa cec\u00edlia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00259545665697",
+      "geolocation_lng": "-51.06790106268533",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89535",
+      "geolocation_lat": "-27.16324259518054",
+      "geolocation_lng": "-50.47124085593708",
+      "geolocation_city": "ponte alta do norte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.996534893188027",
+      "geolocation_lng": "-51.16126172245731",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010283175004332",
+      "geolocation_lng": "-51.14227365899947",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02039907207642",
+      "geolocation_lng": "-50.92428036441383",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.957188546434107",
+      "geolocation_lng": "-50.424209121283475",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89595",
+      "geolocation_lat": "-26.9092984306752",
+      "geolocation_lng": "-51.4081980220896",
+      "geolocation_city": "salto veloso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.9248970652022",
+      "geolocation_lng": "-51.33727733006851",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.985764450168194",
+      "geolocation_lng": "-51.1747289687196",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.775661839328578",
+      "geolocation_lng": "-51.008177034207826",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.964139217054225",
+      "geolocation_lng": "-50.41546743231622",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.29597565583707",
+      "geolocation_lng": "-50.564979597553254",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.031504406762128",
+      "geolocation_lng": "-50.90873037506126",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.286098338882805",
+      "geolocation_lng": "-50.57711276019967",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89515",
+      "geolocation_lat": "-26.966972081098003",
+      "geolocation_lng": "-50.70829586655881",
+      "geolocation_city": "lebon regis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.979588221276426",
+      "geolocation_lng": "-51.17862691243429",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.961403382830277",
+      "geolocation_lng": "-50.41918180236228",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.964612771133684",
+      "geolocation_lng": "-50.41746063638062",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.04895961948417",
+      "geolocation_lng": "-51.21651089615314",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.045918803752624",
+      "geolocation_lng": "-51.228631205628936",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89570",
+      "geolocation_lat": "-27.04579710788355",
+      "geolocation_lng": "-51.224525565748294",
+      "geolocation_city": "pinheiro preto",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.00775736468984",
+      "geolocation_lng": "-51.14632796316975",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89503",
+      "geolocation_lat": "-26.781648140339712",
+      "geolocation_lng": "-51.01829919971636",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005983808292406",
+      "geolocation_lng": "-51.15176669170759",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.268311838430932",
+      "geolocation_lng": "-50.442806435194555",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.99027511865853",
+      "geolocation_lng": "-51.189425847490355",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.999510382152675",
+      "geolocation_lng": "-51.154443217308454",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.298372269347432",
+      "geolocation_lng": "-50.579305794921275",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89533",
+      "geolocation_lat": "-27.25403108543598",
+      "geolocation_lng": "-50.449747432127914",
+      "geolocation_city": "sao cristovao do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89509",
+      "geolocation_lat": "-26.776866961558124",
+      "geolocation_lng": "-50.998293453624235",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.786348640064933",
+      "geolocation_lng": "-50.976999734418825",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.785542345131052",
+      "geolocation_lng": "-51.00237061711369",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77578558501205",
+      "geolocation_lng": "-51.016966453907564",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.930247912586243",
+      "geolocation_lng": "-51.340283743016904",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.96207018437012",
+      "geolocation_lng": "-50.420362653142746",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.005977191630915",
+      "geolocation_lng": "-51.14294860445518",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.79137665908763",
+      "geolocation_lng": "-51.004275234028455",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89504",
+      "geolocation_lat": "-26.778933734905145",
+      "geolocation_lng": "-51.028966973699916",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89590",
+      "geolocation_lat": "-26.92944262610692",
+      "geolocation_lng": "-51.33023862206972",
+      "geolocation_city": "arroio trinta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89506",
+      "geolocation_lat": "-26.76134637460112",
+      "geolocation_lng": "-51.019719862435295",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89545",
+      "geolocation_lat": "-26.61758042738314",
+      "geolocation_lng": "-50.669813470891405",
+      "geolocation_city": "timbo grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.80950137663871",
+      "geolocation_lng": "-51.00187911788653",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.781940588291167",
+      "geolocation_lng": "-51.003120552305184",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.02727909773262",
+      "geolocation_lng": "-50.92132652185022",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.961294469976906",
+      "geolocation_lng": "-50.425097709230215",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77592347008776",
+      "geolocation_lng": "-51.01150038570459",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89540",
+      "geolocation_lat": "-26.962700993479867",
+      "geolocation_lng": "-50.419835592485434",
+      "geolocation_city": "santa cecilia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-26.998621383747412",
+      "geolocation_lng": "-51.18731112274907",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.013538331503998",
+      "geolocation_lng": "-51.148570568306376",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.033277111735398",
+      "geolocation_lng": "-50.91341411809213",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89580",
+      "geolocation_lat": "-27.017654484530272",
+      "geolocation_lng": "-50.913703963548414",
+      "geolocation_city": "fraiburgo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.010671227720955",
+      "geolocation_lng": "-51.142307804957326",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89510",
+      "geolocation_lat": "-26.7889035614408",
+      "geolocation_lng": "-50.9893118819336",
+      "geolocation_city": "ca\u00e7ador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89500",
+      "geolocation_lat": "-26.77499947508334",
+      "geolocation_lng": "-51.01141153462368",
+      "geolocation_city": "cacador",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89520",
+      "geolocation_lat": "-27.288521129897816",
+      "geolocation_lng": "-50.58051184248948",
+      "geolocation_city": "curitibanos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89560",
+      "geolocation_lat": "-27.012492525503756",
+      "geolocation_lng": "-51.143766922970386",
+      "geolocation_city": "videira",
+      "geolocation_state": "SC"
+    }
+  ]
+}

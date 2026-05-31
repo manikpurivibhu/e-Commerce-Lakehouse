@@ -1,0 +1,5313 @@
+{
+  "endpoint": "geolocation",
+  "page": 709,
+  "record_count": 758,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "49820",
+      "geolocation_lat": "-9.65624234527882",
+      "geolocation_lng": "-37.783586479087795",
+      "geolocation_city": "caninde de sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49820",
+      "geolocation_lat": "-9.661387558805009",
+      "geolocation_lng": "-37.78811529963749",
+      "geolocation_city": "caninde de sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.32111888729693",
+      "geolocation_lng": "-36.578357570178795",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.228181396372364",
+      "geolocation_lng": "-36.84105980168848",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.208903095506423",
+      "geolocation_lng": "-36.839461698974176",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.44016057843289",
+      "geolocation_lng": "-36.65597465060332",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49940",
+      "geolocation_lat": "-10.372518177983373",
+      "geolocation_lng": "-36.91651557618153",
+      "geolocation_city": "malhada dos bois",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.214090553506793",
+      "geolocation_lng": "-36.828959392986405",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.348445028306251",
+      "geolocation_lng": "-36.88601808440645",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.220117341237176",
+      "geolocation_lng": "-36.83789765118557",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.350279685782297",
+      "geolocation_lng": "-36.88841459016753",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.210049261108349",
+      "geolocation_lng": "-36.83482095931991",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49990",
+      "geolocation_lat": "-10.435375493781596",
+      "geolocation_lng": "-36.537039587987096",
+      "geolocation_city": "ilha das flores",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49995",
+      "geolocation_lat": "-10.430124302289396",
+      "geolocation_lng": "-36.466537254660246",
+      "geolocation_city": "brejo grande",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.209923878257646",
+      "geolocation_lng": "-36.83310129418914",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.353353477584616",
+      "geolocation_lng": "-36.800024928012135",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.24935573595856",
+      "geolocation_lng": "-36.88071507450025",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.221283286785075",
+      "geolocation_lng": "-36.84151580400743",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21195906677827",
+      "geolocation_lng": "-36.840473669644055",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.345079086739336",
+      "geolocation_lng": "-36.798913802732194",
+      "geolocation_city": "japoat\u00e3",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.224741588519624",
+      "geolocation_lng": "-36.84049088516759",
+      "geolocation_city": "propri\u00e1",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.214786176770904",
+      "geolocation_lng": "-36.82785001751552",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.25277207358203",
+      "geolocation_lng": "-36.88264791889907",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.452356999999992",
+      "geolocation_lng": "-36.64320975",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.344163170935957",
+      "geolocation_lng": "-36.799398329064026",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.215878726068908",
+      "geolocation_lng": "-36.84000921348894",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.452836732618435",
+      "geolocation_lng": "-36.6435051390525",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49990",
+      "geolocation_lat": "-10.436212859902794",
+      "geolocation_lng": "-36.53626932340808",
+      "geolocation_city": "ilha das flores",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.209627306885025",
+      "geolocation_lng": "-36.835913671103185",
+      "geolocation_city": "propri\u00e1",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.350144",
+      "geolocation_lng": "-36.88437219082295",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.216542347994197",
+      "geolocation_lng": "-36.84207579014251",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.591125094655089",
+      "geolocation_lng": "-36.942137363050314",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.451041652124639",
+      "geolocation_lng": "-36.648041822992546",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49995",
+      "geolocation_lat": "-10.430018610235726",
+      "geolocation_lng": "-36.46658453794741",
+      "geolocation_city": "brejo grande",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.322077914637925",
+      "geolocation_lng": "-36.58143931037435",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.210527955778364",
+      "geolocation_lng": "-36.84136875813123",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21051092351983",
+      "geolocation_lng": "-36.841565426850615",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.315386381665437",
+      "geolocation_lng": "-36.57792000384288",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.348671611478226",
+      "geolocation_lng": "-36.88698106429574",
+      "geolocation_city": "s\u00e3o francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.384165352385828",
+      "geolocation_lng": "-36.57734576384473",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.254811634279177",
+      "geolocation_lng": "-36.88811425373192",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49940",
+      "geolocation_lat": "-10.34448671552778",
+      "geolocation_lng": "-36.920201102847315",
+      "geolocation_city": "malhada dos bois",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.210815743971239",
+      "geolocation_lng": "-36.83598876972625",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.377538109943211",
+      "geolocation_lng": "-36.85101026336217",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49985",
+      "geolocation_lat": "-10.256996346059793",
+      "geolocation_lng": "-36.63431425835361",
+      "geolocation_city": "santana do sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.252252271128446",
+      "geolocation_lng": "-36.88288582887742",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.222309566936524",
+      "geolocation_lng": "-36.8367906184762",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.341491506124159",
+      "geolocation_lng": "-36.79859927247109",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49985",
+      "geolocation_lat": "-10.29315790333092",
+      "geolocation_lng": "-36.60811553218907",
+      "geolocation_city": "santana do sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.208146416479437",
+      "geolocation_lng": "-36.839520147381634",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.213762854557604",
+      "geolocation_lng": "-36.837899881814145",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.215511095950943",
+      "geolocation_lng": "-36.82654396667118",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.316292217786588",
+      "geolocation_lng": "-36.575183007600614",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.318083369300822",
+      "geolocation_lng": "-36.5785907923328",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.453288801673931",
+      "geolocation_lng": "-36.64395293353562",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.207770535867299",
+      "geolocation_lng": "-36.839954944906005",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.208418727629045",
+      "geolocation_lng": "-36.83726992042178",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21349126268463",
+      "geolocation_lng": "-36.83560756860297",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.317032729281639",
+      "geolocation_lng": "-36.57734222895666",
+      "geolocation_city": "ne\u00f3polis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.596772214001192",
+      "geolocation_lng": "-36.942752861866815",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.249487528342733",
+      "geolocation_lng": "-36.8805841700564",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.586356347865738",
+      "geolocation_lng": "-36.94312469065377",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.34503053973195",
+      "geolocation_lng": "-36.79889468973716",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.253991295001322",
+      "geolocation_lng": "-36.88153696411879",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.249084572265087",
+      "geolocation_lng": "-36.88204479052135",
+      "geolocation_city": "cedro de s\u00e3o jo\u00e3o",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49990",
+      "geolocation_lat": "-10.434973500000002",
+      "geolocation_lng": "-36.53700525",
+      "geolocation_city": "ilha das flores",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.31930738306345",
+      "geolocation_lng": "-36.575312016216685",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.348460958525354",
+      "geolocation_lng": "-36.8845526704772",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.353353477584616",
+      "geolocation_lng": "-36.800024928012135",
+      "geolocation_city": "japoat\u00e3",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.458181364256461",
+      "geolocation_lng": "-36.64036473394265",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.32259506091371",
+      "geolocation_lng": "-36.57544973918563",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.210049261108349",
+      "geolocation_lng": "-36.83482095931991",
+      "geolocation_city": "propri\u00e1",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49990",
+      "geolocation_lat": "-10.439530295823156",
+      "geolocation_lng": "-36.53690161805227",
+      "geolocation_city": "ilha das flores",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.348854293107118",
+      "geolocation_lng": "-36.88433741213253",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49910",
+      "geolocation_lat": "-10.206161545362404",
+      "geolocation_lng": "-36.88485305490262",
+      "geolocation_city": "telha",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.213647808220166",
+      "geolocation_lng": "-36.83835061513326",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.252080009403048",
+      "geolocation_lng": "-36.8822164793877",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.233515999999945",
+      "geolocation_lng": "-36.80206099999995",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.321439818660412",
+      "geolocation_lng": "-36.57728894102891",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.348940716804625",
+      "geolocation_lng": "-36.887934771697864",
+      "geolocation_city": "s\u00e3o francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.322090163513266",
+      "geolocation_lng": "-36.58115583640218",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.214078416506274",
+      "geolocation_lng": "-36.837190327845725",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.591190206184086",
+      "geolocation_lng": "-36.942220313227935",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.315472097790403",
+      "geolocation_lng": "-36.5759859938355",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.220261651392635",
+      "geolocation_lng": "-36.839581541157976",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.320192377622831",
+      "geolocation_lng": "-36.58095852800395",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.212617208702031",
+      "geolocation_lng": "-36.83018299557549",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49940",
+      "geolocation_lat": "-10.346884463538352",
+      "geolocation_lng": "-36.920242193875055",
+      "geolocation_city": "malhada dos bois",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49985",
+      "geolocation_lat": "-10.2926116892467",
+      "geolocation_lng": "-36.60578634533837",
+      "geolocation_city": "santana do sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.320008829429042",
+      "geolocation_lng": "-36.57637878033963",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.593776899593827",
+      "geolocation_lng": "-36.94454210891029",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49990",
+      "geolocation_lat": "-10.433622151420794",
+      "geolocation_lng": "-36.53801864844171",
+      "geolocation_city": "ilha das flores",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21291719244266",
+      "geolocation_lng": "-36.84130456496894",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.213904962195395",
+      "geolocation_lng": "-36.82918888012707",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21247143701564",
+      "geolocation_lng": "-36.83783485960422",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49920",
+      "geolocation_lat": "-10.129935198619389",
+      "geolocation_lng": "-36.926615680686055",
+      "geolocation_city": "amparo de sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21195906677827",
+      "geolocation_lng": "-36.840473669644055",
+      "geolocation_city": "propri\u00e1",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.31996689713987",
+      "geolocation_lng": "-36.574228526662836",
+      "geolocation_city": "ne\u00f3polis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.319119457229549",
+      "geolocation_lng": "-36.577431070269334",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49985",
+      "geolocation_lat": "-10.2557730041598",
+      "geolocation_lng": "-36.63227940083197",
+      "geolocation_city": "santana do s\u00e3o francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.590677305889752",
+      "geolocation_lng": "-36.94269474600019",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.59014929692282",
+      "geolocation_lng": "-36.94131590546547",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.591448502836615",
+      "geolocation_lng": "-36.94416933292808",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49960",
+      "geolocation_lat": "-10.591113331332739",
+      "geolocation_lng": "-36.94167494427991",
+      "geolocation_city": "japaratuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.345278631325376",
+      "geolocation_lng": "-36.79968389746354",
+      "geolocation_city": "japoata",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.224741588519624",
+      "geolocation_lng": "-36.84049088516759",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49950",
+      "geolocation_lat": "-10.341970938385714",
+      "geolocation_lng": "-36.79784652391478",
+      "geolocation_city": "japoat\u00e3",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.220117341237176",
+      "geolocation_lng": "-36.83789765118557",
+      "geolocation_city": "propri\u00e1",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.387677371311018",
+      "geolocation_lng": "-36.57700969665321",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.208033488729908",
+      "geolocation_lng": "-36.836559915420416",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.217793174124466",
+      "geolocation_lng": "-36.83966912246332",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.210450447031079",
+      "geolocation_lng": "-36.8336937513495",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.320235361645944",
+      "geolocation_lng": "-36.57558290598527",
+      "geolocation_city": "ne\u00f3polis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.21102481641261",
+      "geolocation_lng": "-36.83197409891651",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.212120708354016",
+      "geolocation_lng": "-36.835192033008155",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.215693551335374",
+      "geolocation_lng": "-36.82566733225194",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49970",
+      "geolocation_lat": "-10.461517720750352",
+      "geolocation_lng": "-36.640658167762865",
+      "geolocation_city": "pacatuba",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49985",
+      "geolocation_lat": "-10.255959029032455",
+      "geolocation_lng": "-36.63044073870793",
+      "geolocation_city": "santana do sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49930",
+      "geolocation_lat": "-10.248155031481145",
+      "geolocation_lng": "-36.88514241549294",
+      "geolocation_city": "cedro de sao joao",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49900",
+      "geolocation_lat": "-10.209204008735401",
+      "geolocation_lng": "-36.836297685577485",
+      "geolocation_city": "propria",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49945",
+      "geolocation_lat": "-10.350897762507705",
+      "geolocation_lng": "-36.88368908097436",
+      "geolocation_city": "sao francisco",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "49980",
+      "geolocation_lat": "-10.318271660251135",
+      "geolocation_lng": "-36.579024829092894",
+      "geolocation_city": "neopolis",
+      "geolocation_state": "SE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.061694679439059",
+      "geolocation_lng": "-34.88239283971952",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062508669455134",
+      "geolocation_lng": "-34.89729983389103",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.064403072162264",
+      "geolocation_lng": "-34.89074380307581",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.055137504299175",
+      "geolocation_lng": "-34.895696789197345",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061614392174956",
+      "geolocation_lng": "-34.89663498903573",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.054879589693744",
+      "geolocation_lng": "-34.87707500599807",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.053776010820041",
+      "geolocation_lng": "-34.876336305585944",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057450000836713",
+      "geolocation_lng": "-34.8969150262277",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063903598389984",
+      "geolocation_lng": "-34.87317543075193",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.058324185123197",
+      "geolocation_lng": "-34.89191379739165",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.063271",
+      "geolocation_lng": "-34.890007499999996",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.06118170107913",
+      "geolocation_lng": "-34.881103586877444",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.07339597875211",
+      "geolocation_lng": "-34.89976759670398",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.073222074895703",
+      "geolocation_lng": "-34.89488890772505",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.059218740669666",
+      "geolocation_lng": "-34.883521361178495",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.058471956979632",
+      "geolocation_lng": "-34.8865895903399",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.066088565641405",
+      "geolocation_lng": "-34.88166075437127",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.058148145709515",
+      "geolocation_lng": "-34.879976371083124",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.055393653067114",
+      "geolocation_lng": "-34.8895686530671",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063857749379626",
+      "geolocation_lng": "-34.872465436580285",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.060966623088484",
+      "geolocation_lng": "-34.88097464807545",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.055281053999249",
+      "geolocation_lng": "-34.88871441731642",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.064509008050077",
+      "geolocation_lng": "-34.87740543075191",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06078109103239",
+      "geolocation_lng": "-34.89562512960937",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061832833198654",
+      "geolocation_lng": "-34.89556016985978",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070148885654085",
+      "geolocation_lng": "-34.883268857752924",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069064653067116",
+      "geolocation_lng": "-34.879058303220035",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.062324264751602",
+      "geolocation_lng": "-34.872235867128914",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.052957115182634",
+      "geolocation_lng": "-34.890010255208004",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.058301606440066",
+      "geolocation_lng": "-34.89449949500834",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060667338882812",
+      "geolocation_lng": "-34.892888762421364",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.066154478215687",
+      "geolocation_lng": "-34.8819517456287",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.065176580068123",
+      "geolocation_lng": "-34.89604049125742",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05190891395927",
+      "geolocation_lng": "-34.89336320621502",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.065273012493483",
+      "geolocation_lng": "-34.882202923394324",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.058176329447747",
+      "geolocation_lng": "-34.897623244791994",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059902118789312",
+      "geolocation_lng": "-34.890150478215695",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.053341223700164",
+      "geolocation_lng": "-34.87978580988512",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.057678752149588",
+      "geolocation_lng": "-34.878897094090796",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.061728731057755",
+      "geolocation_lng": "-34.886335389953246",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06263260782504",
+      "geolocation_lng": "-34.88371411143172",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05670522176693",
+      "geolocation_lng": "-34.879725879825706",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054361765191327",
+      "geolocation_lng": "-34.88184480850016",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06662351464877",
+      "geolocation_lng": "-34.889044022213376",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06090961587512",
+      "geolocation_lng": "-34.89496794546709",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070458647238723",
+      "geolocation_lng": "-34.88349135345377",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.068525543712854",
+      "geolocation_lng": "-34.87959858604074",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059123184286488",
+      "geolocation_lng": "-34.88756702720867",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50080",
+      "geolocation_lat": "-8.070814858610715",
+      "geolocation_lng": "-34.90102953741284",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054009999999991",
+      "geolocation_lng": "-34.89239249999999",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059241273385632",
+      "geolocation_lng": "-34.89354111073923",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.06517125728547",
+      "geolocation_lng": "-34.879494237578626",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069819448237057",
+      "geolocation_lng": "-34.88096407146977",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.066580401610011",
+      "geolocation_lng": "-34.877085207744244",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.055015506520864",
+      "geolocation_lng": "-34.884477597004995",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.050526497085812",
+      "geolocation_lng": "-34.89005772245942",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.061220062756345",
+      "geolocation_lng": "-34.887119775592076",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.04921702276526",
+      "geolocation_lng": "-34.87487019109581",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.0565183388828",
+      "geolocation_lng": "-34.87816498765073",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.050912376074793",
+      "geolocation_lng": "-34.878326249235386",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062639354434703",
+      "geolocation_lng": "-34.87859401748514",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.06271665667379",
+      "geolocation_lng": "-34.877759898695814",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070289480985641",
+      "geolocation_lng": "-34.88125657146977",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.058773965029713",
+      "geolocation_lng": "-34.87167552178432",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.056680925616025",
+      "geolocation_lng": "-34.88620712170351",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.066705542327876",
+      "geolocation_lng": "-34.89284097016559",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05507018691932",
+      "geolocation_lng": "-34.88232208863031",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062648805989992",
+      "geolocation_lng": "-34.8959398673322",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06398684041201",
+      "geolocation_lng": "-34.89614741701768",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.063930545934552",
+      "geolocation_lng": "-34.876927529286135",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069217150152923",
+      "geolocation_lng": "-34.879134551762945",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060168975301501",
+      "geolocation_lng": "-34.89613330405673",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062353510186306",
+      "geolocation_lng": "-34.87946346742344",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05605298917995",
+      "geolocation_lng": "-34.89028728005074",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.066387902302498",
+      "geolocation_lng": "-34.88108753067112",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069228772790696",
+      "geolocation_lng": "-34.87665283628698",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.052779043020363",
+      "geolocation_lng": "-34.894094935195305",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.05513475936294",
+      "geolocation_lng": "-34.87720561241268",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.067983595779934",
+      "geolocation_lng": "-34.888027989449824",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.072167746321202",
+      "geolocation_lng": "-34.88289140743839",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.066708434358592",
+      "geolocation_lng": "-34.89371515390382",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.062227984736563",
+      "geolocation_lng": "-34.87231683166945",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.058878211140517",
+      "geolocation_lng": "-34.89127150342668",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.064653867332213",
+      "geolocation_lng": "-34.89698449624908",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070143448237063",
+      "geolocation_lng": "-34.881156597004995",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.071259169423685",
+      "geolocation_lng": "-34.87715185942064",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062595780454771",
+      "geolocation_lng": "-34.896245867332226",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.050557604218355",
+      "geolocation_lng": "-34.89185467929482",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.062312500000004",
+      "geolocation_lng": "-34.884962999999985",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.073620507652596",
+      "geolocation_lng": "-34.89572946517221",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.062017454065442",
+      "geolocation_lng": "-34.87177468373823",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051877670552258",
+      "geolocation_lng": "-34.88861764432454",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.053025689422377",
+      "geolocation_lng": "-34.8904273148768",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.05780271993136",
+      "geolocation_lng": "-34.89289565541646",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.06466538190317",
+      "geolocation_lng": "-34.876804752005356",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060390873997326",
+      "geolocation_lng": "-34.88863771357262",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.063316473783948",
+      "geolocation_lng": "-34.87697163731694",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070877288649084",
+      "geolocation_lng": "-34.87889781196259",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059215908130884",
+      "geolocation_lng": "-34.8915970320561",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.05611660727678",
+      "geolocation_lng": "-34.89573540813089",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.060856422701836",
+      "geolocation_lng": "-34.88371151817763",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.07052041104507",
+      "geolocation_lng": "-34.88360414654624",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50080",
+      "geolocation_lat": "-8.07179999999994",
+      "geolocation_lng": "-34.894851606999964",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051106430640854",
+      "geolocation_lng": "-34.89461072865448",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057189462115529",
+      "geolocation_lng": "-34.896120873160584",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.065355116426309",
+      "geolocation_lng": "-34.876298178098246",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.04818977629983",
+      "geolocation_lng": "-34.89072413696696",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.056002709397315",
+      "geolocation_lng": "-34.89432694309064",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063504864273796",
+      "geolocation_lng": "-34.87320461004674",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.066105036355262",
+      "geolocation_lng": "-34.87335780336427",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.064887867332219",
+      "geolocation_lng": "-34.87868843825374",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05858948098565",
+      "geolocation_lng": "-34.880255538721194",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059145857060436",
+      "geolocation_lng": "-34.89202903205609",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062510243407008",
+      "geolocation_lng": "-34.89303253719197",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.060240619481808",
+      "geolocation_lng": "-34.87029857882737",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.0610893672214",
+      "geolocation_lng": "-34.88727981920648",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051619446852081",
+      "geolocation_lng": "-34.89213771856428",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.058235243407015",
+      "geolocation_lng": "-34.89230529739166",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.067143179294817",
+      "geolocation_lng": "-34.881880672773946",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.05710846211552",
+      "geolocation_lng": "-34.8958103731606",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060343118789321",
+      "geolocation_lng": "-34.88860626089215",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051954122684457",
+      "geolocation_lng": "-34.893411768249734",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.065249072162274",
+      "geolocation_lng": "-34.8812559693289",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.067787847077115",
+      "geolocation_lng": "-34.89279192062437",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06064233376591",
+      "geolocation_lng": "-34.89287106539024",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.05581977491484",
+      "geolocation_lng": "-34.87857674727348",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061427571469775",
+      "geolocation_lng": "-34.89183462545443",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.062049671937238",
+      "geolocation_lng": "-34.871369243551236",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.063280600953266",
+      "geolocation_lng": "-34.87821053509792",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057244352761273",
+      "geolocation_lng": "-34.8963278731606",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.063622963644738",
+      "geolocation_lng": "-34.87897208534823",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06205927921402",
+      "geolocation_lng": "-34.896643234664424",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059101115319097",
+      "geolocation_lng": "-34.88904087942763",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06635288009087",
+      "geolocation_lng": "-34.887488854592135",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.0553714723873",
+      "geolocation_lng": "-34.87898880238331",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.066704167197797",
+      "geolocation_lng": "-34.89663659253919",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.054462022476795",
+      "geolocation_lng": "-34.880705675543915",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05989125313054",
+      "geolocation_lng": "-34.88231417069649",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.063107124617689",
+      "geolocation_lng": "-34.89715638689482",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06156134554791",
+      "geolocation_lng": "-34.88672868665241",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.059914650008691",
+      "geolocation_lng": "-34.880284503058405",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.068183040250402",
+      "geolocation_lng": "-34.891971610883466",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060734896474118",
+      "geolocation_lng": "-34.89169296725142",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051946170696484",
+      "geolocation_lng": "-34.887236547463765",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.060601918950923",
+      "geolocation_lng": "-34.88112741825842",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.051320181518687",
+      "geolocation_lng": "-34.87477820619377",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.052391299469116",
+      "geolocation_lng": "-34.88646789133822",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.056016644180302",
+      "geolocation_lng": "-34.89438456994057",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054346132667773",
+      "geolocation_lng": "-34.88970434984708",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060045867332223",
+      "geolocation_lng": "-34.89363357285475",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.064338479600664",
+      "geolocation_lng": "-34.87251943144441",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06547361143172",
+      "geolocation_lng": "-34.88707034624039",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.066689273874863",
+      "geolocation_lng": "-34.89373900654957",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.067273820705168",
+      "geolocation_lng": "-34.88185438550986",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.073372698520366",
+      "geolocation_lng": "-34.89216099168815",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05110346051906",
+      "geolocation_lng": "-34.894608412666656",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.058537671804558",
+      "geolocation_lng": "-34.88530690057647",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05058534831786",
+      "geolocation_lng": "-34.893385784898165",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.058112732442742",
+      "geolocation_lng": "-34.88553420635926",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062604328899479",
+      "geolocation_lng": "-34.87896620774424",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070843405216696",
+      "geolocation_lng": "-34.87811436663972",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061618384124868",
+      "geolocation_lng": "-34.8950235545329",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051267043020358",
+      "geolocation_lng": "-34.88661872231518",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.059803422701837",
+      "geolocation_lng": "-34.88580754371284",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061037029978626",
+      "geolocation_lng": "-34.88920022384439",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.066473645334147",
+      "geolocation_lng": "-34.87768994061968",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069688683838457",
+      "geolocation_lng": "-34.886456058041134",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054199869553925",
+      "geolocation_lng": "-34.889928736886134",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.059715591724878",
+      "geolocation_lng": "-34.88015400305842",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051765358991423",
+      "geolocation_lng": "-34.89416752935276",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06115467603339",
+      "geolocation_lng": "-34.89217039178655",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.052280470713866",
+      "geolocation_lng": "-34.88920199999998",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.067940973628053",
+      "geolocation_lng": "-34.880623296843375",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.055995448237057",
+      "geolocation_lng": "-34.88592651318597",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.067334924231044",
+      "geolocation_lng": "-34.87972960491084",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.063120598389986",
+      "geolocation_lng": "-34.878025394108185",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06209003110704",
+      "geolocation_lng": "-34.89726040039921",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062178186508184",
+      "geolocation_lng": "-34.878194361359604",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.050886497085813",
+      "geolocation_lng": "-34.89000474479199",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057449445467102",
+      "geolocation_lng": "-34.897089745628705",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50080",
+      "geolocation_lat": "-8.07356322299708",
+      "geolocation_lng": "-34.90051581180724",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.055457784898175",
+      "geolocation_lng": "-34.87741367069647",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.06316191035259",
+      "geolocation_lng": "-34.87695227754058",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.074740877315541",
+      "geolocation_lng": "-34.890750151682134",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05547804746377",
+      "geolocation_lng": "-34.8858615015292",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054600867332214",
+      "geolocation_lng": "-34.88828582292688",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.063218110190975",
+      "geolocation_lng": "-34.893286884124876",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.051898520399334",
+      "geolocation_lng": "-34.89241628864909",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.065704991949918",
+      "geolocation_lng": "-34.87732008756995",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.056436804605005",
+      "geolocation_lng": "-34.893042092561586",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.071251317790981",
+      "geolocation_lng": "-34.87906696794391",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.05362022370017",
+      "geolocation_lng": "-34.8799757843499",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.061098699694158",
+      "geolocation_lng": "-34.88874473910783",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.071845978071456",
+      "geolocation_lng": "-34.8822557545155",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063422909804327",
+      "geolocation_lng": "-34.87249539133823",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062070194231636",
+      "geolocation_lng": "-34.8770283276279",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054653500000004",
+      "geolocation_lng": "-34.888711500000014",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.050627277829038",
+      "geolocation_lng": "-34.891683962115536",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.062051777684802",
+      "geolocation_lng": "-34.886820410352584",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.067643975040479",
+      "geolocation_lng": "-34.880234104619184",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.053449223700175",
+      "geolocation_lng": "-34.8798632843499",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057296222695776",
+      "geolocation_lng": "-34.89102387005879",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.053640015263444",
+      "geolocation_lng": "-34.87867669386577",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.06696186955392",
+      "geolocation_lng": "-34.87692787024642",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.07893649279838",
+      "geolocation_lng": "-34.90178497481142",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063655915344253",
+      "geolocation_lng": "-34.87410813558196",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.065249072162274",
+      "geolocation_lng": "-34.8812559693289",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062512537884475",
+      "geolocation_lng": "-34.877005470713854",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.054165022476806",
+      "geolocation_lng": "-34.88377731043338",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062774166801344",
+      "geolocation_lng": "-34.89513816541637",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.069783479600659",
+      "geolocation_lng": "-34.8813780560621",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.061540422701842",
+      "geolocation_lng": "-34.88213759186911",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.062886096572305",
+      "geolocation_lng": "-34.87996777531886",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.064249254515518",
+      "geolocation_lng": "-34.8920766201743",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.05415100360668",
+      "geolocation_lng": "-34.89391884332622",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.063471870938903",
+      "geolocation_lng": "-34.890383467251404",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.070693003606682",
+      "geolocation_lng": "-34.88533323619364",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.071194778838638",
+      "geolocation_lng": "-34.87883056890228",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.056197607276788",
+      "geolocation_lng": "-34.896044933666104",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.066772010820042",
+      "geolocation_lng": "-34.894840856367956",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.063387057447086",
+      "geolocation_lng": "-34.87260958312655",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.07054566111719",
+      "geolocation_lng": "-34.87847340813087",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.056835219612756",
+      "geolocation_lng": "-34.89476885990784",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50010",
+      "geolocation_lat": "-8.06503451563606",
+      "geolocation_lng": "-34.87988356601934",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.062016402816404",
+      "geolocation_lng": "-34.88472503616163",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059105886336758",
+      "geolocation_lng": "-34.89277849612191",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50090",
+      "geolocation_lat": "-8.079265812682022",
+      "geolocation_lng": "-34.8928378121525",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.060813193173287",
+      "geolocation_lng": "-34.895661647931206",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059885134889479",
+      "geolocation_lng": "-34.89713415430787",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.055195653067116",
+      "geolocation_lng": "-34.889548620318514",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.05526878489817",
+      "geolocation_lng": "-34.87729561241268",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.056054356294396",
+      "geolocation_lng": "-34.87814104083938",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.06836885567546",
+      "geolocation_lng": "-34.89258753497029",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.061248859376745",
+      "geolocation_lng": "-34.887065781928825",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.062024777684814",
+      "geolocation_lng": "-34.88687891035258",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.068779000000001",
+      "geolocation_lng": "-34.88963489401887",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.059391481002775",
+      "geolocation_lng": "-34.8938095926022",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50080",
+      "geolocation_lat": "-8.072687269021358",
+      "geolocation_lng": "-34.899345054239845",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50030",
+      "geolocation_lat": "-8.061079610046749",
+      "geolocation_lng": "-34.87211304302036",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.063018319175958",
+      "geolocation_lng": "-34.89509793282939",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50040",
+      "geolocation_lat": "-8.054937733827726",
+      "geolocation_lng": "-34.87707413794789",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.053444225921867",
+      "geolocation_lng": "-34.888661392174946",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.065299436580304",
+      "geolocation_lng": "-34.892889904524196",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50080",
+      "geolocation_lat": "-8.073264969489113",
+      "geolocation_lng": "-34.89738393096549",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.050628598389977",
+      "geolocation_lng": "-34.89100129808415",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.062764212331864",
+      "geolocation_lng": "-34.895514132667785",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50070",
+      "geolocation_lat": "-8.057573528449408",
+      "geolocation_lng": "-34.894787159732225",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.064748834536644",
+      "geolocation_lng": "-34.881686856839075",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.071582253678795",
+      "geolocation_lng": "-34.88431910199666",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50050",
+      "geolocation_lat": "-8.058602661117188",
+      "geolocation_lng": "-34.885767986814024",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50060",
+      "geolocation_lat": "-8.06802087867677",
+      "geolocation_lng": "-34.88893528583012",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50020",
+      "geolocation_lat": "-8.068936138496154",
+      "geolocation_lng": "-34.882396847625365",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045918937272791",
+      "geolocation_lng": "-34.87972385276126",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.043610504587628",
+      "geolocation_lng": "-34.88321464224707",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.043436688033808",
+      "geolocation_lng": "-34.87680492106334",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.048724558428038",
+      "geolocation_lng": "-34.87982686011886",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.048392700530874",
+      "geolocation_lng": "-34.8802991924808",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.04854360560335",
+      "geolocation_lng": "-34.888920485429054",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.052180572313658",
+      "geolocation_lng": "-34.884233605480325",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046418285042401",
+      "geolocation_lng": "-34.88886670552253",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047591728029344",
+      "geolocation_lng": "-34.88794572481311",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.041626641614375",
+      "geolocation_lng": "-34.87975921598064",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.049055945322865",
+      "geolocation_lng": "-34.88996827782903",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.05192654744027",
+      "geolocation_lng": "-34.882120175898834",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046399771856429",
+      "geolocation_lng": "-34.884073456287155",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.053607325841067",
+      "geolocation_lng": "-34.88355831917597",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045506121011014",
+      "geolocation_lng": "-34.88926070413756",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045547736886135",
+      "geolocation_lng": "-34.880885271856414",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.038615157428678",
+      "geolocation_lng": "-34.8740194890532",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046408740492826",
+      "geolocation_lng": "-34.88928537829648",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.038356691678155",
+      "geolocation_lng": "-34.875508457464704",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50160",
+      "geolocation_lat": "-8.057081629753581",
+      "geolocation_lng": "-34.90813248903572",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047078449073785",
+      "geolocation_lng": "-34.88295805329215",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.049533312510862",
+      "geolocation_lng": "-34.8900316969242",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046141642795325",
+      "geolocation_lng": "-34.88183356134222",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.041814765967429",
+      "geolocation_lng": "-34.88087541629028",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.044398324456086",
+      "geolocation_lng": "-34.88137088926077",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.041354672291622",
+      "geolocation_lng": "-34.880680220295986",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.043893945262383",
+      "geolocation_lng": "-34.88734681238207",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.04140301729463",
+      "geolocation_lng": "-34.87981553275684",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045845627531891",
+      "geolocation_lng": "-34.88251427185642",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.043894059897701",
+      "geolocation_lng": "-34.87857891583259",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.044485139881138",
+      "geolocation_lng": "-34.88203670053087",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.049893060505509",
+      "geolocation_lng": "-34.88863805912052",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046335682209019",
+      "geolocation_lng": "-34.8886831851232",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047191771856419",
+      "geolocation_lng": "-34.884635956287156",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.049454461603041",
+      "geolocation_lng": "-34.89465886302293",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.043598634196988",
+      "geolocation_lng": "-34.88406060629585",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.049842198797561",
+      "geolocation_lng": "-34.89006328132269",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046363656673794",
+      "geolocation_lng": "-34.88892618512321",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047935932829386",
+      "geolocation_lng": "-34.88375860338165",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046032951151249",
+      "geolocation_lng": "-34.884807485429036",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.040103799502749",
+      "geolocation_lng": "-34.87639790481669",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.05345889425242",
+      "geolocation_lng": "-34.88433670344508",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047724393959838",
+      "geolocation_lng": "-34.889840106040154",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045993357204674",
+      "geolocation_lng": "-34.88167896419299",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.048383700530882",
+      "geolocation_lng": "-34.881095692480805",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.04843193731357",
+      "geolocation_lng": "-34.88810957498181",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.045178558428038",
+      "geolocation_lng": "-34.88354641118931",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.039596499999993",
+      "geolocation_lng": "-34.875765",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.047031228143567",
+      "geolocation_lng": "-34.88485804371285",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.04335009687324",
+      "geolocation_lng": "-34.87927901087419",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.094516971668298",
+      "geolocation_lng": "-34.93643811015449",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.046395350539573",
+      "geolocation_lng": "-34.882776665416344",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.048587368861428",
+      "geolocation_lng": "-34.88899662392521",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50110",
+      "geolocation_lat": "-8.043546923655532",
+      "geolocation_lng": "-34.87949296182777",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50100",
+      "geolocation_lat": "-8.044284657222056",
+      "geolocation_lng": "-34.88149116902304",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034284111329578",
+      "geolocation_lng": "-34.93040571320721",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.037542608661761",
+      "geolocation_lng": "-34.93328310935425",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.035558198164942",
+      "geolocation_lng": "-34.93486145184375",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05633821472036",
+      "geolocation_lng": "-34.90578601080431",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.053412624728098",
+      "geolocation_lng": "-34.910474393975896",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.054782057637071",
+      "geolocation_lng": "-34.93782738762825",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055653311962601",
+      "geolocation_lng": "-34.90570599916328",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05177205912053",
+      "geolocation_lng": "-34.905536470858095",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.032197300305837",
+      "geolocation_lng": "-34.934533554532905",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.032706999999997",
+      "geolocation_lng": "-34.93710225000001",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.056868783513183",
+      "geolocation_lng": "-34.90594997821568",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05251133749783",
+      "geolocation_lng": "-34.90490802637193",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05146403719199",
+      "geolocation_lng": "-34.9066042703272",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054973471002327",
+      "geolocation_lng": "-34.90837940743839",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.035310265087668",
+      "geolocation_lng": "-34.93513369827863",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.052026835968622",
+      "geolocation_lng": "-34.92039941035259",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044149991949912",
+      "geolocation_lng": "-34.940436810433404",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.061115500000003",
+      "geolocation_lng": "-34.93613925000001",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051413436144985",
+      "geolocation_lng": "-34.90994160602972",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052405296150901",
+      "geolocation_lng": "-34.90716371065844",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.055700612364012",
+      "geolocation_lng": "-34.93277161259821",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.050594212043412",
+      "geolocation_lng": "-34.939194359974614",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.035998055531746",
+      "geolocation_lng": "-34.9339161631953",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046351345547913",
+      "geolocation_lng": "-34.935736206907514",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.053111414999496",
+      "geolocation_lng": "-34.925897962722814",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.03411460421836",
+      "geolocation_lng": "-34.930635763113855",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.059425129061092",
+      "geolocation_lng": "-34.92809203719199",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055070671755905",
+      "geolocation_lng": "-34.91257251097294",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034875112662693",
+      "geolocation_lng": "-34.93506064327078",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050866370246412",
+      "geolocation_lng": "-34.9082395037509",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.060064013878456",
+      "geolocation_lng": "-34.91986491104507",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051933905033708",
+      "geolocation_lng": "-34.91055590462744",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050963096740098",
+      "geolocation_lng": "-34.911425245049564",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044397349991302",
+      "geolocation_lng": "-34.93759283097696",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051951126839397",
+      "geolocation_lng": "-34.90497055482136",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055180523457752",
+      "geolocation_lng": "-34.90975867568815",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05526455176293",
+      "geolocation_lng": "-34.90563260560334",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.055656025535226",
+      "geolocation_lng": "-34.92624666541636",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.05784770333146",
+      "geolocation_lng": "-34.93373791784873",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.040267848462102",
+      "geolocation_lng": "-34.939783906745895",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.05916369682801",
+      "geolocation_lng": "-34.94035918548764",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034958516334708",
+      "geolocation_lng": "-34.93507338549845",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.06104966610885",
+      "geolocation_lng": "-34.93348354010618",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05283884762537",
+      "geolocation_lng": "-34.9249749096601",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.048974590677707",
+      "geolocation_lng": "-34.904527634584824",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052275126839389",
+      "geolocation_lng": "-34.904940113105155",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043551434358594",
+      "geolocation_lng": "-34.93700471940099",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055674077442387",
+      "geolocation_lng": "-34.90543869677995",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.057435783513187",
+      "geolocation_lng": "-34.90603891993188",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.064764015263439",
+      "geolocation_lng": "-34.89297730613421",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.101707498668544",
+      "geolocation_lng": "-34.92686152602146",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054049712273493",
+      "geolocation_lng": "-34.906104094729166",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.048372898695831",
+      "geolocation_lng": "-34.91350360851752",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.042629704137562",
+      "geolocation_lng": "-34.94094388550986",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057406834583627",
+      "geolocation_lng": "-34.92327346433722",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.055982397167112",
+      "geolocation_lng": "-34.93775801380434",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.063754417907255",
+      "geolocation_lng": "-34.93876931292933",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05637738718329",
+      "geolocation_lng": "-34.90620462392519",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.047426107132553",
+      "geolocation_lng": "-34.90509047821569",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.043960308051409",
+      "geolocation_lng": "-34.91398713566374",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051401445467095",
+      "geolocation_lng": "-34.91278325728547",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043935981966595",
+      "geolocation_lng": "-34.93558216916727",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.061352742714519",
+      "geolocation_lng": "-34.93311543075191",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.061768733181163",
+      "geolocation_lng": "-34.93961433396355",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050884155919725",
+      "geolocation_lng": "-34.90573621220116",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05026074049282",
+      "geolocation_lng": "-34.92346849930752",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05586601165676",
+      "geolocation_lng": "-34.906966303075805",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034887846047733",
+      "geolocation_lng": "-34.93506258864905",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050559716234536",
+      "geolocation_lng": "-34.906610816646726",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.060684374689808",
+      "geolocation_lng": "-34.92142606036127",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054749592561606",
+      "geolocation_lng": "-34.90894121524605",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.054167421316858",
+      "geolocation_lng": "-34.920294118241046",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.047200478215679",
+      "geolocation_lng": "-34.937963999999994",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046778641410354",
+      "geolocation_lng": "-34.94208781779099",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033607258917366",
+      "geolocation_lng": "-34.932238760076565",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05101462392521",
+      "geolocation_lng": "-34.92468528059899",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.06300714016482",
+      "geolocation_lng": "-34.940677208910905",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.036357165416366",
+      "geolocation_lng": "-34.934174528449404",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.060684856512173",
+      "geolocation_lng": "-34.93293167430317",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043029873997318",
+      "geolocation_lng": "-34.94274376464306",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050111103525877",
+      "geolocation_lng": "-34.90751022093021",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033517981035441",
+      "geolocation_lng": "-34.92889064327953",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057131781621806",
+      "geolocation_lng": "-34.92099392126352",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.030730300305846",
+      "geolocation_lng": "-34.934305112816716",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.100262351395921",
+      "geolocation_lng": "-34.92441968465053",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.056832576548425",
+      "geolocation_lng": "-34.9358724510505",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043880190951585",
+      "geolocation_lng": "-34.93838300291418",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.053950740492827",
+      "geolocation_lng": "-34.90601646211553",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043456709129222",
+      "geolocation_lng": "-34.94041994685207",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.03011458729054",
+      "geolocation_lng": "-34.94257325062987",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04425833660644",
+      "geolocation_lng": "-34.939728836492414",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.052488454902166",
+      "geolocation_lng": "-34.92410551901434",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.056396058283811",
+      "geolocation_lng": "-34.923446418402676",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033925719400996",
+      "geolocation_lng": "-34.93482261281669",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.05197809547579",
+      "geolocation_lng": "-34.93877488550985",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043353151537906",
+      "geolocation_lng": "-34.94206617707312",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05974640521669",
+      "geolocation_lng": "-34.92048714723873",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04691222604708",
+      "geolocation_lng": "-34.94173502533182",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.031704766360148",
+      "geolocation_lng": "-34.93641766629028",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057123444630376",
+      "geolocation_lng": "-34.92523734026779",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.06035204657363",
+      "geolocation_lng": "-34.938520077622705",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.058673799985382",
+      "geolocation_lng": "-34.92017989228592",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.045484349154588",
+      "geolocation_lng": "-34.94002350207746",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05173508465575",
+      "geolocation_lng": "-34.9057254708581",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.042523338882805",
+      "geolocation_lng": "-34.94202162753189",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04558917573661",
+      "geolocation_lng": "-34.93862517271913",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.035727189752633",
+      "geolocation_lng": "-34.930218504105454",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.049789967879972",
+      "geolocation_lng": "-34.91364276213943",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055602077442384",
+      "geolocation_lng": "-34.90499769677996",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057110175549019",
+      "geolocation_lng": "-34.920330762233284",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046255101304169",
+      "geolocation_lng": "-34.94207811587512",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.047063707744242",
+      "geolocation_lng": "-34.94344612101102",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055408017485135",
+      "geolocation_lng": "-34.906428277684796",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054012022476794",
+      "geolocation_lng": "-34.913505201079126",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043837300610402",
+      "geolocation_lng": "-34.94129095813965",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.055068103237414",
+      "geolocation_lng": "-34.92515468497898",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050889207406861",
+      "geolocation_lng": "-34.91142347170557",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.059042812549531",
+      "geolocation_lng": "-34.920976687594575",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.06182562494285",
+      "geolocation_lng": "-34.94064330186933",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046379844018702",
+      "geolocation_lng": "-34.9403670051359",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054162490012937",
+      "geolocation_lng": "-34.90810004887124",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05291973189448",
+      "geolocation_lng": "-34.92180454163539",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.056710387731558",
+      "geolocation_lng": "-34.926634388424056",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033332966414696",
+      "geolocation_lng": "-34.929678970858106",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055647077442384",
+      "geolocation_lng": "-34.90532619677995",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04340237385309",
+      "geolocation_lng": "-34.941237888568274",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054193310577624",
+      "geolocation_lng": "-34.90756895697962",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054562635581972",
+      "geolocation_lng": "-34.90880608006811",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.060860257833742",
+      "geolocation_lng": "-34.9239959948641",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.054081402994987",
+      "geolocation_lng": "-34.920246650989625",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04649027477062",
+      "geolocation_lng": "-34.94084416763806",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05031907799065",
+      "geolocation_lng": "-34.90742824646542",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05263006633389",
+      "geolocation_lng": "-34.92645451901435",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.041704252622322",
+      "geolocation_lng": "-34.941603886915395",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.06241264723873",
+      "geolocation_lng": "-34.93481093005943",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054851901771839",
+      "geolocation_lng": "-34.908967147006194",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051849329447748",
+      "geolocation_lng": "-34.911421255208005",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054139656673787",
+      "geolocation_lng": "-34.90764504302035",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044801323619367",
+      "geolocation_lng": "-34.94158649486411",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.040416749278831",
+      "geolocation_lng": "-34.940374817245136",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.058917933666109",
+      "geolocation_lng": "-34.91919934041201",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.045919000000001",
+      "geolocation_lng": "-34.939192500000004",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.041245422701838",
+      "geolocation_lng": "-34.93914543075192",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052163596168274",
+      "geolocation_lng": "-34.90883958035657",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051727478215689",
+      "geolocation_lng": "-34.91400149999998",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055000523457752",
+      "geolocation_lng": "-34.91042917568814",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.057341194558267",
+      "geolocation_lng": "-34.93441894823707",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04227413627446",
+      "geolocation_lng": "-34.93826555759131",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.040627574778682",
+      "geolocation_lng": "-34.9413028489761",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052841173466447",
+      "geolocation_lng": "-34.91140373757864",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057975825485485",
+      "geolocation_lng": "-34.92364337622528",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05094547471081",
+      "geolocation_lng": "-34.90574387705004",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.063953942594319",
+      "geolocation_lng": "-34.93893842357501",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.058848143776284",
+      "geolocation_lng": "-34.930223203445074",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05423734693288",
+      "geolocation_lng": "-34.92562667124474",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.060178690923854",
+      "geolocation_lng": "-34.93897523630458",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.050307026700397",
+      "geolocation_lng": "-34.94422980808566",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.0417662939211",
+      "geolocation_lng": "-34.941489282849595",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.051048937272785",
+      "geolocation_lng": "-34.90663122245941",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.046571500000006",
+      "geolocation_lng": "-34.915257",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.032500572266597",
+      "geolocation_lng": "-34.93750310297054",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044234002283538",
+      "geolocation_lng": "-34.93985537497149",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.055726977523197",
+      "geolocation_lng": "-34.92896627338563",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.047191394396656",
+      "geolocation_lng": "-34.93917612392519",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.05864338695976",
+      "geolocation_lng": "-34.938004839120715",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.060783374689814",
+      "geolocation_lng": "-34.9214565858965",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.042204535549423",
+      "geolocation_lng": "-34.93793446554189",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.056230883432386",
+      "geolocation_lng": "-34.923327056062114",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033366692480792",
+      "geolocation_lng": "-34.933031916180965",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.02773685052252",
+      "geolocation_lng": "-34.93738806529201",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.032259037713787",
+      "geolocation_lng": "-34.93232001340163",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034177295482758",
+      "geolocation_lng": "-34.92964846644138",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.05980489953254",
+      "geolocation_lng": "-34.93122376464307",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.075106931889554",
+      "geolocation_lng": "-34.9273830427065",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.058369132667776",
+      "geolocation_lng": "-34.93235712600268",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.031090688037395",
+      "geolocation_lng": "-34.92983352178431",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05630670774424",
+      "geolocation_lng": "-34.90643087607478",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.053017066333894",
+      "geolocation_lng": "-34.90767806203473",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.058735866798123",
+      "geolocation_lng": "-34.93811201757843",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034623863038288",
+      "geolocation_lng": "-34.937371606384296",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050265999999993",
+      "geolocation_lng": "-34.911389755208",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.053462361648075",
+      "geolocation_lng": "-34.90768909478331",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043147785734886",
+      "geolocation_lng": "-34.93932899792252",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057477933666107",
+      "geolocation_lng": "-34.91938736594724",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.05490801669422",
+      "geolocation_lng": "-34.936404200768955",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044570016100161",
+      "geolocation_lng": "-34.934747600467446",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.032627220949356",
+      "geolocation_lng": "-34.93985316284808",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043540600611676",
+      "geolocation_lng": "-34.94122411143173",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.049053905351263",
+      "geolocation_lng": "-34.91388693198249",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.032119370246408",
+      "geolocation_lng": "-34.92937803649948",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.045127293640741",
+      "geolocation_lng": "-34.93513609270583",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050262792688446",
+      "geolocation_lng": "-34.90497824508044",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.055037581741562",
+      "geolocation_lng": "-34.91028967568815",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.057323173466443",
+      "geolocation_lng": "-34.93297398182235",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.05973733166945",
+      "geolocation_lng": "-34.927769488343245",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04804711190912",
+      "geolocation_lng": "-34.93670062438192",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.057880094090812",
+      "geolocation_lng": "-34.93095907201804",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04714965529485",
+      "geolocation_lng": "-34.94335341273799",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.041708183738217",
+      "geolocation_lng": "-34.93716423619366",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05313258895492",
+      "geolocation_lng": "-34.92295558312654",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.045708333054424",
+      "geolocation_lng": "-34.93806414210283",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046926246940082",
+      "geolocation_lng": "-34.938024593944036",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.033188928625098",
+      "geolocation_lng": "-34.93784635745247",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.063733270017304",
+      "geolocation_lng": "-34.94068801203094",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.06368420814438",
+      "geolocation_lng": "-34.93922464278043",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.056303058365469",
+      "geolocation_lng": "-34.91025328043626",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050915441019004",
+      "geolocation_lng": "-34.910520061103924",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05647197668648",
+      "geolocation_lng": "-34.90922041993189",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044310158203",
+      "geolocation_lng": "-34.93646567790983",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.036579243847578",
+      "geolocation_lng": "-34.92851425751963",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.061142326677782",
+      "geolocation_lng": "-34.93346111310517",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.075037009352783",
+      "geolocation_lng": "-34.912395465838294",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.058416217871786",
+      "geolocation_lng": "-34.9191674948641",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.043763871775619",
+      "geolocation_lng": "-34.939464359974615",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057251445644331",
+      "geolocation_lng": "-34.919365806571406",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044782943290365",
+      "geolocation_lng": "-34.941606669778224",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052059503750915",
+      "geolocation_lng": "-34.909151254371295",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050892479600662",
+      "geolocation_lng": "-34.91301991840268",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054814551762929",
+      "geolocation_lng": "-34.90555610560333",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.045677465051465",
+      "geolocation_lng": "-34.9402950576133",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.062177380011196",
+      "geolocation_lng": "-34.937748493832366",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.045660661328624",
+      "geolocation_lng": "-34.91537009865259",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.057081629753581",
+      "geolocation_lng": "-34.90813248903572",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.046605796133314",
+      "geolocation_lng": "-34.9423655455839",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.047986306970945",
+      "geolocation_lng": "-34.942790304749245",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.054455304112201",
+      "geolocation_lng": "-34.908988298881376",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057786532056086",
+      "geolocation_lng": "-34.92924040161",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.041618183738217",
+      "geolocation_lng": "-34.937335236193654",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052119245628717",
+      "geolocation_lng": "-34.90991172245943",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05047011439973",
+      "geolocation_lng": "-34.913239308211246",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044564699817327",
+      "geolocation_lng": "-34.93806402128855",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.050974793972816",
+      "geolocation_lng": "-34.905042038178536",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044919214265109",
+      "geolocation_lng": "-34.94161702039932",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.0561080582838",
+      "geolocation_lng": "-34.92333744393789",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.04478992156365",
+      "geolocation_lng": "-34.913643739062934",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.032960581741552",
+      "geolocation_lng": "-34.93150700805009",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.056393354434713",
+      "geolocation_lng": "-34.9060426239252",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05507259755326",
+      "geolocation_lng": "-34.912517631831044",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.045225192356899",
+      "geolocation_lng": "-34.914436421968524",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.057300238201215",
+      "geolocation_lng": "-34.936475011791835",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.034237000000001",
+      "geolocation_lng": "-34.93403774999999",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05382197446477",
+      "geolocation_lng": "-34.908968755208",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.063526680143035",
+      "geolocation_lng": "-34.93930531568077",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50620",
+      "geolocation_lat": "-8.045934453064136",
+      "geolocation_lng": "-34.91457134694031",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.057450355011623",
+      "geolocation_lng": "-34.90714961310515",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.061247719032588",
+      "geolocation_lng": "-34.935149923372514",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.032260520399333",
+      "geolocation_lng": "-34.92934293796527",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.05395673489165",
+      "geolocation_lng": "-34.91226314388944",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.052760298920864",
+      "geolocation_lng": "-34.92060294754458",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.044304091869105",
+      "geolocation_lng": "-34.941443217871786",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.056046519404433",
+      "geolocation_lng": "-34.939244448929514",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.051732999999999",
+      "geolocation_lng": "-34.923761999999996",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.048923021796274",
+      "geolocation_lng": "-34.91378058909406",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04355245045876",
+      "geolocation_lng": "-34.941286414103494",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.057837682209012",
+      "geolocation_lng": "-34.92061675659298",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.048640048848737",
+      "geolocation_lng": "-34.940793054532904",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.056836419095163",
+      "geolocation_lng": "-34.92225533305441",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50650",
+      "geolocation_lat": "-8.056431175510397",
+      "geolocation_lng": "-34.93970916102405",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052693066333887",
+      "geolocation_lng": "-34.907638620318515",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.055261786283154",
+      "geolocation_lng": "-34.92458470912923",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.033473194010002",
+      "geolocation_lng": "-34.92898699777828",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50690",
+      "geolocation_lat": "-8.030390888811135",
+      "geolocation_lng": "-34.94224784643145",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.053128525374154",
+      "geolocation_lng": "-34.9250391753011",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50680",
+      "geolocation_lat": "-8.029462017322563",
+      "geolocation_lng": "-34.93381501155811",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.052575583963261",
+      "geolocation_lng": "-34.92513736011886",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.052174649460422",
+      "geolocation_lng": "-34.91319848834323",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.06316028109957",
+      "geolocation_lng": "-34.938425395933926",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.061644535125227",
+      "geolocation_lng": "-34.93629977364126",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.047652228143576",
+      "geolocation_lng": "-34.9430196530671",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.060269306134215",
+      "geolocation_lng": "-34.93116374049282",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.05774084041202",
+      "geolocation_lng": "-34.93364632584106",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50640",
+      "geolocation_lat": "-8.054806997778304",
+      "geolocation_lng": "-34.93592105245543",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50660",
+      "geolocation_lat": "-8.063285664449761",
+      "geolocation_lng": "-34.938651201821926",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04920630474924",
+      "geolocation_lng": "-34.940928478215675",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50610",
+      "geolocation_lat": "-8.04978779516995",
+      "geolocation_lng": "-34.90651766417561",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04399792368279",
+      "geolocation_lng": "-34.93545413641867",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05077940882338",
+      "geolocation_lng": "-34.924625653903824",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50630",
+      "geolocation_lat": "-8.05534459838998",
+      "geolocation_lng": "-34.922246364418015",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50670",
+      "geolocation_lat": "-8.04494542847515",
+      "geolocation_lng": "-34.940854737831735",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.038133999999996",
+      "geolocation_lng": "-34.909973999999984",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50770",
+      "geolocation_lat": "-8.082472086040735",
+      "geolocation_lng": "-34.90481895406543",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.044834285042393",
+      "geolocation_lng": "-34.90499878642737",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50791",
+      "geolocation_lat": "-8.085639899991625",
+      "geolocation_lng": "-34.969933235613944",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50720",
+      "geolocation_lat": "-8.055613969473121",
+      "geolocation_lng": "-34.91775662170349",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50791",
+      "geolocation_lat": "-8.0834952879116",
+      "geolocation_lng": "-34.968008696839746",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50791",
+      "geolocation_lat": "-8.088353796952026",
+      "geolocation_lng": "-34.96597933079336",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.048765811118946",
+      "geolocation_lng": "-34.908748164909795",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50740",
+      "geolocation_lat": "-8.043481236193653",
+      "geolocation_lng": "-34.94853763266778",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50770",
+      "geolocation_lat": "-8.081145669515044",
+      "geolocation_lng": "-34.91458839668976",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.07081275881469",
+      "geolocation_lng": "-34.91705236078268",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50721",
+      "geolocation_lat": "-8.046099932281132",
+      "geolocation_lng": "-34.92918518082404",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50721",
+      "geolocation_lat": "-8.052810820705176",
+      "geolocation_lng": "-34.93528014002538",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.048007995008337",
+      "geolocation_lng": "-34.90761428711986",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.069720594783302",
+      "geolocation_lng": "-34.92285380169083",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50721",
+      "geolocation_lat": "-8.044634595575191",
+      "geolocation_lng": "-34.93294687866821",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50781",
+      "geolocation_lat": "-8.077115519847027",
+      "geolocation_lng": "-34.94382180505771",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50730",
+      "geolocation_lat": "-8.053005734560156",
+      "geolocation_lng": "-34.939171737224065",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50740",
+      "geolocation_lat": "-8.043915572854761",
+      "geolocation_lng": "-34.94738926770149",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.070750106889735",
+      "geolocation_lng": "-34.916434591436165",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50781",
+      "geolocation_lat": "-8.0901998067203",
+      "geolocation_lng": "-34.936045587097105",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50721",
+      "geolocation_lat": "-8.051683212043406",
+      "geolocation_lng": "-34.93487684886613",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50761",
+      "geolocation_lat": "-8.067201485429052",
+      "geolocation_lng": "-34.92588476894224",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50771",
+      "geolocation_lat": "-8.089194059120523",
+      "geolocation_lng": "-34.92564794532288",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50750",
+      "geolocation_lat": "-8.06375431779098",
+      "geolocation_lng": "-34.90148058756994",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.067451964183574",
+      "geolocation_lng": "-34.924166900879285",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50761",
+      "geolocation_lat": "-8.069356288649074",
+      "geolocation_lng": "-34.92963811449015",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50740",
+      "geolocation_lat": "-8.045701134889478",
+      "geolocation_lng": "-34.946447165416345",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50740",
+      "geolocation_lat": "-8.037395205001",
+      "geolocation_lng": "-34.952122111331974",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50751",
+      "geolocation_lat": "-8.063535009451277",
+      "geolocation_lng": "-34.91839938834342",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.069871179797886",
+      "geolocation_lng": "-34.92144550763987",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50750",
+      "geolocation_lat": "-8.069789514570942",
+      "geolocation_lng": "-34.9080525",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50740",
+      "geolocation_lat": "-8.040303607454646",
+      "geolocation_lng": "-34.95236988419135",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50761",
+      "geolocation_lat": "-8.067371510964275",
+      "geolocation_lng": "-34.92593426894223",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.04975798230353",
+      "geolocation_lng": "-34.9075540209517",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50741",
+      "geolocation_lat": "-8.048129348765498",
+      "geolocation_lng": "-34.954768873333656",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50741",
+      "geolocation_lat": "-8.050878881884795",
+      "geolocation_lng": "-34.9596589692679",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.048644253065234",
+      "geolocation_lng": "-34.90647427683366",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50741",
+      "geolocation_lat": "-8.046212272598856",
+      "geolocation_lng": "-34.9574176847341",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50741",
+      "geolocation_lat": "-8.046453777099957",
+      "geolocation_lng": "-34.95791155669943",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50721",
+      "geolocation_lat": "-8.052933520399336",
+      "geolocation_lng": "-34.92703240521669",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50720",
+      "geolocation_lat": "-8.057255848939759",
+      "geolocation_lng": "-34.91005734283975",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50730",
+      "geolocation_lat": "-8.051181841796993",
+      "geolocation_lng": "-34.941220978215675",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50790",
+      "geolocation_lat": "-8.080504870603276",
+      "geolocation_lng": "-34.94551204515322",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50771",
+      "geolocation_lat": "-8.086143069940565",
+      "geolocation_lng": "-34.92753741104508",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50710",
+      "geolocation_lat": "-8.038134943101173",
+      "geolocation_lng": "-34.907696591724864",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50760",
+      "geolocation_lat": "-8.072087720785978",
+      "geolocation_lng": "-34.921644260199656",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50711",
+      "geolocation_lat": "-8.048215645017025",
+      "geolocation_lng": "-34.91767661157595",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50771",
+      "geolocation_lat": "-8.089024589139996",
+      "geolocation_lng": "-34.92608216658377",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    },
+    {
+      "geolocation_zip_code_prefix": "50761",
+      "geolocation_lat": "-8.073338980284253",
+      "geolocation_lng": "-34.92921801349291",
+      "geolocation_city": "recife",
+      "geolocation_state": "PE"
+    }
+  ]
+}

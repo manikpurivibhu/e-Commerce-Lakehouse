@@ -1,0 +1,5782 @@
+{
+  "endpoint": "geolocation",
+  "page": 262,
+  "record_count": 825,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.0403311829015",
+      "geolocation_lng": "-46.525486243407016",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012513922009347",
+      "geolocation_lng": "-46.4117618978591",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.02504792949733",
+      "geolocation_lng": "-46.498806013368416",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.166917963644728",
+      "geolocation_lng": "-46.77578926672053",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99766255090734",
+      "geolocation_lng": "-46.42258240446652",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.173098931444404",
+      "geolocation_lng": "-46.76598555314792",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016083115572904",
+      "geolocation_lng": "-46.43313602001075",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.304763996941574",
+      "geolocation_lng": "-46.97840656036128",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12381476380634",
+      "geolocation_lng": "-46.69044783014024",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.028499829303513",
+      "geolocation_lng": "-46.47834422799933",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.055591951241126",
+      "geolocation_lng": "-46.544718171099156",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.1316523271691",
+      "geolocation_lng": "-46.69122819787547",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.19275965667379",
+      "geolocation_lng": "-46.81852429447747",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.04789004660236",
+      "geolocation_lng": "-46.53033713610105",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28007492854878",
+      "geolocation_lng": "-46.95156691005715",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.013047865947236",
+      "geolocation_lng": "-46.45518757868314",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.169421196436957",
+      "geolocation_lng": "-46.77469267168436",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.023676408488132",
+      "geolocation_lng": "-46.47134874825568",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.029300996941572",
+      "geolocation_lng": "-46.47805597654225",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15868765949875",
+      "geolocation_lng": "-46.76756670681945",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.03533518734491",
+      "geolocation_lng": "-46.53076888190316",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.008583089935872",
+      "geolocation_lng": "-46.4369004590571",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.018606774581293",
+      "geolocation_lng": "-46.46682657181542",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.121354003896005",
+      "geolocation_lng": "-46.69971994073642",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.016492215650082",
+      "geolocation_lng": "-46.48828669233655",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.030843003058422",
+      "geolocation_lng": "-46.49884702345774",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.995661819527555",
+      "geolocation_lng": "-46.41717160041678",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09671200845847",
+      "geolocation_lng": "-46.63851765073003",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020850048848743",
+      "geolocation_lng": "-46.46345686011886",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31885799433547",
+      "geolocation_lng": "-47.00688892069647",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.02625216650879",
+      "geolocation_lng": "-46.4969768534933",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.016990631138558",
+      "geolocation_lng": "-46.48035354302036",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11714",
+      "geolocation_lat": "-24.029095411053476",
+      "geolocation_lng": "-46.51216570472629",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.035781588933705",
+      "geolocation_lng": "-46.49819893237341",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11720",
+      "geolocation_lat": "-24.009187169859768",
+      "geolocation_lng": "-46.45505422883605",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.037409093931693",
+      "geolocation_lng": "-46.51201037092847",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.03038710436259",
+      "geolocation_lng": "-46.530133926308515",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.033103868168944",
+      "geolocation_lng": "-46.50109930766342",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.182687702878216",
+      "geolocation_lng": "-46.78851964601618",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009984157366283",
+      "geolocation_lng": "-46.42250542547178",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.006979424923543",
+      "geolocation_lng": "-46.40041110061168",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.012968196779966",
+      "geolocation_lng": "-46.41595367583237",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11760",
+      "geolocation_lat": "-24.289416000000003",
+      "geolocation_lng": "-47.178614249999995",
+      "geolocation_city": "itariri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.018621876138525",
+      "geolocation_lng": "-46.4491403198183",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.19158885659084",
+      "geolocation_lng": "-46.816447286736505",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.294617773259784",
+      "geolocation_lng": "-47.02242948436399",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10606047172997",
+      "geolocation_lng": "-46.653787159048726",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.069446989728213",
+      "geolocation_lng": "-46.56593346932889",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.315828680174523",
+      "geolocation_lng": "-46.991606302510654",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.049319500692494",
+      "geolocation_lng": "-46.531863282820694",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.273260518177626",
+      "geolocation_lng": "-46.93856307285475",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.189145208436727",
+      "geolocation_lng": "-46.82051664723872",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.0201697620867",
+      "geolocation_lng": "-46.45839015110819",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.168917870938902",
+      "geolocation_lng": "-46.785140444082124",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.029044373911137",
+      "geolocation_lng": "-46.478557670147545",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.036147623567437",
+      "geolocation_lng": "-46.50181324987678",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.07263788259566",
+      "geolocation_lng": "-46.57251743574359",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11760",
+      "geolocation_lat": "-24.299408448569462",
+      "geolocation_lng": "-47.06927999269601",
+      "geolocation_city": "itariri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.0135192108287",
+      "geolocation_lng": "-46.42020116359544",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18788211740434",
+      "geolocation_lng": "-46.81412685192454",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.13923260174725",
+      "geolocation_lng": "-46.721001340504",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.275293556006904",
+      "geolocation_lng": "-47.23119903831087",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.275043431331067",
+      "geolocation_lng": "-46.977751858395266",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.010533072998985",
+      "geolocation_lng": "-46.42940766028048",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.169309931444406",
+      "geolocation_lng": "-46.77599707868313",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00469071135092",
+      "geolocation_lng": "-46.42031410851752",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.19105583819031",
+      "geolocation_lng": "-46.822720164723876",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.306260311962603",
+      "geolocation_lng": "-46.99465677768481",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.024051042183636",
+      "geolocation_lng": "-46.461377012205006",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.034748899809447",
+      "geolocation_lng": "-46.521288900929676",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020899914546753",
+      "geolocation_lng": "-46.46887078630658",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.19053643733961",
+      "geolocation_lng": "-46.81721820551045",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.147751193588334",
+      "geolocation_lng": "-46.72951404541447",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18486152262103",
+      "geolocation_lng": "-46.79036177546312",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.01049011736306",
+      "geolocation_lng": "-46.44631534724983",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.193627533441067",
+      "geolocation_lng": "-46.79931547599397",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.118550119626043",
+      "geolocation_lng": "-46.68653038856828",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024896713264983",
+      "geolocation_lng": "-46.47976433956106",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.164070016888836",
+      "geolocation_lng": "-46.78880111856649",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.120127152385184",
+      "geolocation_lng": "-46.70144099790888",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.288149260659896",
+      "geolocation_lng": "-46.96097815070313",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.182708750789725",
+      "geolocation_lng": "-46.788644081783055",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.01983027995295",
+      "geolocation_lng": "-46.46597989922523",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01061679649725",
+      "geolocation_lng": "-46.41217216981195",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.176236358589648",
+      "geolocation_lng": "-46.78476911878931",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.03457169182854",
+      "geolocation_lng": "-46.53946122480852",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.043130035807003",
+      "geolocation_lng": "-46.52473738856826",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.210054926317557",
+      "geolocation_lng": "-46.85389833278857",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.03364127334809",
+      "geolocation_lng": "-46.52406902677499",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.11301406134223",
+      "geolocation_lng": "-46.66701741410349",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.117633964192997",
+      "geolocation_lng": "-46.68689452761269",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.2980063857791",
+      "geolocation_lng": "-46.996248801352856",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03694589370416",
+      "geolocation_lng": "-46.51350924937963",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.113739314421913",
+      "geolocation_lng": "-46.668407364909505",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01428287705574",
+      "geolocation_lng": "-46.39944923867515",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00782290204705",
+      "geolocation_lng": "-46.407701427842284",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.009841415514444",
+      "geolocation_lng": "-46.397150334353846",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.004931663577178",
+      "geolocation_lng": "-46.4065918192107",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02723991493096",
+      "geolocation_lng": "-46.47038281313674",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09735116934616",
+      "geolocation_lng": "-46.64363053804949",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.017429074383966",
+      "geolocation_lng": "-46.444046327370266",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.014208991949918",
+      "geolocation_lng": "-46.40689769095158",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30055314505206",
+      "geolocation_lng": "-46.97361394519203",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.211066222315196",
+      "geolocation_lng": "-46.840737080212364",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02022459616828",
+      "geolocation_lng": "-46.45919575353455",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012995720785987",
+      "geolocation_lng": "-46.39741573480867",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.161067038054615",
+      "geolocation_lng": "-46.76277822414677",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02113326089216",
+      "geolocation_lng": "-46.45564444670786",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.077310263304106",
+      "geolocation_lng": "-46.584722694635026",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025400842633722",
+      "geolocation_lng": "-46.47290680766343",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.14855152703789",
+      "geolocation_lng": "-46.72986196754163",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.146380128663953",
+      "geolocation_lng": "-46.716910469573826",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.183456936328156",
+      "geolocation_lng": "-46.7854652886579",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10627275139843",
+      "geolocation_lng": "-46.66491203125265",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09458863919921",
+      "geolocation_lng": "-46.61795514643723",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00651393341333",
+      "geolocation_lng": "-46.4062837594495",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.01309776963473",
+      "geolocation_lng": "-46.42106649916327",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.151217364848595",
+      "geolocation_lng": "-46.77741689594214",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024324572516008",
+      "geolocation_lng": "-46.47281950294005",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.038357919239388",
+      "geolocation_lng": "-46.535477107276776",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020527011001256",
+      "geolocation_lng": "-46.45969669715126",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.023090993006797",
+      "geolocation_lng": "-46.47114560295583",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.276090101304177",
+      "geolocation_lng": "-46.9396071880374",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03553526739913",
+      "geolocation_lng": "-46.49212897999498",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.002628108517534",
+      "geolocation_lng": "-46.44862616985975",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.26547406326606",
+      "geolocation_lng": "-46.94588801973089",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.078095119626035",
+      "geolocation_lng": "-46.590950304749235",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.008569739303027",
+      "geolocation_lng": "-46.40182386271192",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.994564150152925",
+      "geolocation_lng": "-46.4245430707773",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.022404999999935",
+      "geolocation_lng": "-46.49694060199994",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.995406067093487",
+      "geolocation_lng": "-46.42498356719418",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.113290655734986",
+      "geolocation_lng": "-46.69484164447301",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.028906860955587",
+      "geolocation_lng": "-46.48469821663103",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.029854151191095",
+      "geolocation_lng": "-46.48654705623572",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.209900571436435",
+      "geolocation_lng": "-46.853762817554745",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.010693679987316",
+      "geolocation_lng": "-46.42489764418032",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.183890927001013",
+      "geolocation_lng": "-46.78325492353854",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11711",
+      "geolocation_lat": "-24.024760185393266",
+      "geolocation_lng": "-46.494333884599044",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.072419472387303",
+      "geolocation_lng": "-46.57729661824105",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.014681150989635",
+      "geolocation_lng": "-46.40121496073055",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.014308611496233",
+      "geolocation_lng": "-46.406378717676866",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.118493511631144",
+      "geolocation_lng": "-46.699616477149",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.1255630679349",
+      "geolocation_lng": "-46.68066664746336",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16444235224509",
+      "geolocation_lng": "-46.758527836588506",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.187562999999997",
+      "geolocation_lng": "-46.81682189064574",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.027243936436065",
+      "geolocation_lng": "-46.47376523855957",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18291182292688",
+      "geolocation_lng": "-46.818496419787635",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.120189964192996",
+      "geolocation_lng": "-46.67918602761268",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.169606145161257",
+      "geolocation_lng": "-46.773446746465446",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.008765448237057",
+      "geolocation_lng": "-46.39742753788448",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00822618096826",
+      "geolocation_lng": "-46.41901231986845",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.118598914231217",
+      "geolocation_lng": "-46.68160602246626",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.033600345547903",
+      "geolocation_lng": "-46.50539686011884",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.05309041632519",
+      "geolocation_lng": "-46.536989945467084",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.036180956979635",
+      "geolocation_lng": "-46.49770702039933",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.02059503844598",
+      "geolocation_lng": "-46.48808899796628",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.029083215650083",
+      "geolocation_lng": "-46.48868710851753",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.308809228980284",
+      "geolocation_lng": "-46.97887607882736",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025987241944176",
+      "geolocation_lng": "-46.47609364634082",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.176799177909835",
+      "geolocation_lng": "-46.81846480460502",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.27727687112354",
+      "geolocation_lng": "-47.231279397597845",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.148832062346486",
+      "geolocation_lng": "-46.742505294551734",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.022810320012677",
+      "geolocation_lng": "-46.45954835581968",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02456595920134",
+      "geolocation_lng": "-46.47404814723873",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.121709287264103",
+      "geolocation_lng": "-46.68419005329215",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.00199391701769",
+      "geolocation_lng": "-46.448617913959254",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.017071343798904",
+      "geolocation_lng": "-46.50271271775153",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.014544621703507",
+      "geolocation_lng": "-46.44079772078599",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.007790150393912",
+      "geolocation_lng": "-46.47357233877321",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.011779500000003",
+      "geolocation_lng": "-46.4207085",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.015658002221695",
+      "geolocation_lng": "-46.45792022592187",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.117963405284765",
+      "geolocation_lng": "-46.66802293102587",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.218716728334538",
+      "geolocation_lng": "-46.88860594178694",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.04163085039534",
+      "geolocation_lng": "-46.50427619761668",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.2244764274684",
+      "geolocation_lng": "-46.85713234908076",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.042398874434028",
+      "geolocation_lng": "-46.50607683733047",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.036929989728215",
+      "geolocation_lng": "-46.518314553147924",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.022268842633714",
+      "geolocation_lng": "-46.47226878212822",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.021512905909184",
+      "geolocation_lng": "-46.49558513696696",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.326446052479735",
+      "geolocation_lng": "-47.015085565074",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.299458598419964",
+      "geolocation_lng": "-47.025127079472284",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.169310737722856",
+      "geolocation_lng": "-46.7680004059092",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.031225778333575",
+      "geolocation_lng": "-46.47996994958812",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.007238298084136",
+      "geolocation_lng": "-46.41006156217893",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.130520402994996",
+      "geolocation_lng": "-46.70402597515727",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024581119626042",
+      "geolocation_lng": "-46.46901830474925",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.101469317773564",
+      "geolocation_lng": "-46.640332527441785",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01785090091752",
+      "geolocation_lng": "-46.47622958895491",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.292230454613705",
+      "geolocation_lng": "-46.96410127935824",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01969637859351",
+      "geolocation_lng": "-46.44995069928729",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.097735590863493",
+      "geolocation_lng": "-46.62603949022698",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.026663787119862",
+      "geolocation_lng": "-46.532815585348224",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.066803133990092",
+      "geolocation_lng": "-46.5667498622622",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.107526528846876",
+      "geolocation_lng": "-46.65110384803444",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.996806993623363",
+      "geolocation_lng": "-46.42215841687346",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.099337048012025",
+      "geolocation_lng": "-46.64433335997462",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.163525488199014",
+      "geolocation_lng": "-46.75572412254024",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11711",
+      "geolocation_lat": "-24.060888250278218",
+      "geolocation_lng": "-46.568512183583294",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.182174748762996",
+      "geolocation_lng": "-46.779920329898545",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30998284401869",
+      "geolocation_lng": "-47.02659202553522",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.029176001239534",
+      "geolocation_lng": "-46.521318421764455",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.06958093144441",
+      "geolocation_lng": "-46.57302555314792",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.171644318903006",
+      "geolocation_lng": "-46.772697397030846",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.002541740360773",
+      "geolocation_lng": "-46.42026905002017",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.314355094090807",
+      "geolocation_lng": "-46.985839946852074",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.096367901848463",
+      "geolocation_lng": "-46.62646726636048",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09304606903471",
+      "geolocation_lng": "-46.619475769376",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.172226161809675",
+      "geolocation_lng": "-46.781941919095146",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.027031068555583",
+      "geolocation_lng": "-46.491618363033034",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.021428888424047",
+      "geolocation_lng": "-46.46378422883606",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.000610986958257",
+      "geolocation_lng": "-46.431932720237725",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.063255030143566",
+      "geolocation_lng": "-46.561542456561874",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.183767166477875",
+      "geolocation_lng": "-46.78802188213608",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01501343177959",
+      "geolocation_lng": "-46.42800826684284",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.044589063275467",
+      "geolocation_lng": "-46.511214076605675",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02192302969016",
+      "geolocation_lng": "-46.47161745100702",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.036225571603268",
+      "geolocation_lng": "-46.5192424958933",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.150733162555436",
+      "geolocation_lng": "-46.72775323343189",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.27721296419299",
+      "geolocation_lng": "-46.950086472387305",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02179034471118",
+      "geolocation_lng": "-46.45838486288881",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.099087659179585",
+      "geolocation_lng": "-46.62654130458391",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.014110557591323",
+      "geolocation_lng": "-46.40515453566278",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.008429797693097",
+      "geolocation_lng": "-46.42209800680706",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03705617790984",
+      "geolocation_lng": "-46.50386727921403",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.003956011656754",
+      "geolocation_lng": "-46.4467316806798",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.145990931444405",
+      "geolocation_lng": "-46.7308574948641",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.003663452612383",
+      "geolocation_lng": "-46.42304225344645",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.198878816775263",
+      "geolocation_lng": "-46.81345889776013",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.011651881210682",
+      "geolocation_lng": "-46.406051733135236",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.093759884251096",
+      "geolocation_lng": "-46.62569267549306",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16939623553427",
+      "geolocation_lng": "-46.76676192451856",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.003977782620385",
+      "geolocation_lng": "-46.40888166992726",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.294917707319406",
+      "geolocation_lng": "-46.96357875212884",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.04998927200066",
+      "geolocation_lng": "-46.52465987760399",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.093918010820044",
+      "geolocation_lng": "-46.61537359117661",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11714",
+      "geolocation_lat": "-24.02850739900933",
+      "geolocation_lng": "-46.510860092774884",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.04623301387846",
+      "geolocation_lng": "-46.519119241185315",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.11624675881469",
+      "geolocation_lng": "-46.672986865947244",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.003994199223083",
+      "geolocation_lng": "-46.40876737123941",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17492392647447",
+      "geolocation_lng": "-46.77165880190046",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.105698769277108",
+      "geolocation_lng": "-46.6403196243114",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.309960956979637",
+      "geolocation_lng": "-47.02516048557327",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.01626140079707",
+      "geolocation_lng": "-46.456620521116236",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.262020099052343",
+      "geolocation_lng": "-46.95469203159247",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.277589999999993",
+      "geolocation_lng": "-47.24531775",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02092801027178",
+      "geolocation_lng": "-46.46699954899297",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02358933979303",
+      "geolocation_lng": "-46.46834244973322",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.129694175699825",
+      "geolocation_lng": "-46.69106103524683",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.018107845876628",
+      "geolocation_lng": "-46.50148556373752",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009732095694662",
+      "geolocation_lng": "-46.41835462416644",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.007753707744243",
+      "geolocation_lng": "-46.425275827226045",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.174022472279326",
+      "geolocation_lng": "-46.77461614429755",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.0251841398268",
+      "geolocation_lng": "-46.50365945468028",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.19205326672054",
+      "geolocation_lng": "-46.81232499194991",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01413119816494",
+      "geolocation_lng": "-46.40224202983439",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.041276507357587",
+      "geolocation_lng": "-46.531519726758596",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.020979200502726",
+      "geolocation_lng": "-46.50209708478685",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01315672522938",
+      "geolocation_lng": "-46.40275356841136",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.173838094090804",
+      "geolocation_lng": "-46.78146563696695",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.099567893704165",
+      "geolocation_lng": "-46.640908665560595",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01292344823706",
+      "geolocation_lng": "-46.47850279141905",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.283139835420357",
+      "geolocation_lng": "-46.94963035873387",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.032985973031234",
+      "geolocation_lng": "-46.496632467135896",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.21098789425242",
+      "geolocation_lng": "-46.83777331418431",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.028109630712418",
+      "geolocation_lng": "-46.471192876636294",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.011698253678798",
+      "geolocation_lng": "-46.403962659443735",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16301419016416",
+      "geolocation_lng": "-46.75261545061452",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00326505467713",
+      "geolocation_lng": "-46.416161451843756",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.045610976138217",
+      "geolocation_lng": "-46.528976204974285",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12029953031338",
+      "geolocation_lng": "-46.67897567954933",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00771892348342",
+      "geolocation_lng": "-46.41300504534118",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.13335365673827",
+      "geolocation_lng": "-46.70429114313106",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.112207320012683",
+      "geolocation_lng": "-46.66751941840266",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.022697958722052",
+      "geolocation_lng": "-46.47649550631783",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.018060305902306",
+      "geolocation_lng": "-46.44742339051703",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.018279401610016",
+      "geolocation_lng": "-46.48365293366609",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025087215650082",
+      "geolocation_lng": "-46.473234192336555",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.231084286427375",
+      "geolocation_lng": "-46.87576622231518",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.042919085861598",
+      "geolocation_lng": "-46.519117969738865",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.027879970309836",
+      "geolocation_lng": "-46.48148954899297",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.316014120475465",
+      "geolocation_lng": "-46.99195712482178",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024214561197997",
+      "geolocation_lng": "-46.47815383389115",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11723",
+      "geolocation_lat": "-23.99926200833841",
+      "geolocation_lng": "-46.445131800645335",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.084107119626033",
+      "geolocation_lng": "-46.6009267209302",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15446718426933",
+      "geolocation_lng": "-46.82944296941004",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.143037893704165",
+      "geolocation_lng": "-46.72243074937963",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.183444371530275",
+      "geolocation_lng": "-46.78943642211312",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.185144951988203",
+      "geolocation_lng": "-46.78708003967586",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.040184196231706",
+      "geolocation_lng": "-46.51387668818161",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.056777487418383",
+      "geolocation_lng": "-46.54095807094582",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.050787986676813",
+      "geolocation_lng": "-46.5342269440426",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.243687964192993",
+      "geolocation_lng": "-46.89012361143171",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.03450531264043",
+      "geolocation_lng": "-46.51268535743149",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.108616337540557",
+      "geolocation_lng": "-46.654295828272126",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.114691533276286",
+      "geolocation_lng": "-46.69703402423022",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.020432842633717",
+      "geolocation_lng": "-46.4808097821282",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.017146951987975",
+      "geolocation_lng": "-46.47830664002537",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.020529213829537",
+      "geolocation_lng": "-46.47577513802689",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.02526209415151",
+      "geolocation_lng": "-46.53317765991405",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.32219177906979",
+      "geolocation_lng": "-47.01676239647412",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.010243118789827",
+      "geolocation_lng": "-46.42033195853537",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.304822700530885",
+      "geolocation_lng": "-46.981011059120526",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11726",
+      "geolocation_lat": "-23.993371712381315",
+      "geolocation_lng": "-46.40561952221806",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.195735984736555",
+      "geolocation_lng": "-46.80814058895493",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12812991711574",
+      "geolocation_lng": "-46.69342321449993",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.011495182353244",
+      "geolocation_lng": "-46.42875091173756",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30629777575847",
+      "geolocation_lng": "-46.98627275369196",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.01513757391819",
+      "geolocation_lng": "-46.502024132505035",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.022843490431903",
+      "geolocation_lng": "-46.48956528067004",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11714",
+      "geolocation_lat": "-24.029325761183742",
+      "geolocation_lng": "-46.510838638202245",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17544091173756",
+      "geolocation_lng": "-46.78515501887012",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02094283886943",
+      "geolocation_lng": "-46.463303142418276",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.122348497634068",
+      "geolocation_lng": "-46.684422376363244",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.185216514570953",
+      "geolocation_lng": "-46.823192077990655",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01684101526344",
+      "geolocation_lng": "-46.48215696932889",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.008863360332384",
+      "geolocation_lng": "-46.411515790383206",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01360939580072",
+      "geolocation_lng": "-46.41521294862632",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.013043769634724",
+      "geolocation_lng": "-46.41899649916326",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.319094784061452",
+      "geolocation_lng": "-46.99921525200536",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.012350449200852",
+      "geolocation_lng": "-46.44272749679992",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.183198943337676",
+      "geolocation_lng": "-46.78568412066639",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.310947457672118",
+      "geolocation_lng": "-46.9911232559005",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.264909482370626",
+      "geolocation_lng": "-46.96682116610885",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.010567094257986",
+      "geolocation_lng": "-46.40784776691756",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.008889152268235",
+      "geolocation_lng": "-46.418469041555234",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.0188043455479",
+      "geolocation_lng": "-46.455736855819694",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.01761795920133",
+      "geolocation_lng": "-46.46728703067111",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00659644823706",
+      "geolocation_lng": "-46.40448371579432",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.116329854838735",
+      "geolocation_lng": "-46.67141575353455",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01813015237462",
+      "geolocation_lng": "-46.488397253678784",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16747542395819",
+      "geolocation_lng": "-46.83788382469364",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.276941800466112",
+      "geolocation_lng": "-47.22749268511653",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.074301692083626",
+      "geolocation_lng": "-46.631971197213396",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.27560495577654",
+      "geolocation_lng": "-47.23409718906814",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.004383282104406",
+      "geolocation_lng": "-46.44494320122931",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.309538466961804",
+      "geolocation_lng": "-47.01158167532824",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.185442324695863",
+      "geolocation_lng": "-46.78690554825235",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.011429835968617",
+      "geolocation_lng": "-46.428724037191984",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.040499668330558",
+      "geolocation_lng": "-46.52033470191586",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12404126172887",
+      "geolocation_lng": "-46.69466711157596",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.996860993623354",
+      "geolocation_lng": "-46.42238791687345",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.021999859044065",
+      "geolocation_lng": "-46.463193223600136",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.177084873160595",
+      "geolocation_lng": "-46.78185510421835",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.08785248923893",
+      "geolocation_lng": "-46.608480452296405",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00214817644732",
+      "geolocation_lng": "-46.41453236254236",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11723",
+      "geolocation_lat": "-24.006083793236705",
+      "geolocation_lng": "-46.444065024698496",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11720",
+      "geolocation_lat": "-24.00897940732456",
+      "geolocation_lng": "-46.457278582118924",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016700556206338",
+      "geolocation_lng": "-46.44733373757862",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.273907191190773",
+      "geolocation_lng": "-47.234788000755685",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.00946736441803",
+      "geolocation_lng": "-46.433665000692486",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.022514965029714",
+      "geolocation_lng": "-46.454390413266765",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.002349603887534",
+      "geolocation_lng": "-46.42711203478644",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.035416931444406",
+      "geolocation_lng": "-46.52041507868313",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026761771019704",
+      "geolocation_lng": "-46.4668773373536",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.301099687200672",
+      "geolocation_lng": "-47.01981403052688",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01032375797796",
+      "geolocation_lng": "-46.43421578198397",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.239427415078122",
+      "geolocation_lng": "-46.895827130964726",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.099840282457684",
+      "geolocation_lng": "-46.64360079621854",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.130259205372134",
+      "geolocation_lng": "-46.707812243822914",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12289499393531",
+      "geolocation_lng": "-46.68469875116884",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024465786283145",
+      "geolocation_lng": "-46.47590254524206",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00521883014024",
+      "geolocation_lng": "-46.41329083334288",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026457185123206",
+      "geolocation_lng": "-46.476797060505504",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17935096696295",
+      "geolocation_lng": "-46.78033600014423",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.020840651393673",
+      "geolocation_lng": "-46.44970206786311",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126751286936052",
+      "geolocation_lng": "-46.691788325264916",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.190005912445702",
+      "geolocation_lng": "-46.826250757961745",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.02235542055954",
+      "geolocation_lng": "-46.49215632994918",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.122429758814683",
+      "geolocation_lng": "-46.68426844976627",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.276177094090805",
+      "geolocation_lng": "-46.94167455314793",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012781899532545",
+      "geolocation_lng": "-46.398888796006666",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.226279869265465",
+      "geolocation_lng": "-46.86403765139368",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99947459838998",
+      "geolocation_lng": "-46.422764513041734",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00599553289282",
+      "geolocation_lng": "-46.42334679323671",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.171602964675788",
+      "geolocation_lng": "-46.840400851750225",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.016943629753584",
+      "geolocation_lng": "-46.47196157216226",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11711",
+      "geolocation_lat": "-24.05880484314326",
+      "geolocation_lng": "-46.56034268593587",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31259679214897",
+      "geolocation_lng": "-46.98386621449798",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.004689003606675",
+      "geolocation_lng": "-46.413182110335185",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.015766662502177",
+      "geolocation_lng": "-46.466322516792644",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.24079707799065",
+      "geolocation_lng": "-46.88949979808413",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09972920960817",
+      "geolocation_lng": "-46.64180506149343",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31685989863281",
+      "geolocation_lng": "-47.01114183429441",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.00729920260835",
+      "geolocation_lng": "-46.42851641395927",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.02195381178934",
+      "geolocation_lng": "-46.490571519074265",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01469932295549",
+      "geolocation_lng": "-46.43077071009415",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.998944991949916",
+      "geolocation_lng": "-46.42230630904842",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.014811858065087",
+      "geolocation_lng": "-46.44156589374429",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30651110325148",
+      "geolocation_lng": "-46.98109415088419",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18132164141035",
+      "geolocation_lng": "-46.78496832875527",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.181060063416492",
+      "geolocation_lng": "-46.78330275801061",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009685632886484",
+      "geolocation_lng": "-46.42295878175558",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013986231629108",
+      "geolocation_lng": "-46.44006754923863",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.128025978071456",
+      "geolocation_lng": "-46.689786565641406",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.195212905360922",
+      "geolocation_lng": "-46.81270013183104",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.998318993623354",
+      "geolocation_lng": "-46.42242472370018",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.086208593398315",
+      "geolocation_lng": "-46.605645664868106",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.3172538170985",
+      "geolocation_lng": "-46.9944082821282",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126156880373962",
+      "geolocation_lng": "-46.69043619525076",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.149778733333168",
+      "geolocation_lng": "-46.78723533704315",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00748853788447",
+      "geolocation_lng": "-46.4265272463212",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.019147099919188",
+      "geolocation_lng": "-46.446819820156904",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00735105467713",
+      "geolocation_lng": "-46.40548008090485",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02688373927309",
+      "geolocation_lng": "-46.46905086531717",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15539913064093",
+      "geolocation_lng": "-46.77750213320063",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.178877821541892",
+      "geolocation_lng": "-46.78411957354724",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.023853859282145",
+      "geolocation_lng": "-46.46481902928612",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013710020543556",
+      "geolocation_lng": "-46.44982225867046",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.193894997230032",
+      "geolocation_lng": "-46.81144005773554",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.012414963865613",
+      "geolocation_lng": "-46.423810697548085",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28365489476767",
+      "geolocation_lng": "-46.95232152292224",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.131627738271128",
+      "geolocation_lng": "-46.70660388842405",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00591893366611",
+      "geolocation_lng": "-46.409972908967596",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.005565644011607",
+      "geolocation_lng": "-46.40676969514132",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.019895881210687",
+      "geolocation_lng": "-46.455167053292136",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00954683458364",
+      "geolocation_lng": "-46.40355405008949",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009627896762584",
+      "geolocation_lng": "-46.419021456142914",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17935096696295",
+      "geolocation_lng": "-46.78033600014423",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.317675935351588",
+      "geolocation_lng": "-47.005666969437776",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01619533179711",
+      "geolocation_lng": "-46.43853123541024",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.122577101304174",
+      "geolocation_lng": "-46.68894964432454",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.1546256728308",
+      "geolocation_lng": "-46.777717054599556",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.23478312025883",
+      "geolocation_lng": "-46.90213251415937",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00592880322003",
+      "geolocation_lng": "-46.40566438245144",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99937834332621",
+      "geolocation_lng": "-46.42285150528012",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.009853169859763",
+      "geolocation_lng": "-46.40103413390852",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.013611128144046",
+      "geolocation_lng": "-46.410804878573515",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026337619782836",
+      "geolocation_lng": "-46.49131599803785",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.242099850013627",
+      "geolocation_lng": "-46.88724799054454",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024528010271773",
+      "geolocation_lng": "-46.4724575306711",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.994604917017686",
+      "geolocation_lng": "-46.42191499777829",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.031044609452582",
+      "geolocation_lng": "-46.52543583217326",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.039034700530884",
+      "geolocation_lng": "-46.50751679058231",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.023403634461175",
+      "geolocation_lng": "-46.479674647085965",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.318403361528365",
+      "geolocation_lng": "-46.99666044066787",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.041351103909214",
+      "geolocation_lng": "-46.51495659816133",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.024994344711192",
+      "geolocation_lng": "-46.46302533735358",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.0020399781985",
+      "geolocation_lng": "-46.4245814020139",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.099983706907516",
+      "geolocation_lng": "-46.627776209273456",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02704006855559",
+      "geolocation_lng": "-46.49160036303305",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.036613868168935",
+      "geolocation_lng": "-46.51396824937964",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.175268180654125",
+      "geolocation_lng": "-46.78393912182627",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11720",
+      "geolocation_lat": "-24.00746508407979",
+      "geolocation_lng": "-46.45903574134673",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.29825415736628",
+      "geolocation_lng": "-46.970434692336575",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.034210837353594",
+      "geolocation_lng": "-46.525560129061084",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.006267031960554",
+      "geolocation_lng": "-46.44169394916568",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.142177068555593",
+      "geolocation_lng": "-46.72469692131685",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.037523822090158",
+      "geolocation_lng": "-46.504747304605",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10498412723035",
+      "geolocation_lng": "-46.649259339268646",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.32001986591506",
+      "geolocation_lng": "-47.00500836138523",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17258529225576",
+      "geolocation_lng": "-46.77774601748513",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.02949945798401",
+      "geolocation_lng": "-46.51425987013072",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15870039328266",
+      "geolocation_lng": "-46.78052610391865",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.1134640223492",
+      "geolocation_lng": "-46.66161724831527",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.001602935887814",
+      "geolocation_lng": "-46.43191233680533",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.002593975144638",
+      "geolocation_lng": "-46.40945248563674",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31481569126111",
+      "geolocation_lng": "-47.00536056667826",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.037933138496157",
+      "geolocation_lng": "-46.52381345905711",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.022243330284457",
+      "geolocation_lng": "-46.465439793784974",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126676763806348",
+      "geolocation_lng": "-46.69079441395925",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.199563886874067",
+      "geolocation_lng": "-46.83707938773317",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.277678173229724",
+      "geolocation_lng": "-47.22940424694448",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013269769184774",
+      "geolocation_lng": "-46.429462343287504",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.285475324024354",
+      "geolocation_lng": "-46.95572286979972",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.044459192062313",
+      "geolocation_lng": "-46.52269230226787",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10025177486559",
+      "geolocation_lng": "-46.64218445489947",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01411098964034",
+      "geolocation_lng": "-46.477008750405496",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013029887039067",
+      "geolocation_lng": "-46.43492699639333",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.002545121979466",
+      "geolocation_lng": "-46.41926267638038",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.097540911582545",
+      "geolocation_lng": "-46.643513700166494",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11710",
+      "geolocation_lat": "-24.074723416926414",
+      "geolocation_lng": "-46.592044099919384",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009387946707854",
+      "geolocation_lng": "-46.416751774078136",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.0156482488586",
+      "geolocation_lng": "-46.45218936197378",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.313633951987974",
+      "geolocation_lng": "-46.99933014002536",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.184871029250235",
+      "geolocation_lng": "-46.790479595432686",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.012154655288807",
+      "geolocation_lng": "-46.44529757882736",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28173923036527",
+      "geolocation_lng": "-46.95278371204342",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10870310154041",
+      "geolocation_lng": "-46.65062696851879",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.319755021091826",
+      "geolocation_lng": "-46.995915792948246",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01780962922462",
+      "geolocation_lng": "-46.45099553763004",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.160775543212715",
+      "geolocation_lng": "-46.81993586682004",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.106049697225355",
+      "geolocation_lng": "-46.64265223606661",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.003916742714523",
+      "geolocation_lng": "-46.40986304385707",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02674304801203",
+      "geolocation_lng": "-46.49192735997463",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.030165247302158",
+      "geolocation_lng": "-46.51344707161401",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16921198972822",
+      "geolocation_lng": "-46.776137553147926",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.181578564609545",
+      "geolocation_lng": "-46.822974490597204",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10385064669047",
+      "geolocation_lng": "-46.63654818720069",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.100669100561642",
+      "geolocation_lng": "-46.62965003504252",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.014557453794882",
+      "geolocation_lng": "-46.48147719985618",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.070148350539572",
+      "geolocation_lng": "-46.569303382595656",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11760",
+      "geolocation_lat": "-24.288122831902562",
+      "geolocation_lng": "-47.18109365947055",
+      "geolocation_city": "itariri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.04979270340536",
+      "geolocation_lng": "-46.5358141527162",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28860486816894",
+      "geolocation_lng": "-46.962520223844386",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.215344963356088",
+      "geolocation_lng": "-46.85684328002399",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.327027984736556",
+      "geolocation_lng": "-47.005618505135885",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.025259244767874",
+      "geolocation_lng": "-46.462382778514396",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.997343881959317",
+      "geolocation_lng": "-46.4262652820435",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.132716105259938",
+      "geolocation_lng": "-46.691703023207374",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.047644860955586",
+      "geolocation_lng": "-46.52273671663103",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.17824280322003",
+      "geolocation_lng": "-46.790663657510514",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00382830336426",
+      "geolocation_lng": "-46.415216462115524",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00689693672453",
+      "geolocation_lng": "-46.42053159103239",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99763901748514",
+      "geolocation_lng": "-46.42292730904842",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.20357515292288",
+      "geolocation_lng": "-46.83446445198796",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.201366087425715",
+      "geolocation_lng": "-46.827305675543904",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.165903900387406",
+      "geolocation_lng": "-46.790854298942264",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.322788026206037",
+      "geolocation_lng": "-46.99841894814443",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.016910175688135",
+      "geolocation_lng": "-46.47938936441804",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00801962170351",
+      "geolocation_lng": "-46.40642186900565",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.243775520086437",
+      "geolocation_lng": "-46.88865147205364",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.019171538980014",
+      "geolocation_lng": "-46.478263808063964",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.287793809885134",
+      "geolocation_lng": "-46.964629833198664",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.01701449792252",
+      "geolocation_lng": "-46.47197540230249",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02749308632704",
+      "geolocation_lng": "-46.47553727229135",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31130369280911",
+      "geolocation_lng": "-47.00698619713199",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.050131208436724",
+      "geolocation_lng": "-46.537393243406996",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013167118789312",
+      "geolocation_lng": "-46.42549444670784",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.318671887875784",
+      "geolocation_lng": "-46.997292258122194",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.023491164049112",
+      "geolocation_lng": "-46.49869714943246",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.005126220606815",
+      "geolocation_lng": "-46.40984236074266",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.011204134052754",
+      "geolocation_lng": "-46.455286421316856",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013089743551237",
+      "geolocation_lng": "-46.44478036219633",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.100816507390007",
+      "geolocation_lng": "-46.63799854697502",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.164081905909192",
+      "geolocation_lng": "-46.76345761143171",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.013266003606677",
+      "geolocation_lng": "-46.40545111033521",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012571196046192",
+      "geolocation_lng": "-46.40757162107351",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.031680705522533",
+      "geolocation_lng": "-46.522047939494485",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.321920680636246",
+      "geolocation_lng": "-46.99762028612644",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.21891079655493",
+      "geolocation_lng": "-46.86229586288881",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.031209132707293",
+      "geolocation_lng": "-46.48020791924979",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.23275486597081",
+      "geolocation_lng": "-46.89993263136042",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.108388834276173",
+      "geolocation_lng": "-46.66624905902809",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024681",
+      "geolocation_lng": "-46.482889500000006",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02371860727678",
+      "geolocation_lng": "-46.46090246350051",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15413679878376",
+      "geolocation_lng": "-46.73360935864122",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013657602833383",
+      "geolocation_lng": "-46.432956043164594",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02521468220901",
+      "geolocation_lng": "-46.47151931487679",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.27349555777832",
+      "geolocation_lng": "-46.973594025060585",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.325360009435062",
+      "geolocation_lng": "-47.00211946947311",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.314395651682126",
+      "geolocation_lng": "-47.00190983513188",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.032717905909188",
+      "geolocation_lng": "-46.51726622078599",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026531519915757",
+      "geolocation_lng": "-46.47901984884795",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.034112027110574",
+      "geolocation_lng": "-46.54010335862047",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18092005630052",
+      "geolocation_lng": "-46.78033997184973",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.21594623868861",
+      "geolocation_lng": "-46.889112894920956",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.032359543252433",
+      "geolocation_lng": "-46.5212999842886",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.095943389180437",
+      "geolocation_lng": "-46.64164151807658",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.216156468402023",
+      "geolocation_lng": "-46.863770365195194",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.118515963644732",
+      "geolocation_lng": "-46.669959325004335",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.179414625908308",
+      "geolocation_lng": "-46.787195410099336",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.0131212492354",
+      "geolocation_lng": "-46.402812968232354",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.047591241999143",
+      "geolocation_lng": "-46.53417860923972",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.138867080760605",
+      "geolocation_lng": "-46.71485480890418",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.096173831670082",
+      "geolocation_lng": "-46.62606925919869",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025348232986833",
+      "geolocation_lng": "-46.46983638684629",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.092147586754812",
+      "geolocation_lng": "-46.62486432182881",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016661476542254",
+      "geolocation_lng": "-46.44877995559465",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.189888310577622",
+      "geolocation_lng": "-46.82001820552253",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.148540789240272",
+      "geolocation_lng": "-46.7320967041907",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.01160156924807",
+      "geolocation_lng": "-46.421746685123196",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02262007354725",
+      "geolocation_lng": "-46.47873688550985",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02482967501463",
+      "geolocation_lng": "-46.47885845905629",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.999566966414697",
+      "geolocation_lng": "-46.425168225229385",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016169242022027",
+      "geolocation_lng": "-46.44942824355123",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-23.999927758395636",
+      "geolocation_lng": "-46.415839928755965",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.009667732442743",
+      "geolocation_lng": "-46.39792831626176",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024944849847074",
+      "geolocation_lng": "-46.4746566217035",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01762395198798",
+      "geolocation_lng": "-46.48347705620633",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.294460944774613",
+      "geolocation_lng": "-46.972678216631024",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.013931500692483",
+      "geolocation_lng": "-46.46209519900168",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.012086120111185",
+      "geolocation_lng": "-46.42985811399163",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30883048969915",
+      "geolocation_lng": "-47.02157566690218",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30617473327946",
+      "geolocation_lng": "-47.00492044976627",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.01138966556059",
+      "geolocation_lng": "-46.45340482431186",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.018273513185967",
+      "geolocation_lng": "-46.44727668818162",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30808959696709",
+      "geolocation_lng": "-46.977828691946435",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.0098439875297",
+      "geolocation_lng": "-46.406534147133435",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12225123619366",
+      "geolocation_lng": "-46.68942011157596",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.016571632812003",
+      "geolocation_lng": "-46.46458354731954",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00627808730741",
+      "geolocation_lng": "-46.41672780750812",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.150733162555436",
+      "geolocation_lng": "-46.72775323343189",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.04979639578164",
+      "geolocation_lng": "-46.531357465029714",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025064388478498",
+      "geolocation_lng": "-46.4743508848034",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.07460178934157",
+      "geolocation_lng": "-46.58349641395927",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025516929808937",
+      "geolocation_lng": "-46.47393283013973",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.011375234012593",
+      "geolocation_lng": "-46.420708352038794",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.120657010271778",
+      "geolocation_lng": "-46.681869530671115",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.003633729672778",
+      "geolocation_lng": "-46.44874290703436",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.01088463824585",
+      "geolocation_lng": "-46.47129476036928",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01665390091753",
+      "geolocation_lng": "-46.48365811449013",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.0988152053783",
+      "geolocation_lng": "-46.62880391188178",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.313002212880132",
+      "geolocation_lng": "-46.99721841465175",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.263168194781844",
+      "geolocation_lng": "-46.94962469596324",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.045082124617693",
+      "geolocation_lng": "-46.52188632722604",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.013049510964276",
+      "geolocation_lng": "-46.41996732001268",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.004737457006705",
+      "geolocation_lng": "-46.41562660433286",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11760",
+      "geolocation_lat": "-24.289416810570433",
+      "geolocation_lng": "-47.17319245210626",
+      "geolocation_city": "itariri",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.123757296223317",
+      "geolocation_lng": "-46.69363676540784",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.046372215650088",
+      "geolocation_lng": "-46.515310307663434",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.04023532762049",
+      "geolocation_lng": "-46.53187843926176",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.002458407438397",
+      "geolocation_lng": "-46.41178004385709",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.04667910519931",
+      "geolocation_lng": "-46.51861684860632",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.029628726066097",
+      "geolocation_lng": "-46.4769109170177",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.009139571469785",
+      "geolocation_lng": "-46.427629688181625",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00845305744708",
+      "geolocation_lng": "-46.42512774632121",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.129927022522715",
+      "geolocation_lng": "-46.702553185957804",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.007465844018697",
+      "geolocation_lng": "-46.41144001442673",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.131106712735892",
+      "geolocation_lng": "-46.700876446707845",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99573705190717",
+      "geolocation_lng": "-46.42395841687346",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020523597005003",
+      "geolocation_lng": "-46.453989629897805",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.20038462181523",
+      "geolocation_lng": "-46.832826945293455",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.279182099082465",
+      "geolocation_lng": "-46.94641730169082",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.117355068555593",
+      "geolocation_lng": "-46.68019986303303",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126808075768952",
+      "geolocation_lng": "-46.68961670260833",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.03038683451229",
+      "geolocation_lng": "-46.516761205300156",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.007618279409595",
+      "geolocation_lng": "-46.414245506784",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.175411847625373",
+      "geolocation_lng": "-46.77161424632121",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020170344711193",
+      "geolocation_lng": "-46.45697636288882",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.006792656673785",
+      "geolocation_lng": "-46.41551737024642",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.019223951151247",
+      "geolocation_lng": "-46.45746613988113",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.02422851045626",
+      "geolocation_lng": "-46.52624612033731",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28823421368302",
+      "geolocation_lng": "-46.96075398805407",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.313720567863093",
+      "geolocation_lng": "-47.00134177684809",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.194439366343584",
+      "geolocation_lng": "-46.83138153508486",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.193732714957594",
+      "geolocation_lng": "-46.80208854509784",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.01804350513589",
+      "geolocation_lng": "-46.46613367929481",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.185576107073285",
+      "geolocation_lng": "-46.78696322318889",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.043895999999993",
+      "geolocation_lng": "-46.51302374999999",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.007210921172625",
+      "geolocation_lng": "-46.42953971579433",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.193922919787642",
+      "geolocation_lng": "-46.810214843181974",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02978900379199",
+      "geolocation_lng": "-46.489699382638435",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.285108141592037",
+      "geolocation_lng": "-46.95505700885569",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.18937877650438",
+      "geolocation_lng": "-46.820390295112745",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.043948617260106",
+      "geolocation_lng": "-46.52335314363204",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.034003766368173",
+      "geolocation_lng": "-46.52022066292404",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.170531196231707",
+      "geolocation_lng": "-46.77211818818161",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.288914726228658",
+      "geolocation_lng": "-46.95988548484226",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02653870314499",
+      "geolocation_lng": "-46.483218426821864",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.031495997709655",
+      "geolocation_lng": "-46.513546974491064",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.015526816261776",
+      "geolocation_lng": "-46.45536773091352",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.163818893704164",
+      "geolocation_lng": "-46.7601766655606",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.267867320407692",
+      "geolocation_lng": "-46.958987166058286",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.014632285042406",
+      "geolocation_lng": "-46.48182003497027",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01124396555697",
+      "geolocation_lng": "-46.40446319240395",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11714",
+      "geolocation_lat": "-24.02778296142304",
+      "geolocation_lng": "-46.51038116319467",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126840646267564",
+      "geolocation_lng": "-46.691658307437564",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.043811175688145",
+      "geolocation_lng": "-46.5194768782965",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01393529309248",
+      "geolocation_lng": "-46.43007973633787",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.024386137111172",
+      "geolocation_lng": "-46.46296153566278",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.022736936724527",
+      "geolocation_lng": "-46.47090000721335",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.006737344635958",
+      "geolocation_lng": "-46.40619488180883",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.178298972243077",
+      "geolocation_lng": "-46.83288019025909",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01519655990493",
+      "geolocation_lng": "-46.44755372509101",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.010270292255754",
+      "geolocation_lng": "-46.40666194561132",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.0356778373536",
+      "geolocation_lng": "-46.52628029669915",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01033705329214",
+      "geolocation_lng": "-46.440420951843755",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00959021065843",
+      "geolocation_lng": "-46.39707368803738",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025992684430715",
+      "geolocation_lng": "-46.46754991173757",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.057406883626008",
+      "geolocation_lng": "-46.54667811395482",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.011877551762936",
+      "geolocation_lng": "-46.405203784205675",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.11444799783051",
+      "geolocation_lng": "-46.66386589846979",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.16322984984707",
+      "geolocation_lng": "-46.79112714723874",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.101349223700176",
+      "geolocation_lng": "-46.630394528449415",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09157672281645",
+      "geolocation_lng": "-46.625421066883646",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.184463589651934",
+      "geolocation_lng": "-46.787061965713114",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.004345808982997",
+      "geolocation_lng": "-46.414241425234756",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.163859943937886",
+      "geolocation_lng": "-46.75502657008479",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.011436436580297",
+      "geolocation_lng": "-46.40671014210284",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.1174907710197",
+      "geolocation_lng": "-46.677855337353584",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11714",
+      "geolocation_lat": "-24.029600814876787",
+      "geolocation_lng": "-46.51225602331351",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025536817098494",
+      "geolocation_lng": "-46.4803372821282",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.319354316954257",
+      "geolocation_lng": "-46.99860160075592",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.0381518731606",
+      "geolocation_lng": "-46.49780716250217",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.311735287264106",
+      "geolocation_lng": "-46.98943855329215",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.157178035807",
+      "geolocation_lng": "-46.772079972387296",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03192302378731",
+      "geolocation_lng": "-46.502564897496804",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.013750307242596",
+      "geolocation_lng": "-46.40972177809528",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.21848595198798",
+      "geolocation_lng": "-46.86781764002537",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.00861038412488",
+      "geolocation_lng": "-46.4434856924808",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.048747650008693",
+      "geolocation_lng": "-46.525362610883455",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.1603482232749",
+      "geolocation_lng": "-46.76481917604556",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02636830557619",
+      "geolocation_lng": "-46.48885517293739",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.99381799135916",
+      "geolocation_lng": "-46.41809883464261",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.165047127253608",
+      "geolocation_lng": "-46.777824329624096",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.03172078182332",
+      "geolocation_lng": "-46.484990808090814",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.031941170696484",
+      "geolocation_lng": "-46.51361674646542",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.162997291288505",
+      "geolocation_lng": "-46.76512450851811",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.047096028593643",
+      "geolocation_lng": "-46.52350693963872",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.003576607825043",
+      "geolocation_lng": "-46.4217240545329",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026327463592594",
+      "geolocation_lng": "-46.46559713607334",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02967329884707",
+      "geolocation_lng": "-46.48852095518122",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.024895281435725",
+      "geolocation_lng": "-46.479908671388976",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012039855675454",
+      "geolocation_lng": "-46.40610272592187",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.294892998416543",
+      "geolocation_lng": "-47.022649538771226",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.008208151066246",
+      "geolocation_lng": "-46.41871350486372",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03855617069648",
+      "geolocation_lng": "-46.504948772000645",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.113033035807",
+      "geolocation_lng": "-46.668179472387315",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.028361540956883",
+      "geolocation_lng": "-46.476224209186526",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.121537061342227",
+      "geolocation_lng": "-46.68234891410349",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.26218721365627",
+      "geolocation_lng": "-46.961623742176506",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11711",
+      "geolocation_lat": "-24.061157367297213",
+      "geolocation_lng": "-46.566384997716966",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.01010979190256",
+      "geolocation_lng": "-46.41926900102736",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01424285429048",
+      "geolocation_lng": "-46.430999349991296",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01032132722604",
+      "geolocation_lng": "-46.395527432281135",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.00421710552928",
+      "geolocation_lng": "-46.40336406331122",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.008761308327724",
+      "geolocation_lng": "-46.4124295185986",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02361901027178",
+      "geolocation_lng": "-46.4795270306711",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.027892208436725",
+      "geolocation_lng": "-46.49141560130417",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00873098834323",
+      "geolocation_lng": "-46.419914043020356",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.078402143200197",
+      "geolocation_lng": "-46.5903590876146",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.10115405245543",
+      "geolocation_lng": "-46.633663477378974",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.28179733818822",
+      "geolocation_lng": "-46.96373891987782",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.015911338211218",
+      "geolocation_lng": "-46.43794422932315",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.025517746433948",
+      "geolocation_lng": "-46.47368508093347",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-23.999868535982287",
+      "geolocation_lng": "-46.448495737282315",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.035682986822145",
+      "geolocation_lng": "-46.50522933893061",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.996372751962884",
+      "geolocation_lng": "-46.41707842713893",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.26706422171581",
+      "geolocation_lng": "-46.95125137140918",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11711",
+      "geolocation_lat": "-24.060114358996817",
+      "geolocation_lng": "-46.56253878996484",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.02351338856827",
+      "geolocation_lng": "-46.464059016792646",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12461771273589",
+      "geolocation_lng": "-46.69029694670784",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.020652954031092",
+      "geolocation_lng": "-46.45572205744262",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-23.999260979367516",
+      "geolocation_lng": "-46.455665557796955",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013099938109512",
+      "geolocation_lng": "-46.43773576617228",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01198649067002",
+      "geolocation_lng": "-46.427342623160385",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00798854774653",
+      "geolocation_lng": "-46.41779000574786",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.04245848579485",
+      "geolocation_lng": "-46.52991137190941",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.008891177716016",
+      "geolocation_lng": "-46.42203688997416",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.121239716342583",
+      "geolocation_lng": "-46.687552967395625",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.036408848037564",
+      "geolocation_lng": "-46.51783119092139",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.024545582627255",
+      "geolocation_lng": "-46.50457516344213",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.15954025239203",
+      "geolocation_lng": "-46.76863744529463",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.022550378296486",
+      "geolocation_lng": "-46.46139627921402",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026156035807",
+      "geolocation_lng": "-46.46680897238729",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.057603418385057",
+      "geolocation_lng": "-46.55027488596555",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.044191040798665",
+      "geolocation_lng": "-46.51600393658029",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.14577219677996",
+      "geolocation_lng": "-46.723956543020364",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11720",
+      "geolocation_lat": "-24.007612599226707",
+      "geolocation_lng": "-46.45628154968547",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.09706832159999",
+      "geolocation_lng": "-46.63912974609548",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.29220225544754",
+      "geolocation_lng": "-46.9605077582292",
+      "geolocation_city": "peru\u00edbe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.228172938657774",
+      "geolocation_lng": "-46.86993758589649",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.997224000836713",
+      "geolocation_lng": "-46.41723516541634",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.016582330284468",
+      "geolocation_lng": "-46.470594373853096",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.009075477864815",
+      "geolocation_lng": "-46.4078270361353",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.110910177909837",
+      "geolocation_lng": "-46.698298695394975",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11706",
+      "geolocation_lat": "-24.043650788793315",
+      "geolocation_lng": "-46.526679964193",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.005014546007548",
+      "geolocation_lng": "-46.416574823839134",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.0102651268394",
+      "geolocation_lng": "-46.396677688037386",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11703",
+      "geolocation_lat": "-24.023942475993987",
+      "geolocation_lng": "-46.463026112816706",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.295464073547244",
+      "geolocation_lng": "-46.97121680169082",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.03026124554159",
+      "geolocation_lng": "-46.490570185548435",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.162983430784717",
+      "geolocation_lng": "-46.766145023676806",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.131184492022552",
+      "geolocation_lng": "-46.69062667795225",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11722",
+      "geolocation_lat": "-24.001754889025634",
+      "geolocation_lng": "-46.450418397203066",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11719",
+      "geolocation_lat": "-24.014778394284065",
+      "geolocation_lng": "-46.4638262693683",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.00318876026987",
+      "geolocation_lng": "-46.41788346416955",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.012191723844403",
+      "geolocation_lng": "-46.43951340813089",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.30918674775537",
+      "geolocation_lng": "-46.98457964533254",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.010664919787647",
+      "geolocation_lng": "-46.43227381418429",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11707",
+      "geolocation_lat": "-24.05050813361425",
+      "geolocation_lng": "-46.53954825250265",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.015358456287146",
+      "geolocation_lng": "-46.40087419233655",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.030425083358068",
+      "geolocation_lng": "-46.49293075946895",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.124706036355256",
+      "geolocation_lng": "-46.683314674995664",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.012850848776097",
+      "geolocation_lng": "-46.42288333548047",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11718",
+      "geolocation_lat": "-24.01621189906651",
+      "geolocation_lng": "-46.47868922169965",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.026699670446558",
+      "geolocation_lng": "-46.494414311758256",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.007927746321204",
+      "geolocation_lng": "-46.39903389647412",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.008387647238735",
+      "geolocation_lng": "-46.427947297391654",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.009813826418743",
+      "geolocation_lng": "-46.42294928776356",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.012208686652407",
+      "geolocation_lng": "-46.43825899209414",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11724",
+      "geolocation_lat": "-24.00142372415359",
+      "geolocation_lng": "-46.43332858785192",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11790",
+      "geolocation_lat": "-24.275291653814605",
+      "geolocation_lng": "-47.234124432717",
+      "geolocation_city": "pedro de toledo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.1257981268394",
+      "geolocation_lng": "-46.69104681196259",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.013707238552296",
+      "geolocation_lng": "-46.43226613526013",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.168102873160592",
+      "geolocation_lng": "-46.77548416250215",
+      "geolocation_city": "itanha\u00e9m",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.0141522375637",
+      "geolocation_lng": "-46.44309711226299",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.237370907294164",
+      "geolocation_lng": "-46.90425557008481",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31231008603004",
+      "geolocation_lng": "-46.988247274190975",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.123267796554934",
+      "geolocation_lng": "-46.69221386288883",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.12283719011486",
+      "geolocation_lng": "-46.69744316680133",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.01291973910784",
+      "geolocation_lng": "-46.424747137111176",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.02711940299499",
+      "geolocation_lng": "-46.4913785589763",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.065784576461446",
+      "geolocation_lng": "-46.55791354731952",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.012328976686476",
+      "geolocation_lng": "-46.40259314501702",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.003825789481873",
+      "geolocation_lng": "-46.41041239689592",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.033855637521906",
+      "geolocation_lng": "-46.516183637085724",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.018413407149932",
+      "geolocation_lng": "-46.44145167138898",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.04167104079866",
+      "geolocation_lng": "-46.5049564365803",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.126721868717205",
+      "geolocation_lng": "-46.687202339719526",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.0337788687172",
+      "geolocation_lng": "-46.48598564654625",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-24.000000999163273",
+      "geolocation_lng": "-46.42039741840267",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.003764395332087",
+      "geolocation_lng": "-46.4087536153727",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.005737277829045",
+      "geolocation_lng": "-46.41551346211551",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.157731406126004",
+      "geolocation_lng": "-46.78188420179762",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.012485103422406",
+      "geolocation_lng": "-46.42294181612772",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.007788090624807",
+      "geolocation_lng": "-46.41351468197125",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.176482486813097",
+      "geolocation_lng": "-46.779562120582725",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.998683657850364",
+      "geolocation_lng": "-46.42644273827054",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.242305775513472",
+      "geolocation_lng": "-46.894860413802924",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.108806231750254",
+      "geolocation_lng": "-46.652724062727195",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11713",
+      "geolocation_lat": "-24.02903831470758",
+      "geolocation_lng": "-46.51502991455337",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.302688711863894",
+      "geolocation_lng": "-47.0071922391818",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.119731236193655",
+      "geolocation_lng": "-46.677869669859774",
+      "geolocation_city": "mongagu\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11725",
+      "geolocation_lat": "-23.995800722904185",
+      "geolocation_lng": "-46.41830585428004",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.102609302970897",
+      "geolocation_lng": "-46.635598421358125",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.005056259189214",
+      "geolocation_lng": "-46.406719723845455",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11717",
+      "geolocation_lat": "-24.016457625167373",
+      "geolocation_lng": "-46.499369411872614",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.01242070552253",
+      "geolocation_lng": "-46.40812338732752",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11750",
+      "geolocation_lat": "-24.31281273105776",
+      "geolocation_lng": "-47.02415684984709",
+      "geolocation_city": "peruibe",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11708",
+      "geolocation_lat": "-24.063261378585626",
+      "geolocation_lng": "-46.56374794796182",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11721",
+      "geolocation_lat": "-24.01174519233657",
+      "geolocation_lng": "-46.45498050513589",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016722145481594",
+      "geolocation_lng": "-46.445576140163446",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.236789416325195",
+      "geolocation_lng": "-46.89954038718328",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.03689918734802",
+      "geolocation_lng": "-46.51316508377903",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11705",
+      "geolocation_lat": "-24.04366125195216",
+      "geolocation_lng": "-46.51259076380164",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11712",
+      "geolocation_lat": "-24.041105037177765",
+      "geolocation_lng": "-46.52939134044347",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11700",
+      "geolocation_lat": "-24.014032117218452",
+      "geolocation_lng": "-46.40560963051895",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.166373033537216",
+      "geolocation_lng": "-46.760254235699286",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11702",
+      "geolocation_lat": "-24.016002956979634",
+      "geolocation_lng": "-46.44181349486411",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11704",
+      "geolocation_lat": "-24.030442854838736",
+      "geolocation_lng": "-46.47793366971553",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11701",
+      "geolocation_lat": "-24.013093902332926",
+      "geolocation_lng": "-46.4232224320168",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11730",
+      "geolocation_lat": "-24.110253199001658",
+      "geolocation_lng": "-46.661221844018684",
+      "geolocation_city": "mongagua",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11709",
+      "geolocation_lat": "-24.074658325004343",
+      "geolocation_lng": "-46.57943296641469",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11740",
+      "geolocation_lat": "-24.232584908130892",
+      "geolocation_lng": "-46.873937037884474",
+      "geolocation_city": "itanhaem",
+      "geolocation_state": "SP"
+    }
+  ]
+}

@@ -1,0 +1,5943 @@
+{
+  "endpoint": "geolocation",
+  "page": 312,
+  "record_count": 848,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.423985405450235",
+      "geolocation_lng": "-47.58234686087382",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.418412154660196",
+      "geolocation_lng": "-47.58650887068334",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.013513931550893",
+      "geolocation_lng": "-47.90178803611088",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38510709991919",
+      "geolocation_lng": "-47.56465040273519",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41785019929013",
+      "geolocation_lng": "-47.560965045790326",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.03523719233656",
+      "geolocation_lng": "-47.90808902677596",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.02011036081134",
+      "geolocation_lng": "-47.87797165751052",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-21.999164050233723",
+      "geolocation_lng": "-47.876854305585944",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.507907676984004",
+      "geolocation_lng": "-47.77671328788595",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.421551132216987",
+      "geolocation_lng": "-47.574841016829126",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41047956757463",
+      "geolocation_lng": "-47.56504914876793",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.022502223700165",
+      "geolocation_lng": "-47.909765714120866",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.394952649460432",
+      "geolocation_lng": "-47.55503062865707",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.51476271605656",
+      "geolocation_lng": "-47.77032430093906",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.346089328096635",
+      "geolocation_lng": "-47.548497653218135",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.992231012205014",
+      "geolocation_lng": "-47.917799748542905",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.028222084655756",
+      "geolocation_lng": "-47.909487247302145",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.382553102933937",
+      "geolocation_lng": "-47.57079918343595",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.40699241661365",
+      "geolocation_lng": "-47.57400473036525",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.401027062727206",
+      "geolocation_lng": "-47.55556312144371",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.01741681844549",
+      "geolocation_lng": "-47.9178686325403",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.415916656125532",
+      "geolocation_lng": "-47.57095994214889",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.550803939352445",
+      "geolocation_lng": "-47.91042793935243",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.038405408068314",
+      "geolocation_lng": "-47.896626930402256",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99677072177196",
+      "geolocation_lng": "-47.88083310131711",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.417694015811698",
+      "geolocation_lng": "-47.56816272159404",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.550199219172928",
+      "geolocation_lng": "-47.90375202791703",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.387428680824037",
+      "geolocation_lng": "-47.56015143937893",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45764514051392",
+      "geolocation_lng": "-47.525972730183774",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.398459442148877",
+      "geolocation_lng": "-47.54816004662703",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.379537869294122",
+      "geolocation_lng": "-47.57955265335556",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40030125867046",
+      "geolocation_lng": "-47.56236520093491",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.953853436330103",
+      "geolocation_lng": "-47.88599750891771",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.989259377459767",
+      "geolocation_lng": "-47.92598724534025",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.38858320621502",
+      "geolocation_lng": "-47.56330184012355",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.031308403831712",
+      "geolocation_lng": "-47.90528535858965",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.421589988640598",
+      "geolocation_lng": "-47.57535363658142",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.003549438801993",
+      "geolocation_lng": "-47.856821117548556",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.404860891625884",
+      "geolocation_lng": "-47.57863579935853",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.442903610647438",
+      "geolocation_lng": "-47.53861705590953",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.410604370823325",
+      "geolocation_lng": "-47.562134139736905",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002958005828376",
+      "geolocation_lng": "-47.88415190798666",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.411383175391933",
+      "geolocation_lng": "-47.57231087538203",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.245199521429207",
+      "geolocation_lng": "-47.810607210292254",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.54993993896681",
+      "geolocation_lng": "-47.909539127594925",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.391537261151957",
+      "geolocation_lng": "-47.549833973628054",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.385410009435066",
+      "geolocation_lng": "-47.56127411169151",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.547567950060827",
+      "geolocation_lng": "-47.89858901348789",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.50868804021026",
+      "geolocation_lng": "-47.77803271148568",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.402658461567267",
+      "geolocation_lng": "-47.56821002305371",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01779947792723",
+      "geolocation_lng": "-47.88895436081134",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.001592960038057",
+      "geolocation_lng": "-47.87705337578632",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40059176406614",
+      "geolocation_lng": "-47.560630446996306",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.032497965577974",
+      "geolocation_lng": "-47.91313851373423",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.387520983441288",
+      "geolocation_lng": "-47.563940600880585",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.222172003015405",
+      "geolocation_lng": "-47.62186458373424",
+      "geolocation_city": "corumbatai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13579",
+      "geolocation_lat": "-22.43621639690722",
+      "geolocation_lng": "-46.82823838566812",
+      "geolocation_city": "santa eud\u00f3xia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.431008999999946",
+      "geolocation_lng": "-47.584510999999964",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.007262310029365",
+      "geolocation_lng": "-47.91010261088348",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.026759485429054",
+      "geolocation_lng": "-47.87863200000001",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.989188519562614",
+      "geolocation_lng": "-47.928335187056426",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.222037683744034",
+      "geolocation_lng": "-47.62546918099732",
+      "geolocation_city": "corumbatai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.957384731806926",
+      "geolocation_lng": "-47.88712573656956",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.375148042427277",
+      "geolocation_lng": "-47.57685406096808",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.431040684445485",
+      "geolocation_lng": "-47.58234772521454",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.037313217035063",
+      "geolocation_lng": "-47.91226579600666",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.413508501529215",
+      "geolocation_lng": "-47.564710993623365",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.38501510990251",
+      "geolocation_lng": "-47.542995627820346",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.416393647498523",
+      "geolocation_lng": "-47.56837983472788",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.018614932216643",
+      "geolocation_lng": "-47.85302942971928",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.427824499999993",
+      "geolocation_lng": "-47.56544325",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.415342437417014",
+      "geolocation_lng": "-47.559991514859405",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.994953180968263",
+      "geolocation_lng": "-47.912143180131544",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.397298769346268",
+      "geolocation_lng": "-47.558286293092486",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.432070162992183",
+      "geolocation_lng": "-47.57428870301237",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.413476953661416",
+      "geolocation_lng": "-47.55130822370018",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02224653275686",
+      "geolocation_lng": "-47.89997503248467",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.379009999999965",
+      "geolocation_lng": "-47.555094999999966",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.12400912283174",
+      "geolocation_lng": "-47.66650478601018",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.997087668619006",
+      "geolocation_lng": "-47.901519241733574",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.996298361648076",
+      "geolocation_lng": "-47.89514445920133",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.06373708154631",
+      "geolocation_lng": "-47.905104333747104",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02529753662117",
+      "geolocation_lng": "-47.89886739342323",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.113690732448458",
+      "geolocation_lng": "-48.31774166164035",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.413433494315854",
+      "geolocation_lng": "-47.56682800473185",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.015059579428826",
+      "geolocation_lng": "-47.89183963314259",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.993156870102183",
+      "geolocation_lng": "-47.918946027208655",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.110729537758328",
+      "geolocation_lng": "-48.31741546924649",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.449591564884358",
+      "geolocation_lng": "-47.57709505433063",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.03415472691152",
+      "geolocation_lng": "-47.87510235992886",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.416816184574937",
+      "geolocation_lng": "-47.57060066515656",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.121487213498988",
+      "geolocation_lng": "-48.31278309919133",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.992201999999992",
+      "geolocation_lng": "-47.88250199999999",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.51450105536672",
+      "geolocation_lng": "-47.77378713084716",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.419217782642107",
+      "geolocation_lng": "-47.55663420127843",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41787831037856",
+      "geolocation_lng": "-47.55487945519315",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99835088620234",
+      "geolocation_lng": "-47.87892632861102",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.013621999999998",
+      "geolocation_lng": "-47.88094438245144",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.00875946378897",
+      "geolocation_lng": "-47.90065402553523",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.42564094281271",
+      "geolocation_lng": "-47.564470592013336",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.517674532973146",
+      "geolocation_lng": "-47.7784399703677",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02670603052689",
+      "geolocation_lng": "-47.899429381758935",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.39957870246411",
+      "geolocation_lng": "-47.577028819320184",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.008732024150238",
+      "geolocation_lng": "-47.85675162184772",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.06094839892589",
+      "geolocation_lng": "-48.16780818343258",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.10778333951383",
+      "geolocation_lng": "-48.31510147984693",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.390302352213013",
+      "geolocation_lng": "-47.57337708133751",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.96808538722024",
+      "geolocation_lng": "-47.938611112929",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.031074016100156",
+      "geolocation_lng": "-47.89473606480468",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.006238731057763",
+      "geolocation_lng": "-47.86959894393788",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.129501878427906",
+      "geolocation_lng": "-47.65472956378524",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.391292436032046",
+      "geolocation_lng": "-47.584248997518486",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.384370999999945",
+      "geolocation_lng": "-47.56290199999995",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.12852569154836",
+      "geolocation_lng": "-47.65762730619847",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.03497594087947",
+      "geolocation_lng": "-47.90456021994926",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.990861619208726",
+      "geolocation_lng": "-47.89232829301193",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55084593219221",
+      "geolocation_lng": "-47.905760992478",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.45378138550985",
+      "geolocation_lng": "-47.57939984153718",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.370567742557288",
+      "geolocation_lng": "-47.53683000000001",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.018446450458764",
+      "geolocation_lng": "-47.89874065029714",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.04296766127643",
+      "geolocation_lng": "-47.90318606737295",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.51272128012499",
+      "geolocation_lng": "-47.770770127000446",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.457176277746743",
+      "geolocation_lng": "-47.57574315800915",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.12840117936664",
+      "geolocation_lng": "-47.65765298683595",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.39798253228228",
+      "geolocation_lng": "-47.57435244778331",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.011102618096825",
+      "geolocation_lng": "-47.90497237134293",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.252922245080452",
+      "geolocation_lng": "-47.81938742561602",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.26131250764605",
+      "geolocation_lng": "-47.81992946863639",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99035784242655",
+      "geolocation_lng": "-47.9007557361485",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.999343826980727",
+      "geolocation_lng": "-47.920627101547865",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.023773297535882",
+      "geolocation_lng": "-47.87786265168213",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.037737830688492",
+      "geolocation_lng": "-47.91167809270583",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.390133437417024",
+      "geolocation_lng": "-47.566148489324185",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.996844910352593",
+      "geolocation_lng": "-47.89433162476193",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.99996254648282",
+      "geolocation_lng": "-47.920877402994996",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38230099999995",
+      "geolocation_lng": "-47.56687999999997",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.422005119043256",
+      "geolocation_lng": "-47.56526890466251",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.405588416613657",
+      "geolocation_lng": "-47.5761235073576",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.03299668552724",
+      "geolocation_lng": "-47.8693963447112",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.96337028499401",
+      "geolocation_lng": "-47.94238017413373",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.376352708580956",
+      "geolocation_lng": "-47.55044621536164",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.999474303364266",
+      "geolocation_lng": "-47.882840479600674",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.369555025823686",
+      "geolocation_lng": "-47.538516215938536",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.896311902977278",
+      "geolocation_lng": "-47.89399677385899",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.036403891482458",
+      "geolocation_lng": "-47.905846396618344",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40386236418176",
+      "geolocation_lng": "-47.569768757967964",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-21.997874731127744",
+      "geolocation_lng": "-47.912387462255495",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01674550346245",
+      "geolocation_lng": "-47.88246111226846",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.382117066622342",
+      "geolocation_lng": "-47.58455179185174",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.007213664723878",
+      "geolocation_lng": "-47.892943331380984",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.04186969914589",
+      "geolocation_lng": "-47.89133676187311",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.02813542714524",
+      "geolocation_lng": "-47.88535276311384",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25741697301816",
+      "geolocation_lng": "-47.81577171659214",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.385644018510895",
+      "geolocation_lng": "-47.549905185036565",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.539381449136748",
+      "geolocation_lng": "-47.90135989235413",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.015181069606058",
+      "geolocation_lng": "-47.923416862412715",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.514169177596603",
+      "geolocation_lng": "-47.77192416617407",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.394991268393976",
+      "geolocation_lng": "-47.58168866515656",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.451807220930213",
+      "geolocation_lng": "-47.578285049108544",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.41205317236992",
+      "geolocation_lng": "-47.572456960730555",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.396017372756575",
+      "geolocation_lng": "-47.55117921135093",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.412778432425366",
+      "geolocation_lng": "-47.56592170912922",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.034657975301492",
+      "geolocation_lng": "-47.90162705759133",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.060526521236046",
+      "geolocation_lng": "-47.89591023411619",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38107523619365",
+      "geolocation_lng": "-47.56830351208946",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13508",
+      "geolocation_lat": "-22.411489567314835",
+      "geolocation_lng": "-47.57096343796528",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00283521259167",
+      "geolocation_lng": "-47.91560682252284",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.998231150989643",
+      "geolocation_lng": "-47.9028656061516",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.994647809885127",
+      "geolocation_lng": "-47.92711526796128",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.03062986343708",
+      "geolocation_lng": "-47.90020572759532",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.44688909545578",
+      "geolocation_lng": "-47.57540793987249",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.461721055550388",
+      "geolocation_lng": "-47.516923228399634",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.005783691095818",
+      "geolocation_lng": "-47.92111408979163",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.39137448459233",
+      "geolocation_lng": "-47.575884631542586",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.055711688874116",
+      "geolocation_lng": "-47.91075204094288",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.008006013307913",
+      "geolocation_lng": "-47.92108833682791",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.005151742714517",
+      "geolocation_lng": "-47.88901340077329",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.019116243258935",
+      "geolocation_lng": "-47.84551337910402",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.413511370823333",
+      "geolocation_lng": "-47.568182055917866",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.030313576688933",
+      "geolocation_lng": "-47.91568012454343",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.025078719110336",
+      "geolocation_lng": "-47.87514124655031",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01604347100232",
+      "geolocation_lng": "-47.891339999999985",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.565776948287755",
+      "geolocation_lng": "-47.91707291362905",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.420214214265105",
+      "geolocation_lng": "-47.57221510851753",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.01402828919734",
+      "geolocation_lng": "-47.87514191188179",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55174860548245",
+      "geolocation_lng": "-47.897387661211035",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.998820520947593",
+      "geolocation_lng": "-47.92151941020835",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.516285839393923",
+      "geolocation_lng": "-47.775577187395555",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.37617100028845",
+      "geolocation_lng": "-47.543935358041395",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.011253470713864",
+      "geolocation_lng": "-47.8829025",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.010833143681978",
+      "geolocation_lng": "-47.88994853613145",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.419158983063117",
+      "geolocation_lng": "-47.57160571827581",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.400601495861398",
+      "geolocation_lng": "-47.584858285223476",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002031728836062",
+      "geolocation_lng": "-47.89517338245144",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.024401199402956",
+      "geolocation_lng": "-47.90208977567391",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40909546295224",
+      "geolocation_lng": "-47.55920903318127",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.378714430896714",
+      "geolocation_lng": "-47.562034383292804",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.01573750346245",
+      "geolocation_lng": "-47.874500612268434",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.034522053292143",
+      "geolocation_lng": "-47.89429811824105",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.01674449653755",
+      "geolocation_lng": "-47.87791149708582",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.420993232038715",
+      "geolocation_lng": "-47.57043109686078",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.022524822823346",
+      "geolocation_lng": "-47.88953929397523",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.377978000000002",
+      "geolocation_lng": "-47.542277249999984",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.402773649460425",
+      "geolocation_lng": "-47.55142011423033",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.117176526682115",
+      "geolocation_lng": "-48.31890367696606",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.372482289331145",
+      "geolocation_lng": "-47.5399258581689",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.018878112118255",
+      "geolocation_lng": "-47.85974718176348",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01228247792722",
+      "geolocation_lng": "-47.88940197737895",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01761550113144",
+      "geolocation_lng": "-47.88281247542167",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.228452000000004",
+      "geolocation_lng": "-47.746080000000006",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.12192709177913",
+      "geolocation_lng": "-48.31415723276907",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.005783691095818",
+      "geolocation_lng": "-47.92111408979163",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.01042790527275",
+      "geolocation_lng": "-47.914498262694956",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.02468424701369",
+      "geolocation_lng": "-47.876939800450074",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.386407009694853",
+      "geolocation_lng": "-47.554816814732575",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.009437576461444",
+      "geolocation_lng": "-47.86250969401",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.013964251457097",
+      "geolocation_lng": "-47.89083962476191",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.977576706359265",
+      "geolocation_lng": "-47.90105968526744",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.384763937821056",
+      "geolocation_lng": "-47.54118313529352",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.997188597553258",
+      "geolocation_lng": "-47.90473531002937",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.36730278493775",
+      "geolocation_lng": "-47.5252695771327",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.020264837015606",
+      "geolocation_lng": "-47.89242188979866",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.561547053901315",
+      "geolocation_lng": "-47.901597134706854",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99425269482828",
+      "geolocation_lng": "-47.887488",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.013346384673127",
+      "geolocation_lng": "-47.858478233423696",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01877152928613",
+      "geolocation_lng": "-47.88858124854289",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.392584162906207",
+      "geolocation_lng": "-47.54922511143173",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.006394457297247",
+      "geolocation_lng": "-47.880237716056165",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.03009320483005",
+      "geolocation_lng": "-47.86694546350049",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.00607156618966",
+      "geolocation_lng": "-47.87287163336026",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00578836386977",
+      "geolocation_lng": "-47.91215611045078",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.993407999999995",
+      "geolocation_lng": "-47.909355749999996",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396735696754792",
+      "geolocation_lng": "-47.59048966950127",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.999915",
+      "geolocation_lng": "-47.85319236412957",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.560055113127948",
+      "geolocation_lng": "-47.89838845251182",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.408676185953333",
+      "geolocation_lng": "-47.56766794040034",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.381165346837726",
+      "geolocation_lng": "-47.575797416407596",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.02480689370417",
+      "geolocation_lng": "-47.9098955276127",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.001427272000655",
+      "geolocation_lng": "-47.9161571076808",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.966115211495154",
+      "geolocation_lng": "-47.9372520693923",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01883392200935",
+      "geolocation_lng": "-47.88874210644008",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.37998418344977",
+      "geolocation_lng": "-47.57344349901904",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43149334165277",
+      "geolocation_lng": "-47.58487681528081",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.456191538277317",
+      "geolocation_lng": "-47.537638684638296",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99521137330483",
+      "geolocation_lng": "-47.88129995031453",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.023803883233214",
+      "geolocation_lng": "-47.91347248550533",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.423061734116175",
+      "geolocation_lng": "-47.55409877742501",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.004870548561005",
+      "geolocation_lng": "-47.9149041906473",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.00454049653754",
+      "geolocation_lng": "-47.895232164723865",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.39248181877193",
+      "geolocation_lng": "-47.549927556206335",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.255963969203655",
+      "geolocation_lng": "-47.82044625927756",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.06484113349451",
+      "geolocation_lng": "-48.182385927361416",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40992251985108",
+      "geolocation_lng": "-47.57032952305373",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.378958747446386",
+      "geolocation_lng": "-47.59465256979634",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.415235596484184",
+      "geolocation_lng": "-47.55062434682997",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.0062327485429",
+      "geolocation_lng": "-47.88994234970285",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.032500615875122",
+      "geolocation_lng": "-47.86520396918464",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.394468000836714",
+      "geolocation_lng": "-47.5510937494952",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.381245984736562",
+      "geolocation_lng": "-47.56891101208946",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.43076812154701",
+      "geolocation_lng": "-47.556469528376866",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.389492886490796",
+      "geolocation_lng": "-47.56642930143101",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.386476388568276",
+      "geolocation_lng": "-47.557334541895194",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.997359208694352",
+      "geolocation_lng": "-47.88136679497139",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.003197726066094",
+      "geolocation_lng": "-47.92357730890417",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.034499946707847",
+      "geolocation_lng": "-47.894236381758944",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.00431541271851",
+      "geolocation_lng": "-47.87539020843673",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.998016616393326",
+      "geolocation_lng": "-47.898281317635465",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.029122943974716",
+      "geolocation_lng": "-47.90548501176694",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396355822638405",
+      "geolocation_lng": "-47.59079247639801",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.441131",
+      "geolocation_lng": "-47.566453499999994",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.39770120177162",
+      "geolocation_lng": "-47.574436134456796",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.061231946490764",
+      "geolocation_lng": "-48.16564890676528",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.9896799775232",
+      "geolocation_lng": "-47.92871762268445",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.386435381614717",
+      "geolocation_lng": "-47.56245108756993",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.036944226758585",
+      "geolocation_lng": "-47.90021664516125",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.038824344889047",
+      "geolocation_lng": "-47.901610611470474",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.003327005828382",
+      "geolocation_lng": "-47.88319438245144",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.028111664723866",
+      "geolocation_lng": "-47.880622849702846",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.030231306134226",
+      "geolocation_lng": "-47.892050381903175",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.001408426182536",
+      "geolocation_lng": "-47.91458038806362",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.441852411189895",
+      "geolocation_lng": "-47.53878410056662",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.374904046067414",
+      "geolocation_lng": "-47.54173233964859",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.400909582549623",
+      "geolocation_lng": "-47.572867373564634",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99812146378897",
+      "geolocation_lng": "-47.89333336372553",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.055387652373252",
+      "geolocation_lng": "-48.18436699859817",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.389216151797704",
+      "geolocation_lng": "-47.55182372799935",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40053033334289",
+      "geolocation_lng": "-47.56127943063635",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43012511427286",
+      "geolocation_lng": "-47.576717031724144",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.511949066037168",
+      "geolocation_lng": "-47.774620469136224",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.010445471002328",
+      "geolocation_lng": "-47.86795411809683",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.025777301690816",
+      "geolocation_lng": "-47.91115846127881",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.98575705241635",
+      "geolocation_lng": "-47.926523291697656",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.547948030816265",
+      "geolocation_lng": "-47.91459026340253",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.993307766873222",
+      "geolocation_lng": "-47.89554941812926",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.008608496537544",
+      "geolocation_lng": "-47.883190499999984",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.37901104079866",
+      "geolocation_lng": "-47.56598347348384",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.255812817098498",
+      "geolocation_lng": "-47.82098618803738",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.007152152922885",
+      "geolocation_lng": "-47.90694694200465",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.006684320012678",
+      "geolocation_lng": "-47.87344245712386",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.110714132580213",
+      "geolocation_lng": "-48.31406113781246",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.370415832073476",
+      "geolocation_lng": "-47.539160418950914",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.377869307259406",
+      "geolocation_lng": "-47.56215026380634",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99932419627706",
+      "geolocation_lng": "-47.876099925152936",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.0325552761556",
+      "geolocation_lng": "-47.90702694295694",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.013323703079354",
+      "geolocation_lng": "-47.892355890129004",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.997791430303188",
+      "geolocation_lng": "-47.893565238731405",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45842752423607",
+      "geolocation_lng": "-47.52940384667125",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.016936536211027",
+      "geolocation_lng": "-47.8932705",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.456789211862713",
+      "geolocation_lng": "-47.54221324689922",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.02422826781657",
+      "geolocation_lng": "-47.884628670935754",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00724672078598",
+      "geolocation_lng": "-47.916977950603",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.447042636707142",
+      "geolocation_lng": "-47.57514877782903",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.252644953372947",
+      "geolocation_lng": "-47.83142434970286",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.001768202976898",
+      "geolocation_lng": "-47.86982629760428",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.054676772693146",
+      "geolocation_lng": "-47.906359957123854",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.064358805411654",
+      "geolocation_lng": "-47.89553206371681",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.006785551214673",
+      "geolocation_lng": "-47.86524444809284",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.97059867610375",
+      "geolocation_lng": "-47.93171280150229",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.006367999999995",
+      "geolocation_lng": "-47.89300315029713",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55292336364259",
+      "geolocation_lng": "-47.91945038510328",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.999230916180963",
+      "geolocation_lng": "-47.85737188966479",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012458542695008",
+      "geolocation_lng": "-47.89580866184736",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.407589969473115",
+      "geolocation_lng": "-47.583261009175246",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.414618578005637",
+      "geolocation_lng": "-47.55132514725281",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.994911157366282",
+      "geolocation_lng": "-47.92730877200064",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.00781535575213",
+      "geolocation_lng": "-47.899396335003026",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.457588477220334",
+      "geolocation_lng": "-47.53760378403318",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.399236608921566",
+      "geolocation_lng": "-47.54732397890816",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.022597053292152",
+      "geolocation_lng": "-47.89953709270584",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.457604933370913",
+      "geolocation_lng": "-47.54147046597298",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55885764951397",
+      "geolocation_lng": "-47.90987980288458",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.010013191024065",
+      "geolocation_lng": "-47.85440722275758",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.00169450597261",
+      "geolocation_lng": "-47.87206612877264",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02513769941565",
+      "geolocation_lng": "-47.91050487192598",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.000240783769044",
+      "geolocation_lng": "-47.87598184923423",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.41655990405626",
+      "geolocation_lng": "-47.58402360037515",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41909985106798",
+      "geolocation_lng": "-47.56747685254236",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.432524209003695",
+      "geolocation_lng": "-47.586358590681506",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.014094891053364",
+      "geolocation_lng": "-47.889766541725585",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.256769456575597",
+      "geolocation_lng": "-47.81463187898899",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.0304517485429",
+      "geolocation_lng": "-47.888360816954254",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.511406873181464",
+      "geolocation_lng": "-47.78232230668713",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002385101154946",
+      "geolocation_lng": "-47.88563038704921",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.11900771052323",
+      "geolocation_lng": "-48.3196635802853",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40097452983439",
+      "geolocation_lng": "-47.56415653621104",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.021109077990644",
+      "geolocation_lng": "-47.893603856916194",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.396495683045732",
+      "geolocation_lng": "-47.56273129185172",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.996101084022364",
+      "geolocation_lng": "-47.907952038056806",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.018958496537547",
+      "geolocation_lng": "-47.90153224854291",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.45069164002536",
+      "geolocation_lng": "-47.58055110017899",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.018933655288816",
+      "geolocation_lng": "-47.84608359005145",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.394389117952596",
+      "geolocation_lng": "-47.581874718275806",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.545811542844596",
+      "geolocation_lng": "-47.89894216721017",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.109412880446857",
+      "geolocation_lng": "-48.31070323014501",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.42507230146071",
+      "geolocation_lng": "-47.56296804611849",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.411726134889474",
+      "geolocation_lng": "-47.56029917528411",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012784413266772",
+      "geolocation_lng": "-47.89682436412957",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.434745511754663",
+      "geolocation_lng": "-47.72031399465972",
+      "geolocation_city": "ipeuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.03789436544794",
+      "geolocation_lng": "-47.90549832965772",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.408583596428077",
+      "geolocation_lng": "-47.5620203602631",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.425855862888817",
+      "geolocation_lng": "-47.57004171288013",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.996720218400654",
+      "geolocation_lng": "-47.89728582951897",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.415896419747792",
+      "geolocation_lng": "-47.549892804179336",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.394624599328683",
+      "geolocation_lng": "-47.56875819446006",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.424691519851066",
+      "geolocation_lng": "-47.568300997518506",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.416671322185348",
+      "geolocation_lng": "-47.58188682408168",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.007724496249093",
+      "geolocation_lng": "-47.889851086733216",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.41594254088033",
+      "geolocation_lng": "-47.573435518629594",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.398613711899177",
+      "geolocation_lng": "-47.589600587714166",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.03303791185978",
+      "geolocation_lng": "-47.868816644723246",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.990053794205398",
+      "geolocation_lng": "-47.897117326619174",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.397038648623713",
+      "geolocation_lng": "-47.55968262611825",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.384106026083487",
+      "geolocation_lng": "-47.54288296018228",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.024090246465438",
+      "geolocation_lng": "-47.87449885206877",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.019319",
+      "geolocation_lng": "-47.92013100000001",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55534817126752",
+      "geolocation_lng": "-47.90166779945077",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396684286186158",
+      "geolocation_lng": "-47.56959478934508",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99758133833454",
+      "geolocation_lng": "-47.90201798058161",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.389826137947903",
+      "geolocation_lng": "-47.56547768486341",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.251730902590968",
+      "geolocation_lng": "-47.831487469473124",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.998079471002328",
+      "geolocation_lng": "-47.89442227990651",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.4308456769289",
+      "geolocation_lng": "-47.588278563823735",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.00365755453289",
+      "geolocation_lng": "-47.8798417142651",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.11664974852967",
+      "geolocation_lng": "-48.31212057012911",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.433202114086107",
+      "geolocation_lng": "-47.580077645709515",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.410123583025914",
+      "geolocation_lng": "-47.57726869932177",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45973832112329",
+      "geolocation_lng": "-47.54087873938538",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002831367187994",
+      "geolocation_lng": "-47.879112740492815",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.415402923394332",
+      "geolocation_lng": "-47.555814343037746",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01604347100232",
+      "geolocation_lng": "-47.89101149999999",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.037088530549322",
+      "geolocation_lng": "-47.881135087082306",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.008472994171612",
+      "geolocation_lng": "-47.89191283138097",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.026559096312514",
+      "geolocation_lng": "-47.86748188496158",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.425320052073115",
+      "geolocation_lng": "-47.550589313507146",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.986893368333895",
+      "geolocation_lng": "-47.925687258760675",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.998799282820695",
+      "geolocation_lng": "-47.896451382451424",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-22.001965731894476",
+      "geolocation_lng": "-47.902155847481154",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.38829427393389",
+      "geolocation_lng": "-47.59177983417961",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.374685109642712",
+      "geolocation_lng": "-47.54078413211952",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002958005828376",
+      "geolocation_lng": "-47.88415190798666",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.432508999999996",
+      "geolocation_lng": "-47.70711225000001",
+      "geolocation_city": "ipe\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012371992009566",
+      "geolocation_lng": "-47.891848123920596",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41626638911654",
+      "geolocation_lng": "-47.566633988054775",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.017444580068126",
+      "geolocation_lng": "-47.899138940186994",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45954141845525",
+      "geolocation_lng": "-47.52826776894138",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.991402550926217",
+      "geolocation_lng": "-47.91670064293955",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.033135813203348",
+      "geolocation_lng": "-47.86830633888281",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.004217723007674",
+      "geolocation_lng": "-47.87669852928612",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.41107670072853",
+      "geolocation_lng": "-47.580399953903935",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.403103494604313",
+      "geolocation_lng": "-47.54967210990252",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55797021084664",
+      "geolocation_lng": "-47.8951788315235",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012586696087478",
+      "geolocation_lng": "-47.89689017583238",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.05807498279564",
+      "geolocation_lng": "-47.9102337050376",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.434546691195557",
+      "geolocation_lng": "-47.70903335190366",
+      "geolocation_city": "ipeuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.03103704163538",
+      "geolocation_lng": "-47.90078953926946",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.050525162232542",
+      "geolocation_lng": "-47.91700825693382",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.001958366639723",
+      "geolocation_lng": "-47.887193650297135",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55061089878069",
+      "geolocation_lng": "-47.905189785761145",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.416799242858758",
+      "geolocation_lng": "-47.57262761408611",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.390784487189293",
+      "geolocation_lng": "-47.561375517099144",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.39903012101102",
+      "geolocation_lng": "-47.546710668619006",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.435904592285045",
+      "geolocation_lng": "-47.71971479617882",
+      "geolocation_city": "ipeuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.994667025535218",
+      "geolocation_lng": "-47.888982161405664",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.019211251457094",
+      "geolocation_lng": "-47.88576265029714",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.403797035203777",
+      "geolocation_lng": "-47.58559230715688",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.023305528997668",
+      "geolocation_lng": "-47.88743517346643",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.37589675771549",
+      "geolocation_lng": "-47.56816719350833",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.516868283208584",
+      "geolocation_lng": "-47.77452974266656",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.409249930607686",
+      "geolocation_lng": "-47.563214831929244",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01692629530753",
+      "geolocation_lng": "-47.89596702281546",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-22.000444938975654",
+      "geolocation_lng": "-47.906490671825495",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.004872428530224",
+      "geolocation_lng": "-47.875804057302844",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.018853536211033",
+      "geolocation_lng": "-47.89804461226845",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.556904423563594",
+      "geolocation_lng": "-47.910956686815425",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.04950417262972",
+      "geolocation_lng": "-47.89634524591716",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.008755776848087",
+      "geolocation_lng": "-47.86701894546711",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.012392456575597",
+      "geolocation_lng": "-47.896731754371274",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99942947100233",
+      "geolocation_lng": "-47.89247475437128",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.00053462778331",
+      "geolocation_lng": "-47.897202368382004",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45804709842865",
+      "geolocation_lng": "-47.54000319346367",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.035176634035462",
+      "geolocation_lng": "-47.911998077364736",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.020344077990643",
+      "geolocation_lng": "-47.88180388245143",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01634058673322",
+      "geolocation_lng": "-47.882901624761914",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.437009649460432",
+      "geolocation_lng": "-47.582281871342936",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.953933527515826",
+      "geolocation_lng": "-47.88300868821586",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00406245741796",
+      "geolocation_lng": "-47.91495664686162",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.403225650297145",
+      "geolocation_lng": "-47.560308861244025",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.015108296094645",
+      "geolocation_lng": "-47.896142567968454",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.427854492353948",
+      "geolocation_lng": "-47.57575427699231",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.388291565403446",
+      "geolocation_lng": "-47.55163481815926",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.02352052207277",
+      "geolocation_lng": "-47.89369193880199",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.418912042472098",
+      "geolocation_lng": "-47.57485924176223",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.98223370417314",
+      "geolocation_lng": "-47.92923608845439",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.003195799887525",
+      "geolocation_lng": "-47.851450410388885",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01728441326678",
+      "geolocation_lng": "-47.88970333138098",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41349745796058",
+      "geolocation_lng": "-47.5561354350511",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.39372756953951",
+      "geolocation_lng": "-47.55294019037701",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.419066646402012",
+      "geolocation_lng": "-47.555523441283505",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.399590857736726",
+      "geolocation_lng": "-47.57716658124317",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.002948336372643",
+      "geolocation_lng": "-47.90558996044208",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.399511574788004",
+      "geolocation_lng": "-47.56020167430315",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43754871155138",
+      "geolocation_lng": "-47.57499310553258",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.550825458504427",
+      "geolocation_lng": "-47.90992198396865",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.458745323738075",
+      "geolocation_lng": "-47.52586397445645",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01591547071386",
+      "geolocation_lng": "-47.887101251457096",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.988115926452743",
+      "geolocation_lng": "-47.92372668818162",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.415257470658204",
+      "geolocation_lng": "-47.572156118813226",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13525",
+      "geolocation_lat": "-22.603982468072456",
+      "geolocation_lng": "-47.86707953192754",
+      "geolocation_city": "\u00e1guas de s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.0086314521322",
+      "geolocation_lng": "-47.910371217323515",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.04259920206009",
+      "geolocation_lng": "-47.889316361099816",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.556977294404927",
+      "geolocation_lng": "-47.90376702015911",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.425337671549926",
+      "geolocation_lng": "-47.55700352312125",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.98013908201604",
+      "geolocation_lng": "-47.9331191852466",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.044002311414342",
+      "geolocation_lng": "-47.88934582835122",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.02735130613422",
+      "geolocation_lng": "-47.91670337815226",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-22.00148508549247",
+      "geolocation_lng": "-47.902597036759296",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.00725695697963",
+      "geolocation_lng": "-47.8711171043626",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.415587837353595",
+      "geolocation_lng": "-47.560029129061085",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012353471002328",
+      "geolocation_lng": "-47.889642997085815",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.018940360811353",
+      "geolocation_lng": "-47.89273111754856",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.412610228720485",
+      "geolocation_lng": "-47.56246311128751",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.030259940879468",
+      "geolocation_lng": "-47.90570975269784",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.438806104962456",
+      "geolocation_lng": "-47.71872475436438",
+      "geolocation_city": "ipeuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.220576213907908",
+      "geolocation_lng": "-47.627468212183366",
+      "geolocation_city": "corumbatai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.385675539964403",
+      "geolocation_lng": "-47.54992300151029",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.389055502077465",
+      "geolocation_lng": "-47.564361539413675",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.993307766873222",
+      "geolocation_lng": "-47.89554941812926",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.379639684211625",
+      "geolocation_lng": "-47.58480203719259",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.014280507646045",
+      "geolocation_lng": "-47.89923249708582",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.032335158202994",
+      "geolocation_lng": "-47.894826232442746",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.38985155620633",
+      "geolocation_lng": "-47.548052100178985",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.979458712735898",
+      "geolocation_lng": "-47.9023949866698",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.046566106584294",
+      "geolocation_lng": "-47.8923328030758",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.008781494509694",
+      "geolocation_lng": "-47.87084505858641",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99694432830951",
+      "geolocation_lng": "-47.85975993637934",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.546852864890912",
+      "geolocation_lng": "-47.89095588720368",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.22585506210084",
+      "geolocation_lng": "-47.619784512590456",
+      "geolocation_city": "corumbata\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99654574975365",
+      "geolocation_lng": "-47.90020381590429",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.372731957653983",
+      "geolocation_lng": "-47.54232373282269",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.41109004682621",
+      "geolocation_lng": "-47.58044079296284",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.99397329851641",
+      "geolocation_lng": "-47.93042636476285",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.997249344162924",
+      "geolocation_lng": "-47.920257764643075",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.440993435514557",
+      "geolocation_lng": "-47.53904116771244",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.015522999554957",
+      "geolocation_lng": "-47.89682858159159",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.44830605329215",
+      "geolocation_lng": "-47.581413439754286",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.3722574436498",
+      "geolocation_lng": "-47.5258805465864",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.512353536081967",
+      "geolocation_lng": "-47.77000238487978",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.038501231152587",
+      "geolocation_lng": "-47.89303462692913",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.378889366928192",
+      "geolocation_lng": "-47.546840451295466",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.404152414178572",
+      "geolocation_lng": "-47.56652472323306",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.029959825097617",
+      "geolocation_lng": "-47.87441349883787",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.40231742630852",
+      "geolocation_lng": "-47.545245624329226",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.025024528997676",
+      "geolocation_lng": "-47.88415400291419",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.00097683236193",
+      "geolocation_lng": "-47.851410624761925",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.557125998003126",
+      "geolocation_lng": "-47.89813167460797",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.064898856836713",
+      "geolocation_lng": "-48.175162121143885",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.37547808630053",
+      "geolocation_lng": "-47.55622753052689",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.54632094392785",
+      "geolocation_lng": "-47.894153280834196",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.406036625598652",
+      "geolocation_lng": "-47.56645460560333",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02902956036128",
+      "geolocation_lng": "-47.89900972424842",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.431238616186874",
+      "geolocation_lng": "-47.58182351823678",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40581104968547",
+      "geolocation_lng": "-47.569989288937535",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.999000009376108",
+      "geolocation_lng": "-47.852666158482464",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.221941148367815",
+      "geolocation_lng": "-47.626761648043036",
+      "geolocation_city": "corumbatai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.115456274144353",
+      "geolocation_lng": "-48.31342790437367",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.013866037740243",
+      "geolocation_lng": "-47.87473985068379",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.014778924779307",
+      "geolocation_lng": "-47.918670563563936",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.410274704685815",
+      "geolocation_lng": "-47.57200439021305",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.011466485140584",
+      "geolocation_lng": "-47.90051158673322",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.037853366216307",
+      "geolocation_lng": "-47.89342897949904",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.00264134377025",
+      "geolocation_lng": "-47.85144731286867",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.408859883368024",
+      "geolocation_lng": "-47.55948885505933",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.00967147100232",
+      "geolocation_lng": "-47.90019124854291",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.457598061925868",
+      "geolocation_lng": "-47.522311401290146",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43619910381433",
+      "geolocation_lng": "-47.5774695792314",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.990469662502168",
+      "geolocation_lng": "-47.89706264403608",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.058459615299714",
+      "geolocation_lng": "-48.184959722528795",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.395161694673835",
+      "geolocation_lng": "-47.58314977214488",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.410550749927886",
+      "geolocation_lng": "-47.56378637870051",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.017918478215684",
+      "geolocation_lng": "-47.89524116472387",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.03015978795659",
+      "geolocation_lng": "-47.87314135053956",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396215538981913",
+      "geolocation_lng": "-47.58401885150381",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.40042054342439",
+      "geolocation_lng": "-47.55178445337296",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.37950423628705",
+      "geolocation_lng": "-47.54596276633653",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.406022890645747",
+      "geolocation_lng": "-47.5592123613596",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.002417630593875",
+      "geolocation_lng": "-47.870150908748",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25140690259096",
+      "geolocation_lng": "-47.832977943937884",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.252351500000003",
+      "geolocation_lng": "-47.830430250000006",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.027166748542896",
+      "geolocation_lng": "-47.87966434970285",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.02624490368748",
+      "geolocation_lng": "-47.867692673322225",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.068726482764358",
+      "geolocation_lng": "-47.87967130727545",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.106327760008597",
+      "geolocation_lng": "-48.318378731952265",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-22.000725544549574",
+      "geolocation_lng": "-47.9014553248601",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.013067820257177",
+      "geolocation_lng": "-47.91366558893546",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.06352431833925",
+      "geolocation_lng": "-47.89306437523807",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.55242973227189",
+      "geolocation_lng": "-47.91586718967746",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.009158878151172",
+      "geolocation_lng": "-47.898883473286574",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.396016999999944",
+      "geolocation_lng": "-47.56181299999997",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.008860486814022",
+      "geolocation_lng": "-47.92197746655892",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.008582992719028",
+      "geolocation_lng": "-47.87261170966939",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.455947901293893",
+      "geolocation_lng": "-47.539359037216805",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.982576171247963",
+      "geolocation_lng": "-47.92816939257419",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.53992295185124",
+      "geolocation_lng": "-47.91310626051786",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.456571168937238",
+      "geolocation_lng": "-47.53747772123849",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.430394786283145",
+      "geolocation_lng": "-47.58562798000469",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25259596319204",
+      "geolocation_lng": "-47.821958544427616",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.001293397146355",
+      "geolocation_lng": "-47.85256200159688",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.402735356079493",
+      "geolocation_lng": "-47.54859902928614",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.381040999999946",
+      "geolocation_lng": "-47.57149249999995",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43890312561147",
+      "geolocation_lng": "-47.57839312138075",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.410015633071808",
+      "geolocation_lng": "-47.569560867476454",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.008577340110026",
+      "geolocation_lng": "-47.8886397747088",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.000885722719218",
+      "geolocation_lng": "-47.907311228691825",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.39438084096028",
+      "geolocation_lng": "-47.5727448420568",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.995522150989633",
+      "geolocation_lng": "-47.857297547867795",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.407511872323877",
+      "geolocation_lng": "-47.55971285746447",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.011409297695902",
+      "geolocation_lng": "-47.89892570230409",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.025747137111175",
+      "geolocation_lng": "-47.8988675671706",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.07199973493182",
+      "geolocation_lng": "-48.17535590330401",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.01241603191187",
+      "geolocation_lng": "-47.904019192480796",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.03239685873388",
+      "geolocation_lng": "-47.90348696601067",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.999708849010357",
+      "geolocation_lng": "-47.90233689384841",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.035051507085132",
+      "geolocation_lng": "-47.86861879348433",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.017205655288816",
+      "geolocation_lng": "-47.852502082838065",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.029156104362585",
+      "geolocation_lng": "-47.90159402720867",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.401810103814327",
+      "geolocation_lng": "-47.57141488802001",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13540",
+      "geolocation_lat": "-22.226519938572306",
+      "geolocation_lng": "-47.61888104945999",
+      "geolocation_city": "corumbatai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.031207580904834",
+      "geolocation_lng": "-47.89033438966479",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01443258673322",
+      "geolocation_lng": "-47.886839643083796",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13525",
+      "geolocation_lat": "-22.602926388916263",
+      "geolocation_lng": "-47.87238003053349",
+      "geolocation_city": "aguas de sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.04833132278264",
+      "geolocation_lng": "-47.89248920315662",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.000447257285472",
+      "geolocation_lng": "-47.89441437523807",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99242316439204",
+      "geolocation_lng": "-47.86800834632258",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.030361947544574",
+      "geolocation_lng": "-47.89041061033521",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.54726546657632",
+      "geolocation_lng": "-47.897896231233474",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.458545384242118",
+      "geolocation_lng": "-47.532048899173596",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.03411635137629",
+      "geolocation_lng": "-47.90650670260834",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.034669134052756",
+      "geolocation_lng": "-47.906988019562604",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.346924734775747",
+      "geolocation_lng": "-47.54879823657384",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.005188025535215",
+      "geolocation_lng": "-47.85808014308379",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.11128688480756",
+      "geolocation_lng": "-48.30850032125706",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99307906440065",
+      "geolocation_lng": "-47.900911652230384",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.420421024438703",
+      "geolocation_lng": "-47.56008343352188",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.42663768942237",
+      "geolocation_lng": "-47.55123385163609",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.014295522072768",
+      "geolocation_lng": "-47.900263499999994",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.447966327008775",
+      "geolocation_lng": "-47.54031278166143",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.978281158883863",
+      "geolocation_lng": "-47.936037341672304",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.04582565872137",
+      "geolocation_lng": "-47.89460798374026",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.006322266172276",
+      "geolocation_lng": "-47.87107172745109",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.402371771308168",
+      "geolocation_lng": "-47.567238913699455",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.0126317485429",
+      "geolocation_lng": "-47.89880181305913",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.0185690600633",
+      "geolocation_lng": "-47.91953905094104",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.008591010820037",
+      "geolocation_lng": "-47.90618486539899",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.017532500000005",
+      "geolocation_lng": "-47.8417635",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13525",
+      "geolocation_lat": "-22.59876584213452",
+      "geolocation_lng": "-47.86739349078363",
+      "geolocation_city": "aguas de sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.42364860032323",
+      "geolocation_lng": "-47.586200103785686",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.414674698857436",
+      "geolocation_lng": "-47.56938641144911",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.005629077990648",
+      "geolocation_lng": "-47.89197290798664",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.997665136274453",
+      "geolocation_lng": "-47.8983338346992",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.390573903687493",
+      "geolocation_lng": "-47.55637152888211",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.997017624803288",
+      "geolocation_lng": "-47.866352255887506",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.42008653843273",
+      "geolocation_lng": "-47.5671769330892",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.456658231763324",
+      "geolocation_lng": "-47.53402504692412",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.000238381903177",
+      "geolocation_lng": "-47.866887340412006",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99755652550322",
+      "geolocation_lng": "-47.88452265796201",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.039069746869465",
+      "geolocation_lng": "-47.91008509270584",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.406230447111877",
+      "geolocation_lng": "-47.545578890097474",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.389015526203384",
+      "geolocation_lng": "-47.57990828366362",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.036565999999944",
+      "geolocation_lng": "-48.176328499999954",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.381499999999946",
+      "geolocation_lng": "-47.58771949999996",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.043700314184303",
+      "geolocation_lng": "-47.9017070306711",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.517103555080535",
+      "geolocation_lng": "-47.777861844774804",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.458710307709403",
+      "geolocation_lng": "-47.53877795944031",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.02346020483004",
+      "geolocation_lng": "-47.911546943793645",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.420498368861427",
+      "geolocation_lng": "-47.58327216279063",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.388789587218113",
+      "geolocation_lng": "-47.55398310684942",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.000138354434707",
+      "geolocation_lng": "-47.881717208436726",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.01592069885744",
+      "geolocation_lng": "-47.91781981210683",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.016945536211033",
+      "geolocation_lng": "-47.89409361226845",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.551984530606067",
+      "geolocation_lng": "-47.90852903229799",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.046527526190683",
+      "geolocation_lng": "-47.88951729319732",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.994732970021367",
+      "geolocation_lng": "-47.91026715113387",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.04161844379366",
+      "geolocation_lng": "-47.90724982638933",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.031190586733217",
+      "geolocation_lng": "-47.88652315029715",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.417157364164815",
+      "geolocation_lng": "-47.55514933514971",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.021901288777375",
+      "geolocation_lng": "-47.89366076139924",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.435093341652763",
+      "geolocation_lng": "-47.585350289745605",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.9949651784581",
+      "geolocation_lng": "-47.8581865402504",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.51617991865207",
+      "geolocation_lng": "-47.77411874671169",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.382403789341566",
+      "geolocation_lng": "-47.56747342962672",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.007795070777284",
+      "geolocation_lng": "-47.86793188496158",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.54986742672101",
+      "geolocation_lng": "-47.93789881098289",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13590",
+      "geolocation_lat": "-22.112240684964384",
+      "geolocation_lng": "-48.3142207694435",
+      "geolocation_city": "dourado",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.062434682024882",
+      "geolocation_lng": "-47.903448736859715",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.03434778434991",
+      "geolocation_lng": "-47.89151805620633",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.363524489527496",
+      "geolocation_lng": "-47.554231412506184",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.025692162646397",
+      "geolocation_lng": "-47.89890603442201",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.397437540106182",
+      "geolocation_lng": "-47.5558401103352",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99668641056604",
+      "geolocation_lng": "-47.86083793063982",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.399685391078425",
+      "geolocation_lng": "-47.55303002109182",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.128875174833343",
+      "geolocation_lng": "-47.66486593876582",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.423409668796072",
+      "geolocation_lng": "-47.550514723024975",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.026499283023398",
+      "geolocation_lng": "-47.87049100165005",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.03026110352587",
+      "geolocation_lng": "-47.89035133138099",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13537",
+      "geolocation_lat": "-22.43625802139561",
+      "geolocation_lng": "-47.72002812837365",
+      "geolocation_city": "ipeuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.403310903427688",
+      "geolocation_lng": "-47.6051148326504",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02752096502971",
+      "geolocation_lng": "-47.90300592270183",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99660927023236",
+      "geolocation_lng": "-47.88374892629748",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.412046640609216",
+      "geolocation_lng": "-47.57951113068169",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.43220506466044",
+      "geolocation_lng": "-47.5817564439379",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.394894352501467",
+      "geolocation_lng": "-47.57609560698832",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.421289960038056",
+      "geolocation_lng": "-47.55374170081932",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.011466485140584",
+      "geolocation_lng": "-47.90051158673322",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.0543404832402",
+      "geolocation_lng": "-48.1832772898751",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.021323496249092",
+      "geolocation_lng": "-47.88124225145708",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.001827078617886",
+      "geolocation_lng": "-47.916354589063936",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.408669424375272",
+      "geolocation_lng": "-47.55835990510113",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.007360335564584",
+      "geolocation_lng": "-47.911551527064425",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.014513922009343",
+      "geolocation_lng": "-47.89487162476193",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.00716579433323",
+      "geolocation_lng": "-47.86761273160603",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.548043646264652",
+      "geolocation_lng": "-47.91887812814295",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13509",
+      "geolocation_lat": "-22.41326306293604",
+      "geolocation_lng": "-47.5672941111846",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.008283853017865",
+      "geolocation_lng": "-47.859636494274504",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.559505321617646",
+      "geolocation_lng": "-47.90461497729296",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.035315939494495",
+      "geolocation_lng": "-47.872592177765604",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.546940477531265",
+      "geolocation_lng": "-47.89863189708106",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45606307147783",
+      "geolocation_lng": "-47.525396937980815",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.016954917696758",
+      "geolocation_lng": "-47.858960923134326",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.561212203988024",
+      "geolocation_lng": "-47.90344520038073",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.425214233135232",
+      "geolocation_lng": "-47.55439271536162",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.98034955482136",
+      "geolocation_lng": "-47.938824360955564",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.42960690454865",
+      "geolocation_lng": "-47.57026659882325",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.020353056518722",
+      "geolocation_lng": "-47.90403661335886",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.016510696087476",
+      "geolocation_lng": "-47.89676311754855",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.013415031363603",
+      "geolocation_lng": "-47.88589209201335",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.398512144872797",
+      "geolocation_lng": "-47.57607314458433",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01296525145709",
+      "geolocation_lng": "-47.89383017583238",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.010566737145936",
+      "geolocation_lng": "-47.866859838046096",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-22.009676008598333",
+      "geolocation_lng": "-47.858243794333234",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.033638147094507",
+      "geolocation_lng": "-47.895886305153276",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.388246154145918",
+      "geolocation_lng": "-47.58273199768912",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.019329173466446",
+      "geolocation_lng": "-47.89667311754855",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.414417963356275",
+      "geolocation_lng": "-47.560273262536924",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.386314944486156",
+      "geolocation_lng": "-47.58107422119",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.381777288230662",
+      "geolocation_lng": "-47.57224451740166",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.014027471002322",
+      "geolocation_lng": "-47.87843324562871",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.0142877485429",
+      "geolocation_lng": "-47.890781838594336",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.97532278252329",
+      "geolocation_lng": "-47.898493912246934",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.417760817935218",
+      "geolocation_lng": "-47.559080277425",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.556967377747906",
+      "geolocation_lng": "-47.90776984828947",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02686296947312",
+      "geolocation_lng": "-47.899394150989636",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99536192200935",
+      "geolocation_lng": "-47.89845113587043",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.387837483495804",
+      "geolocation_lng": "-47.564722493334905",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.413080651393674",
+      "geolocation_lng": "-47.560949009579296",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00381969113269",
+      "geolocation_lng": "-47.90374032386321",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.54933863236318",
+      "geolocation_lng": "-47.90210710449835",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25580836441803",
+      "geolocation_lng": "-47.81550067776562",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.012217076157192",
+      "geolocation_lng": "-47.88192134344882",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.550840517766574",
+      "geolocation_lng": "-47.90935064535468",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.428828285702398",
+      "geolocation_lng": "-47.581670670161046",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.027544360745257",
+      "geolocation_lng": "-47.890386967072615",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.989741727715376",
+      "geolocation_lng": "-47.92259185081631",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.00166652178431",
+      "geolocation_lng": "-47.88279829808414",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13571",
+      "geolocation_lat": "-22.0357437399159",
+      "geolocation_lng": "-47.86361023535694",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01136456174625",
+      "geolocation_lng": "-47.88957161518263",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.059169121880387",
+      "geolocation_lng": "-47.908409387437814",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.44922822323917",
+      "geolocation_lng": "-47.542229105441294",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-21.99459970967748",
+      "geolocation_lng": "-47.89933231932019",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.410541149726242",
+      "geolocation_lng": "-47.56223162769122",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.41842973323825",
+      "geolocation_lng": "-47.59057142695897",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.50316157847677",
+      "geolocation_lng": "-47.77535808974178",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.457369232036065",
+      "geolocation_lng": "-47.5419725323721",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.42539891727748",
+      "geolocation_lng": "-47.56872309201334",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41890585178032",
+      "geolocation_lng": "-47.56719920566677",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.42585869164407",
+      "geolocation_lng": "-47.572956922557594",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.38187409908247",
+      "geolocation_lng": "-47.58940772799933",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.537647863833712",
+      "geolocation_lng": "-47.90201419683772",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.389600614490142",
+      "geolocation_lng": "-47.54898509296564",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.394986664839134",
+      "geolocation_lng": "-47.57245131481536",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.454825593706527",
+      "geolocation_lng": "-47.529383449275144",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.42032915932818",
+      "geolocation_lng": "-47.56559185261703",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13564",
+      "geolocation_lat": "-22.024025727999344",
+      "geolocation_lng": "-47.89851808214558",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.040461026371947",
+      "geolocation_lng": "-47.90515578005075",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.382660136562922",
+      "geolocation_lng": "-47.542856311414354",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99516950652087",
+      "geolocation_lng": "-47.85658576617227",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.380781407940635",
+      "geolocation_lng": "-47.54623868174942",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45532574826833",
+      "geolocation_lng": "-47.54122082280739",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.01439961503841",
+      "geolocation_lng": "-47.91929917000398",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41141364028517",
+      "geolocation_lng": "-47.56183250236593",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.392987064918824",
+      "geolocation_lng": "-47.579451384445896",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13561",
+      "geolocation_lat": "-22.015723788504854",
+      "geolocation_lng": "-47.920371821253426",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.397803911449106",
+      "geolocation_lng": "-47.55700572661437",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.404147905072467",
+      "geolocation_lng": "-47.561965346355976",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99740433527613",
+      "geolocation_lng": "-47.85176826242136",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.980703384673134",
+      "geolocation_lng": "-47.90015724534027",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.410174425211995",
+      "geolocation_lng": "-47.56681393505108",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25567426042506",
+      "geolocation_lng": "-47.82200546561789",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40815920177162",
+      "geolocation_lng": "-47.56155369274058",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.402292301142555",
+      "geolocation_lng": "-47.56835014683469",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38645632561607",
+      "geolocation_lng": "-47.562632524025645",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.027366497922532",
+      "geolocation_lng": "-47.90398628296494",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.003570645017025",
+      "geolocation_lng": "-47.87848783181367",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.001900866783956",
+      "geolocation_lng": "-47.91891671218763",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.547035574705944",
+      "geolocation_lng": "-47.91536722552682",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.39007316235794",
+      "geolocation_lng": "-47.55515217488007",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.417633766707347",
+      "geolocation_lng": "-47.560216230748864",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.412929234231754",
+      "geolocation_lng": "-47.578383313636046",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.428598326677786",
+      "geolocation_lng": "-47.57084013962133",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.400155583386333",
+      "geolocation_lng": "-47.54781447890817",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.421172866495493",
+      "geolocation_lng": "-47.56036480209486",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.000273240805928",
+      "geolocation_lng": "-47.91737049208794",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.00558511123414",
+      "geolocation_lng": "-47.91780707278951",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.019784024698502",
+      "geolocation_lng": "-47.90401558312655",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.40047482514857",
+      "geolocation_lng": "-47.56648924799465",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.251351101304166",
+      "geolocation_lng": "-47.82114196433721",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.53863436880818",
+      "geolocation_lng": "-47.900392581413605",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.45799011705441",
+      "geolocation_lng": "-47.5224432674924",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.376759625598645",
+      "geolocation_lng": "-47.55492781057762",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.000428386635033",
+      "geolocation_lng": "-47.91165282667778",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99527708573515",
+      "geolocation_lng": "-47.8865008424854",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.36842317375491",
+      "geolocation_lng": "-47.52255741061238",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.39680722482535",
+      "geolocation_lng": "-47.564043045790314",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.551709543176326",
+      "geolocation_lng": "-47.90382897185991",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.02611632584107",
+      "geolocation_lng": "-47.90063606771887",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.03656384901036",
+      "geolocation_lng": "-47.89425726755726",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.425280775174645",
+      "geolocation_lng": "-47.55358097974489",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.06004575141279",
+      "geolocation_lng": "-48.18156620640476",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38205648765074",
+      "geolocation_lng": "-47.56568998655424",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13573",
+      "geolocation_lat": "-22.062012663338898",
+      "geolocation_lng": "-47.896871657510495",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.993785538172933",
+      "geolocation_lng": "-47.88579400484743",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.25755342615794",
+      "geolocation_lng": "-47.81433821312446",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13501",
+      "geolocation_lat": "-22.422655949564078",
+      "geolocation_lng": "-47.55626814903261",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.017555471002325",
+      "geolocation_lng": "-47.87234074854291",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13565",
+      "geolocation_lat": "-21.9817358484621",
+      "geolocation_lng": "-47.899669101448396",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.002516743551244",
+      "geolocation_lng": "-47.91533768858564",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13515",
+      "geolocation_lat": "-22.5124386747451",
+      "geolocation_lng": "-47.77801765686311",
+      "geolocation_city": "charqueada",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.38919493714612",
+      "geolocation_lng": "-47.547997527008754",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.399123501868047",
+      "geolocation_lng": "-47.569597364963805",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.016658510675807",
+      "geolocation_lng": "-47.875450751457095",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13570",
+      "geolocation_lat": "-22.031520872612347",
+      "geolocation_lng": "-47.87716475881469",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.017582922009353",
+      "geolocation_lng": "-47.89077309922671",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.015592413266774",
+      "geolocation_lng": "-47.89174085691621",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.99823047071386",
+      "geolocation_lng": "-47.8555402374344",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.379381477090504",
+      "geolocation_lng": "-47.574925998759234",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.385643201518047",
+      "geolocation_lng": "-47.557108600124636",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.066312752792573",
+      "geolocation_lng": "-48.174609190382036",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13503",
+      "geolocation_lat": "-22.42164031112588",
+      "geolocation_lng": "-47.57055306895961",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.016842522072775",
+      "geolocation_lng": "-47.8844814970858",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.390190090661267",
+      "geolocation_lng": "-47.566909129528646",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13568",
+      "geolocation_lat": "-21.997040353597985",
+      "geolocation_lng": "-47.85223251788918",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.038482587557297",
+      "geolocation_lng": "-47.89304597520452",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.002542528997665",
+      "geolocation_lng": "-47.883490323619355",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.547538651280867",
+      "geolocation_lng": "-47.90241253954798",
+      "geolocation_city": "sao pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.387624469069085",
+      "geolocation_lng": "-47.563971967799674",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.37803012406944",
+      "geolocation_lng": "-47.55313639093419",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-22.004038044509137",
+      "geolocation_lng": "-47.8890300626456",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.40634100872704",
+      "geolocation_lng": "-47.54720050512902",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.01418047100232",
+      "geolocation_lng": "-47.889939997085804",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13530",
+      "geolocation_lat": "-22.255303607644464",
+      "geolocation_lng": "-47.81957991945878",
+      "geolocation_city": "itirapina",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.38494562447346",
+      "geolocation_lng": "-47.588287867736256",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13520",
+      "geolocation_lat": "-22.563721252164886",
+      "geolocation_lng": "-47.93249330026619",
+      "geolocation_city": "s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.99415284828703",
+      "geolocation_lng": "-47.89016896272476",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.005069370246403",
+      "geolocation_lng": "-47.87468461558666",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.41989790616899",
+      "geolocation_lng": "-47.55880200098094",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.038089940879466",
+      "geolocation_lng": "-47.90080819441405",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13566",
+      "geolocation_lat": "-21.996472002769963",
+      "geolocation_lng": "-47.88017469372154",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13569",
+      "geolocation_lat": "-22.023064760747932",
+      "geolocation_lng": "-47.876205206215026",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13580",
+      "geolocation_lat": "-22.065833496554546",
+      "geolocation_lng": "-48.17913790448453",
+      "geolocation_city": "ribeirao bonito",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13505",
+      "geolocation_lat": "-22.38055364556529",
+      "geolocation_lng": "-47.568243101304176",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396216132717488",
+      "geolocation_lng": "-47.56806921577592",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.547509172412887",
+      "geolocation_lng": "-47.58205065307772",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13502",
+      "geolocation_lat": "-22.44738839829179",
+      "geolocation_lng": "-47.5773848170985",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13567",
+      "geolocation_lat": "-22.003112315748165",
+      "geolocation_lng": "-47.87185513634221",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13500",
+      "geolocation_lat": "-22.408141798228375",
+      "geolocation_lng": "-47.56901984000799",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.453455977119223",
+      "geolocation_lng": "-47.53146348715128",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.396373999999998",
+      "geolocation_lng": "-47.59412850000001",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13575",
+      "geolocation_lat": "-22.033617853537855",
+      "geolocation_lng": "-47.90861887163124",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13525",
+      "geolocation_lat": "-22.607004300959176",
+      "geolocation_lng": "-47.8678393066776",
+      "geolocation_city": "\u00e1guas de s\u00e3o pedro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13506",
+      "geolocation_lat": "-22.39563462753189",
+      "geolocation_lng": "-47.554923904091524",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.991171902590967",
+      "geolocation_lng": "-47.92233738842405",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13560",
+      "geolocation_lat": "-22.00553914688584",
+      "geolocation_lng": "-47.88462935847411",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13574",
+      "geolocation_lat": "-22.021258631686827",
+      "geolocation_lng": "-47.9083148849616",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13572",
+      "geolocation_lat": "-22.047208231557303",
+      "geolocation_lng": "-47.89329893938723",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13550",
+      "geolocation_lat": "-22.128908722133684",
+      "geolocation_lng": "-47.65007908554949",
+      "geolocation_city": "analandia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13563",
+      "geolocation_lat": "-21.99397329851641",
+      "geolocation_lng": "-47.93042636476285",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13510",
+      "geolocation_lat": "-22.4470485",
+      "geolocation_lng": "-47.54316599999999",
+      "geolocation_city": "santa gertrudes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13504",
+      "geolocation_lat": "-22.431221658681146",
+      "geolocation_lng": "-47.58182051534514",
+      "geolocation_city": "rio claro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13562",
+      "geolocation_lat": "-22.007230493593024",
+      "geolocation_lng": "-47.916857336171375",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SP"
+    }
+  ]
+}

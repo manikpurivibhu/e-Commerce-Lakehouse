@@ -1,0 +1,5453 @@
+{
+  "endpoint": "geolocation",
+  "page": 310,
+  "record_count": 778,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.576395950589593",
+      "geolocation_lng": "-47.395881350317715",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.74806771218764",
+      "geolocation_lng": "-47.3592274314444",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.71824834416293",
+      "geolocation_lng": "-47.31513868428648",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.74642738634658",
+      "geolocation_lng": "-47.33785057660565",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.741951462952247",
+      "geolocation_lng": "-47.35468403996195",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.5749090224768",
+      "geolocation_lng": "-47.44900041410349",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.714684113797652",
+      "geolocation_lng": "-47.66520568122805",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.72726785660085",
+      "geolocation_lng": "-47.37487027779019",
+      "geolocation_city": "santa b\u00e1rbara doeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.732618062961908",
+      "geolocation_lng": "-47.37153023624422",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.737215126839402",
+      "geolocation_lng": "-47.334131124761925",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74475065828967",
+      "geolocation_lng": "-47.37928224022842",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.726984588954917",
+      "geolocation_lng": "-47.30598234693289",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.556390191471024",
+      "geolocation_lng": "-47.42065494256753",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.72697080671364",
+      "geolocation_lng": "-47.382832619734046",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.592491334439412",
+      "geolocation_lng": "-47.432745214957585",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.723971032734106",
+      "geolocation_lng": "-47.34303044544315",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.760339761873105",
+      "geolocation_lng": "-47.63404640634186",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.726083664672814",
+      "geolocation_lng": "-47.68119319207094",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.697117036903517",
+      "geolocation_lng": "-47.66832362585844",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.757011643700036",
+      "geolocation_lng": "-47.35619550391003",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.689868013589997",
+      "geolocation_lng": "-47.65550669248079",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.678280151537898",
+      "geolocation_lng": "-47.68630835429047",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.751616551762936",
+      "geolocation_lng": "-47.34495990605341",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.719029594235046",
+      "geolocation_lng": "-47.66658548430386",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.733925338882802",
+      "geolocation_lng": "-47.6363403588781",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.744809125454417",
+      "geolocation_lng": "-47.659387793092485",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.712570480535135",
+      "geolocation_lng": "-47.35763689408189",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.73292186208868",
+      "geolocation_lng": "-47.39326345154938",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.535222112365407",
+      "geolocation_lng": "-47.386819234696894",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.578470394243453",
+      "geolocation_lng": "-47.36667490682399",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.733534740858854",
+      "geolocation_lng": "-47.37569057736885",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.577135018870116",
+      "geolocation_lng": "-47.41207894157195",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13428",
+      "geolocation_lat": "-22.744955670292455",
+      "geolocation_lng": "-47.52540921899697",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.4835165",
+      "geolocation_lng": "-47.45122874999999",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.744140610335197",
+      "geolocation_lng": "-47.635339952853336",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.561228626727708",
+      "geolocation_lng": "-47.41636327497017",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.74019358064504",
+      "geolocation_lng": "-47.60534344419768",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.56421784929881",
+      "geolocation_lng": "-47.40422257562473",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.736307951411053",
+      "geolocation_lng": "-47.636657675543894",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.726262259082993",
+      "geolocation_lng": "-47.36414973305429",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.67795847737897",
+      "geolocation_lng": "-47.700748948381275",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.722765832073478",
+      "geolocation_lng": "-47.652201477234726",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.72776360968168",
+      "geolocation_lng": "-47.37652611979151",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.73077085396858",
+      "geolocation_lng": "-47.315794349842726",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.671206298084147",
+      "geolocation_lng": "-47.68785173801131",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.48227827923554",
+      "geolocation_lng": "-47.451421274397845",
+      "geolocation_city": "cordeir\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.543958871487156",
+      "geolocation_lng": "-47.398425255063756",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75348535201861",
+      "geolocation_lng": "-47.41289081928562",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.754846720183423",
+      "geolocation_lng": "-47.41731868557126",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.700965935051094",
+      "geolocation_lng": "-47.29888450014421",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.588538249235388",
+      "geolocation_lng": "-47.43708355536961",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.72466553289282",
+      "geolocation_lng": "-47.30025801624439",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13414",
+      "geolocation_lat": "-22.695322574442226",
+      "geolocation_lng": "-47.61967146878062",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.57112483152522",
+      "geolocation_lng": "-47.45127874493622",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.62645473177526",
+      "geolocation_lng": "-47.72994921809319",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.6674571737549",
+      "geolocation_lng": "-47.682310987506504",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.56682605343765",
+      "geolocation_lng": "-47.45051364829572",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.72338877822627",
+      "geolocation_lng": "-47.371362944891445",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.563425336661105",
+      "geolocation_lng": "-47.40006025867044",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.774097995384018",
+      "geolocation_lng": "-47.39360744358909",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.728924650008693",
+      "geolocation_lng": "-47.30133466916728",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.548123267375146",
+      "geolocation_lng": "-47.41930209567394",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.757836253130527",
+      "geolocation_lng": "-47.6146099911132",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.683827356656415",
+      "geolocation_lng": "-47.66240476366211",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.726085281147252",
+      "geolocation_lng": "-47.64815996185571",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.754339992272556",
+      "geolocation_lng": "-47.414950693996886",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.738206163583502",
+      "geolocation_lng": "-47.373170375341964",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.737913417640094",
+      "geolocation_lng": "-47.37735685441609",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.72657490523182",
+      "geolocation_lng": "-47.34720402204828",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.724290277280772",
+      "geolocation_lng": "-47.646831687489126",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.748082528160946",
+      "geolocation_lng": "-47.65216935913792",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.71909574863473",
+      "geolocation_lng": "-47.36809011442585",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.72401163419699",
+      "geolocation_lng": "-47.331215486265755",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.479358575863003",
+      "geolocation_lng": "-47.467930350979685",
+      "geolocation_city": "cordeir\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.742533605223606",
+      "geolocation_lng": "-47.36395396734448",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.7448962872906",
+      "geolocation_lng": "-47.37672809576351",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.57717672883607",
+      "geolocation_lng": "-47.41050227546311",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.73572178821639",
+      "geolocation_lng": "-47.66069156826713",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.733176392739313",
+      "geolocation_lng": "-47.379520312351374",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.7513967442948",
+      "geolocation_lng": "-47.64049820027067",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.482522706313794",
+      "geolocation_lng": "-47.45939669248448",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.703156444630377",
+      "geolocation_lng": "-47.29173053274858",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.765973927629645",
+      "geolocation_lng": "-47.353566332914475",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.674716674995658",
+      "geolocation_lng": "-47.696284509290834",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.791002808114218",
+      "geolocation_lng": "-47.29496671620789",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.761181511434742",
+      "geolocation_lng": "-47.38615223521522",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5778100291419",
+      "geolocation_lng": "-47.39944072009348",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.736044815025224",
+      "geolocation_lng": "-47.3897529406113",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72597104662704",
+      "geolocation_lng": "-47.653391712476086",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.736679599515163",
+      "geolocation_lng": "-47.60867674046416",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.71747480653825",
+      "geolocation_lng": "-47.64716164487278",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.754886616211838",
+      "geolocation_lng": "-47.34055359572827",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13476",
+      "geolocation_lat": "-22.746316023313526",
+      "geolocation_lng": "-47.244214225921866",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13479",
+      "geolocation_lat": "-22.760995102151963",
+      "geolocation_lng": "-47.26146940017672",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.584556637404",
+      "geolocation_lng": "-47.50723226437378",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.77119511170701",
+      "geolocation_lng": "-47.290684751820606",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.731427152374618",
+      "geolocation_lng": "-47.629837304605",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.59382979877663",
+      "geolocation_lng": "-47.42211686441803",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.728830636966954",
+      "geolocation_lng": "-47.32234548335158",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.54487705912053",
+      "geolocation_lng": "-47.388298610046746",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.599266856512177",
+      "geolocation_lng": "-47.42284162669516",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.68388556815156",
+      "geolocation_lng": "-47.66487508061638",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.67324298084141",
+      "geolocation_lng": "-47.669639066737915",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71185792506776",
+      "geolocation_lng": "-47.63825830362407",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.57562419233657",
+      "geolocation_lng": "-47.3815339365803",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.593835728792232",
+      "geolocation_lng": "-47.374404601587564",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.737006218996964",
+      "geolocation_lng": "-47.655902796843385",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.596911863725534",
+      "geolocation_lng": "-47.39385939439665",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.722173570633053",
+      "geolocation_lng": "-47.62504954873319",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.730790353309533",
+      "geolocation_lng": "-47.645616744532184",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.745399521784314",
+      "geolocation_lng": "-47.315544092561595",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.75761238217527",
+      "geolocation_lng": "-47.38111516653177",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.74431002057746",
+      "geolocation_lng": "-47.40823072269549",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.74552191270686",
+      "geolocation_lng": "-47.42354083760496",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.7396099122175",
+      "geolocation_lng": "-47.352103337669924",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.729438193461746",
+      "geolocation_lng": "-47.64272352276525",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.763895095603182",
+      "geolocation_lng": "-47.3416453794094",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.734020536211027",
+      "geolocation_lng": "-47.33504141909515",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.54631077269315",
+      "geolocation_lng": "-47.41234198459231",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.743048375497878",
+      "geolocation_lng": "-47.60494051584036",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.606420578683146",
+      "geolocation_lng": "-47.4171911559813",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.670638135985996",
+      "geolocation_lng": "-47.69524026296962",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.58623091701769",
+      "geolocation_lng": "-47.37029825367878",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.754091750764598",
+      "geolocation_lng": "-47.32539347155057",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.77477190609522",
+      "geolocation_lng": "-47.39787517839595",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.677039797103188",
+      "geolocation_lng": "-47.680193976398016",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.610219940879468",
+      "geolocation_lng": "-47.41540613849617",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.48947314557139",
+      "geolocation_lng": "-47.46076187806786",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.581915942477707",
+      "geolocation_lng": "-47.50888967831998",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.759873625386454",
+      "geolocation_lng": "-47.36181058860629",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.7171485434244",
+      "geolocation_lng": "-47.63050188481736",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5660629753015",
+      "geolocation_lng": "-47.41105891840266",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72284371207462",
+      "geolocation_lng": "-47.65395225255272",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.74082822315191",
+      "geolocation_lng": "-47.629239029286126",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.474789628872244",
+      "geolocation_lng": "-47.45918525329656",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74203580543024",
+      "geolocation_lng": "-47.37182193773514",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.537362948614643",
+      "geolocation_lng": "-47.387299341937116",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.558830910570993",
+      "geolocation_lng": "-47.424692738097605",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.76490762392521",
+      "geolocation_lng": "-47.33608242783774",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.688481111575946",
+      "geolocation_lng": "-47.655563899792334",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.73800203497028",
+      "geolocation_lng": "-47.65784766694557",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.572243041087123",
+      "geolocation_lng": "-47.41128309158065",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.725303271183236",
+      "geolocation_lng": "-47.369552203157234",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.738226804056755",
+      "geolocation_lng": "-47.62123557908718",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.561002752513986",
+      "geolocation_lng": "-47.435759374487496",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.756814234808676",
+      "geolocation_lng": "-47.626126983899844",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.74666065251885",
+      "geolocation_lng": "-47.665089451555275",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13457",
+      "geolocation_lat": "-22.76603235230272",
+      "geolocation_lng": "-47.38132493479657",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.715475947256106",
+      "geolocation_lng": "-47.638026616452045",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.762973650845414",
+      "geolocation_lng": "-47.61046776963472",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13440",
+      "geolocation_lat": "-22.849475841294637",
+      "geolocation_lng": "-47.67826297711193",
+      "geolocation_city": "saltinho",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.74794162891687",
+      "geolocation_lng": "-47.33287822370017",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.57540760560334",
+      "geolocation_lng": "-47.36978004662703",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.713352400411985",
+      "geolocation_lng": "-47.31195278849679",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.757462234808674",
+      "geolocation_lng": "-47.62723848389982",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.57481485206878",
+      "geolocation_lng": "-47.42414233083273",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.75850905842314",
+      "geolocation_lng": "-47.34619122030921",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.74947695115125",
+      "geolocation_lng": "-47.35952810866177",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13432",
+      "geolocation_lat": "-22.6806211470945",
+      "geolocation_lng": "-47.77161530420097",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.720664220381952",
+      "geolocation_lng": "-47.64091446736699",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.560254151537897",
+      "geolocation_lng": "-47.42958856189049",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.580192146455303",
+      "geolocation_lng": "-47.521698911260266",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13427",
+      "geolocation_lat": "-22.742483541779613",
+      "geolocation_lng": "-47.57822939731084",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.76575373212696",
+      "geolocation_lng": "-47.42453407716331",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.559410933420068",
+      "geolocation_lng": "-47.40577354673605",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.57734318998509",
+      "geolocation_lng": "-47.403095488705304",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.56678347876395",
+      "geolocation_lng": "-47.400602123780985",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.737561776734417",
+      "geolocation_lng": "-47.62243983870381",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.731851965577974",
+      "geolocation_lng": "-47.668378163627345",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.589077872605756",
+      "geolocation_lng": "-47.39544054971233",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.74211462066105",
+      "geolocation_lng": "-47.42145800218147",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13476",
+      "geolocation_lat": "-22.73526410713255",
+      "geolocation_lng": "-47.239479890645725",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74473037237442",
+      "geolocation_lng": "-47.37035073831931",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72198876268116",
+      "geolocation_lng": "-47.65160165208615",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.72538946211553",
+      "geolocation_lng": "-47.3028970022217",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.743329639442024",
+      "geolocation_lng": "-47.34170468874453",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.740535738167164",
+      "geolocation_lng": "-47.368573985350466",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.757271318663484",
+      "geolocation_lng": "-47.62508962223702",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.715101444918844",
+      "geolocation_lng": "-47.66496176839398",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.74460141271852",
+      "geolocation_lng": "-47.31185171426512",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.724394361911294",
+      "geolocation_lng": "-47.63738324076616",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.590617978923405",
+      "geolocation_lng": "-47.51497403191812",
+      "geolocation_city": "iracem\u00e1polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.607826558976292",
+      "geolocation_lng": "-47.42112104954123",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.739561853453754",
+      "geolocation_lng": "-47.61181771663102",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.7236579930751",
+      "geolocation_lng": "-47.65487632529281",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.77544975869033",
+      "geolocation_lng": "-47.40194477426644",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.736964194846728",
+      "geolocation_lng": "-47.66160440908316",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.732620789341567",
+      "geolocation_lng": "-47.29522736288883",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.678834462952242",
+      "geolocation_lng": "-47.68549284736558",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.568885811818376",
+      "geolocation_lng": "-47.388912212880136",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.731805426020067",
+      "geolocation_lng": "-47.65444879228441",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.761060652518847",
+      "geolocation_lng": "-47.6306084901609",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.673745157366277",
+      "geolocation_lng": "-47.69655688135491",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.582321627531883",
+      "geolocation_lng": "-47.367553143083775",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.77027949264241",
+      "geolocation_lng": "-47.62899764293956",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.735561202283368",
+      "geolocation_lng": "-47.3077116196758",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.728264347268357",
+      "geolocation_lng": "-47.30056091732868",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.687337849847083",
+      "geolocation_lng": "-47.66439820552253",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.75165610407413",
+      "geolocation_lng": "-47.64671431790654",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.730590171821667",
+      "geolocation_lng": "-47.65162406662233",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.7232452714524",
+      "geolocation_lng": "-47.63675700732893",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.761357323137407",
+      "geolocation_lng": "-47.415968057451195",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.569483855675458",
+      "geolocation_lng": "-47.38713127116392",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.726207753007007",
+      "geolocation_lng": "-47.32203594632404",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.72171838045941",
+      "geolocation_lng": "-47.29931535438855",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5679243411045",
+      "geolocation_lng": "-47.41449971579433",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.73108798167814",
+      "geolocation_lng": "-47.63062032514858",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.74517971728237",
+      "geolocation_lng": "-47.41882407135691",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.70858547847549",
+      "geolocation_lng": "-47.667800373708864",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.73047268192056",
+      "geolocation_lng": "-47.66609256895961",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.727231402994995",
+      "geolocation_lng": "-47.62817790397595",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.77632387271621",
+      "geolocation_lng": "-47.284678442924594",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.770442761296188",
+      "geolocation_lng": "-47.60168997279134",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.73414976132485",
+      "geolocation_lng": "-47.64060568647951",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.705736457412318",
+      "geolocation_lng": "-47.66189474300299",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.74772741993188",
+      "geolocation_lng": "-47.35749029516995",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.560812528997673",
+      "geolocation_lng": "-47.430981534277805",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.6011059087336",
+      "geolocation_lng": "-47.38161978588659",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.77590493415843",
+      "geolocation_lng": "-47.419516821475185",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.57172888980902",
+      "geolocation_lng": "-47.44763866403139",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.537438148060964",
+      "geolocation_lng": "-47.38429751980688",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.738060918108534",
+      "geolocation_lng": "-47.33509456817832",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.594671094090806",
+      "geolocation_lng": "-47.37440681181836",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13475",
+      "geolocation_lat": "-22.717463237678796",
+      "geolocation_lng": "-47.28111606225037",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.751513061737228",
+      "geolocation_lng": "-47.417465355728005",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.674080598938236",
+      "geolocation_lng": "-47.683809367736245",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.732847495989287",
+      "geolocation_lng": "-47.641484126291125",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.763960412718514",
+      "geolocation_lng": "-47.33144807216226",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.730703864058068",
+      "geolocation_lng": "-47.351576058192464",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.556460614490142",
+      "geolocation_lng": "-47.44386251457095",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.75694073827112",
+      "geolocation_lng": "-47.67709696947312",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.491617964976047",
+      "geolocation_lng": "-47.45498546497603",
+      "geolocation_city": "cordeir\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.73723052899767",
+      "geolocation_lng": "-47.33053303719197",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.70374087474555",
+      "geolocation_lng": "-47.30048928402151",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.668696144290518",
+      "geolocation_lng": "-47.65776133665389",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72316097279134",
+      "geolocation_lng": "-47.64964667473584",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.739411860977608",
+      "geolocation_lng": "-47.31252799748559",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.672791586733226",
+      "geolocation_lng": "-47.68464000666511",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.7032091246177",
+      "geolocation_lng": "-47.3832585051359",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.58299526533555",
+      "geolocation_lng": "-47.41331260698833",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.699518769346273",
+      "geolocation_lng": "-47.66526806771888",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.688521282532232",
+      "geolocation_lng": "-47.67184635039534",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.58967248313929",
+      "geolocation_lng": "-47.39754469714609",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.768552350828024",
+      "geolocation_lng": "-47.62648603621104",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13432",
+      "geolocation_lat": "-22.67834712211108",
+      "geolocation_lng": "-47.76878729637805",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.544949898749408",
+      "geolocation_lng": "-47.38847812985088",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.737011025018365",
+      "geolocation_lng": "-47.39461835042208",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.772275642848665",
+      "geolocation_lng": "-47.410993366479",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.736648074932233",
+      "geolocation_lng": "-47.6643581708407",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.72350077490612",
+      "geolocation_lng": "-47.315699768245615",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.58648157325876",
+      "geolocation_lng": "-47.51093707039234",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.699115307259394",
+      "geolocation_lng": "-47.66827576464305",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.75187165635667",
+      "geolocation_lng": "-47.61973389670527",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.687986195394977",
+      "geolocation_lng": "-47.65608395086278",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74401353291267",
+      "geolocation_lng": "-47.381646766602486",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.563193202154803",
+      "geolocation_lng": "-47.40992919312072",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.693152651949354",
+      "geolocation_lng": "-47.67217800516487",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.682589960367324",
+      "geolocation_lng": "-47.682459821892024",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.72906768798189",
+      "geolocation_lng": "-47.39754569218119",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13414",
+      "geolocation_lat": "-22.702088169571308",
+      "geolocation_lng": "-47.656659301402364",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.709937887587316",
+      "geolocation_lng": "-47.668629692076756",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.698277198164952",
+      "geolocation_lng": "-47.294372718708495",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.721570278088837",
+      "geolocation_lng": "-47.6187894276935",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.741675292255763",
+      "geolocation_lng": "-47.34160895697963",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.74056524285875",
+      "geolocation_lng": "-47.3536729797449",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.748362043232053",
+      "geolocation_lng": "-47.664740659143014",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.733677094785595",
+      "geolocation_lng": "-47.305666119203856",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.709499977523198",
+      "geolocation_lng": "-47.658603709677486",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13476",
+      "geolocation_lat": "-22.748205457123863",
+      "geolocation_lng": "-47.2574236007559",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.667788795204558",
+      "geolocation_lng": "-47.65979734051937",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.73787892468235",
+      "geolocation_lng": "-47.33298251690288",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.60068223571014",
+      "geolocation_lng": "-47.408851153875105",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.72601472661436",
+      "geolocation_lng": "-47.302963836805326",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.710187298372606",
+      "geolocation_lng": "-47.66014538784711",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13414",
+      "geolocation_lat": "-22.70252298106209",
+      "geolocation_lng": "-47.648362301865696",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.586030046627048",
+      "geolocation_lng": "-47.41727171579432",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13476",
+      "geolocation_lat": "-22.742678325841066",
+      "geolocation_lng": "-47.23587632292688",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.761019560649743",
+      "geolocation_lng": "-47.60994349001667",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.735530848462098",
+      "geolocation_lng": "-47.30384923633788",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.588426456835407",
+      "geolocation_lng": "-47.37268100138497",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.722599443160586",
+      "geolocation_lng": "-47.36481904085799",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.55592465062796",
+      "geolocation_lng": "-47.45282201967018",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.74646145495952",
+      "geolocation_lng": "-47.61794289389338",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.708233020746054",
+      "geolocation_lng": "-47.29638591357306",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.58165964370732",
+      "geolocation_lng": "-47.39187286768983",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.736257484438696",
+      "geolocation_lng": "-47.38418051294689",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.560643521828137",
+      "geolocation_lng": "-47.382809924235524",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.800729945548017",
+      "geolocation_lng": "-47.28887717646041",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.716285793790437",
+      "geolocation_lng": "-47.627113604482254",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.57806229001121",
+      "geolocation_lng": "-47.443667117253995",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.724425769923194",
+      "geolocation_lng": "-47.64729560364145",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.703268888135586",
+      "geolocation_lng": "-47.66621187425711",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.753792079923894",
+      "geolocation_lng": "-47.66059458341499",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.56423027615559",
+      "geolocation_lng": "-47.43230900805008",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.749869487374777",
+      "geolocation_lng": "-47.302886431595205",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.764303704642362",
+      "geolocation_lng": "-47.656442540924296",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.592462857060433",
+      "geolocation_lng": "-47.42196933888281",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.73599797704662",
+      "geolocation_lng": "-47.38154629559306",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.731489169282845",
+      "geolocation_lng": "-47.63119812349252",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.762747445467102",
+      "geolocation_lng": "-47.33336082361936",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.712658558976294",
+      "geolocation_lng": "-47.31221567943906",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.725899812366634",
+      "geolocation_lng": "-47.65115805095487",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.738226374141554",
+      "geolocation_lng": "-47.6176400095793",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13475",
+      "geolocation_lat": "-22.720059149405223",
+      "geolocation_lng": "-47.280930102850704",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.796395123482263",
+      "geolocation_lng": "-47.307535437754964",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.738254529991362",
+      "geolocation_lng": "-47.30471310624396",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.680440171533196",
+      "geolocation_lng": "-47.68474319706843",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.73369007503474",
+      "geolocation_lng": "-47.64481666105573",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.601434412248533",
+      "geolocation_lng": "-47.41656120464836",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.558783193793904",
+      "geolocation_lng": "-47.38821128034737",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.59801617124474",
+      "geolocation_lng": "-47.41995681709849",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.569370905229917",
+      "geolocation_lng": "-47.39019768332865",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.72613630420098",
+      "geolocation_lng": "-47.644004992902204",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.76927937217965",
+      "geolocation_lng": "-47.626628960874775",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.776473398840054",
+      "geolocation_lng": "-47.34997084817365",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.709555883720835",
+      "geolocation_lng": "-47.64402371885274",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.733826140747883",
+      "geolocation_lng": "-47.37482384949379",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74210086164924",
+      "geolocation_lng": "-47.36018094073556",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.75400680099833",
+      "geolocation_lng": "-47.32221629877663",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.73962495804015",
+      "geolocation_lng": "-47.63934037178934",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13415",
+      "geolocation_lat": "-22.706599882066122",
+      "geolocation_lng": "-47.59481441297773",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.759915499999995",
+      "geolocation_lng": "-47.36665574999999",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71986096753987",
+      "geolocation_lng": "-47.638024967395644",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.579531265405112",
+      "geolocation_lng": "-47.380406536882354",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.735726952930708",
+      "geolocation_lng": "-47.385648351276174",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.72368689174227",
+      "geolocation_lng": "-47.622813768798",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.744135446416017",
+      "geolocation_lng": "-47.35150870536277",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.715892219545225",
+      "geolocation_lng": "-47.66909978351319",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.590617978923405",
+      "geolocation_lng": "-47.51497403191812",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.750358293504746",
+      "geolocation_lng": "-47.42296922555081",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13475",
+      "geolocation_lat": "-22.725864854085344",
+      "geolocation_lng": "-47.28372624739716",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.579761226758585",
+      "geolocation_lng": "-47.416746300305846",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.767371249016733",
+      "geolocation_lng": "-47.3266986482777",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.765965432973612",
+      "geolocation_lng": "-47.653118853453755",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.56667829871647",
+      "geolocation_lng": "-47.38983074724892",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.76957214767141",
+      "geolocation_lng": "-47.59517735527143",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.75504233527613",
+      "geolocation_lng": "-47.64559612101101",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.728718006376642",
+      "geolocation_lng": "-47.632323933262086",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.73981155192962",
+      "geolocation_lng": "-47.382645710981436",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.749267746494578",
+      "geolocation_lng": "-47.4255268264533",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.765774386382226",
+      "geolocation_lng": "-47.64807991942766",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.743689914974865",
+      "geolocation_lng": "-47.34777945957373",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.754792410208353",
+      "geolocation_lng": "-47.62614502663175",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.558150991113195",
+      "geolocation_lng": "-47.41699457008479",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.71493003965017",
+      "geolocation_lng": "-47.310081464060204",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.72475002138028",
+      "geolocation_lng": "-47.67776419135561",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.55450921732353",
+      "geolocation_lng": "-47.39363254579034",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13423",
+      "geolocation_lat": "-22.752100605026417",
+      "geolocation_lng": "-47.58535267208145",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.58551424169511",
+      "geolocation_lng": "-47.41970676672175",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.712489462120608",
+      "geolocation_lng": "-47.370308807877365",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.769970424488886",
+      "geolocation_lng": "-47.33373393711628",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.54900373244275",
+      "geolocation_lng": "-47.41015593228112",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.72229955063775",
+      "geolocation_lng": "-47.630478965722205",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.73028803831716",
+      "geolocation_lng": "-47.60509830304716",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75179617022199",
+      "geolocation_lng": "-47.41590376953984",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.76096243825374",
+      "geolocation_lng": "-47.337578046627044",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.752868368891058",
+      "geolocation_lng": "-47.627174824607245",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.71643547821568",
+      "geolocation_lng": "-47.29361299417161",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.592362882595655",
+      "geolocation_lng": "-47.42252628059899",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.597206277202897",
+      "geolocation_lng": "-47.39256873705783",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.700488013041742",
+      "geolocation_lng": "-47.30190097293556",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.613942556206332",
+      "geolocation_lng": "-47.42187876242136",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.670426507508683",
+      "geolocation_lng": "-47.701841059299035",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13414",
+      "geolocation_lat": "-22.680037173466445",
+      "geolocation_lng": "-47.631473214813376",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.713982387443096",
+      "geolocation_lng": "-47.66589059241737",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.76128196324186",
+      "geolocation_lng": "-47.37914634473524",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.567625864273793",
+      "geolocation_lng": "-47.39238707729816",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.726327955594652",
+      "geolocation_lng": "-47.34245464224706",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.765949035966",
+      "geolocation_lng": "-47.41671142758308",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13479",
+      "geolocation_lat": "-22.75862855110335",
+      "geolocation_lng": "-47.31306690834198",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.731865143516483",
+      "geolocation_lng": "-47.676077014715176",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.67026087844073",
+      "geolocation_lng": "-47.69324266042471",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.56765099237995",
+      "geolocation_lng": "-47.39193568940123",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.550995707744235",
+      "geolocation_lng": "-47.45007720843674",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.75470579433323",
+      "geolocation_lng": "-47.664111352213",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.673517747157923",
+      "geolocation_lng": "-47.65694057369148",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.751394662242365",
+      "geolocation_lng": "-47.64717322217096",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.771355775430017",
+      "geolocation_lng": "-47.59548830725996",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.805884885398573",
+      "geolocation_lng": "-47.293907151761445",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.73170855646319",
+      "geolocation_lng": "-47.31958421388972",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.723565297328097",
+      "geolocation_lng": "-47.30584206080967",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13475",
+      "geolocation_lat": "-22.72144316105657",
+      "geolocation_lng": "-47.27815211104804",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.726184207051755",
+      "geolocation_lng": "-47.333122365254745",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.747984385250053",
+      "geolocation_lng": "-47.64609319080735",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.548848082669586",
+      "geolocation_lng": "-47.44990701015147",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.555131192336567",
+      "geolocation_lng": "-47.41626502039932",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.581945570636115",
+      "geolocation_lng": "-47.50835513696209",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72574750291419",
+      "geolocation_lng": "-47.654650185383005",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.54874943502302",
+      "geolocation_lng": "-47.414149139504005",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.55905459676209",
+      "geolocation_lng": "-47.39201343655872",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.573365748518803",
+      "geolocation_lng": "-47.379627799979055",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.721212875382307",
+      "geolocation_lng": "-47.3368108148768",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.55463551096427",
+      "geolocation_lng": "-47.41246185553122",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.731388311154543",
+      "geolocation_lng": "-47.67916437108314",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.562398218211438",
+      "geolocation_lng": "-47.411134992747506",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.735823532056088",
+      "geolocation_lng": "-47.65884790827513",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.775053520540705",
+      "geolocation_lng": "-47.41432119115177",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.7296949819666",
+      "geolocation_lng": "-47.33980397460901",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.557837167664893",
+      "geolocation_lng": "-47.43442949962115",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.72675920122337",
+      "geolocation_lng": "-47.34018378726409",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.720648545159005",
+      "geolocation_lng": "-47.6504634981448",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.736685090484134",
+      "geolocation_lng": "-47.63635151927415",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.57388616742158",
+      "geolocation_lng": "-47.37154613722931",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.73789124785041",
+      "geolocation_lng": "-47.651903811270095",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71975184707712",
+      "geolocation_lng": "-47.637015915892505",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.774421069316432",
+      "geolocation_lng": "-47.27918568934964",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.72378188842405",
+      "geolocation_lng": "-47.34627152262104",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.723220137111177",
+      "geolocation_lng": "-47.34798464501702",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.69951734387446",
+      "geolocation_lng": "-47.6645597596514",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13476",
+      "geolocation_lat": "-22.74936291618097",
+      "geolocation_lng": "-47.24116532139766",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.70965467609217",
+      "geolocation_lng": "-47.66112605386905",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.733109271452392",
+      "geolocation_lng": "-47.62612741785441",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.72131131860883",
+      "geolocation_lng": "-47.31210199776342",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.738541174605594",
+      "geolocation_lng": "-47.39164246642787",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13457",
+      "geolocation_lat": "-22.765147130766",
+      "geolocation_lng": "-47.362392834761074",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.49120252555489",
+      "geolocation_lng": "-47.45374084530449",
+      "geolocation_city": "cordeir\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.687424173177988",
+      "geolocation_lng": "-47.67140657631722",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.736989193461753",
+      "geolocation_lng": "-47.62568554830049",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.730904817559395",
+      "geolocation_lng": "-47.354300976769295",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.557521640025364",
+      "geolocation_lng": "-47.44342274049282",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.558287359907652",
+      "geolocation_lng": "-47.41297113426292",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13457",
+      "geolocation_lat": "-22.772888584591843",
+      "geolocation_lng": "-47.3845085793393",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.71908422370017",
+      "geolocation_lng": "-47.67221134872188",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.73745595781636",
+      "geolocation_lng": "-47.65749729641069",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.749322986958255",
+      "geolocation_lng": "-47.67832552706442",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.758132603853685",
+      "geolocation_lng": "-47.341450681909976",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.76058100675424",
+      "geolocation_lng": "-47.41565588858189",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.77345098850671",
+      "geolocation_lng": "-47.65848269825384",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.74844579600667",
+      "geolocation_lng": "-47.33379451027178",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.70431127345191",
+      "geolocation_lng": "-47.31895858822792",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.60300362753189",
+      "geolocation_lng": "-47.415025943793644",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.75221764613846",
+      "geolocation_lng": "-47.36349763636773",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.724872541944443",
+      "geolocation_lng": "-47.33319504040095",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.571872114345915",
+      "geolocation_lng": "-47.42990286511051",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.710388526227717",
+      "geolocation_lng": "-47.31581516111719",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.74672603246012",
+      "geolocation_lng": "-47.666111532604354",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.76008001590109",
+      "geolocation_lng": "-47.42254634995254",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.563253959201333",
+      "geolocation_lng": "-47.41051340798664",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.494650950634266",
+      "geolocation_lng": "-47.45224978873012",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.713692541779615",
+      "geolocation_lng": "-47.6809653706791",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13428",
+      "geolocation_lat": "-22.734292346568285",
+      "geolocation_lng": "-47.540661898647",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.761824588959588",
+      "geolocation_lng": "-47.40174056852617",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.739758666907942",
+      "geolocation_lng": "-47.64717353095252",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.756663880084865",
+      "geolocation_lng": "-47.412857496356445",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5674269730798",
+      "geolocation_lng": "-47.40339076158464",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.75913216467754",
+      "geolocation_lng": "-47.400289816295114",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.591393984306237",
+      "geolocation_lng": "-47.51411751390867",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.565197414103498",
+      "geolocation_lng": "-47.39935323466443",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.541330074932233",
+      "geolocation_lng": "-47.384677696375945",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.799192366253212",
+      "geolocation_lng": "-47.30048621903092",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.67095945268046",
+      "geolocation_lng": "-47.698718464192986",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.758907714677758",
+      "geolocation_lng": "-47.39148795363452",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.586850922009347",
+      "geolocation_lng": "-47.40247323313523",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.679503637803673",
+      "geolocation_lng": "-47.66007363197527",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.55664699500834",
+      "geolocation_lng": "-47.3877023680247",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.754195921308163",
+      "geolocation_lng": "-47.419066261863556",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.71960081709849",
+      "geolocation_lng": "-47.31298508589649",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.744584471002327",
+      "geolocation_lng": "-47.34734478573489",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.574251539575076",
+      "geolocation_lng": "-47.43777410818157",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.732783521524517",
+      "geolocation_lng": "-47.64165512629112",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.726926721911152",
+      "geolocation_lng": "-47.67807546462569",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.713846528160953",
+      "geolocation_lng": "-47.640587923278765",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.749674756118385",
+      "geolocation_lng": "-47.33581770964003",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.568935320759422",
+      "geolocation_lng": "-47.37105355446814",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.759233580068123",
+      "geolocation_lng": "-47.32327495628715",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.7425865656414",
+      "geolocation_lng": "-47.620957033585306",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.729767139331354",
+      "geolocation_lng": "-47.65442567767627",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.72630709772231",
+      "geolocation_lng": "-47.61595388928126",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.739780671388974",
+      "geolocation_lng": "-47.35159711350919",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.67952380703483",
+      "geolocation_lng": "-47.69022759597058",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.602785673068688",
+      "geolocation_lng": "-47.42472028874903",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.62182892423105",
+      "geolocation_lng": "-47.41280165514457",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.755106000189652",
+      "geolocation_lng": "-47.36314451923663",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.760355771856425",
+      "geolocation_lng": "-47.60067092922271",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.56586979516995",
+      "geolocation_lng": "-47.3762277238444",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.74914177185643",
+      "geolocation_lng": "-47.65029085206879",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.581942892926484",
+      "geolocation_lng": "-47.510809145134374",
+      "geolocation_city": "iracem\u00e1polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.56819040161001",
+      "geolocation_lng": "-47.454553393559934",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.735387090743934",
+      "geolocation_lng": "-47.63667783943105",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.757788769923188",
+      "geolocation_lng": "-47.60787479058231",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.67828182846679",
+      "geolocation_lng": "-47.66115075186113",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.56509483152521",
+      "geolocation_lng": "-47.45047880322002",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.554023808131625",
+      "geolocation_lng": "-47.44614343360972",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.746705572542893",
+      "geolocation_lng": "-47.36324820392401",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.564366336191743",
+      "geolocation_lng": "-47.38988603001518",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.749254232554883",
+      "geolocation_lng": "-47.4144900472459",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.48424709991215",
+      "geolocation_lng": "-47.471634507364655",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.602491989179956",
+      "geolocation_lng": "-47.418381576461435",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.71170981322759",
+      "geolocation_lng": "-47.36322482853636",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.676538414940218",
+      "geolocation_lng": "-47.712475456835406",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.721405425566008",
+      "geolocation_lng": "-47.65524632217105",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.729828085492464",
+      "geolocation_lng": "-47.6427059018698",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.74434661532686",
+      "geolocation_lng": "-47.63388591508444",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.558555052725858",
+      "geolocation_lng": "-47.416886447476195",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.565977952536237",
+      "geolocation_lng": "-47.4262601858157",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.716387874658423",
+      "geolocation_lng": "-47.28642987911857",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.800545766369936",
+      "geolocation_lng": "-47.287891970960146",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.74873384036134",
+      "geolocation_lng": "-47.35798741837973",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.55939677324141",
+      "geolocation_lng": "-47.43343977101971",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.772424122395993",
+      "geolocation_lng": "-47.335255669167275",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.723199517081113",
+      "geolocation_lng": "-47.65297547887952",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.771964051297644",
+      "geolocation_lng": "-47.41286547763264",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.757985471550587",
+      "geolocation_lng": "-47.32101394517865",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.598008847122337",
+      "geolocation_lng": "-47.37037116927171",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.679395194277483",
+      "geolocation_lng": "-47.690230000656165",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.7139524207686",
+      "geolocation_lng": "-47.6405765950431",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13440",
+      "geolocation_lat": "-22.844003591612392",
+      "geolocation_lng": "-47.671574853374146",
+      "geolocation_city": "saltinho",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13433",
+      "geolocation_lat": "-22.56971348681403",
+      "geolocation_lng": "-47.60996992951116",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.604112921999594",
+      "geolocation_lng": "-47.42212538989806",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.554130716807652",
+      "geolocation_lng": "-47.405085641596166",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.737804895432642",
+      "geolocation_lng": "-47.320924247097736",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.569333639668432",
+      "geolocation_lng": "-47.38679212770813",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13426",
+      "geolocation_lat": "-22.76016310436259",
+      "geolocation_lng": "-47.622815669311485",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.765435492353948",
+      "geolocation_lng": "-47.64270208673321",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.56801074715792",
+      "geolocation_lng": "-47.40487307369147",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74462047648118",
+      "geolocation_lng": "-47.38367293809192",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75412795124851",
+      "geolocation_lng": "-47.41858590652093",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.727171053292146",
+      "geolocation_lng": "-47.348551393559916",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.764221905439467",
+      "geolocation_lng": "-47.400108219621934",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.724486296987617",
+      "geolocation_lng": "-47.63858506561272",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.678970008050083",
+      "geolocation_lng": "-47.674408557591306",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13413",
+      "geolocation_lat": "-22.663827134629678",
+      "geolocation_lng": "-47.604035924490844",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.60271564601574",
+      "geolocation_lng": "-47.42697887850204",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.73366801610016",
+      "geolocation_lng": "-47.6369958985516",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.7324450652087",
+      "geolocation_lng": "-47.65422792325008",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.71081757113523",
+      "geolocation_lng": "-47.362105284124375",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.481074011050435",
+      "geolocation_lng": "-47.466772858305895",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.55837998251485",
+      "geolocation_lng": "-47.37404666985975",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.603216610046744",
+      "geolocation_lng": "-47.396690680131535",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.561533681920206",
+      "geolocation_lng": "-47.38719705922886",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.726940342777944",
+      "geolocation_lng": "-47.63878305259966",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.757991443690436",
+      "geolocation_lng": "-47.33362869632619",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.5616465634197",
+      "geolocation_lng": "-47.394095364418035",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75198412608623",
+      "geolocation_lng": "-47.413737563949454",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.70133605606211",
+      "geolocation_lng": "-47.303629941716196",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.561448521784307",
+      "geolocation_lng": "-47.410751823619364",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.73352406609716",
+      "geolocation_lng": "-47.638512684909635",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.715307653153047",
+      "geolocation_lng": "-47.31613441979713",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.761256375680055",
+      "geolocation_lng": "-47.40676496270318",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.677250033585302",
+      "geolocation_lng": "-47.674278141410355",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.763087820993633",
+      "geolocation_lng": "-47.6100942650471",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.7187730069249",
+      "geolocation_lng": "-47.63796050706912",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.55914781127012",
+      "geolocation_lng": "-47.39361918151653",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.577975800998335",
+      "geolocation_lng": "-47.38687226686476",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.755425902410916",
+      "geolocation_lng": "-47.36166206587217",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.73891150597261",
+      "geolocation_lng": "-47.303676973368255",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.667895807923237",
+      "geolocation_lng": "-47.68197056356392",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.482728346970497",
+      "geolocation_lng": "-47.456086152760065",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.56000080425336",
+      "geolocation_lng": "-47.431098922190095",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.710624714599803",
+      "geolocation_lng": "-47.35679648264627",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.776796421948283",
+      "geolocation_lng": "-47.395077797394904",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.778531685815697",
+      "geolocation_lng": "-47.34581307285475",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.558849198164943",
+      "geolocation_lng": "-47.41870219747245",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.729623651907513",
+      "geolocation_lng": "-47.675294043079596",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.767446420480134",
+      "geolocation_lng": "-47.32962326686478",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.67707480045007",
+      "geolocation_lng": "-47.70412847570551",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.716573528160946",
+      "geolocation_lng": "-47.63751883945972",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13421",
+      "geolocation_lat": "-22.773638189566604",
+      "geolocation_lng": "-47.5994251784581",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13423",
+      "geolocation_lat": "-22.77368990481267",
+      "geolocation_lng": "-47.590114516504194",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.73353707187381",
+      "geolocation_lng": "-47.3356282209302",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.7321455587165",
+      "geolocation_lng": "-47.63341857297033",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71077137800803",
+      "geolocation_lng": "-47.64651705248407",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.594672204830044",
+      "geolocation_lng": "-47.4308567761556",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.758376453412072",
+      "geolocation_lng": "-47.42450618271548",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.7567127290076",
+      "geolocation_lng": "-47.32282800305353",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.556552532056088",
+      "geolocation_lng": "-47.389904093946576",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.787727780837603",
+      "geolocation_lng": "-47.28710175704134",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.717985804056756",
+      "geolocation_lng": "-47.642212325696825",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.74126118313904",
+      "geolocation_lng": "-47.650675847714815",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.732357442408684",
+      "geolocation_lng": "-47.64922168013154",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5654528820474",
+      "geolocation_lng": "-47.40408210115994",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.759760187996555",
+      "geolocation_lng": "-47.40259634668878",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.72330863809213",
+      "geolocation_lng": "-47.619322265479795",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.593307798776625",
+      "geolocation_lng": "-47.40885595115125",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.72327405997031",
+      "geolocation_lng": "-47.63313871087019",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.59470900083672",
+      "geolocation_lng": "-47.41262650069248",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.717216329736203",
+      "geolocation_lng": "-47.66289710768082",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.66967976602804",
+      "geolocation_lng": "-47.699956115875125",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.71065961532686",
+      "geolocation_lng": "-47.36229774063704",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.734082095819495",
+      "geolocation_lng": "-47.363658807681006",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.757105559782275",
+      "geolocation_lng": "-47.417113113891276",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.724599285590653",
+      "geolocation_lng": "-47.62363897489745",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.47948401180697",
+      "geolocation_lng": "-47.46048918411348",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.750214878741104",
+      "geolocation_lng": "-47.3623216857523",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.725517787956587",
+      "geolocation_lng": "-47.338364226066105",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.73387756425771",
+      "geolocation_lng": "-47.374670897515834",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.566307662502172",
+      "geolocation_lng": "-47.40006915889549",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13423",
+      "geolocation_lat": "-22.750137219545223",
+      "geolocation_lng": "-47.583586115875136",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13484",
+      "geolocation_lat": "-22.55865606994057",
+      "geolocation_lng": "-47.41436953511452",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.711687312799317",
+      "geolocation_lng": "-47.36409824355123",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.71614848514059",
+      "geolocation_lng": "-47.631860497085796",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13406",
+      "geolocation_lat": "-22.686299572920838",
+      "geolocation_lng": "-47.71801546304358",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71395872993258",
+      "geolocation_lng": "-47.64139017762138",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.58213725905662",
+      "geolocation_lng": "-47.387222275710116",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.72697448903573",
+      "geolocation_lng": "-47.34288907354725",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.481439999999964",
+      "geolocation_lng": "-47.45671999999996",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.731612733125388",
+      "geolocation_lng": "-47.673939773440594",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.699698150152926",
+      "geolocation_lng": "-47.28941770552254",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.7413094466211",
+      "geolocation_lng": "-47.377461873114775",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13481",
+      "geolocation_lat": "-22.600201473772287",
+      "geolocation_lng": "-47.39848381265509",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.7131660069249",
+      "geolocation_lng": "-47.64084050706912",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.58351238541839",
+      "geolocation_lng": "-47.51153198310844",
+      "geolocation_city": "iracem\u00e1polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.58568521787179",
+      "geolocation_lng": "-47.37233691104507",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.772869241850806",
+      "geolocation_lng": "-47.281111204860615",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.753080420191683",
+      "geolocation_lng": "-47.635621516936894",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.745159517629375",
+      "geolocation_lng": "-47.66410633498768",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.722356394350246",
+      "geolocation_lng": "-47.34763544121894",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75789071948882",
+      "geolocation_lng": "-47.40953868081187",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.48135704703456",
+      "geolocation_lng": "-47.45567067560218",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.674507358329848",
+      "geolocation_lng": "-47.700603177909834",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.675663803372295",
+      "geolocation_lng": "-47.7107086267867",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.738437894980297",
+      "geolocation_lng": "-47.62990320167323",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.692015051358904",
+      "geolocation_lng": "-47.66081961642339",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.761289875382303",
+      "geolocation_lng": "-47.32850013197528",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.562053826533557",
+      "geolocation_lng": "-47.388020741329534",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.587045074127197",
+      "geolocation_lng": "-47.50806642546299",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.475351468016353",
+      "geolocation_lng": "-47.45876833618863",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.591299900256335",
+      "geolocation_lng": "-47.506429305964026",
+      "geolocation_city": "iracemapolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.76035609631251",
+      "geolocation_lng": "-47.607992994315836",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.474030771778185",
+      "geolocation_lng": "-47.45561789585968",
+      "geolocation_city": "cordeir\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.580954800450073",
+      "geolocation_lng": "-47.38015357868312",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.735810965355824",
+      "geolocation_lng": "-47.334268957761424",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.731513252870734",
+      "geolocation_lng": "-47.678353983351585",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.738481999999998",
+      "geolocation_lng": "-47.35589849999998",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.79338016422535",
+      "geolocation_lng": "-47.30190395483425",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.758103561746257",
+      "geolocation_lng": "-47.33630871135091",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.71745966555535",
+      "geolocation_lng": "-47.367392068250304",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.682818350828022",
+      "geolocation_lng": "-47.67079320384911",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.714359139881132",
+      "geolocation_lng": "-47.31294629309249",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.727815605343544",
+      "geolocation_lng": "-47.64832387483404",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.716068751053058",
+      "geolocation_lng": "-47.640974480697174",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.728750851944326",
+      "geolocation_lng": "-47.296969322061464",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.754641140263917",
+      "geolocation_lng": "-47.426778443658854",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.67737094281272",
+      "geolocation_lng": "-47.70990256647811",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.795765934762585",
+      "geolocation_lng": "-47.68790129640745",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.747007881210678",
+      "geolocation_lng": "-47.36206148265909",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.569834610472608",
+      "geolocation_lng": "-47.42589305247947",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75846102099541",
+      "geolocation_lng": "-47.416086486075365",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.75318751572742",
+      "geolocation_lng": "-47.31967024262801",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.71478097668647",
+      "geolocation_lng": "-47.64110758312654",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13466",
+      "geolocation_lat": "-22.749774296699155",
+      "geolocation_lng": "-47.332721032200325",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.755616002030447",
+      "geolocation_lng": "-47.4151232348891",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.752853994719874",
+      "geolocation_lng": "-47.647385792371324",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.72616061255615",
+      "geolocation_lng": "-47.312039685566035",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.74106434944305",
+      "geolocation_lng": "-47.64210957219093",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.75431250735759",
+      "geolocation_lng": "-47.60925958465574",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13411",
+      "geolocation_lat": "-22.61617231932886",
+      "geolocation_lng": "-47.74849567258017",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.737312587281483",
+      "geolocation_lng": "-47.33161379156326",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13479",
+      "geolocation_lat": "-22.760557177155956",
+      "geolocation_lng": "-47.266968082886834",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.713896965577973",
+      "geolocation_lng": "-47.63601857980833",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13469",
+      "geolocation_lat": "-22.725781145161253",
+      "geolocation_lng": "-47.35618757882738",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.731211953603243",
+      "geolocation_lng": "-47.2996783801025",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.763653459893817",
+      "geolocation_lng": "-47.32980078420568",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.751453872128533",
+      "geolocation_lng": "-47.359026372086625",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.756485048848745",
+      "geolocation_lng": "-47.36013195712387",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.73149475214959",
+      "geolocation_lng": "-47.66717179808413",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.733077499999993",
+      "geolocation_lng": "-47.357145",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13490",
+      "geolocation_lat": "-22.482742322922565",
+      "geolocation_lng": "-47.45966129845673",
+      "geolocation_city": "cordeiropolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.763077113249786",
+      "geolocation_lng": "-47.33706598267249",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.75840965101142",
+      "geolocation_lng": "-47.40207392925416",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.564264882595655",
+      "geolocation_lng": "-47.451468803220024",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.729731211783605",
+      "geolocation_lng": "-47.639643406197656",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72064024978365",
+      "geolocation_lng": "-47.65055787512249",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.57296669830918",
+      "geolocation_lng": "-47.38165815015293",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.574446116536635",
+      "geolocation_lng": "-47.376954460156036",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.5421188554811",
+      "geolocation_lng": "-47.38501872123243",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.712961620762464",
+      "geolocation_lng": "-47.35784813662488",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.747086382559445",
+      "geolocation_lng": "-47.37155938613558",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.732538651261482",
+      "geolocation_lng": "-47.311084109088426",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.668305312510867",
+      "geolocation_lng": "-47.6947779975185",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72743816071316",
+      "geolocation_lng": "-47.65598413211951",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.724820135177932",
+      "geolocation_lng": "-47.652433548300486",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.735155581203546",
+      "geolocation_lng": "-47.36717991510538",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.743566895089142",
+      "geolocation_lng": "-47.30981838426909",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.763604418580776",
+      "geolocation_lng": "-47.33525125739721",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.76847189258487",
+      "geolocation_lng": "-47.4157783801545",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.7230083075192",
+      "geolocation_lng": "-47.63667451180099",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.715467092705836",
+      "geolocation_lng": "-47.635676361907855",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.559833037191975",
+      "geolocation_lng": "-47.44426234970284",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.778358922624736",
+      "geolocation_lng": "-47.34708346937316",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.759883216780125",
+      "geolocation_lng": "-47.41902645372943",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13473",
+      "geolocation_lat": "-22.72190881727503",
+      "geolocation_lng": "-47.2995620317475",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.725290860118854",
+      "geolocation_lng": "-47.31939271870851",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.724291704397356",
+      "geolocation_lng": "-47.637659845259456",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.71973435053957",
+      "geolocation_lng": "-47.65863899070918",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.584595320370735",
+      "geolocation_lng": "-47.40030334957595",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.751127869553923",
+      "geolocation_lng": "-47.33757298612153",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13450",
+      "geolocation_lat": "-22.75078424683127",
+      "geolocation_lng": "-47.410114494000354",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.77039259146653",
+      "geolocation_lng": "-47.31377456650022",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13419",
+      "geolocation_lat": "-22.730951577298153",
+      "geolocation_lng": "-47.64105770107913",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.74316169553921",
+      "geolocation_lng": "-47.62400060101572",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.74231239201264",
+      "geolocation_lng": "-47.36405201668985",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.743891273097184",
+      "geolocation_lng": "-47.62234228380163",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.74213033166944",
+      "geolocation_lng": "-47.658401727451086",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13417",
+      "geolocation_lat": "-22.734841191499843",
+      "geolocation_lng": "-47.634718765768255",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.743764213168586",
+      "geolocation_lng": "-47.66488502720865",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.74548456618966",
+      "geolocation_lng": "-47.33513285942637",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.775183769634726",
+      "geolocation_lng": "-47.34510287968147",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.66064175327477",
+      "geolocation_lng": "-47.68999483443941",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.777790495893683",
+      "geolocation_lng": "-47.27923178156397",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.70509548903573",
+      "geolocation_lng": "-47.29703751526345",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.762835276992316",
+      "geolocation_lng": "-47.35231114585374",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.58390765973221",
+      "geolocation_lng": "-47.42325233097696",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.709327699145902",
+      "geolocation_lng": "-47.66896464319937",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.735135520110873",
+      "geolocation_lng": "-47.67253195377697",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.730537453257124",
+      "geolocation_lng": "-47.31485913264145",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.745068174741533",
+      "geolocation_lng": "-47.42553010618583",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13424",
+      "geolocation_lat": "-22.749469427433695",
+      "geolocation_lng": "-47.64184673659767",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.560375185123206",
+      "geolocation_lng": "-47.37561118789317",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.715678566419996",
+      "geolocation_lng": "-47.36786910909353",
+      "geolocation_city": "santa barbara d oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.719194360811354",
+      "geolocation_lng": "-47.33270081072184",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.77446758523352",
+      "geolocation_lng": "-47.34073411767956",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.560319844018693",
+      "geolocation_lng": "-47.38862434970285",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.57809425350426",
+      "geolocation_lng": "-47.426258314219204",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.557564691095823",
+      "geolocation_lng": "-47.44356329877662",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72998397861972",
+      "geolocation_lng": "-47.648948787004294",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.762204009435056",
+      "geolocation_lng": "-47.338939634197",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.769840711097988",
+      "geolocation_lng": "-47.63475394781072",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.732325331802173",
+      "geolocation_lng": "-47.321258828683284",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13467",
+      "geolocation_lat": "-22.76569977047145",
+      "geolocation_lng": "-47.33926731764676",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13457",
+      "geolocation_lat": "-22.76423099234867",
+      "geolocation_lng": "-47.36486047916153",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.718879245628713",
+      "geolocation_lng": "-47.349155598389984",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.714131803220027",
+      "geolocation_lng": "-47.6746811194818",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.750846637803672",
+      "geolocation_lng": "-47.33644279961336",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13425",
+      "geolocation_lat": "-22.747307155692834",
+      "geolocation_lng": "-47.627588304749246",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.71022868552723",
+      "geolocation_lng": "-47.674960512349266",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.748154223700176",
+      "geolocation_lng": "-47.33313796073053",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13405",
+      "geolocation_lat": "-22.708800597005002",
+      "geolocation_lng": "-47.65694609602404",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13420",
+      "geolocation_lat": "-22.741689021287776",
+      "geolocation_lng": "-47.62671075437925",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.70970928940054",
+      "geolocation_lng": "-47.29531295950076",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.746293999999992",
+      "geolocation_lng": "-47.3301675",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13455",
+      "geolocation_lat": "-22.71241598579223",
+      "geolocation_lng": "-47.371273027042854",
+      "geolocation_city": "santa barbara doeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13471",
+      "geolocation_lat": "-22.726057631138563",
+      "geolocation_lng": "-47.33591840590919",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.5639050422291",
+      "geolocation_lng": "-47.412614784775464",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.719145504587622",
+      "geolocation_lng": "-47.638925178862124",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13408",
+      "geolocation_lat": "-22.680900608921572",
+      "geolocation_lng": "-47.69620101526343",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.715045528997678",
+      "geolocation_lng": "-47.293803366639736",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.549882096860777",
+      "geolocation_lng": "-47.40636272023771",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.749749591176617",
+      "geolocation_lng": "-47.34217649070918",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13454",
+      "geolocation_lat": "-22.738080428282547",
+      "geolocation_lng": "-47.37754110983817",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.74150474563065",
+      "geolocation_lng": "-47.41887569451177",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13412",
+      "geolocation_lat": "-22.680090387731557",
+      "geolocation_lng": "-47.66005022592188",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.72607862753189",
+      "geolocation_lng": "-47.68111431305912",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13495",
+      "geolocation_lat": "-22.578744485872864",
+      "geolocation_lng": "-47.49786048382306",
+      "geolocation_city": "iracem\u00e1polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13456",
+      "geolocation_lat": "-22.753172443495707",
+      "geolocation_lng": "-47.37450601350523",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13470",
+      "geolocation_lat": "-22.727350078827374",
+      "geolocation_lng": "-47.3490338680247",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.733664105610792",
+      "geolocation_lng": "-47.39329881013026",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13401",
+      "geolocation_lat": "-22.73740900943506",
+      "geolocation_lng": "-47.657539718016004",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.577765592755213",
+      "geolocation_lng": "-47.42661017455053",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13403",
+      "geolocation_lat": "-22.7224429930751",
+      "geolocation_lng": "-47.680652492930854",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13478",
+      "geolocation_lat": "-22.739138978454363",
+      "geolocation_lng": "-47.319257096008094",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13480",
+      "geolocation_lat": "-22.581012313116517",
+      "geolocation_lng": "-47.39507355601551",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.53600064946043",
+      "geolocation_lng": "-47.386156924231045",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13416",
+      "geolocation_lat": "-22.713249940042747",
+      "geolocation_lng": "-47.64137710534353",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13472",
+      "geolocation_lat": "-22.731334729280267",
+      "geolocation_lng": "-47.30817774288994",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.751481799373725",
+      "geolocation_lng": "-47.36079711024524",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13485",
+      "geolocation_lat": "-22.547645601996667",
+      "geolocation_lng": "-47.39913644379366",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13458",
+      "geolocation_lat": "-22.776420715952643",
+      "geolocation_lng": "-47.39506124622707",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13460",
+      "geolocation_lat": "-22.776368761654012",
+      "geolocation_lng": "-47.278503540281264",
+      "geolocation_city": "nova odessa",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13483",
+      "geolocation_lat": "-22.567493168474787",
+      "geolocation_lng": "-47.44555728059899",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13402",
+      "geolocation_lat": "-22.750841147931215",
+      "geolocation_lng": "-47.67772977254891",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13418",
+      "geolocation_lat": "-22.722256499567305",
+      "geolocation_lng": "-47.63135204954122",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.70232899999999",
+      "geolocation_lng": "-47.2961655",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13487",
+      "geolocation_lat": "-22.577390948092827",
+      "geolocation_lng": "-47.37341608312653",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13482",
+      "geolocation_lat": "-22.58177715586827",
+      "geolocation_lng": "-47.43784162058854",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13414",
+      "geolocation_lat": "-22.675300700530876",
+      "geolocation_lng": "-47.629897307663434",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13459",
+      "geolocation_lat": "-22.732197399958583",
+      "geolocation_lng": "-47.48930044388482",
+      "geolocation_city": "santa b\u00e1rbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13400",
+      "geolocation_lat": "-22.729195718016022",
+      "geolocation_lng": "-47.649882137803665",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13468",
+      "geolocation_lat": "-22.75802601832186",
+      "geolocation_lng": "-47.339532937417026",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.561146868165796",
+      "geolocation_lng": "-47.37754219154699",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.746641448237057",
+      "geolocation_lng": "-47.33471003788446",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13474",
+      "geolocation_lat": "-22.703955894252424",
+      "geolocation_lng": "-47.29857759463906",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13486",
+      "geolocation_lat": "-22.561320394396652",
+      "geolocation_lng": "-47.39118517929481",
+      "geolocation_city": "limeira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13453",
+      "geolocation_lat": "-22.729895273679187",
+      "geolocation_lng": "-47.38891240346389",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13451",
+      "geolocation_lat": "-22.74515032462363",
+      "geolocation_lng": "-47.416957312559774",
+      "geolocation_city": "santa barbara d'oeste",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13477",
+      "geolocation_lat": "-22.733408211206694",
+      "geolocation_lng": "-47.298292868168936",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13465",
+      "geolocation_lat": "-22.73646770774424",
+      "geolocation_lng": "-47.33393643075192",
+      "geolocation_city": "americana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13409",
+      "geolocation_lat": "-22.677018757429707",
+      "geolocation_lng": "-47.711407427001014",
+      "geolocation_city": "piracicaba",
+      "geolocation_state": "SP"
+    }
+  ]
+}

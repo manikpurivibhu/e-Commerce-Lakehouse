@@ -1,0 +1,5278 @@
+{
+  "endpoint": "geolocation",
+  "page": 256,
+  "record_count": 753,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.9495675174493",
+      "geolocation_lng": "-46.29111235720109",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.98102677713655",
+      "geolocation_lng": "-46.20516730045007",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.994296811270114",
+      "geolocation_lng": "-46.286130661261424",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994646145600708",
+      "geolocation_lng": "-46.27848187068555",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.946071658592164",
+      "geolocation_lng": "-46.286820104248676",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99774582500903",
+      "geolocation_lng": "-46.276724144034795",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.98487875223319",
+      "geolocation_lng": "-46.266907037608796",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996602215101824",
+      "geolocation_lng": "-46.258477124069444",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.988070509290825",
+      "geolocation_lng": "-46.24317839731085",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.969586317975224",
+      "geolocation_lng": "-46.27599349492313",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.963992586456435",
+      "geolocation_lng": "-46.25277195075146",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.999692661498",
+      "geolocation_lng": "-46.26185861645563",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.990328287104234",
+      "geolocation_lng": "-46.288088960631434",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.97911034332621",
+      "geolocation_lng": "-46.23357153081535",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.981502266981934",
+      "geolocation_lng": "-46.206747314542945",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.009436550377963",
+      "geolocation_lng": "-46.272005140717845",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99264858789529",
+      "geolocation_lng": "-46.27416043198742",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.977310857060438",
+      "geolocation_lng": "-46.2251154708581",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98936968505483",
+      "geolocation_lng": "-46.272090393697304",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.991505450410415",
+      "geolocation_lng": "-46.25948501783766",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00869811019098",
+      "geolocation_lng": "-46.27146767124475",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.984133422701834",
+      "geolocation_lng": "-46.27133707146978",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.973175861023964",
+      "geolocation_lng": "-46.27394820013568",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99186239611589",
+      "geolocation_lng": "-46.2790761591678",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.989192238746917",
+      "geolocation_lng": "-46.27489871576555",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00955076380635",
+      "geolocation_lng": "-46.27274638856826",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.955034714957595",
+      "geolocation_lng": "-46.281404378296486",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.988190483495803",
+      "geolocation_lng": "-46.24651474187781",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.988811725229382",
+      "geolocation_lng": "-46.26820624493624",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.951712259160114",
+      "geolocation_lng": "-46.297291497865636",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.97978438931882",
+      "geolocation_lng": "-46.238166276783545",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.97374314439765",
+      "geolocation_lng": "-46.19628625940188",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.987380557591322",
+      "geolocation_lng": "-46.27746704593454",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.974658853860902",
+      "geolocation_lng": "-46.2495388480116",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.010084435743575",
+      "geolocation_lng": "-46.276249232038715",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.941385039145914",
+      "geolocation_lng": "-46.28528352920147",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994890780454767",
+      "geolocation_lng": "-46.280409841797",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.983928572854825",
+      "geolocation_lng": "-46.23788550536362",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.01459861143173",
+      "geolocation_lng": "-46.28680860061169",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99938298528481",
+      "geolocation_lng": "-46.26568653289282",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.970411150912113",
+      "geolocation_lng": "-46.27713805264071",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99702774049283",
+      "geolocation_lng": "-46.27538686733223",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997331320560946",
+      "geolocation_lng": "-46.259567203445066",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.980677276155596",
+      "geolocation_lng": "-46.19877613321604",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.97569774125399",
+      "geolocation_lng": "-46.22397937956313",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.994526830140234",
+      "geolocation_lng": "-46.28792985498296",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.007896086123647",
+      "geolocation_lng": "-46.272601221370955",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.962798581741556",
+      "geolocation_lng": "-46.27421521204341",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98840575076461",
+      "geolocation_lng": "-46.26845718665242",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.992886472387305",
+      "geolocation_lng": "-46.27164761824106",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.993035742714525",
+      "geolocation_lng": "-46.28810509838999",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.980668250480676",
+      "geolocation_lng": "-46.22243188969594",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00267388848722",
+      "geolocation_lng": "-46.27385613616845",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.987985810433393",
+      "geolocation_lng": "-46.266866927001",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.979793012493477",
+      "geolocation_lng": "-46.20736872869183",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.978315769158804",
+      "geolocation_lng": "-46.235906431869296",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.962758657641103",
+      "geolocation_lng": "-46.278641983962004",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.964522810433387",
+      "geolocation_lng": "-46.275035401465786",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.96384461449015",
+      "geolocation_lng": "-46.27348557285475",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94573207082424",
+      "geolocation_lng": "-46.29556777468836",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.991399864799252",
+      "geolocation_lng": "-46.269141405602255",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.932805880558746",
+      "geolocation_lng": "-46.18238680732973",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.937330782128207",
+      "geolocation_lng": "-46.184286017485135",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.007316144324534",
+      "geolocation_lng": "-46.27293224562871",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.974759959201336",
+      "geolocation_lng": "-46.22746345475793",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.96293454866248",
+      "geolocation_lng": "-46.190909249410495",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.951022749082554",
+      "geolocation_lng": "-46.30348774399736",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.992915201223365",
+      "geolocation_lng": "-46.27717538412486",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.93874888481736",
+      "geolocation_lng": "-46.28775349624909",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982827125243322",
+      "geolocation_lng": "-46.238770799820564",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.952824864648072",
+      "geolocation_lng": "-46.28016025141636",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.940737842633716",
+      "geolocation_lng": "-46.29740339272321",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.9639617821282",
+      "geolocation_lng": "-46.278296743407",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11435",
+      "geolocation_lat": "-23.975374208942597",
+      "geolocation_lng": "-46.25659011797853",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.992281281431424",
+      "geolocation_lng": "-46.272535272174544",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.964723439638718",
+      "geolocation_lng": "-46.28127520912921",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.979153080212352",
+      "geolocation_lng": "-46.225813059264745",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.012470239504875",
+      "geolocation_lng": "-46.27663291993616",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.944292495213244",
+      "geolocation_lng": "-46.29004817621896",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98448672765981",
+      "geolocation_lng": "-46.273700720091526",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.986076081722622",
+      "geolocation_lng": "-46.27070174108775",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.951043017849933",
+      "geolocation_lng": "-46.288674047400555",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.946135062995168",
+      "geolocation_lng": "-46.29478970177553",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.982643724032943",
+      "geolocation_lng": "-46.22879478323426",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.996604310577617",
+      "geolocation_lng": "-46.28249354593456",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.952935322801252",
+      "geolocation_lng": "-46.28980886417193",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.952082588904574",
+      "geolocation_lng": "-46.29898447795033",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99276852564436",
+      "geolocation_lng": "-46.257956410415076",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94291060421837",
+      "geolocation_lng": "-46.288372332361945",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95964152039933",
+      "geolocation_lng": "-46.274699655981294",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.998646723296137",
+      "geolocation_lng": "-46.26189838758732",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98704901387846",
+      "geolocation_lng": "-46.234482312106834",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.943644636616284",
+      "geolocation_lng": "-46.2974538613467",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97849666694557",
+      "geolocation_lng": "-46.22365289162668",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99917320918448",
+      "geolocation_lng": "-46.28640299400268",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.95836681573042",
+      "geolocation_lng": "-46.2474930033661",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.979287999999947",
+      "geolocation_lng": "-46.20074749999995",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99937334609616",
+      "geolocation_lng": "-46.261155787264094",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995738359332897",
+      "geolocation_lng": "-46.283468235210556",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.944631653318233",
+      "geolocation_lng": "-46.28752303695805",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.93724713184803",
+      "geolocation_lng": "-46.286262876659045",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982278962569733",
+      "geolocation_lng": "-46.23913972711183",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.945007594494836",
+      "geolocation_lng": "-46.2885442857349",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.983981648623704",
+      "geolocation_lng": "-46.27351451610016",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99081210297761",
+      "geolocation_lng": "-46.28162910574758",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.971310476542243",
+      "geolocation_lng": "-46.18933596058631",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.991323611616316",
+      "geolocation_lng": "-46.25897566211503",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997248391212192",
+      "geolocation_lng": "-46.26496733652422",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98863627200066",
+      "geolocation_lng": "-46.24473470621502",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994767472387302",
+      "geolocation_lng": "-46.28473490230249",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.986793066699487",
+      "geolocation_lng": "-46.275605724535104",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.946356558842574",
+      "geolocation_lng": "-46.29304362707575",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97807743965678",
+      "geolocation_lng": "-46.22366177315264",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.973330079773923",
+      "geolocation_lng": "-46.24959866726446",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.946120493939542",
+      "geolocation_lng": "-46.286582893300206",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.983887195394978",
+      "geolocation_lng": "-46.23317082612954",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.945965500929525",
+      "geolocation_lng": "-46.28528947848477",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.006290563419697",
+      "geolocation_lng": "-46.27120327116393",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-24.001275414940217",
+      "geolocation_lng": "-46.26656873593385",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.953095277086177",
+      "geolocation_lng": "-46.291385391974494",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.00019246354511",
+      "geolocation_lng": "-46.26471831381649",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.975559249485066",
+      "geolocation_lng": "-46.252110026690694",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.943675757837603",
+      "geolocation_lng": "-46.29793504330713",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.002396413250885",
+      "geolocation_lng": "-46.27388214947185",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.939432423538555",
+      "geolocation_lng": "-46.29858417401469",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.950503487964436",
+      "geolocation_lng": "-46.28942360215789",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.983026369698152",
+      "geolocation_lng": "-46.271758542183655",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.011078478392477",
+      "geolocation_lng": "-46.27158397839247",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94677354011236",
+      "geolocation_lng": "-46.286405337733925",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.994668211206687",
+      "geolocation_lng": "-46.259183561342226",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984780479600673",
+      "geolocation_lng": "-46.24611492783774",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98750799278664",
+      "geolocation_lng": "-46.24241001777361",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.939101504221416",
+      "geolocation_lng": "-46.17926998052674",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.007027389114448",
+      "geolocation_lng": "-46.273801691267046",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99496779877663",
+      "geolocation_lng": "-46.279918367332215",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.943547533560682",
+      "geolocation_lng": "-46.30263316234471",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.980950062727214",
+      "geolocation_lng": "-46.20388095559465",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.012157222315196",
+      "geolocation_lng": "-46.27325558021235",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.981922576461436",
+      "geolocation_lng": "-46.20565452178432",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.951770774694573",
+      "geolocation_lng": "-46.299505154116815",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.949920007230563",
+      "geolocation_lng": "-46.30220915465055",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.964921204689876",
+      "geolocation_lng": "-46.282203423216174",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.014848190951582",
+      "geolocation_lng": "-46.281870419095156",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.95066513264197",
+      "geolocation_lng": "-46.28584247199392",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.94985389138066",
+      "geolocation_lng": "-46.28817210810413",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.952358875245956",
+      "geolocation_lng": "-46.29910299284273",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99328588380683",
+      "geolocation_lng": "-46.27510448755767",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.977755440186986",
+      "geolocation_lng": "-46.19258429003407",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.946608693718094",
+      "geolocation_lng": "-46.282164703322906",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.943062805548678",
+      "geolocation_lng": "-46.28739467603307",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.963909254342585",
+      "geolocation_lng": "-46.27795099017263",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.942749368271024",
+      "geolocation_lng": "-46.28569099085738",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.996179657124507",
+      "geolocation_lng": "-46.30239041555709",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.98445659712036",
+      "geolocation_lng": "-46.201519735227855",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994184201223373",
+      "geolocation_lng": "-46.27730588412487",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97966615168781",
+      "geolocation_lng": "-46.221926614233745",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98778834697426",
+      "geolocation_lng": "-46.24615713963073",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.99741823114852",
+      "geolocation_lng": "-46.304601599814134",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99929244815812",
+      "geolocation_lng": "-46.27906083578584",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98469788703906",
+      "geolocation_lng": "-46.249015861503835",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.959568462115527",
+      "geolocation_lng": "-46.28130056924809",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.953813110356464",
+      "geolocation_lng": "-46.294950391697206",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.948167057282173",
+      "geolocation_lng": "-46.290732226476955",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.979052194010013",
+      "geolocation_lng": "-46.20974738412488",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.94308699999999",
+      "geolocation_lng": "-46.17530145614292",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.944253117145923",
+      "geolocation_lng": "-46.29877013239106",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.937432455666592",
+      "geolocation_lng": "-46.28826404910429",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.96048726894223",
+      "geolocation_lng": "-46.27520706633388",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.939872627531884",
+      "geolocation_lng": "-46.17956792714523",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.01122418173475",
+      "geolocation_lng": "-46.27066854933386",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98425925506378",
+      "geolocation_lng": "-46.27281715237461",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.001275414940217",
+      "geolocation_lng": "-46.26656873593385",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99653483596862",
+      "geolocation_lng": "-46.2584553687172",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.993786207664584",
+      "geolocation_lng": "-46.24979042672569",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.014451750764604",
+      "geolocation_lng": "-46.27882302844941",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.984735224065712",
+      "geolocation_lng": "-46.200709443500614",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98967694087947",
+      "geolocation_lng": "-46.28377819386577",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.993404805989993",
+      "geolocation_lng": "-46.273758674158934",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.99068720344507",
+      "geolocation_lng": "-46.24755043242536",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.990757108517535",
+      "geolocation_lng": "-46.28942557868314",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99097768884545",
+      "geolocation_lng": "-46.28020610046745",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.951032970160313",
+      "geolocation_lng": "-46.298283643977335",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.01628865991435",
+      "geolocation_lng": "-46.28855923534449",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.983209996625117",
+      "geolocation_lng": "-46.2026649713135",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.98239498285557",
+      "geolocation_lng": "-46.19865687898753",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99896755809733",
+      "geolocation_lng": "-46.28095875591841",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.953108822344525",
+      "geolocation_lng": "-46.291496575970115",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99544893672453",
+      "geolocation_lng": "-46.28999100721337",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.978363898695818",
+      "geolocation_lng": "-46.20511638121067",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99838724395527",
+      "geolocation_lng": "-46.25928706134222",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.9767654953709",
+      "geolocation_lng": "-46.212954950814805",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984637454065435",
+      "geolocation_lng": "-46.2456425954758",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.015864425212005",
+      "geolocation_lng": "-46.28450357423973",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11435",
+      "geolocation_lat": "-23.976461599851397",
+      "geolocation_lng": "-46.258137648522016",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.977270851311776",
+      "geolocation_lng": "-46.23542694286773",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.994880658895497",
+      "geolocation_lng": "-46.28804315667378",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.941890104910858",
+      "geolocation_lng": "-46.297237635726205",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.993182969473118",
+      "geolocation_lng": "-46.25513753733621",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.94987701196554",
+      "geolocation_lng": "-46.27954371000749",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.983904252293815",
+      "geolocation_lng": "-46.21008438121069",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.991373384825323",
+      "geolocation_lng": "-46.259367809630895",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995132198164946",
+      "geolocation_lng": "-46.27106885330953",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99398822370018",
+      "geolocation_lng": "-46.258758346096165",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.97519232515264",
+      "geolocation_lng": "-46.19304562136745",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.992752762132906",
+      "geolocation_lng": "-46.2778355903399",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.009290853453752",
+      "geolocation_lng": "-46.27499952637193",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.986687662502167",
+      "geolocation_lng": "-46.27654726519132",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.980173851520515",
+      "geolocation_lng": "-46.23573705314792",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.94831071167053",
+      "geolocation_lng": "-46.300194265635874",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.958416860974737",
+      "geolocation_lng": "-46.27781511000806",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98657362939558",
+      "geolocation_lng": "-46.271258185776034",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98834718290151",
+      "geolocation_lng": "-46.280555607132555",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98582441687346",
+      "geolocation_lng": "-46.246966145709514",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.942217122431614",
+      "geolocation_lng": "-46.17619585702128",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.983510243407014",
+      "geolocation_lng": "-46.23243085261704",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.986632845199775",
+      "geolocation_lng": "-46.26512575910819",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98755759310986",
+      "geolocation_lng": "-46.24533881640601",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00857479848803",
+      "geolocation_lng": "-46.27124515314272",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.954527445467097",
+      "geolocation_lng": "-46.29036954662703",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.998705123622813",
+      "geolocation_lng": "-46.28052553478615",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-23.96099145940632",
+      "geolocation_lng": "-46.18472004546628",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.976525205118506",
+      "geolocation_lng": "-46.228106174158945",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.98421864067028",
+      "geolocation_lng": "-46.2674400288607",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996138835968612",
+      "geolocation_lng": "-46.258697394252415",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.960744079328855",
+      "geolocation_lng": "-46.249465967547685",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98972528811387",
+      "geolocation_lng": "-46.26888165116311",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.994381768540762",
+      "geolocation_lng": "-46.28750418057492",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.94870882813097",
+      "geolocation_lng": "-46.17282750655723",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.006410758814688",
+      "geolocation_lng": "-46.26934686718799",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.93562758174156",
+      "geolocation_lng": "-46.28838465375961",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995916445740306",
+      "geolocation_lng": "-46.27828478498421",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.979662399273856",
+      "geolocation_lng": "-46.23819218617363",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.939873327319994",
+      "geolocation_lng": "-46.290659552353766",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11435",
+      "geolocation_lat": "-23.977721291443434",
+      "geolocation_lng": "-46.26073955141197",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.942580090783114",
+      "geolocation_lng": "-46.2853638999523",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.941486131282794",
+      "geolocation_lng": "-46.304063255900495",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.990457472849016",
+      "geolocation_lng": "-46.272607242265316",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.941177036265653",
+      "geolocation_lng": "-46.28548195179765",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.955194950679",
+      "geolocation_lng": "-46.287112294133976",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98771061474994",
+      "geolocation_lng": "-46.245821809192634",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.998258345503483",
+      "geolocation_lng": "-46.27961604187563",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99029981127219",
+      "geolocation_lng": "-46.28820049097359",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98825569525075",
+      "geolocation_lng": "-46.24377879378496",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.95542197668648",
+      "geolocation_lng": "-46.285470822234394",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.976924234520215",
+      "geolocation_lng": "-46.222790201367594",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.96975398149787",
+      "geolocation_lng": "-46.27657021493949",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96327031444611",
+      "geolocation_lng": "-46.248319747986486",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.976248224724145",
+      "geolocation_lng": "-46.18914074438364",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99425494090542",
+      "geolocation_lng": "-46.25001993154045",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00602390590918",
+      "geolocation_lng": "-46.27422846517395",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.976845442285207",
+      "geolocation_lng": "-46.21284667023821",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996428251168638",
+      "geolocation_lng": "-46.255594221766934",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.939890953280155",
+      "geolocation_lng": "-46.30327073682696",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.960611320012685",
+      "geolocation_lng": "-46.275698456979626",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.970223996606403",
+      "geolocation_lng": "-46.277211462303725",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.984279759362945",
+      "geolocation_lng": "-46.27016499249819",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996381730509494",
+      "geolocation_lng": "-46.25539024548449",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.970297984075703",
+      "geolocation_lng": "-46.27520565637648",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.97242351529059",
+      "geolocation_lng": "-46.22615272405288",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.993464997778293",
+      "geolocation_lng": "-46.254886480985654",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.995869609592567",
+      "geolocation_lng": "-46.25661078219833",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94326529225576",
+      "geolocation_lng": "-46.294840598245756",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.939323626865722",
+      "geolocation_lng": "-46.1791245719131",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.962471692381207",
+      "geolocation_lng": "-46.257384132604834",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99593822675859",
+      "geolocation_lng": "-46.27866480030585",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.942238873160605",
+      "geolocation_lng": "-46.29494409824575",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11435",
+      "geolocation_lat": "-23.975374208942597",
+      "geolocation_lng": "-46.25659011797853",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997307054677123",
+      "geolocation_lng": "-46.260696247850404",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.010766539269447",
+      "geolocation_lng": "-46.27495662698364",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.997628959201336",
+      "geolocation_lng": "-46.27963861296092",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.943484361648064",
+      "geolocation_lng": "-46.293528043712854",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.954776743811042",
+      "geolocation_lng": "-46.28848576464306",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982259074030605",
+      "geolocation_lng": "-46.24740881508862",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.95288836428297",
+      "geolocation_lng": "-46.288869508261016",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995666813203346",
+      "geolocation_lng": "-46.28005833888282",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.99817757981451",
+      "geolocation_lng": "-46.30199715949039",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.962699537653794",
+      "geolocation_lng": "-46.24747599392918",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.935078512248758",
+      "geolocation_lng": "-46.28647138840614",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99738719517537",
+      "geolocation_lng": "-46.283842493153436",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95629265173677",
+      "geolocation_lng": "-46.2798771614232",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984161503945145",
+      "geolocation_lng": "-46.239137919090815",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.010709094940623",
+      "geolocation_lng": "-46.27099633300864",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99405917400622",
+      "geolocation_lng": "-46.27409375792712",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.994828475434083",
+      "geolocation_lng": "-46.256768868746015",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.972677376074785",
+      "geolocation_lng": "-46.19077392728947",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98683110713256",
+      "geolocation_lng": "-46.27023942270183",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.97582552123605",
+      "geolocation_lng": "-46.19373345614291",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.942754286892498",
+      "geolocation_lng": "-46.285705219726644",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.946900686106847",
+      "geolocation_lng": "-46.28735058487359",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997585834583628",
+      "geolocation_lng": "-46.26183760283339",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.990850093033636",
+      "geolocation_lng": "-46.254349194162415",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.98421028290762",
+      "geolocation_lng": "-46.227055108281775",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.963551960942432",
+      "geolocation_lng": "-46.25873386940907",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997149800450075",
+      "geolocation_lng": "-46.263447826822016",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-24.000951816600978",
+      "geolocation_lng": "-46.277135601751375",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11445",
+      "geolocation_lat": "-23.951653507707395",
+      "geolocation_lng": "-46.18365700662246",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99890023006093",
+      "geolocation_lng": "-46.28420939485443",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97234052189803",
+      "geolocation_lng": "-46.225128521898036",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.007287434215137",
+      "geolocation_lng": "-46.268893924636146",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.995302516792645",
+      "geolocation_lng": "-46.25070824409949",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.012470239504875",
+      "geolocation_lng": "-46.27663291993616",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.988995261070734",
+      "geolocation_lng": "-46.27657203493151",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.9595465745282",
+      "geolocation_lng": "-46.28324221204341",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99793093669677",
+      "geolocation_lng": "-46.284303321046714",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.002699901790624",
+      "geolocation_lng": "-46.27385369742125",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98719367949516",
+      "geolocation_lng": "-46.27459611023109",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.996005345133693",
+      "geolocation_lng": "-46.289792883623115",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97865281490141",
+      "geolocation_lng": "-46.21750457450709",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.981680172369916",
+      "geolocation_lng": "-46.228498397166625",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00680388360435",
+      "geolocation_lng": "-46.27382028100769",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.012153455882952",
+      "geolocation_lng": "-46.27222407102906",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.94920557284811",
+      "geolocation_lng": "-46.28427221454295",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96233151825623",
+      "geolocation_lng": "-46.257015230744415",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.997763110739232",
+      "geolocation_lng": "-46.288263861359596",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.947900831213847",
+      "geolocation_lng": "-46.30279503554525",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.948771873020434",
+      "geolocation_lng": "-46.291317054021285",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.972544090783753",
+      "geolocation_lng": "-46.222910359610935",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.990068189337645",
+      "geolocation_lng": "-46.28915049253082",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.973544088953982",
+      "geolocation_lng": "-46.25189353684078",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.936676600063418",
+      "geolocation_lng": "-46.28797277032721",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99513818798487",
+      "geolocation_lng": "-46.279410274479204",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.942601967056717",
+      "geolocation_lng": "-46.30123124983586",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99299883152521",
+      "geolocation_lng": "-46.28027803205609",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.949347458504125",
+      "geolocation_lng": "-46.27896129543243",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.9452660943472",
+      "geolocation_lng": "-46.297161456002414",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.945439593398323",
+      "geolocation_lng": "-46.29889416486809",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.96924166342879",
+      "geolocation_lng": "-46.24562741724338",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994916805989984",
+      "geolocation_lng": "-46.27237619969415",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.97952734026779",
+      "geolocation_lng": "-46.19507191479598",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982234872612338",
+      "geolocation_lng": "-46.239809631831044",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.96623316680134",
+      "geolocation_lng": "-46.27310875659299",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99706910493999",
+      "geolocation_lng": "-46.26340003912706",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982074058990815",
+      "geolocation_lng": "-46.24373236620162",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11445",
+      "geolocation_lat": "-23.95166001508078",
+      "geolocation_lng": "-46.19774260552706",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.9705145",
+      "geolocation_lng": "-46.247166",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.987796810433387",
+      "geolocation_lng": "-46.26698490146579",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.942966885459395",
+      "geolocation_lng": "-46.28785757603403",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99659833888281",
+      "geolocation_lng": "-46.2650926588955",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.993958059120523",
+      "geolocation_lng": "-46.278575638496164",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.97951588842404",
+      "geolocation_lng": "-46.20055559755327",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.9560843524649",
+      "geolocation_lng": "-46.28420908845665",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.97934626089216",
+      "geolocation_lng": "-46.19946394670786",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.97383666730846",
+      "geolocation_lng": "-46.196183829547174",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97533807576895",
+      "geolocation_lng": "-46.22433085261703",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.98347890658406",
+      "geolocation_lng": "-46.207640074364775",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99925772229399",
+      "geolocation_lng": "-46.27852132107655",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11497",
+      "geolocation_lat": "-23.963386500000002",
+      "geolocation_lng": "-46.244508749999994",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.948016340825575",
+      "geolocation_lng": "-46.30348088286089",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.992117289741177",
+      "geolocation_lng": "-46.254147458006415",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96585023402849",
+      "geolocation_lng": "-46.25745250930776",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.966755747083322",
+      "geolocation_lng": "-46.273621199411735",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.964196613741365",
+      "geolocation_lng": "-46.247316077382216",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95856131057763",
+      "geolocation_lng": "-46.28603895406545",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.941079130446074",
+      "geolocation_lng": "-46.30645246335629",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99580016491377",
+      "geolocation_lng": "-46.256467865783385",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94177110246909",
+      "geolocation_lng": "-46.28766359326027",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.983687623925206",
+      "geolocation_lng": "-46.214900779906515",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.969846728292293",
+      "geolocation_lng": "-46.24646711166292",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.947915120383968",
+      "geolocation_lng": "-46.299843962196874",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.936692333438017",
+      "geolocation_lng": "-46.284095696112125",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98412434915458",
+      "geolocation_lng": "-46.237340702752576",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.954065970229426",
+      "geolocation_lng": "-46.28319948906564",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.94903988516017",
+      "geolocation_lng": "-46.29912955065302",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.93971890679761",
+      "geolocation_lng": "-46.18839750794373",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11445",
+      "geolocation_lat": "-23.959223915745252",
+      "geolocation_lng": "-46.19535802929948",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.001580396853566",
+      "geolocation_lng": "-46.264899069493744",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.963943737659267",
+      "geolocation_lng": "-46.25266602599129",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98922837607479",
+      "geolocation_lng": "-46.263778407438394",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.990269610046738",
+      "geolocation_lng": "-46.27782248265909",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.992788781579954",
+      "geolocation_lng": "-46.255466996941564",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11435",
+      "geolocation_lat": "-23.975083203275908",
+      "geolocation_lng": "-46.25665256554649",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98493144685208",
+      "geolocation_lng": "-46.24658390230249",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984780479600673",
+      "geolocation_lng": "-46.24611492783774",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.013486593109864",
+      "geolocation_lng": "-46.28617173258697",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.948776773673938",
+      "geolocation_lng": "-46.28732423292893",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.9413395545329",
+      "geolocation_lng": "-46.294344869553925",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99496400582838",
+      "geolocation_lng": "-46.28735756924809",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99781875947903",
+      "geolocation_lng": "-46.27481307653106",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.997243284260183",
+      "geolocation_lng": "-46.28191670447546",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98207598473655",
+      "geolocation_lng": "-46.24061655620633",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.99094993282939",
+      "geolocation_lng": "-46.273635628368616",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.97492444542357",
+      "geolocation_lng": "-46.249911358794336",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97425006050551",
+      "geolocation_lng": "-46.22464088051819",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99960536078524",
+      "geolocation_lng": "-46.26626911505606",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.995885158680508",
+      "geolocation_lng": "-46.25487934450076",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.942749962356995",
+      "geolocation_lng": "-46.28841758515076",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.010982999999996",
+      "geolocation_lng": "-46.27167306217894",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98213489814756",
+      "geolocation_lng": "-46.239617190114856",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.99091295836461",
+      "geolocation_lng": "-46.27356460283337",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995080030173543",
+      "geolocation_lng": "-46.28330795523767",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.997917649206315",
+      "geolocation_lng": "-46.30449665062257",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.944629069940564",
+      "geolocation_lng": "-46.29928965736628",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.00177845962255",
+      "geolocation_lng": "-46.266344170989676",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.987659442408685",
+      "geolocation_lng": "-46.27504517124473",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.947171036920725",
+      "geolocation_lng": "-46.2794946533155",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.945879792241037",
+      "geolocation_lng": "-46.297465036872005",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.956320740492817",
+      "geolocation_lng": "-46.28065821648681",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997913061890493",
+      "geolocation_lng": "-46.26320464946041",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.973757629076584",
+      "geolocation_lng": "-46.195694501748044",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.934058522812464",
+      "geolocation_lng": "-46.183230127283224",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.986218458220385",
+      "geolocation_lng": "-46.24748031349181",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.97962551013072",
+      "geolocation_lng": "-46.22402989567473",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98843286216074",
+      "geolocation_lng": "-46.24703648024661",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.941958058932236",
+      "geolocation_lng": "-46.29810636346835",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11445",
+      "geolocation_lat": "-23.964088201953732",
+      "geolocation_lng": "-46.20190389794242",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.981056539564158",
+      "geolocation_lng": "-46.222991313180295",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.008673647517377",
+      "geolocation_lng": "-46.268922032621646",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.010690606834245",
+      "geolocation_lng": "-46.267329034076596",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.939054903179137",
+      "geolocation_lng": "-46.28593320681079",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96526681624479",
+      "geolocation_lng": "-46.251747540611966",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.972996235721045",
+      "geolocation_lng": "-46.27542400479993",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.956940849847072",
+      "geolocation_lng": "-46.28105488703906",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.005995795169955",
+      "geolocation_lng": "-46.27258947530148",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995876421326567",
+      "geolocation_lng": "-46.274072179171995",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00633995251727",
+      "geolocation_lng": "-46.2694151458813",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.987684669751832",
+      "geolocation_lng": "-46.277833921369506",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.998463659577055",
+      "geolocation_lng": "-46.25985284021041",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.948728698581824",
+      "geolocation_lng": "-46.28655934756865",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.982173864273804",
+      "geolocation_lng": "-46.22598732875525",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.982359291251864",
+      "geolocation_lng": "-46.22723361634168",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.94788486637519",
+      "geolocation_lng": "-46.292270925394405",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99517536441803",
+      "geolocation_lng": "-46.25552479447745",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.008510546582027",
+      "geolocation_lng": "-46.27372242799883",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.012843658054383",
+      "geolocation_lng": "-46.276254069094726",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.000233948196037",
+      "geolocation_lng": "-46.26394725524475",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95851066388715",
+      "geolocation_lng": "-46.28607554593455",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.996078831579016",
+      "geolocation_lng": "-46.302678845777",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.995608124164477",
+      "geolocation_lng": "-46.255043919460775",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.974266131405503",
+      "geolocation_lng": "-46.27231773610964",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.939922151541662",
+      "geolocation_lng": "-46.30498786604909",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99733083491334",
+      "geolocation_lng": "-46.26336406105775",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.975173113999592",
+      "geolocation_lng": "-46.19485719967671",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.984485350913587",
+      "geolocation_lng": "-46.27370162027175",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11438",
+      "geolocation_lat": "-23.96401122628752",
+      "geolocation_lng": "-46.24668133428221",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.988382049300046",
+      "geolocation_lng": "-46.24385476564699",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.95014713814322",
+      "geolocation_lng": "-46.29610396920478",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.979662399273856",
+      "geolocation_lng": "-46.23819218617363",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.94540078029465",
+      "geolocation_lng": "-46.285792301313535",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.987319024150242",
+      "geolocation_lng": "-46.24769956592985",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.95315504651862",
+      "geolocation_lng": "-46.292768076186995",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.970692260634898",
+      "geolocation_lng": "-46.18795216067615",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11449",
+      "geolocation_lat": "-23.973815107952195",
+      "geolocation_lng": "-46.1963949875033",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.998586829234704",
+      "geolocation_lng": "-46.27851760479253",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.963643438203366",
+      "geolocation_lng": "-46.24696906222345",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.996538953372944",
+      "geolocation_lng": "-46.28517809186911",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.970669999999927",
+      "geolocation_lng": "-46.18797999999998",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.973280538546476",
+      "geolocation_lng": "-46.19281943433716",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98468759893824",
+      "geolocation_lng": "-46.240182968780616",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.944930237799287",
+      "geolocation_lng": "-46.29769839553525",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.989793763689786",
+      "geolocation_lng": "-46.262359972620416",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.006857169406626",
+      "geolocation_lng": "-46.27371624549779",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99496523065373",
+      "geolocation_lng": "-46.28031418373822",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96080191983901",
+      "geolocation_lng": "-46.25039841361827",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.992604475993982",
+      "geolocation_lng": "-46.284940361648054",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.94728108580541",
+      "geolocation_lng": "-46.29828137695532",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.97885896142304",
+      "geolocation_lng": "-46.208522137659436",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.938489078827363",
+      "geolocation_lng": "-46.30406163197528",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.983864469927095",
+      "geolocation_lng": "-46.234838602896346",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.997674849847073",
+      "geolocation_lng": "-46.27936861296092",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.98519476242137",
+      "geolocation_lng": "-46.23288286317729",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.949312969320296",
+      "geolocation_lng": "-46.29068397168027",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.005501266720533",
+      "geolocation_lng": "-46.273140691095804",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.95136891696073",
+      "geolocation_lng": "-46.28066198276249",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11445",
+      "geolocation_lat": "-23.952073007061152",
+      "geolocation_lng": "-46.19330317117791",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.95340311372446",
+      "geolocation_lng": "-46.28246988888538",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.998275368316154",
+      "geolocation_lng": "-46.26525432736011",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.966079627224516",
+      "geolocation_lng": "-46.273139973132295",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.955901803111605",
+      "geolocation_lng": "-46.2877746503317",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.965370330580246",
+      "geolocation_lng": "-46.2574716515509",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11473",
+      "geolocation_lat": "-23.954127139076842",
+      "geolocation_lng": "-46.29096077533319",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.981738123232713",
+      "geolocation_lng": "-46.23700927935824",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.952279393520175",
+      "geolocation_lng": "-46.28800189309358",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99383063419699",
+      "geolocation_lng": "-46.25405532154189",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984764523717548",
+      "geolocation_lng": "-46.24625011601934",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.97490469236027",
+      "geolocation_lng": "-46.209228726558",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.935663571469785",
+      "geolocation_lng": "-46.28871771135093",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98213902801673",
+      "geolocation_lng": "-46.23648824355126",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95860927615559",
+      "geolocation_lng": "-46.2753995918691",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.946217395860753",
+      "geolocation_lng": "-46.282434089468396",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.979254867946665",
+      "geolocation_lng": "-46.21980684190551",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.946871602269457",
+      "geolocation_lng": "-46.28521874611212",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.988568159587988",
+      "geolocation_lng": "-46.264788126002664",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.976499096871972",
+      "geolocation_lng": "-46.224855755671534",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.944983917643558",
+      "geolocation_lng": "-46.2896870592339",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.95256352423155",
+      "geolocation_lng": "-46.287628382537044",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.000775219805035",
+      "geolocation_lng": "-46.2660738208494",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.99283525950717",
+      "geolocation_lng": "-46.28167471357261",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.982112361648067",
+      "geolocation_lng": "-46.19736011059501",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.989906761253092",
+      "geolocation_lng": "-46.27456278423446",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.011505552731318",
+      "geolocation_lng": "-46.27528658537254",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.992119366639724",
+      "geolocation_lng": "-46.28615836886143",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994613110190972",
+      "geolocation_lng": "-46.27847566403139",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00877233559138",
+      "geolocation_lng": "-46.27169788256526",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11463",
+      "geolocation_lat": "-23.946763351839305",
+      "geolocation_lng": "-46.300076228584395",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.974901396412392",
+      "geolocation_lng": "-46.250622515695554",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.952704474497548",
+      "geolocation_lng": "-46.284797974464844",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.945584651682132",
+      "geolocation_lng": "-46.29877363933288",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.95317180488341",
+      "geolocation_lng": "-46.18166701105603",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99410902920796",
+      "geolocation_lng": "-46.281025253774374",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.988647349788778",
+      "geolocation_lng": "-46.24739675670309",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.97929815137609",
+      "geolocation_lng": "-46.23269074415517",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.994620077990646",
+      "geolocation_lng": "-46.27787308771418",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.951193658289977",
+      "geolocation_lng": "-46.283167677327576",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99846184949929",
+      "geolocation_lng": "-46.264258347570696",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.978621805469082",
+      "geolocation_lng": "-46.21539394236104",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.990382398551603",
+      "geolocation_lng": "-46.268642414796",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.942484879825706",
+      "geolocation_lng": "-46.30012820829249",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.994606437128557",
+      "geolocation_lng": "-46.2521765059726",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996138835968612",
+      "geolocation_lng": "-46.258697394252415",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.9495766899324",
+      "geolocation_lng": "-46.291111651625464",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11471",
+      "geolocation_lat": "-23.967159359974623",
+      "geolocation_lng": "-46.276470927145226",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.99936046561922",
+      "geolocation_lng": "-46.304576164959734",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99880133644109",
+      "geolocation_lng": "-46.27820283515007",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.94210308742571",
+      "geolocation_lng": "-46.29996677338564",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.989793763689786",
+      "geolocation_lng": "-46.262359972620416",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.98411411465227",
+      "geolocation_lng": "-46.27320873876638",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.986206712187645",
+      "geolocation_lng": "-46.266259238271125",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.94314543104038",
+      "geolocation_lng": "-46.28924871135092",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.96256227198686",
+      "geolocation_lng": "-46.2482620612843",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00284967007226",
+      "geolocation_lng": "-46.27659635203969",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.947578601917808",
+      "geolocation_lng": "-46.170948892887495",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.989021899682008",
+      "geolocation_lng": "-46.24807762101756",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.932791052455432",
+      "geolocation_lng": "-46.287914354146245",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.953429592561605",
+      "geolocation_lng": "-46.28244344892955",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.93968104231162",
+      "geolocation_lng": "-46.289809192981835",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.948249215024102",
+      "geolocation_lng": "-46.17077019250797",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11443",
+      "geolocation_lat": "-23.98211712831417",
+      "geolocation_lng": "-46.20330165943382",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.992371778475924",
+      "geolocation_lng": "-46.29071605292238",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98998791429433",
+      "geolocation_lng": "-46.27006085044468",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.937144883432378",
+      "geolocation_lng": "-46.284931057735534",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.011233729506063",
+      "geolocation_lng": "-46.26940390788442",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.965610770158214",
+      "geolocation_lng": "-46.25844045968354",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99967161255691",
+      "geolocation_lng": "-46.26618898306312",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.996920064547563",
+      "geolocation_lng": "-46.304183462260866",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.99081047960067",
+      "geolocation_lng": "-46.28393221051421",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.996606646690463",
+      "geolocation_lng": "-46.25808018720069",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.994737999999998",
+      "geolocation_lng": "-46.250145",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11453",
+      "geolocation_lat": "-23.935763053292142",
+      "geolocation_lng": "-46.28501230974089",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99110108881069",
+      "geolocation_lng": "-46.25639646987715",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-24.00173297127168",
+      "geolocation_lng": "-46.26494874555438",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.984976635581972",
+      "geolocation_lng": "-46.24154802484272",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98694667193724",
+      "geolocation_lng": "-46.27893073022103",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.994233077442384",
+      "geolocation_lng": "-46.272688831669456",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.959759096312514",
+      "geolocation_lng": "-46.1815246619539",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.01468861143173",
+      "geolocation_lng": "-46.28387010061169",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11454",
+      "geolocation_lat": "-23.949347458504125",
+      "geolocation_lng": "-46.27896129543243",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.963536339451377",
+      "geolocation_lng": "-46.1891506278887",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.995834914151544",
+      "geolocation_lng": "-46.27966220573216",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98607399961863",
+      "geolocation_lng": "-46.26893914810587",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.991452004991654",
+      "geolocation_lng": "-46.28618329961335",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.991666359515875",
+      "geolocation_lng": "-46.28649128297819",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.00955076380635",
+      "geolocation_lng": "-46.27274638856826",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.980213445467104",
+      "geolocation_lng": "-46.216764586733206",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.990592845951934",
+      "geolocation_lng": "-46.27805681334758",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.93899319221524",
+      "geolocation_lng": "-46.17938321580593",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11441",
+      "geolocation_lat": "-23.974887017230337",
+      "geolocation_lng": "-46.22641062360021",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.93924743566642",
+      "geolocation_lng": "-46.18214353060751",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11462",
+      "geolocation_lat": "-23.95420975861376",
+      "geolocation_lng": "-46.2856440651975",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.98091917568814",
+      "geolocation_lng": "-46.2382095380287",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.943866734796178",
+      "geolocation_lng": "-46.302003907456324",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11425",
+      "geolocation_lat": "-23.99928581698847",
+      "geolocation_lng": "-46.30208841546827",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11430",
+      "geolocation_lat": "-23.993881491257426",
+      "geolocation_lng": "-46.28774518220902",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.949272488436165",
+      "geolocation_lng": "-46.302796888626375",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.986551834583633",
+      "geolocation_lng": "-46.269685602833384",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.995978093254084",
+      "geolocation_lng": "-46.26013400499165",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.004801370745508",
+      "geolocation_lng": "-46.290786578963086",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.983727259507173",
+      "geolocation_lng": "-46.211245716486815",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11444",
+      "geolocation_lat": "-23.975781139881143",
+      "geolocation_lng": "-46.1911221931733",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.93986598407772",
+      "geolocation_lng": "-46.188245896984924",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.9867461784581",
+      "geolocation_lng": "-46.24786468997063",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.937431909110458",
+      "geolocation_lng": "-46.18220072373465",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99817440373427",
+      "geolocation_lng": "-46.26120681942058",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98665751901435",
+      "geolocation_lng": "-46.27326892853021",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11436",
+      "geolocation_lat": "-23.974785988773",
+      "geolocation_lng": "-46.25100873141263",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.974206646050728",
+      "geolocation_lng": "-46.28238551590977",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.982939000000002",
+      "geolocation_lng": "-46.241028",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.94526263877707",
+      "geolocation_lng": "-46.28875525574789",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.940704064582093",
+      "geolocation_lng": "-46.186098713516124",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11442",
+      "geolocation_lat": "-23.9725779045242",
+      "geolocation_lng": "-46.22504282653355",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11420",
+      "geolocation_lat": "-24.01282975382174",
+      "geolocation_lng": "-46.27544829451569",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.99910174773802",
+      "geolocation_lng": "-46.26072308558222",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11421",
+      "geolocation_lat": "-24.0110540988967",
+      "geolocation_lng": "-46.275953406751896",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.95883663281201",
+      "geolocation_lng": "-46.28291298903571",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.975492854230957",
+      "geolocation_lng": "-46.28483994296207",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.94187648514058",
+      "geolocation_lng": "-46.30225075145708",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11450",
+      "geolocation_lat": "-23.941438868717192",
+      "geolocation_lng": "-46.304050269634736",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11410",
+      "geolocation_lat": "-23.997336956755937",
+      "geolocation_lng": "-46.26515732390032",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11472",
+      "geolocation_lat": "-23.971136310688287",
+      "geolocation_lng": "-46.274083717695184",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11470",
+      "geolocation_lat": "-23.96549630386089",
+      "geolocation_lng": "-46.21260994695793",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11432",
+      "geolocation_lat": "-23.98947947581728",
+      "geolocation_lng": "-46.27215810872097",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11461",
+      "geolocation_lat": "-23.966023214935472",
+      "geolocation_lng": "-46.21301877777893",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11495",
+      "geolocation_lat": "-23.962858224166947",
+      "geolocation_lng": "-46.25750145820926",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11460",
+      "geolocation_lat": "-23.949337451431848",
+      "geolocation_lng": "-46.28385590977118",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11440",
+      "geolocation_lat": "-23.980353684430707",
+      "geolocation_lng": "-46.23492059339832",
+      "geolocation_city": "guaruj\u00e1",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11446",
+      "geolocation_lat": "-23.93750867638063",
+      "geolocation_lng": "-46.18361234831787",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11431",
+      "geolocation_lat": "-23.996850303267045",
+      "geolocation_lng": "-46.268587843373346",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11451",
+      "geolocation_lat": "-23.945041937744183",
+      "geolocation_lng": "-46.289559961957735",
+      "geolocation_city": "guaruja",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.925988916770564",
+      "geolocation_lng": "-46.40841448983772",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.899469473715094",
+      "geolocation_lng": "-46.435899038265774",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.898809531892095",
+      "geolocation_lng": "-46.43576764143023",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.88679191700032",
+      "geolocation_lng": "-46.424558548653565",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.92854091965792",
+      "geolocation_lng": "-46.403415938137044",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.89641672428057",
+      "geolocation_lng": "-46.421380626754356",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.900332471972014",
+      "geolocation_lng": "-46.43352399574683",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.933242549381045",
+      "geolocation_lng": "-46.42877835797035",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.9125005",
+      "geolocation_lng": "-46.462945500000004",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.926135381010464",
+      "geolocation_lng": "-46.40703100427736",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.894137354878833",
+      "geolocation_lng": "-46.43043998465025",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.90043313112842",
+      "geolocation_lng": "-46.423940795026745",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.930060763828788",
+      "geolocation_lng": "-46.41071167433167",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.927817206921713",
+      "geolocation_lng": "-46.4104583507187",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.91910635295328",
+      "geolocation_lng": "-46.428526747007865",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.914284295917447",
+      "geolocation_lng": "-46.46726295780919",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.931555760486905",
+      "geolocation_lng": "-46.401758741843516",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.93618702616463",
+      "geolocation_lng": "-46.4322962934181",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11515",
+      "geolocation_lat": "-23.889702560911577",
+      "geolocation_lng": "-46.42976917435885",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.93345805986822",
+      "geolocation_lng": "-46.42807002860898",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.88986157997093",
+      "geolocation_lng": "-46.42532170624988",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.89252384590019",
+      "geolocation_lng": "-46.422963571251245",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.88073319655594",
+      "geolocation_lng": "-46.41774121252613",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.926611435906548",
+      "geolocation_lng": "-46.40778442641041",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11515",
+      "geolocation_lat": "-23.889140950848866",
+      "geolocation_lng": "-46.42668740446964",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.88354142435058",
+      "geolocation_lng": "-46.41987848181889",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.89777232458269",
+      "geolocation_lng": "-46.428474716080785",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.877887520321003",
+      "geolocation_lng": "-46.41802299373545",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.895243939569518",
+      "geolocation_lng": "-46.42467214158127",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.92188726459156",
+      "geolocation_lng": "-46.42579635754247",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.875371960608753",
+      "geolocation_lng": "-46.414623433547234",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11548",
+      "geolocation_lat": "-23.878076230281735",
+      "geolocation_lng": "-46.41787622673438",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.928086547441097",
+      "geolocation_lng": "-46.406377197359575",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.913947842919082",
+      "geolocation_lng": "-46.464781806158875",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.89788696535393",
+      "geolocation_lng": "-46.42359466981009",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.89758365052876",
+      "geolocation_lng": "-46.424329813818645",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.888441154055094",
+      "geolocation_lng": "-46.423703299314376",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.89370285066206",
+      "geolocation_lng": "-46.42522888781842",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.893158966693058",
+      "geolocation_lng": "-46.43424902836161",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.87855100861436",
+      "geolocation_lng": "-46.41849850390079",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.92947885373115",
+      "geolocation_lng": "-46.41065453336168",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.9204639336702",
+      "geolocation_lng": "-46.42454947085066",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.932068026918014",
+      "geolocation_lng": "-46.4110566996388",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.93181057615684",
+      "geolocation_lng": "-46.410112111257504",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.89907808727187",
+      "geolocation_lng": "-46.43319496989609",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.932025926353717",
+      "geolocation_lng": "-46.4316186668627",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.929690730541658",
+      "geolocation_lng": "-46.40014048344997",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11543",
+      "geolocation_lat": "-23.88232260670004",
+      "geolocation_lng": "-46.453020042100555",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.910827487536178",
+      "geolocation_lng": "-46.46387737444561",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.929257100518488",
+      "geolocation_lng": "-46.3987156991627",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.930143152952386",
+      "geolocation_lng": "-46.406735195679566",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.929646018389782",
+      "geolocation_lng": "-46.40909322466919",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.886078035395304",
+      "geolocation_lng": "-46.4294025923145",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.896790945788403",
+      "geolocation_lng": "-46.42507554788267",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.931881238965765",
+      "geolocation_lng": "-46.430198476653764",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.91138039542991",
+      "geolocation_lng": "-46.46548737994712",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.9290418659872",
+      "geolocation_lng": "-46.401009928521205",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.892177336498523",
+      "geolocation_lng": "-46.42775719468153",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.91178787299584",
+      "geolocation_lng": "-46.46242899156549",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.901065044739344",
+      "geolocation_lng": "-46.429825909564904",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.93371396894566",
+      "geolocation_lng": "-46.42888936707225",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.898890970798004",
+      "geolocation_lng": "-46.424265307081015",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.898825435627003",
+      "geolocation_lng": "-46.43736793562701",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.931308117594664",
+      "geolocation_lng": "-46.39897480926776",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.907729002480295",
+      "geolocation_lng": "-46.423999533848836",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.925323970627396",
+      "geolocation_lng": "-46.41251140345471",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.897431811674803",
+      "geolocation_lng": "-46.42500210538587",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.88640340358415",
+      "geolocation_lng": "-46.420191294277345",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.90578329489223",
+      "geolocation_lng": "-46.424597084733236",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11531",
+      "geolocation_lat": "-23.884996761544404",
+      "geolocation_lng": "-46.41653928218859",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.929238437624704",
+      "geolocation_lng": "-46.40304268584673",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.88332978085491",
+      "geolocation_lng": "-46.41565863083164",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.877548732122047",
+      "geolocation_lng": "-46.417653925660915",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.92501157196666",
+      "geolocation_lng": "-46.40845838560668",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11531",
+      "geolocation_lat": "-23.924513730089046",
+      "geolocation_lng": "-46.40592461181006",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.90079695602955",
+      "geolocation_lng": "-46.43182986273741",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.931580341878217",
+      "geolocation_lng": "-46.401562090713014",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.892467855365744",
+      "geolocation_lng": "-46.427847321772525",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.900179888435904",
+      "geolocation_lng": "-46.429566292625026",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.883581882088624",
+      "geolocation_lng": "-46.41495787558682",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.880367648675385",
+      "geolocation_lng": "-46.415562204030444",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.900470570594564",
+      "geolocation_lng": "-46.43127480847485",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.886131948093286",
+      "geolocation_lng": "-46.426100005390595",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.89653205945733",
+      "geolocation_lng": "-46.42740213370153",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.880977744276475",
+      "geolocation_lng": "-46.41728416178397",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.89721346221597",
+      "geolocation_lng": "-46.434529605227624",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.900290054802667",
+      "geolocation_lng": "-46.43431284380015",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.882539487293283",
+      "geolocation_lng": "-46.41477985259324",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.897203115170704",
+      "geolocation_lng": "-46.42612954532617",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.89884702539121",
+      "geolocation_lng": "-46.434743775208716",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.898046231861603",
+      "geolocation_lng": "-46.427792505577315",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.882494538647617",
+      "geolocation_lng": "-46.421056923930436",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.895552903712222",
+      "geolocation_lng": "-46.42547981438501",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.902523613119982",
+      "geolocation_lng": "-46.42562250030211",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.877989508960273",
+      "geolocation_lng": "-46.416112590616294",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.893024657199064",
+      "geolocation_lng": "-46.42883429369849",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.900074428290406",
+      "geolocation_lng": "-46.43331668072847",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.925716918209417",
+      "geolocation_lng": "-46.415437602320736",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.903566984998108",
+      "geolocation_lng": "-46.425274606635114",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.892670081603125",
+      "geolocation_lng": "-46.42286739364874",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11548",
+      "geolocation_lat": "-23.923872675122162",
+      "geolocation_lng": "-46.41699806829223",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.902409191376595",
+      "geolocation_lng": "-46.4247546747045",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.929931423491666",
+      "geolocation_lng": "-46.40215534635401",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.8783110892052",
+      "geolocation_lng": "-46.416486849058934",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.899456694781236",
+      "geolocation_lng": "-46.43582662430725",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.882120987039638",
+      "geolocation_lng": "-46.41520205638895",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.90272971039055",
+      "geolocation_lng": "-46.42533956852278",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.885880090399265",
+      "geolocation_lng": "-46.42391994512126",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.894311795979718",
+      "geolocation_lng": "-46.423454596082536",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.927521426011733",
+      "geolocation_lng": "-46.40334333791273",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.899695771324307",
+      "geolocation_lng": "-46.435237837361335",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.89891621103883",
+      "geolocation_lng": "-46.43651098620145",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.920172583944474",
+      "geolocation_lng": "-46.4291391022333",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.93133978813864",
+      "geolocation_lng": "-46.405015612083226",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.88085079263989",
+      "geolocation_lng": "-46.419520891317326",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11523",
+      "geolocation_lat": "-23.9069735559973",
+      "geolocation_lng": "-46.42392236764184",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.931737794870152",
+      "geolocation_lng": "-46.412109337481",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.891997741881326",
+      "geolocation_lng": "-46.42794044329155",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.918313171836708",
+      "geolocation_lng": "-46.42035623806762",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.891712773103272",
+      "geolocation_lng": "-46.42394900380975",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.893013257970978",
+      "geolocation_lng": "-46.426464344502",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.884088621436824",
+      "geolocation_lng": "-46.418407394316304",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11534",
+      "geolocation_lat": "-23.921080865659274",
+      "geolocation_lng": "-46.42696342520107",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.934258174185583",
+      "geolocation_lng": "-46.39822646464699",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.896011980238807",
+      "geolocation_lng": "-46.43428125841481",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.887003399598832",
+      "geolocation_lng": "-46.42137748900241",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.93170986785206",
+      "geolocation_lng": "-46.39717417139634",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.927518914235595",
+      "geolocation_lng": "-46.40636224761047",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.891719999999964",
+      "geolocation_lng": "-46.42719999999997",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.93000520314051",
+      "geolocation_lng": "-46.41107783043724",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.881345457794044",
+      "geolocation_lng": "-46.412666760638565",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11543",
+      "geolocation_lat": "-23.885312513999963",
+      "geolocation_lng": "-46.44802217299997",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.93140192231008",
+      "geolocation_lng": "-46.42901814163411",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11530",
+      "geolocation_lat": "-23.93207136725219",
+      "geolocation_lng": "-46.39874024693752",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.926401522577063",
+      "geolocation_lng": "-46.40761993683102",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.894001410804563",
+      "geolocation_lng": "-46.42497268384268",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.88803979360798",
+      "geolocation_lng": "-46.42130877851101",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.899535243794766",
+      "geolocation_lng": "-46.42443137043255",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.895830701258234",
+      "geolocation_lng": "-46.42335475498042",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.911976043423913",
+      "geolocation_lng": "-46.463735524345765",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.897684694589735",
+      "geolocation_lng": "-46.433746099778595",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11525",
+      "geolocation_lat": "-23.900169036407267",
+      "geolocation_lng": "-46.42618610242714",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.88815851176273",
+      "geolocation_lng": "-46.42260671514729",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11538",
+      "geolocation_lat": "-23.89904201903864",
+      "geolocation_lng": "-46.435231001946725",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.882428242289528",
+      "geolocation_lng": "-46.41401134261911",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11500",
+      "geolocation_lat": "-23.8762042352166",
+      "geolocation_lng": "-46.41610143541429",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.930740007183932",
+      "geolocation_lng": "-46.43089499999704",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11520",
+      "geolocation_lat": "-23.891500096500433",
+      "geolocation_lng": "-46.42257295784116",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.911271999999993",
+      "geolocation_lng": "-46.46157750000001",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.914284295917447",
+      "geolocation_lng": "-46.46726295780919",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.926883476674263",
+      "geolocation_lng": "-46.412023031202644",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11510",
+      "geolocation_lat": "-23.8722424705374",
+      "geolocation_lng": "-46.44740116761209",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11533",
+      "geolocation_lat": "-23.928848078998065",
+      "geolocation_lng": "-46.40220832354086",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11535",
+      "geolocation_lat": "-23.932840073671294",
+      "geolocation_lng": "-46.43095679583206",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.913770092915748",
+      "geolocation_lng": "-46.462743170621",
+      "geolocation_city": "cubat\u00e3o",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "11542",
+      "geolocation_lat": "-23.914236432903422",
+      "geolocation_lng": "-46.46313544484593",
+      "geolocation_city": "cubatao",
+      "geolocation_state": "SP"
+    }
+  ]
+}

@@ -1,0 +1,5558 @@
+{
+  "endpoint": "geolocation",
+  "page": 123,
+  "record_count": 793,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408923169859758",
+      "geolocation_lng": "-46.74264975797798",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.404793605603338",
+      "geolocation_lng": "-46.74185287538231",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.440139999999996",
+      "geolocation_lng": "-46.801383749999985",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.407191419846757",
+      "geolocation_lng": "-46.7619247786209",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402847754425746",
+      "geolocation_lng": "-46.748175111821865",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432737290921597",
+      "geolocation_lng": "-46.77710366363726",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42761531057763",
+      "geolocation_lng": "-46.794836043020354",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409864754919543",
+      "geolocation_lng": "-46.7535664067459",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40732720483005",
+      "geolocation_lng": "-46.748093123780976",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45147275870584",
+      "geolocation_lng": "-46.79111519837711",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.412564953372947",
+      "geolocation_lng": "-46.75179451748514",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409436086588997",
+      "geolocation_lng": "-46.738694467799675",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409431873997328",
+      "geolocation_lng": "-46.74284759602405",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05264",
+      "geolocation_lat": "-23.446396341104503",
+      "geolocation_lng": "-46.7847711829015",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.402044210459955",
+      "geolocation_lng": "-46.76694574161575",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.433930492094152",
+      "geolocation_lng": "-46.79362481432854",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.40740096502971",
+      "geolocation_lng": "-46.75860955536962",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.406032412555007",
+      "geolocation_lng": "-46.76160226847534",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.612428423913542",
+      "geolocation_lng": "-46.7280413646251",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409815343326212",
+      "geolocation_lng": "-46.76520781779098",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43258320368088",
+      "geolocation_lng": "-46.79466116613806",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.445248364418035",
+      "geolocation_lng": "-46.800358658895476",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43571051234925",
+      "geolocation_lng": "-46.77529583305443",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.450862488281953",
+      "geolocation_lng": "-46.78949792482861",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.60331218737583",
+      "geolocation_lng": "-46.610451640127",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43414457507646",
+      "geolocation_lng": "-46.7947699417162",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.419276889260768",
+      "geolocation_lng": "-46.75484343796527",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.40888372300768",
+      "geolocation_lng": "-46.751262228836055",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.411331000000004",
+      "geolocation_lng": "-46.75930199999999",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432779454550385",
+      "geolocation_lng": "-46.777903283389854",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.40647016180968",
+      "geolocation_lng": "-46.764900083819015",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.4356087149576",
+      "geolocation_lng": "-46.78975023105775",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.431763480490815",
+      "geolocation_lng": "-46.79241712226453",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.4055215",
+      "geolocation_lng": "-46.7511165",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.600635662359757",
+      "geolocation_lng": "-46.638477170919",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41735030252755",
+      "geolocation_lng": "-46.75160318650817",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.406989594783294",
+      "geolocation_lng": "-46.737559293784976",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.43886981626178",
+      "geolocation_lng": "-46.801935314732575",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.405888346932883",
+      "geolocation_lng": "-46.75634829225575",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405494410699106",
+      "geolocation_lng": "-46.76247396452628",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.400744426329137",
+      "geolocation_lng": "-46.745366645693096",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.433035454709405",
+      "geolocation_lng": "-46.58109649221434",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.443046999999993",
+      "geolocation_lng": "-46.79157355438866",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05276",
+      "geolocation_lat": "-23.553045775463108",
+      "geolocation_lng": "-46.42866411281669",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.406918820705172",
+      "geolocation_lng": "-46.74812383236193",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.399125870201388",
+      "geolocation_lng": "-46.75398839343597",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40203562447347",
+      "geolocation_lng": "-46.749470914651745",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40105804280179",
+      "geolocation_lng": "-46.74521401689386",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44511263113856",
+      "geolocation_lng": "-46.79776965015293",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05263",
+      "geolocation_lat": "-23.433008904891516",
+      "geolocation_lng": "-46.58138586620674",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398228068555593",
+      "geolocation_lng": "-46.754918753678794",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.410278919407354",
+      "geolocation_lng": "-46.74940255748363",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.406130072764586",
+      "geolocation_lng": "-46.7476316594116",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40800731779099",
+      "geolocation_lng": "-46.76424873105776",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43329561004674",
+      "geolocation_lng": "-46.773982126695174",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.407986979066237",
+      "geolocation_lng": "-46.74250835308591",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398176719400993",
+      "geolocation_lng": "-46.755973645017036",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.48353374366518",
+      "geolocation_lng": "-46.62713424216584",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.415436931191163",
+      "geolocation_lng": "-46.753085026392036",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.435723210658423",
+      "geolocation_lng": "-46.792395162502174",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.411423210658427",
+      "geolocation_lng": "-46.74792220760001",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.432878152374624",
+      "geolocation_lng": "-46.79262669525077",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05264",
+      "geolocation_lat": "-23.447291452204713",
+      "geolocation_lng": "-46.78488366048149",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.408651294477465",
+      "geolocation_lng": "-46.7624942658838",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430992060505503",
+      "geolocation_lng": "-46.79482221288011",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409619554532892",
+      "geolocation_lng": "-46.7620832828207",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39938204985537",
+      "geolocation_lng": "-46.75115156028362",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411248177073123",
+      "geolocation_lng": "-46.73968099417161",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.439828122395998",
+      "geolocation_lng": "-46.79463280405675",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.61880312977962",
+      "geolocation_lng": "-46.590958770636504",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42819458006812",
+      "geolocation_lng": "-46.79550578864908",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42771881357955",
+      "geolocation_lng": "-46.79315099933816",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.439631133799985",
+      "geolocation_lng": "-46.807951754632896",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428414110190975",
+      "geolocation_lng": "-46.79671552914189",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434175881210678",
+      "geolocation_lng": "-46.77628486372555",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403897450458754",
+      "geolocation_lng": "-46.74633194171619",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.446315320012683",
+      "geolocation_lng": "-46.80091023105777",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.435139985800312",
+      "geolocation_lng": "-46.77474146081713",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410777117404333",
+      "geolocation_lng": "-46.73583848681404",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.4119694343586",
+      "geolocation_lng": "-46.76478232944774",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.63276909545678",
+      "geolocation_lng": "-46.6130047693893",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407602150152925",
+      "geolocation_lng": "-46.75586830613423",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.434168023313518",
+      "geolocation_lng": "-46.79061735858966",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40590140161001",
+      "geolocation_lng": "-46.73825832361936",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408580572854763",
+      "geolocation_lng": "-46.7388600663339",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405561544102554",
+      "geolocation_lng": "-46.73709890491064",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408169454065444",
+      "geolocation_lng": "-46.74439470483006",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.413994774245925",
+      "geolocation_lng": "-46.752149950741725",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.432972898695823",
+      "geolocation_lng": "-46.79273683749781",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440706057447084",
+      "geolocation_lng": "-46.79260699777831",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441172244243738",
+      "geolocation_lng": "-46.791613697472464",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43012020260835",
+      "geolocation_lng": "-46.79637463988113",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.439538273257217",
+      "geolocation_lng": "-46.80003574327294",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398405554532896",
+      "geolocation_lng": "-46.75012211518265",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.405995142102842",
+      "geolocation_lng": "-46.74969224715792",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.409178040798665",
+      "geolocation_lng": "-46.75301497085809",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.427874152374624",
+      "geolocation_lng": "-46.798477779214004",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43466046655893",
+      "geolocation_lng": "-46.79317481432854",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05264",
+      "geolocation_lat": "-23.444942147171247",
+      "geolocation_lng": "-46.785335101445305",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432292348314757",
+      "geolocation_lng": "-46.77982870692886",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43437374982966",
+      "geolocation_lng": "-46.79397762075519",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40789616403138",
+      "geolocation_lng": "-46.73754796280801",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428859773241406",
+      "geolocation_lng": "-46.796307993479125",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416057187521094",
+      "geolocation_lng": "-46.74975783437129",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.434870023313522",
+      "geolocation_lng": "-46.78944638412486",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.4145524343586",
+      "geolocation_lng": "-46.7463726931733",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.410583413266778",
+      "geolocation_lng": "-46.75197867138896",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.436827475445718",
+      "geolocation_lng": "-46.80619279710319",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.437670838506765",
+      "geolocation_lng": "-46.774271467611484",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.4179815387212",
+      "geolocation_lng": "-46.75243595392122",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.435998317189078",
+      "geolocation_lng": "-46.77119551537141",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.528411387893225",
+      "geolocation_lng": "-46.70701394644986",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40793878573488",
+      "geolocation_lng": "-46.742769806826715",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.412386975301494",
+      "geolocation_lng": "-46.74124760713255",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.445026537490165",
+      "geolocation_lng": "-46.80091728211195",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.408555867332225",
+      "geolocation_lng": "-46.75205677477061",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.436833930059432",
+      "geolocation_lng": "-46.788928208436715",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.43434465627848",
+      "geolocation_lng": "-46.78960311388005",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.40789504302036",
+      "geolocation_lng": "-46.75353221481338",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43153617790984",
+      "geolocation_lng": "-46.79196616971553",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.44010173688615",
+      "geolocation_lng": "-46.79481917998732",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.410224838738575",
+      "geolocation_lng": "-46.755865602833374",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.415457190951585",
+      "geolocation_lng": "-46.755786048848734",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.400744426329137",
+      "geolocation_lng": "-46.745366645693096",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.407908820705174",
+      "geolocation_lng": "-46.761963883432365",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441826404668433",
+      "geolocation_lng": "-46.793778715246056",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.3975696858157",
+      "geolocation_lng": "-46.75296145268046",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411484147094498",
+      "geolocation_lng": "-46.763353613653415",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.391810000000007",
+      "geolocation_lng": "-46.734750000000005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403373124617687",
+      "geolocation_lng": "-46.75181961587512",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433394526227715",
+      "geolocation_lng": "-46.77520365944373",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428999445467102",
+      "geolocation_lng": "-46.79687174562872",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398454462115524",
+      "geolocation_lng": "-46.75089614141035",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418369534277797",
+      "geolocation_lng": "-46.75075262378097",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.771492016050402",
+      "geolocation_lng": "-46.69695681539111",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.439025274780704",
+      "geolocation_lng": "-46.7998391053212",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43399823234727",
+      "geolocation_lng": "-46.77390681320818",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.433175478272954",
+      "geolocation_lng": "-46.78846816902603",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40581148542904",
+      "geolocation_lng": "-46.74587366472386",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42704921420919",
+      "geolocation_lng": "-46.79412022591785",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430521242570293",
+      "geolocation_lng": "-46.78862834318196",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.41054240521669",
+      "geolocation_lng": "-46.75943272064176",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.416513731894486",
+      "geolocation_lng": "-46.755118047463775",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.41179040882337",
+      "geolocation_lng": "-46.765110274078125",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.446712807663438",
+      "geolocation_lng": "-46.80225326894222",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40834538911653",
+      "geolocation_lng": "-46.74092146488549",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40933579739165",
+      "geolocation_lng": "-46.74727641257428",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39925770468582",
+      "geolocation_lng": "-46.75237328810082",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409939478215684",
+      "geolocation_lng": "-46.75210149708582",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39911590452421",
+      "geolocation_lng": "-46.75649970996593",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45108284606459",
+      "geolocation_lng": "-46.788737769677056",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43338597668648",
+      "geolocation_lng": "-46.774393271163945",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.453581867746042",
+      "geolocation_lng": "-46.7912323751519",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410635420007956",
+      "geolocation_lng": "-46.762428899020804",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.401043130446073",
+      "geolocation_lng": "-46.751920559120514",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.410562041902807",
+      "geolocation_lng": "-46.8165829342571",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.406017952117747",
+      "geolocation_lng": "-46.76147625609349",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402060161809686",
+      "geolocation_lng": "-46.74630996003806",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.445804544180422",
+      "geolocation_lng": "-46.80167177246244",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403525496249085",
+      "geolocation_lng": "-46.75109291035258",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.439307631138565",
+      "geolocation_lng": "-46.78003537538231",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.417218048012025",
+      "geolocation_lng": "-46.75498394379367",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44588505912052",
+      "geolocation_lng": "-46.799575915488475",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.427983975301494",
+      "geolocation_lng": "-46.79766419095159",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440765452680463",
+      "geolocation_lng": "-46.79334461518263",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.444491382430726",
+      "geolocation_lng": "-46.79605209445475",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.41272502553522",
+      "geolocation_lng": "-46.75129208381904",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.4322740313636",
+      "geolocation_lng": "-46.7946414528247",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.437339815713518",
+      "geolocation_lng": "-46.78658858021234",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.429011368861435",
+      "geolocation_lng": "-46.79402033764207",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.483524473825536",
+      "geolocation_lng": "-46.62696970251218",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404901279049817",
+      "geolocation_lng": "-46.761132356623236",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432090731057755",
+      "geolocation_lng": "-46.7810332013676",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05276",
+      "geolocation_lat": "-23.4064035",
+      "geolocation_lng": "-46.76816025000001",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44510936164807",
+      "geolocation_lng": "-46.798305459201345",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.414398397166615",
+      "geolocation_lng": "-46.75000809616828",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416191303364258",
+      "geolocation_lng": "-46.74839557146978",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42823287454558",
+      "geolocation_lng": "-46.79338814862371",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43323244935755",
+      "geolocation_lng": "-46.77573686556312",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.411743752986304",
+      "geolocation_lng": "-46.75048562531018",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410412077990642",
+      "geolocation_lng": "-46.742151714265106",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398360470713865",
+      "geolocation_lng": "-46.75286055107045",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441443387204068",
+      "geolocation_lng": "-46.79603029767347",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.449200869334643",
+      "geolocation_lng": "-46.79354019133604",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411224246465427",
+      "geolocation_lng": "-46.73976896142303",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40141467638064",
+      "geolocation_lng": "-46.74090882361935",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43685220260835",
+      "geolocation_lng": "-46.78724744532286",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.40795736219633",
+      "geolocation_lng": "-46.752460605891805",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407345289197337",
+      "geolocation_lng": "-46.741250420480135",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41476967110052",
+      "geolocation_lng": "-46.75412028934156",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.400341078545722",
+      "geolocation_lng": "-46.74633251278075",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43397786011885",
+      "geolocation_lng": "-46.792565486265765",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.410069654090073",
+      "geolocation_lng": "-46.75913934802959",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42833988980902",
+      "geolocation_lng": "-46.79660549639331",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.391271133525617",
+      "geolocation_lng": "-46.734800152996044",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.43926598742737",
+      "geolocation_lng": "-46.771789033317454",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.419966421316854",
+      "geolocation_lng": "-46.75108434540366",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42689856924808",
+      "geolocation_lng": "-46.79842385789715",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405885528997672",
+      "geolocation_lng": "-46.73901220191587",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05220",
+      "geolocation_lat": "-23.418770606580512",
+      "geolocation_lng": "-46.7309702305082",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.43722977661365",
+      "geolocation_lng": "-46.804940916230116",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.41541740882338",
+      "geolocation_lng": "-46.74656186081134",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.439337532892814",
+      "geolocation_lng": "-46.79506485706043",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.55615635229419",
+      "geolocation_lng": "-46.68863990191396",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39832955176294",
+      "geolocation_lng": "-46.75648833166946",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.433589320012683",
+      "geolocation_lng": "-46.794147779069796",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05220",
+      "geolocation_lat": "-23.407463126839403",
+      "geolocation_lng": "-46.734971285186624",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417196602777093",
+      "geolocation_lng": "-46.750565297817836",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398476537884477",
+      "geolocation_lng": "-46.750848653067095",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440542171244747",
+      "geolocation_lng": "-46.79174340091753",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.453500368861437",
+      "geolocation_lng": "-46.79168131779099",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405672608661767",
+      "geolocation_lng": "-46.76365728781236",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.415281727451084",
+      "geolocation_lng": "-46.75231388259565",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44597766715252",
+      "geolocation_lng": "-46.79822204124153",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.431523144324544",
+      "geolocation_lng": "-46.79472074562872",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40876349624909",
+      "geolocation_lng": "-46.745280754371294",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.4066367333936",
+      "geolocation_lng": "-46.75536789990959",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43134717790985",
+      "geolocation_lng": "-46.791877227999336",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.403027551762932",
+      "geolocation_lng": "-46.76667249708581",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43340981161065",
+      "geolocation_lng": "-46.773627974930186",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410849777684803",
+      "geolocation_lng": "-46.762386375382306",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05220",
+      "geolocation_lat": "-23.401619897163588",
+      "geolocation_lng": "-46.721301049487494",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.414839376074795",
+      "geolocation_lng": "-46.75350091326678",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428496577846417",
+      "geolocation_lng": "-46.79298473091352",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.618780366311235",
+      "geolocation_lng": "-46.59094647836358",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.4072834410237",
+      "geolocation_lng": "-46.73762054954122",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40832329225576",
+      "geolocation_lng": "-46.76592345920133",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.414570120174297",
+      "geolocation_lng": "-46.7519571829015",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408456144324546",
+      "geolocation_lng": "-46.74358417055225",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.434538060505503",
+      "geolocation_lng": "-46.79084794823706",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.412099048848745",
+      "geolocation_lng": "-46.75122297016559",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43215096502972",
+      "geolocation_lng": "-46.792040657510505",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.410739996393314",
+      "geolocation_lng": "-46.7488273359686",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409550152374617",
+      "geolocation_lng": "-46.75964619525076",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.43859540093256",
+      "geolocation_lng": "-46.77269252760328",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430280588954925",
+      "geolocation_lng": "-46.79372906356393",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40890624923539",
+      "geolocation_lng": "-46.76467363780366",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40983917929482",
+      "geolocation_lng": "-46.76470076380634",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411254117404336",
+      "geolocation_lng": "-46.76551959616828",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.413994774245925",
+      "geolocation_lng": "-46.752149950741725",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405376688037393",
+      "geolocation_lng": "-46.76127794532286",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.427055686652416",
+      "geolocation_lng": "-46.793156820012676",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40139494754457",
+      "geolocation_lng": "-46.74623003996196",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41559775437129",
+      "geolocation_lng": "-46.75470229294826",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.436373924231045",
+      "geolocation_lng": "-46.77272502331351",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.551985994471877",
+      "geolocation_lng": "-46.75735170401315",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398258023313517",
+      "geolocation_lng": "-46.75121535858963",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409220893415707",
+      "geolocation_lng": "-46.73989269372156",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.415389350539574",
+      "geolocation_lng": "-46.747791282820685",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.41287333166944",
+      "geolocation_lng": "-46.749025587425706",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.435989826533557",
+      "geolocation_lng": "-46.78973823980033",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.600635662359757",
+      "geolocation_lng": "-46.638477170919",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.407749764643064",
+      "geolocation_lng": "-46.74688852192855",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407338300854093",
+      "geolocation_lng": "-46.754186317646756",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428956101304166",
+      "geolocation_lng": "-46.796949728143574",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43084602775692",
+      "geolocation_lng": "-46.7948517423105",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434468124617695",
+      "geolocation_lng": "-46.776020060505516",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43856682292687",
+      "geolocation_lng": "-46.78759649639332",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410564376074788",
+      "geolocation_lng": "-46.765332115182645",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434560379708326",
+      "geolocation_lng": "-46.775059725432406",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.41195451692235",
+      "geolocation_lng": "-46.764647152857464",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.427813686032845",
+      "geolocation_lng": "-46.76256889508751",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.407830000000004",
+      "geolocation_lng": "-46.743345000000005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.44060014210284",
+      "geolocation_lng": "-46.78895602608348",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.407872066333894",
+      "geolocation_lng": "-46.76616855467714",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.43864076898504",
+      "geolocation_lng": "-46.805351677807806",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.414264025535214",
+      "geolocation_lng": "-46.75317990452422",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417053271163933",
+      "geolocation_lng": "-46.752087934358606",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.436691418258444",
+      "geolocation_lng": "-46.77260870413755",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.413812506520873",
+      "geolocation_lng": "-46.74981876089215",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.406691936910388",
+      "geolocation_lng": "-46.756618288767044",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.407350820705176",
+      "geolocation_lng": "-46.74814985789715",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40981391895093",
+      "geolocation_lng": "-46.73916369372155",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40560440161002",
+      "geolocation_lng": "-46.747992274078115",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.429521477378973",
+      "geolocation_lng": "-46.797843358445405",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.413055418838734",
+      "geolocation_lng": "-46.74901117343009",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.409098948092833",
+      "geolocation_lng": "-46.75242725214957",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40459753344107",
+      "geolocation_lng": "-46.747638775463095",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.439538273257217",
+      "geolocation_lng": "-46.80003574327294",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.416656600611685",
+      "geolocation_lng": "-46.7529101246177",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.441270427145238",
+      "geolocation_lng": "-46.8002750342778",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.4083418373536",
+      "geolocation_lng": "-46.74340988051818",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.4322314096601",
+      "geolocation_lng": "-46.78800009201335",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.402287509290833",
+      "geolocation_lng": "-46.73975346058632",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.407884283368958",
+      "geolocation_lng": "-46.76369811740434",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41819843988893",
+      "geolocation_lng": "-46.75103498151226",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40559912101102",
+      "geolocation_lng": "-46.749821343326204",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405757401610018",
+      "geolocation_lng": "-46.74283023980033",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405788592561606",
+      "geolocation_lng": "-46.760780991257434",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.418481724709064",
+      "geolocation_lng": "-46.803902521226526",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405748496249085",
+      "geolocation_lng": "-46.745513444630376",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41521299639332",
+      "geolocation_lng": "-46.75424295712385",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.419105820032236",
+      "geolocation_lng": "-46.58502354531102",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44726652262103",
+      "geolocation_lng": "-46.800275909515854",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405186881210682",
+      "geolocation_lng": "-46.74682234248949",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44705621858865",
+      "geolocation_lng": "-46.80295227687776",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.418038456309706",
+      "geolocation_lng": "-46.80547994803858",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411094139332878",
+      "geolocation_lng": "-46.73763616097296",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.407432575076456",
+      "geolocation_lng": "-46.76356209103239",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45347238412488",
+      "geolocation_lng": "-46.791567644324545",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398975676928888",
+      "geolocation_lng": "-46.75061120621502",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405769669668963",
+      "geolocation_lng": "-46.73746381633242",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409743563419696",
+      "geolocation_lng": "-46.74177649056494",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.409843129609353",
+      "geolocation_lng": "-46.754200703156606",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.406754190951588",
+      "geolocation_lng": "-46.762447107132544",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407010771334342",
+      "geolocation_lng": "-46.75827109660578",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407812056767437",
+      "geolocation_lng": "-46.75696810989457",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404000002221704",
+      "geolocation_lng": "-46.763874236049425",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402634485429047",
+      "geolocation_lng": "-46.75207218206479",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403560521784307",
+      "geolocation_lng": "-46.75020191035259",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.443318353485164",
+      "geolocation_lng": "-46.801449924258634",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428867285042397",
+      "geolocation_lng": "-46.79534138871251",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405770645565287",
+      "geolocation_lng": "-46.75674706855559",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40669846211553",
+      "geolocation_lng": "-46.74398140161",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39945926672053",
+      "geolocation_lng": "-46.75277856633389",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.397363325004342",
+      "geolocation_lng": "-46.756603288649075",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.415301477378964",
+      "geolocation_lng": "-46.75083594907377",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.434204526227717",
+      "geolocation_lng": "-46.793395671244724",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441790740492824",
+      "geolocation_lng": "-46.793014297391636",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40827049653755",
+      "geolocation_lng": "-46.73633358090484",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.599913907022778",
+      "geolocation_lng": "-46.498593275440584",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.40788478573489",
+      "geolocation_lng": "-46.75968335789716",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441477395781632",
+      "geolocation_lng": "-46.79501013918863",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41316422370017",
+      "geolocation_lng": "-46.753090470165596",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42908265667379",
+      "geolocation_lng": "-46.793942162357936",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.41010037829649",
+      "geolocation_lng": "-46.76310769539497",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42947874049283",
+      "geolocation_lng": "-46.79498521357263",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411447539269453",
+      "geolocation_lng": "-46.763427902994984",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05263",
+      "geolocation_lat": "-23.432846654566873",
+      "geolocation_lng": "-46.581422513079026",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.617600953279904",
+      "geolocation_lng": "-46.420224208527436",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.41041403719198",
+      "geolocation_lng": "-46.76443789869583",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44445589286744",
+      "geolocation_lng": "-46.7992765320561",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.412937756592978",
+      "geolocation_lng": "-46.753252910900855",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.399856031911867",
+      "geolocation_lng": "-46.75259994393789",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.439545957816357",
+      "geolocation_lng": "-46.792647796006655",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.434547311962604",
+      "geolocation_lng": "-46.78742968734491",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.411233718016014",
+      "geolocation_lng": "-46.75363055398463",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.588878394179947",
+      "geolocation_lng": "-46.51806116388349",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.471869086040737",
+      "geolocation_lng": "-46.75532535137628",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.446097999999992",
+      "geolocation_lng": "-46.79060039064575",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408811",
+      "geolocation_lng": "-46.73673449999998",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.400710161809684",
+      "geolocation_lng": "-46.74624204717531",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41971572078598",
+      "geolocation_lng": "-46.75401223175024",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.433697718016013",
+      "geolocation_lng": "-46.793306121155254",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.409152015263434",
+      "geolocation_lng": "-46.74402872231519",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.551868704013152",
+      "geolocation_lng": "-46.75739100552812",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409141600611687",
+      "geolocation_lng": "-46.75840974271452",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.447370800114495",
+      "geolocation_lng": "-46.80082085248246",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.433651031363606",
+      "geolocation_lng": "-46.79008261809682",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.435805750764597",
+      "geolocation_lng": "-46.77368592270185",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407951034133557",
+      "geolocation_lng": "-46.74082289884005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.409854507905845",
+      "geolocation_lng": "-46.749852859282136",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416055894537056",
+      "geolocation_lng": "-46.749519213668194",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40135958728148",
+      "geolocation_lng": "-46.75239528573488",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409098999999998",
+      "geolocation_lng": "-46.73640599999999",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.4389805868375",
+      "geolocation_lng": "-46.801848643187505",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39940667110051",
+      "geolocation_lng": "-46.75281398473654",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.427785933666115",
+      "geolocation_lng": "-46.76367547085809",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.436722653229427",
+      "geolocation_lng": "-46.772622286303026",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.437759809048416",
+      "geolocation_lng": "-46.78760259922671",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428840798776623",
+      "geolocation_lng": "-46.79620449347913",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.43492264002537",
+      "geolocation_lng": "-46.787686182209",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40980444345817",
+      "geolocation_lng": "-46.76569174654798",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.439031177073122",
+      "geolocation_lng": "-46.78674900360667",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.411131124617697",
+      "geolocation_lng": "-46.748169057591326",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409582820705168",
+      "geolocation_lng": "-46.741042875382306",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.406396276155597",
+      "geolocation_lng": "-46.73892021703507",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44677040161001",
+      "geolocation_lng": "-46.79973117346643",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.4332047499708",
+      "geolocation_lng": "-46.773309379978805",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.405294835193867",
+      "geolocation_lng": "-46.75407383284389",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.4108448642738",
+      "geolocation_lng": "-46.75577657729814",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.41442852896082",
+      "geolocation_lng": "-46.748384698845356",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.443679340061387",
+      "geolocation_lng": "-46.79115697331513",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407129718016016",
+      "geolocation_lng": "-46.760971803912526",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.427406655288816",
+      "geolocation_lng": "-46.765573668619005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41532971984487",
+      "geolocation_lng": "-46.750325789652166",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.436827009091775",
+      "geolocation_lng": "-46.77206816932241",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.439631133799985",
+      "geolocation_lng": "-46.807951754632896",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404569841797002",
+      "geolocation_lng": "-46.76439149999999",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43703309325409",
+      "geolocation_lng": "-46.78762667124474",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.439098999999946",
+      "geolocation_lng": "-46.779492499999975",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.859679940758088",
+      "geolocation_lng": "-46.71079263889077",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.524655796253246",
+      "geolocation_lng": "-46.615561285716495",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.441832387183297",
+      "geolocation_lng": "-46.79291070843672",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.437154493479124",
+      "geolocation_lng": "-46.77993949209414",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433664550642433",
+      "geolocation_lng": "-46.775537134436846",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409619554532892",
+      "geolocation_lng": "-46.7622047828207",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.414063521784307",
+      "geolocation_lng": "-46.746643500000005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402509312369023",
+      "geolocation_lng": "-46.75133441170442",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.413169304715804",
+      "geolocation_lng": "-46.74777535972221",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.451249824311848",
+      "geolocation_lng": "-46.79105345490216",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41577874274361",
+      "geolocation_lng": "-46.756115970724046",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.402353913959264",
+      "geolocation_lng": "-46.76636711004673",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409646554532895",
+      "geolocation_lng": "-46.75877882653356",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05224",
+      "geolocation_lat": "-23.41306019132984",
+      "geolocation_lng": "-46.74366315120095",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433004080231168",
+      "geolocation_lng": "-46.776103140886114",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.401800355819688",
+      "geolocation_lng": "-46.74322139938832",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428496577846417",
+      "geolocation_lng": "-46.79298473091352",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398512485429052",
+      "geolocation_lng": "-46.750643999999994",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.406768219545228",
+      "geolocation_lng": "-46.75655845115125",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.429631918402674",
+      "geolocation_lng": "-46.79327226395056",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40981254648281",
+      "geolocation_lng": "-46.74640626810553",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416993713900816",
+      "geolocation_lng": "-46.74783697290867",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.434951043859698",
+      "geolocation_lng": "-46.79244930143528",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41099979156327",
+      "geolocation_lng": "-46.7567280051359",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.406481445467097",
+      "geolocation_lng": "-46.76631403719199",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40621445268047",
+      "geolocation_lng": "-46.744844537191995",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40972030385236",
+      "geolocation_lng": "-46.76613728550495",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.404042608604605",
+      "geolocation_lng": "-46.748115268313434",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44658684984708",
+      "geolocation_lng": "-46.79917638995326",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.40555433083272",
+      "geolocation_lng": "-46.76097151595594",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410263237578636",
+      "geolocation_lng": "-46.74176436816895",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42849592783773",
+      "geolocation_lng": "-46.79573384831787",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05220",
+      "geolocation_lat": "-23.40148409908247",
+      "geolocation_lng": "-46.72247838995324",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.397328037740238",
+      "geolocation_lng": "-46.75526425867046",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411713756592984",
+      "geolocation_lng": "-46.741500256592985",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405417245628712",
+      "geolocation_lng": "-46.747164489035725",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.439422420264645",
+      "geolocation_lng": "-46.79211206566504",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.40005142270184",
+      "geolocation_lng": "-46.751302005828364",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.429371285042404",
+      "geolocation_lng": "-46.79460241424773",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44682802637195",
+      "geolocation_lng": "-46.80093594240867",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.446640011656754",
+      "geolocation_lng": "-46.79938170275257",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43389768803739",
+      "geolocation_lng": "-46.77592285261703",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.40744276963473",
+      "geolocation_lng": "-46.75341056203472",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404064060505505",
+      "geolocation_lng": "-46.7658892456287",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.4320034928936",
+      "geolocation_lng": "-46.79331151360287",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.3988711426214",
+      "geolocation_lng": "-46.755799683213205",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.442481681929806",
+      "geolocation_lng": "-46.79443450952012",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.409168956979627",
+      "geolocation_lng": "-46.74390722231519",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40773832361937",
+      "geolocation_lng": "-46.7427236493162",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.445480059120534",
+      "geolocation_lng": "-46.79908951234925",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42728584179699",
+      "geolocation_lng": "-46.79380567415894",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.40404176616772",
+      "geolocation_lng": "-46.766423213502854",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417851475871643",
+      "geolocation_lng": "-46.753944436153276",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40731971357262",
+      "geolocation_lng": "-46.742832639188634",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.414579371631383",
+      "geolocation_lng": "-46.749679596168285",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418198597004995",
+      "geolocation_lng": "-46.75254739563739",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.446388294477458",
+      "geolocation_lng": "-46.80118923105775",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40734998251486",
+      "geolocation_lng": "-46.74221380252754",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.530725785734884",
+      "geolocation_lng": "-46.39850462531019",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39945182128279",
+      "geolocation_lng": "-46.7536809448561",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409014061053767",
+      "geolocation_lng": "-46.73922291672922",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.4340967776848",
+      "geolocation_lng": "-46.77433189508914",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405832587281484",
+      "geolocation_lng": "-46.73809420191586",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.433044898695826",
+      "geolocation_lng": "-46.792777337497824",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405052635581967",
+      "geolocation_lng": "-46.764829278377285",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.431754682209018",
+      "geolocation_lng": "-46.78819471357261",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.411868653067117",
+      "geolocation_lng": "-46.754795849847085",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411265108517533",
+      "geolocation_lng": "-46.73904733749782",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.433188783513188",
+      "geolocation_lng": "-46.78849084970285",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.410446868130894",
+      "geolocation_lng": "-46.75330024541472",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.451319457848978",
+      "geolocation_lng": "-46.790178129961305",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.405524292255762",
+      "geolocation_lng": "-46.750879817790974",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.591965662502165",
+      "geolocation_lng": "-46.632651768798",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.67356579224111",
+      "geolocation_lng": "-46.791138867117944",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.448720466545037",
+      "geolocation_lng": "-46.788189500021105",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.408750623890832",
+      "geolocation_lng": "-46.76351171650714",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407716415488476",
+      "geolocation_lng": "-46.73860057507645",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409542661117197",
+      "geolocation_lng": "-46.736280440735236",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.451305091869113",
+      "geolocation_lng": "-46.78919647960066",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.436228363033045",
+      "geolocation_lng": "-46.80496484110449",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411443789150557",
+      "geolocation_lng": "-46.76595949827578",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40931016985976",
+      "geolocation_lng": "-46.74285675797797",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418823924231045",
+      "geolocation_lng": "-46.75137020260834",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409346725229383",
+      "geolocation_lng": "-46.75868058090484",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41552231666389",
+      "geolocation_lng": "-46.75154342320638",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432796079069558",
+      "geolocation_lng": "-46.77751892246554",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.551952026213332",
+      "geolocation_lng": "-46.75725032999156",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409015663887157",
+      "geolocation_lng": "-46.7640648753823",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42947874049283",
+      "geolocation_lng": "-46.79498521357263",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.426831661117188",
+      "geolocation_lng": "-46.79359429447746",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.444939471885824",
+      "geolocation_lng": "-46.79171607045623",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.417382069940576",
+      "geolocation_lng": "-46.75484875561204",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.414535",
+      "geolocation_lng": "-46.752155999999985",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.41071593005942",
+      "geolocation_lng": "-46.76510979225574",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433049257285475",
+      "geolocation_lng": "-46.77327439508914",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432512201461577",
+      "geolocation_lng": "-46.78112025836166",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.415676502346894",
+      "geolocation_lng": "-46.75310008793815",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.408197408087204",
+      "geolocation_lng": "-46.76626342767575",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05263",
+      "geolocation_lat": "-23.646945856592247",
+      "geolocation_lng": "-46.64100534502947",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.41279036962215",
+      "geolocation_lng": "-46.81196936404787",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.431420887326357",
+      "geolocation_lng": "-46.772551950187626",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.412821818878545",
+      "geolocation_lng": "-46.74824107409513",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.43767633044598",
+      "geolocation_lng": "-46.808435537225925",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39748185483874",
+      "geolocation_lng": "-46.75502583735358",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428502318627697",
+      "geolocation_lng": "-46.79184595781634",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.404175999999993",
+      "geolocation_lng": "-46.74516299999999",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.416176786502916",
+      "geolocation_lng": "-46.754633459065005",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.41099501387846",
+      "geolocation_lng": "-46.73760082070518",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.434757874545575",
+      "geolocation_lng": "-46.78952714862371",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404136060505508",
+      "geolocation_lng": "-46.765870187344916",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40146183458364",
+      "geolocation_lng": "-46.74257502331352",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.400812879393566",
+      "geolocation_lng": "-46.75234860823265",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.399883194999433",
+      "geolocation_lng": "-46.75322227296787",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41371826311385",
+      "geolocation_lng": "-46.7548261239252",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440088807663436",
+      "geolocation_lng": "-46.793160256592984",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.415782563419697",
+      "geolocation_lng": "-46.749218228143576",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410771575076453",
+      "geolocation_lng": "-46.74135185636795",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.555731551974002",
+      "geolocation_lng": "-46.687928529949204",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40491052178431",
+      "geolocation_lng": "-46.74422186081134",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40399698528482",
+      "geolocation_lng": "-46.752809967107176",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43412263558197",
+      "geolocation_lng": "-46.79344869677996",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.444110809029404",
+      "geolocation_lng": "-46.79105776041899",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45008304079866",
+      "geolocation_lng": "-46.78965803067111",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405330536211032",
+      "geolocation_lng": "-46.73866561809683",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408577764643063",
+      "geolocation_lng": "-46.74305600499165",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.416496811818377",
+      "geolocation_lng": "-46.75409777961803",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43805215736628",
+      "geolocation_lng": "-46.78974208575226",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.43066454010618",
+      "geolocation_lng": "-46.76236286900565",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.528428909497652",
+      "geolocation_lng": "-46.67248478915056",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.404062865947232",
+      "geolocation_lng": "-46.74249937745976",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.408275285042404",
+      "geolocation_lng": "-46.759239979600665",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.401848226758595",
+      "geolocation_lng": "-46.74340928351319",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.445108387183296",
+      "geolocation_lng": "-46.79830440091751",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.391271133525617",
+      "geolocation_lng": "-46.734800152996044",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.415964260892157",
+      "geolocation_lng": "-46.75587891978765",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.410594215650086",
+      "geolocation_lng": "-46.7486252761556",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.412364082982304",
+      "geolocation_lng": "-46.743340359137925",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.438764361648072",
+      "geolocation_lng": "-46.79138395628715",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41567850291419",
+      "geolocation_lng": "-46.75098542353856",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407450617260103",
+      "geolocation_lng": "-46.738141501529206",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.613458475425507",
+      "geolocation_lng": "-46.4414049754255",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408214558976304",
+      "geolocation_lng": "-46.7471461851232",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.41235900083672",
+      "geolocation_lng": "-46.741126107132544",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433375635581967",
+      "geolocation_lng": "-46.77364923105776",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.435986878159497",
+      "geolocation_lng": "-46.77266804562574",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410554485429046",
+      "geolocation_lng": "-46.765584115182634",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44528776963472",
+      "geolocation_lng": "-46.797496825985306",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.415817285042404",
+      "geolocation_lng": "-46.74789738121069",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.437036697472454",
+      "geolocation_lng": "-46.79023126977895",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.405392791563273",
+      "geolocation_lng": "-46.76680271481336",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.430774698309172",
+      "geolocation_lng": "-46.78940615667378",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.417024008050074",
+      "geolocation_lng": "-46.74855614141035",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.432161749671014",
+      "geolocation_lng": "-46.76333370072563",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.434346881210686",
+      "geolocation_lng": "-46.79030638703907",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430437706359264",
+      "geolocation_lng": "-46.788845631282804",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.407178748623846",
+      "geolocation_lng": "-46.75844699044276",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.432934606992937",
+      "geolocation_lng": "-46.79331832111665",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434304804605013",
+      "geolocation_lng": "-46.77557996142303",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.453968396076924",
+      "geolocation_lng": "-46.75051217730303",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.415633754371285",
+      "geolocation_lng": "-46.754693292948254",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.406617713572615",
+      "geolocation_lng": "-46.75950083819032",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.437834721622703",
+      "geolocation_lng": "-46.79322393796529",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.41226306050551",
+      "geolocation_lng": "-46.74793963627445",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.413984751129057",
+      "geolocation_lng": "-46.81250091077468",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.41083923757863",
+      "geolocation_lng": "-46.741964778925556",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.39810888980902",
+      "geolocation_lng": "-46.75337832875525",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.405333941013836",
+      "geolocation_lng": "-46.75005885305298",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41262181428473",
+      "geolocation_lng": "-46.75257187879921",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405186073054278",
+      "geolocation_lng": "-46.7419971448355",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.438886047002423",
+      "geolocation_lng": "-46.792990132406544",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410300169859763",
+      "geolocation_lng": "-46.73772675797796",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.40496917346644",
+      "geolocation_lng": "-46.74928074118532",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.419327139708006",
+      "geolocation_lng": "-46.75461553070833",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.409168056062107",
+      "geolocation_lng": "-46.75158607201804",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.400558146546242",
+      "geolocation_lng": "-46.751635608517525",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.449923728999977",
+      "geolocation_lng": "-46.79779814699998",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410137834583633",
+      "geolocation_lng": "-46.76225383236192",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.438357513158213",
+      "geolocation_lng": "-46.80116359780031",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.406874187344908",
+      "geolocation_lng": "-46.75072004954123",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405769669668963",
+      "geolocation_lng": "-46.73755004008503",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.415369496249095",
+      "geolocation_lng": "-46.7466702485429",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410987376074786",
+      "geolocation_lng": "-46.76572403427778",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432409000000007",
+      "geolocation_lng": "-46.77827625",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408599086040734",
+      "geolocation_lng": "-46.74399367055224",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405748496249085",
+      "geolocation_lng": "-46.74543244463038",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416721434358596",
+      "geolocation_lng": "-46.746390860811346",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43343165174605",
+      "geolocation_lng": "-46.77599514445718",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417080218708517",
+      "geolocation_lng": "-46.75253468650818",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409728886910333",
+      "geolocation_lng": "-46.76595701688962",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40948916403138",
+      "geolocation_lng": "-46.736941050089506",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.410316137111174",
+      "geolocation_lng": "-46.73888723965611",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43859917707312",
+      "geolocation_lng": "-46.78742850360666",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.44349000138498",
+      "geolocation_lng": "-46.79152356174625",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.447125336340804",
+      "geolocation_lng": "-46.79948687120578",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.417647941695517",
+      "geolocation_lng": "-46.80547357707311",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43737428642737",
+      "geolocation_lng": "-46.787845861503826",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41221403774024",
+      "geolocation_lng": "-46.75407150721336",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.409760693317523",
+      "geolocation_lng": "-46.74372303191187",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05274",
+      "geolocation_lat": "-23.438031410447923",
+      "geolocation_lng": "-46.80344070581306",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42771881357955",
+      "geolocation_lng": "-46.79315099933816",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.428578656673796",
+      "geolocation_lng": "-46.794734078538895",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430273317790977",
+      "geolocation_lng": "-46.79076953067112",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.436125748542906",
+      "geolocation_lng": "-46.79127192728946",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.442153820705173",
+      "geolocation_lng": "-46.79503868443072",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40742240161002",
+      "geolocation_lng": "-46.74079065015292",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.437787500692483",
+      "geolocation_lng": "-46.78999991035258",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.528136143932663",
+      "geolocation_lng": "-46.67228140776249",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.41039616319467",
+      "geolocation_lng": "-46.75036526741304",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41628826089215",
+      "geolocation_lng": "-46.75535691978763",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40530353621103",
+      "geolocation_lng": "-46.73833261809682",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.404378023313527",
+      "geolocation_lng": "-46.766384261584655",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.429842522621026",
+      "geolocation_lng": "-46.79779952109181",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.41580191301586",
+      "geolocation_lng": "-46.753181372631",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417338588954916",
+      "geolocation_lng": "-46.75021009325409",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417058793586282",
+      "geolocation_lng": "-46.75305138532457",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.43864076898504",
+      "geolocation_lng": "-46.805351677807806",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402790337164614",
+      "geolocation_lng": "-46.746254627519924",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.441739401610022",
+      "geolocation_lng": "-46.799992707744224",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416214521784305",
+      "geolocation_lng": "-46.745670860811344",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.453823124525275",
+      "geolocation_lng": "-46.791473647629516",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.40706813321603",
+      "geolocation_lng": "-46.75459606910384",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.432362967578566",
+      "geolocation_lng": "-46.78140720449167",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409986492107215",
+      "geolocation_lng": "-46.747504114420416",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.438989524288292",
+      "geolocation_lng": "-46.76934295142339",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.40018357646824",
+      "geolocation_lng": "-46.755322337642845",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.43911951096427",
+      "geolocation_lng": "-46.779191077990646",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.447151366639726",
+      "geolocation_lng": "-46.78934161656762",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.52449085948653",
+      "geolocation_lng": "-46.61558605854736",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.436383982514855",
+      "geolocation_lng": "-46.77276463266779",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430731060505508",
+      "geolocation_lng": "-46.79487073841536",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.401729676380626",
+      "geolocation_lng": "-46.74749537246811",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.438306598389985",
+      "geolocation_lng": "-46.77885201165677",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05264",
+      "geolocation_lat": "-23.443856664723867",
+      "geolocation_lng": "-46.78590239064573",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.420990744936216",
+      "geolocation_lng": "-46.751746777684815",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.555756647705813",
+      "geolocation_lng": "-46.687732598086036",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409542661117197",
+      "geolocation_lng": "-46.736280440735236",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44682693037392",
+      "geolocation_lng": "-46.800577682980276",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417027475993986",
+      "geolocation_lng": "-46.75300327324141",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.43795048542904",
+      "geolocation_lng": "-46.77929242492354",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.427259816261774",
+      "geolocation_lng": "-46.79386867415892",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.436689930059426",
+      "geolocation_lng": "-46.78882020843673",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.435207465173946",
+      "geolocation_lng": "-46.77141195559465",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.398457510964274",
+      "geolocation_lng": "-46.75017041035258",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.442660586733226",
+      "geolocation_lng": "-46.79086218151653",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.434428635581966",
+      "geolocation_lng": "-46.79324619677996",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403327831525214",
+      "geolocation_lng": "-46.751885774770614",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.397102209821703",
+      "geolocation_lng": "-46.75695712877265",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.426714661117185",
+      "geolocation_lng": "-46.79377332001268",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.43237574493622",
+      "geolocation_lng": "-46.78928195905711",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.549099200708973",
+      "geolocation_lng": "-46.52076345873997",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.408519175688138",
+      "geolocation_lng": "-46.75620605759133",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43547294976627",
+      "geolocation_lng": "-46.77487591840267",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.411386707744242",
+      "geolocation_lng": "-46.754192299613344",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434463211145527",
+      "geolocation_lng": "-46.77325848766524",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418101158202997",
+      "geolocation_lng": "-46.75301730751921",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.408889307519196",
+      "geolocation_lng": "-46.76463313780365",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.433972285879122",
+      "geolocation_lng": "-46.791947592705824",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408699647238734",
+      "geolocation_lng": "-46.74429268220902",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408796940042752",
+      "geolocation_lng": "-46.73665948819901",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.414587051070452",
+      "geolocation_lng": "-46.753233077153915",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.527508789150545",
+      "geolocation_lng": "-46.67184559050235",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440851701915857",
+      "geolocation_lng": "-46.789279642939555",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.409671427145238",
+      "geolocation_lng": "-46.75825215889549",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.439285754371284",
+      "geolocation_lng": "-46.79148806924809",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.441353904777127",
+      "geolocation_lng": "-46.79961401659477",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.412990688037397",
+      "geolocation_lng": "-46.74744129433323",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.413967025535225",
+      "geolocation_lng": "-46.75308179516995",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411552720237726",
+      "geolocation_lng": "-46.738193658058755",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05204",
+      "geolocation_lat": "-23.40694141020836",
+      "geolocation_lng": "-46.75340659172489",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.410837215650083",
+      "geolocation_lng": "-46.748296776155605",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.42865340161002",
+      "geolocation_lng": "-46.79411282653356",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.410146405216697",
+      "geolocation_lng": "-46.759544162357926",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405016000708482",
+      "geolocation_lng": "-46.74583570558648",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.419876725229386",
+      "geolocation_lng": "-46.752489057591305",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05280",
+      "geolocation_lat": "-23.435971023044804",
+      "geolocation_lng": "-46.772885181407034",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.411059208436725",
+      "geolocation_lng": "-46.75663650207748",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.415228754371284",
+      "geolocation_lng": "-46.754824767413034",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418996170696488",
+      "geolocation_lng": "-46.75347729739164",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.39159746794391",
+      "geolocation_lng": "-46.735421322234394",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05279",
+      "geolocation_lat": "-23.542798499999993",
+      "geolocation_lng": "-46.577862",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.416530600611676",
+      "geolocation_lng": "-46.752859733971945",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.442108820705172",
+      "geolocation_lng": "-46.795049633360264",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.392215",
+      "geolocation_lng": "-46.73432699999999",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43570628590497",
+      "geolocation_lng": "-46.78914108558683",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.443150138496165",
+      "geolocation_lng": "-46.80271140452422",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403373124617687",
+      "geolocation_lng": "-46.75181961587512",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.411718",
+      "geolocation_lng": "-46.75086675",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408390755756265",
+      "geolocation_lng": "-46.73897023022105",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.586631124617696",
+      "geolocation_lng": "-46.38270454884875",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43720671218764",
+      "geolocation_lng": "-46.792708182757266",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.430255066333885",
+      "geolocation_lng": "-46.79439288481737",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40327236441803",
+      "geolocation_lng": "-46.74926373619365",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.410815233971945",
+      "geolocation_lng": "-46.74521230099833",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440983443793662",
+      "geolocation_lng": "-46.790814153759584",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.406283801835052",
+      "geolocation_lng": "-46.73799955536961",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.404671492094142",
+      "geolocation_lng": "-46.747622750072104",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.433636834583634",
+      "geolocation_lng": "-46.792786960730545",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.433728311962597",
+      "geolocation_lng": "-46.79475169025909",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43570985206878",
+      "geolocation_lng": "-46.78950063044607",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.413058864273793",
+      "geolocation_lng": "-46.74134524493621",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.4371766217035",
+      "geolocation_lng": "-46.787387249235394",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402362285042397",
+      "geolocation_lng": "-46.74317914432453",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.4066045858965",
+      "geolocation_lng": "-46.74353937468981",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.41165831057763",
+      "geolocation_lng": "-46.7427797710197",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.397782940879473",
+      "geolocation_lng": "-46.7501386640314",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411119117404336",
+      "geolocation_lng": "-46.76543057063305",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.427546621155244",
+      "geolocation_lng": "-46.792244812799325",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.416720376074792",
+      "geolocation_lng": "-46.74674186081134",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43655921510183",
+      "geolocation_lng": "-46.79230501082004",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.41317958116127",
+      "geolocation_lng": "-46.74900082656988",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407454300118392",
+      "geolocation_lng": "-46.740725720510056",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.400189534826055",
+      "geolocation_lng": "-46.75222304440533",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.403778376074783",
+      "geolocation_lng": "-46.7626807456287",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.433854977364845",
+      "geolocation_lng": "-46.7750685311534",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402970284486866",
+      "geolocation_lng": "-46.74886936038369",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.418901152374627",
+      "geolocation_lng": "-46.751343695250746",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.419016999999997",
+      "geolocation_lng": "-46.75480156549717",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44663095920133",
+      "geolocation_lng": "-46.798937889953265",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.41449802553522",
+      "geolocation_lng": "-46.753806069940566",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43915255011268",
+      "geolocation_lng": "-46.79297950295255",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05282",
+      "geolocation_lat": "-23.438513210658428",
+      "geolocation_lng": "-46.77964023411617",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.407035820705175",
+      "geolocation_lng": "-46.7635811493162",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43412946655892",
+      "geolocation_lng": "-46.79350878879332",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.409596158751256",
+      "geolocation_lng": "-46.74676853635527",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40621445268047",
+      "geolocation_lng": "-46.74332940452422",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05281",
+      "geolocation_lat": "-23.673746453685787",
+      "geolocation_lng": "-46.712105251044704",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.412615386767794",
+      "geolocation_lng": "-46.74671816547186",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40375684570066",
+      "geolocation_lng": "-46.744686255595866",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.453669438873305",
+      "geolocation_lng": "-46.7913140293111",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.411613226758597",
+      "geolocation_lng": "-46.740857144324536",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40862625422706",
+      "geolocation_lng": "-46.73779519080735",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.434609335614983",
+      "geolocation_lng": "-46.77515763724572",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.408820649460434",
+      "geolocation_lng": "-46.73854850805009",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.435200624473467",
+      "geolocation_lng": "-46.770841498470794",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.4115978148768",
+      "geolocation_lng": "-46.74800224854289",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.438492151537908",
+      "geolocation_lng": "-46.78759500360667",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43635637468982",
+      "geolocation_lng": "-46.78957768581569",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05263",
+      "geolocation_lat": "-23.61738078228135",
+      "geolocation_lng": "-46.422048517471325",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.414063521784307",
+      "geolocation_lng": "-46.74687277990651",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40469249930751",
+      "geolocation_lng": "-46.747592224536895",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.44242754010618",
+      "geolocation_lng": "-46.80140215652956",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.43802591173756",
+      "geolocation_lng": "-46.79099842284608",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402417773241403",
+      "geolocation_lng": "-46.74439557438395",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40827049653755",
+      "geolocation_lng": "-46.73640108090484",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.403935441023698",
+      "geolocation_lng": "-46.74241720399332",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.417967918402663",
+      "geolocation_lng": "-46.75301661587511",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.406932083142298",
+      "geolocation_lng": "-46.74144558280015",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.412823742714522",
+      "geolocation_lng": "-46.74745306549716",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409583470713866",
+      "geolocation_lng": "-46.76113252553523",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40858861133923",
+      "geolocation_lng": "-46.76465700076389",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05276",
+      "geolocation_lat": "-23.48871640666873",
+      "geolocation_lng": "-46.41597014145427",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43177586733222",
+      "geolocation_lng": "-46.79272919455827",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.408597523165763",
+      "geolocation_lng": "-46.763559612856504",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405378228143576",
+      "geolocation_lng": "-46.746913683045726",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.4084863897442",
+      "geolocation_lng": "-46.76480440595342",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.436852118789318",
+      "geolocation_lng": "-46.787927196779975",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.44117784984708",
+      "geolocation_lng": "-46.79262847085809",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.41139148542905",
+      "geolocation_lng": "-46.75768166472386",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.411357539269453",
+      "geolocation_lng": "-46.76359784471118",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.444393605603345",
+      "geolocation_lng": "-46.797598650152906",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05240",
+      "geolocation_lat": "-23.43007833527612",
+      "geolocation_lng": "-46.764423314184306",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.4320238753823",
+      "geolocation_lng": "-46.79097630030583",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45369668322401",
+      "geolocation_lng": "-46.7913394328273",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.451692521236044",
+      "geolocation_lng": "-46.79064406549717",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05206",
+      "geolocation_lat": "-23.403723442957247",
+      "geolocation_lng": "-46.765963046062936",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.436029147931226",
+      "geolocation_lng": "-46.78984233680534",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.426548124617696",
+      "geolocation_lng": "-46.798299172773966",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.438662177073116",
+      "geolocation_lng": "-46.78733850360666",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.409022840412018",
+      "geolocation_lng": "-46.7662671880374",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40710782070518",
+      "geolocation_lng": "-46.76358212378098",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40745132796943",
+      "geolocation_lng": "-46.76659035549432",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.409018000000003",
+      "geolocation_lng": "-46.73561391618097",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.412754321213313",
+      "geolocation_lng": "-46.75590202498536",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.437705411045076",
+      "geolocation_lng": "-46.790285956287136",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.415082606440063",
+      "geolocation_lng": "-46.75185762753188",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05273",
+      "geolocation_lat": "-23.439663868186912",
+      "geolocation_lng": "-46.808891510374416",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05283",
+      "geolocation_lat": "-23.43356642741333",
+      "geolocation_lng": "-46.77331485356632",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.406703638351924",
+      "geolocation_lng": "-46.74015523327946",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.411812389953255",
+      "geolocation_lng": "-46.753655034277784",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05272",
+      "geolocation_lat": "-23.632652269389304",
+      "geolocation_lng": "-46.6130454045432",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05215",
+      "geolocation_lat": "-23.392034842633713",
+      "geolocation_lng": "-46.73531752345774",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05265",
+      "geolocation_lat": "-23.45369473719896",
+      "geolocation_lng": "-46.791337618290434",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05268",
+      "geolocation_lat": "-23.43793217397629",
+      "geolocation_lng": "-46.78763120104705",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.407882376074795",
+      "geolocation_lng": "-46.76328444754458",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.41262547071386",
+      "geolocation_lng": "-46.73998286081135",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05212",
+      "geolocation_lat": "-23.413255124922355",
+      "geolocation_lng": "-46.747247621505956",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.410583413266778",
+      "geolocation_lng": "-46.75197867138896",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05209",
+      "geolocation_lat": "-23.415221719987287",
+      "geolocation_lng": "-46.74979706002543",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.409195066333893",
+      "geolocation_lng": "-46.743776722315175",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.440249990564933",
+      "geolocation_lng": "-46.79086966305044",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.40010039436924",
+      "geolocation_lng": "-46.74746654716846",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05270",
+      "geolocation_lat": "-23.555433542583422",
+      "geolocation_lng": "-46.56417510317703",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05210",
+      "geolocation_lat": "-23.420422477378967",
+      "geolocation_lng": "-46.75295164071786",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.405609615993466",
+      "geolocation_lng": "-46.74170430932161",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05201",
+      "geolocation_lat": "-23.40476341993187",
+      "geolocation_lng": "-46.73900982361937",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.4079343433262",
+      "geolocation_lng": "-46.740547236193656",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.40878760421836",
+      "geolocation_lng": "-46.76293093297363",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.40974306105376",
+      "geolocation_lng": "-46.73833191672922",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05223",
+      "geolocation_lat": "-23.407398020543553",
+      "geolocation_lng": "-46.74170020038665",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05269",
+      "geolocation_lat": "-23.432874574417994",
+      "geolocation_lng": "-46.78939393882889",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05202",
+      "geolocation_lat": "-23.402673199001665",
+      "geolocation_lng": "-46.75144578573489",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05266",
+      "geolocation_lat": "-23.44505960560334",
+      "geolocation_lng": "-46.79835015015291",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.410050286427378",
+      "geolocation_lng": "-46.763473950458774",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05205",
+      "geolocation_lat": "-23.408956085359883",
+      "geolocation_lng": "-46.763756647877535",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05275",
+      "geolocation_lat": "-23.435625265669348",
+      "geolocation_lng": "-46.80264212040666",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05220",
+      "geolocation_lat": "-23.402072168474778",
+      "geolocation_lng": "-46.725345696779954",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05271",
+      "geolocation_lat": "-23.43096428895015",
+      "geolocation_lng": "-46.79413000186279",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05211",
+      "geolocation_lat": "-23.41016422675859",
+      "geolocation_lng": "-46.75509553205609",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05208",
+      "geolocation_lat": "-23.414915713572626",
+      "geolocation_lng": "-46.753781139188646",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05267",
+      "geolocation_lat": "-23.442728931818113",
+      "geolocation_lng": "-46.79636864479059",
+      "geolocation_city": "s\u00e3o paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05207",
+      "geolocation_lat": "-23.402514467943902",
+      "geolocation_lng": "-46.75304297155057",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "05203",
+      "geolocation_lat": "-23.408998627531886",
+      "geolocation_lng": "-46.745999617404344",
+      "geolocation_city": "sao paulo",
+      "geolocation_state": "SP"
+    }
+  ]
+}

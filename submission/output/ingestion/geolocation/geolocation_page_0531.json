@@ -1,0 +1,5824 @@
+{
+  "endpoint": "geolocation",
+  "page": 531,
+  "record_count": 831,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "29198",
+      "geolocation_lat": "-19.87424611064557",
+      "geolocation_lng": "-40.093991645341994",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.93328020351946",
+      "geolocation_lng": "-40.13083585315139",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.203312500000003",
+      "geolocation_lng": "-40.2552585",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.340963641531527",
+      "geolocation_lng": "-40.30506090732911",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37229897171351",
+      "geolocation_lng": "-40.31143860104001",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.349955838936395",
+      "geolocation_lng": "-40.38980743502326",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336411457313517",
+      "geolocation_lng": "-40.288698433562054",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.3319408982024",
+      "geolocation_lng": "-40.292363345455065",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.1996888293201",
+      "geolocation_lng": "-40.24926912255543",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.23414753156245",
+      "geolocation_lng": "-40.28521090838384",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.32268528922671",
+      "geolocation_lng": "-40.36854477146355",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.36693297226795",
+      "geolocation_lng": "-40.35845152226346",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.346335999999997",
+      "geolocation_lng": "-40.322099249999994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.303101191066194",
+      "geolocation_lng": "-40.366036758818964",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.355203404979264",
+      "geolocation_lng": "-40.38399804739091",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.4152512096396",
+      "geolocation_lng": "-40.3369310595261",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.384078326860887",
+      "geolocation_lng": "-40.31468876952242",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37114003221834",
+      "geolocation_lng": "-40.303462248622935",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.37987359218303",
+      "geolocation_lng": "-40.322154184159125",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349242954436725",
+      "geolocation_lng": "-40.314666358687276",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33761823987009",
+      "geolocation_lng": "-40.28300987241654",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.430578416792986",
+      "geolocation_lng": "-40.34619965731645",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.333159515149852",
+      "geolocation_lng": "-40.36368036079041",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.34142993972775",
+      "geolocation_lng": "-40.32335543098076",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29114",
+      "geolocation_lat": "-20.327781898498667",
+      "geolocation_lng": "-40.34251634999427",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35401088191869",
+      "geolocation_lng": "-40.30034479479019",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.334419530984533",
+      "geolocation_lng": "-40.374406093064025",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.355677585687687",
+      "geolocation_lng": "-40.29220776301923",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.819636114464423",
+      "geolocation_lng": "-40.27444271584444",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.348396085017",
+      "geolocation_lng": "-40.33871789001134",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.328598554924415",
+      "geolocation_lng": "-40.369546821482345",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.371645818204513",
+      "geolocation_lng": "-40.32126498826319",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29117",
+      "geolocation_lat": "-20.34173174940482",
+      "geolocation_lng": "-40.347493650459135",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.335762823135546",
+      "geolocation_lng": "-40.36462896147464",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.93012851672373",
+      "geolocation_lng": "-40.140234022474296",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.333197987066587",
+      "geolocation_lng": "-40.356745437180344",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.20296132777431",
+      "geolocation_lng": "-40.25329066457964",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.44250626646243",
+      "geolocation_lng": "-40.34186923989933",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.37013650923796",
+      "geolocation_lng": "-40.31789332870548",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.296734995903964",
+      "geolocation_lng": "-40.38477813524482",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.202334498399527",
+      "geolocation_lng": "-40.254722488919",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.219515265793913",
+      "geolocation_lng": "-40.25848884538958",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34510585765452",
+      "geolocation_lng": "-40.28726049188837",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349674823030423",
+      "geolocation_lng": "-40.28392580144613",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.14843784966817",
+      "geolocation_lng": "-40.18517982823085",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.14372566388715",
+      "geolocation_lng": "-40.18478924759061",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.82651705692684",
+      "geolocation_lng": "-40.272625219687505",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29134",
+      "geolocation_lat": "-20.353330981858203",
+      "geolocation_lng": "-40.43080339406763",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34028778890163",
+      "geolocation_lng": "-40.285420537289205",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.239615051301595",
+      "geolocation_lng": "-40.27377192806887",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.362893339561122",
+      "geolocation_lng": "-40.30021091223115",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.36527193545171",
+      "geolocation_lng": "-40.31448469729145",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29130",
+      "geolocation_lat": "-20.391156354417014",
+      "geolocation_lng": "-40.497036236278014",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34457830482622",
+      "geolocation_lng": "-40.285904128901045",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.137051676928895",
+      "geolocation_lng": "-40.298996068151546",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.203711973079802",
+      "geolocation_lng": "-40.27226270546521",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.341123286669145",
+      "geolocation_lng": "-40.28789845940978",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.356064856789853",
+      "geolocation_lng": "-40.29134737889867",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.176786233400563",
+      "geolocation_lng": "-40.21890118609151",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.11898195456736",
+      "geolocation_lng": "-40.17975988692329",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.146976862629025",
+      "geolocation_lng": "-40.18625691410349",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34106267499274",
+      "geolocation_lng": "-40.38027626849942",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.355678000000005",
+      "geolocation_lng": "-40.315895999999995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.82879156995448",
+      "geolocation_lng": "-40.256194116666755",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29150",
+      "geolocation_lat": "-20.324761464718474",
+      "geolocation_lng": "-40.37994108064826",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.370137975096632",
+      "geolocation_lng": "-40.352932875076284",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.480359681826968",
+      "geolocation_lng": "-40.348549278524615",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.33622946840604",
+      "geolocation_lng": "-40.309413561647",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.393541",
+      "geolocation_lng": "-40.31713799999999",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.371121790963628",
+      "geolocation_lng": "-40.35474874778938",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.060335799200477",
+      "geolocation_lng": "-40.19366493703424",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.34432686671451",
+      "geolocation_lng": "-40.42432295639683",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.205649442782203",
+      "geolocation_lng": "-40.24041051681066",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33567034079053",
+      "geolocation_lng": "-40.28814922482393",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35112268887633",
+      "geolocation_lng": "-40.29093188861392",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.44554275627184",
+      "geolocation_lng": "-40.34964321315637",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350574218103006",
+      "geolocation_lng": "-40.29404060514465",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.347744922513442",
+      "geolocation_lng": "-40.353875303631725",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17164566472387",
+      "geolocation_lng": "-40.248460256737204",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29116",
+      "geolocation_lat": "-20.342338225871465",
+      "geolocation_lng": "-40.339616760421265",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.435432809405114",
+      "geolocation_lng": "-40.34415349031228",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.11607669719337",
+      "geolocation_lng": "-40.18537512406507",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.166777020348995",
+      "geolocation_lng": "-40.18833600169573",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.339849614316762",
+      "geolocation_lng": "-40.38399985222888",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332906967707952",
+      "geolocation_lng": "-40.3642917477957",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.352010499999995",
+      "geolocation_lng": "-40.307951249999995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.333905010468907",
+      "geolocation_lng": "-40.399243743506716",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.27615519437311",
+      "geolocation_lng": "-40.41732805234071",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.360721099153896",
+      "geolocation_lng": "-40.35072323356445",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.343465162214894",
+      "geolocation_lng": "-40.35314039763895",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.332148086247972",
+      "geolocation_lng": "-40.2772593323446",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.327171469386776",
+      "geolocation_lng": "-40.36062030134383",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.2346187838238",
+      "geolocation_lng": "-40.271451117459335",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33652585773165",
+      "geolocation_lng": "-40.28169894059031",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.219616240226113",
+      "geolocation_lng": "-40.26132931597557",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.386646999999996",
+      "geolocation_lng": "-40.32923625000001",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.325182783487566",
+      "geolocation_lng": "-40.387983986219645",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.151136959749593",
+      "geolocation_lng": "-40.247206197616684",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.151410583415",
+      "geolocation_lng": "-40.26245400623242",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.34220039566641",
+      "geolocation_lng": "-40.30971802324421",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33576646264439",
+      "geolocation_lng": "-40.29180976592322",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.339244854111502",
+      "geolocation_lng": "-40.39231385159711",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332754257212876",
+      "geolocation_lng": "-40.36436852594727",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.798697821031876",
+      "geolocation_lng": "-40.27132907731565",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.29767408328881",
+      "geolocation_lng": "-40.39689973986237",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.34200055293748",
+      "geolocation_lng": "-40.31629367658469",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.35717926139137",
+      "geolocation_lng": "-40.31543338136576",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.953094390397276",
+      "geolocation_lng": "-40.15472636417913",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.35667540187094",
+      "geolocation_lng": "-40.35144747603431",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.17299671488103",
+      "geolocation_lng": "-40.234252075422944",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.203999562292463",
+      "geolocation_lng": "-40.263575321886506",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336088337696",
+      "geolocation_lng": "-40.29091458864442",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29137",
+      "geolocation_lat": "-20.372095813429013",
+      "geolocation_lng": "-40.430620909825834",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.35356015991194",
+      "geolocation_lng": "-40.28860545629776",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35013025460673",
+      "geolocation_lng": "-40.28805094724455",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.223979198164947",
+      "geolocation_lng": "-40.279921218708516",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29193",
+      "geolocation_lat": "-19.830149828519005",
+      "geolocation_lng": "-40.276166701713954",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.934609887627296",
+      "geolocation_lng": "-40.14882832754477",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.137739296928384",
+      "geolocation_lng": "-40.198496471931364",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.35851529098639",
+      "geolocation_lng": "-40.30997751418443",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.171926788519517",
+      "geolocation_lng": "-40.21414214365264",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29129",
+      "geolocation_lat": "-20.507257946155256",
+      "geolocation_lng": "-40.35935001176855",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.15015099425317",
+      "geolocation_lng": "-40.18934899688637",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.21476901094242",
+      "geolocation_lng": "-40.234573434968404",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.415412185571196",
+      "geolocation_lng": "-40.33892763683738",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.325747302029043",
+      "geolocation_lng": "-40.362573194997715",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.447918904053246",
+      "geolocation_lng": "-40.33421096801774",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.2236047998888",
+      "geolocation_lng": "-40.22123318954966",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.332745403832746",
+      "geolocation_lng": "-40.37093838037823",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.356796203917476",
+      "geolocation_lng": "-40.299110797581925",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.129126764058395",
+      "geolocation_lng": "-40.18089390455155",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.17556240364322",
+      "geolocation_lng": "-40.20966648178391",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.1550534565756",
+      "geolocation_lng": "-40.251202742714526",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29136",
+      "geolocation_lat": "-20.36486467357841",
+      "geolocation_lng": "-40.42674514776132",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29117",
+      "geolocation_lat": "-20.342091826047653",
+      "geolocation_lng": "-40.34678939251364",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.132894294477467",
+      "geolocation_lng": "-40.30527393643608",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350545256371543",
+      "geolocation_lng": "-40.28518853216134",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.816443686431295",
+      "geolocation_lng": "-40.27967630516661",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.1547334074384",
+      "geolocation_lng": "-40.252591750476135",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.208456419095157",
+      "geolocation_lng": "-40.275072713832415",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.19706081222727",
+      "geolocation_lng": "-40.27794337387126",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.336888694764077",
+      "geolocation_lng": "-40.286178118857435",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29131",
+      "geolocation_lat": "-20.42103554513774",
+      "geolocation_lng": "-40.46037240529268",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.124564218572548",
+      "geolocation_lng": "-40.30708701821438",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.22350139133824",
+      "geolocation_lng": "-40.22215811824104",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.24184601433483",
+      "geolocation_lng": "-40.266626155265534",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.350459895201094",
+      "geolocation_lng": "-40.30730958826489",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.125456538359618",
+      "geolocation_lng": "-40.19145437841765",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.338886302975514",
+      "geolocation_lng": "-40.39169283794296",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.345854515619042",
+      "geolocation_lng": "-40.40314991265099",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.33980290750283",
+      "geolocation_lng": "-40.382713562523584",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331889251562497",
+      "geolocation_lng": "-40.27644774950232",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.17176228786863",
+      "geolocation_lng": "-40.21284703934287",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.18835594470169",
+      "geolocation_lng": "-40.257175764032226",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29155",
+      "geolocation_lat": "-20.29706788010422",
+      "geolocation_lng": "-40.4005752097708",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.237997394148387",
+      "geolocation_lng": "-40.27362783797978",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.327728867186924",
+      "geolocation_lng": "-40.39069782954296",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.173707520087525",
+      "geolocation_lng": "-40.1959695041269",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.33213165538954",
+      "geolocation_lng": "-40.30981191716958",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.152587971406348",
+      "geolocation_lng": "-40.25144604607878",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.82898891218029",
+      "geolocation_lng": "-40.264210344509515",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.13372495614291",
+      "geolocation_lng": "-40.188417274510826",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.108324474482718",
+      "geolocation_lng": "-40.325365712358064",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.337242170299998",
+      "geolocation_lng": "-40.293077746304945",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.197452576144318",
+      "geolocation_lng": "-40.231779811529904",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.123601405235558",
+      "geolocation_lng": "-40.30612891711086",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33684853413573",
+      "geolocation_lng": "-40.295781833875814",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.427473086301017",
+      "geolocation_lng": "-40.338082077895784",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.349146377316337",
+      "geolocation_lng": "-40.349834533241435",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.325512789850908",
+      "geolocation_lng": "-40.39297923305849",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.19392871122122",
+      "geolocation_lng": "-40.27295121020802",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.34563184058326",
+      "geolocation_lng": "-40.390135067876905",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.330120059972682",
+      "geolocation_lng": "-40.36446905298159",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.819622891596083",
+      "geolocation_lng": "-40.27442817068926",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.155940386200506",
+      "geolocation_lng": "-40.24120667637043",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.339566039272942",
+      "geolocation_lng": "-40.394703767584694",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353090100505714",
+      "geolocation_lng": "-40.28972516457349",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.353958697595136",
+      "geolocation_lng": "-40.31902121242288",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.351441115103235",
+      "geolocation_lng": "-40.384709954891164",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.345728329677762",
+      "geolocation_lng": "-40.40527327083044",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.35096214621788",
+      "geolocation_lng": "-40.3039909042294",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.919879551294347",
+      "geolocation_lng": "-40.12170112607863",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29132",
+      "geolocation_lat": "-20.38870585381548",
+      "geolocation_lng": "-40.47277828159357",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.223727254618918",
+      "geolocation_lng": "-40.28160643750659",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38618039500772",
+      "geolocation_lng": "-40.321846113308546",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.189780999999996",
+      "geolocation_lng": "-40.26159224999999",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.156789544931147",
+      "geolocation_lng": "-40.26858751456481",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.19708948182237",
+      "geolocation_lng": "-40.24563431597333",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.190883189959706",
+      "geolocation_lng": "-40.262361168231315",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.43120410396861",
+      "geolocation_lng": "-40.34564240467566",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.172308489324184",
+      "geolocation_lng": "-40.246860997085804",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29155",
+      "geolocation_lat": "-20.289194946611854",
+      "geolocation_lng": "-40.376353339835546",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.348023499999996",
+      "geolocation_lng": "-40.314559499999994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.34335946212106",
+      "geolocation_lng": "-40.39356210445841",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.35793473604479",
+      "geolocation_lng": "-40.35198820994537",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.045806093474447",
+      "geolocation_lng": "-40.197442298731225",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29150",
+      "geolocation_lat": "-20.32701425787978",
+      "geolocation_lng": "-40.376051407347454",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353570010160585",
+      "geolocation_lng": "-40.286307851158746",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.159225845923284",
+      "geolocation_lng": "-40.23890234459561",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.12511585274456",
+      "geolocation_lng": "-40.30778072818429",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.807271710628534",
+      "geolocation_lng": "-40.274476122034",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35129825768769",
+      "geolocation_lng": "-40.30532998337161",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.34834802476893",
+      "geolocation_lng": "-40.354813910435354",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.250306461278804",
+      "geolocation_lng": "-40.26443643130018",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.1803182583651",
+      "geolocation_lng": "-40.20402836746377",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.341902163241294",
+      "geolocation_lng": "-40.38961832584586",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.138620257292636",
+      "geolocation_lng": "-40.19142648551121",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.379007805020162",
+      "geolocation_lng": "-40.31312606223119",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37750937636444",
+      "geolocation_lng": "-40.31034567775625",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331357388246012",
+      "geolocation_lng": "-40.27757072463665",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.28437815515016",
+      "geolocation_lng": "-40.38083488961293",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.82350765445951",
+      "geolocation_lng": "-40.27487105526884",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35189975715858",
+      "geolocation_lng": "-40.28836024630388",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.355078751745665",
+      "geolocation_lng": "-40.30756928093774",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29121",
+      "geolocation_lat": "-20.336553792903103",
+      "geolocation_lng": "-40.319896772309484",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.041422464325404",
+      "geolocation_lng": "-40.18703905163141",
+      "geolocation_city": "praia grande (fund\u00e3o) - distrito",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.350403759858455",
+      "geolocation_lng": "-40.34232836415569",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.200685002397922",
+      "geolocation_lng": "-40.271541990408295",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.217727703609953",
+      "geolocation_lng": "-40.26841556584421",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.361542115348282",
+      "geolocation_lng": "-40.30659667953564",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.345239774501035",
+      "geolocation_lng": "-40.2859166069088",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.925757382772016",
+      "geolocation_lng": "-40.14084326663328",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.34334030383563",
+      "geolocation_lng": "-40.29853210214096",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.357480563854473",
+      "geolocation_lng": "-40.38257562905852",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.92701072696712",
+      "geolocation_lng": "-40.11465171961983",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17471441326677",
+      "geolocation_lng": "-40.25030276490285",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.174628456575604",
+      "geolocation_lng": "-40.21214361226845",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.825266588027382",
+      "geolocation_lng": "-40.26862889263318",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353435275638777",
+      "geolocation_lng": "-40.28991467035325",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.2623024282084",
+      "geolocation_lng": "-40.39746460465012",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.35676503598523",
+      "geolocation_lng": "-40.30760200916575",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.346789932647273",
+      "geolocation_lng": "-40.313576609288425",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.36890999999997",
+      "geolocation_lng": "-40.371419999999944",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.824007003304466",
+      "geolocation_lng": "-40.26715511926829",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.367052493652277",
+      "geolocation_lng": "-40.30170807965318",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.35015653880143",
+      "geolocation_lng": "-40.30994345257603",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.15013519372154",
+      "geolocation_lng": "-40.24866914917197",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.374098107822043",
+      "geolocation_lng": "-40.3080957139926",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.814944544106282",
+      "geolocation_lng": "-40.26930501218098",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.330024314549632",
+      "geolocation_lng": "-40.2747894320193",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.344215000898714",
+      "geolocation_lng": "-40.29356600082383",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.933022620216885",
+      "geolocation_lng": "-40.13748690664253",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.173821947972293",
+      "geolocation_lng": "-40.2140990520277",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.833412204491147",
+      "geolocation_lng": "-40.27080633496088",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.371270612598366",
+      "geolocation_lng": "-40.308924390994676",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.3494225919732",
+      "geolocation_lng": "-40.36673041154661",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.446456500000004",
+      "geolocation_lng": "-40.35516975",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.18352979642447",
+      "geolocation_lng": "-40.26555891545162",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29193",
+      "geolocation_lat": "-19.828777218924973",
+      "geolocation_lng": "-40.27726955977978",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.143052575931613",
+      "geolocation_lng": "-40.27024159523371",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.37038656990713",
+      "geolocation_lng": "-40.31472828995196",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.359971302284706",
+      "geolocation_lng": "-40.35628197027367",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.35870596833631",
+      "geolocation_lng": "-40.35529448713921",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.147445555990377",
+      "geolocation_lng": "-40.18727595829746",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35474348485048",
+      "geolocation_lng": "-40.29101430917855",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29129",
+      "geolocation_lat": "-20.524057843210635",
+      "geolocation_lng": "-40.37165267847955",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.783339999999953",
+      "geolocation_lng": "-40.14811265199995",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.345741564508838",
+      "geolocation_lng": "-40.39072252000786",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29150",
+      "geolocation_lat": "-20.32433229980332",
+      "geolocation_lng": "-40.37589592399609",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.346867874904763",
+      "geolocation_lng": "-40.40609050707336",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.33421121926276",
+      "geolocation_lng": "-40.33339181921133",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35016778893641",
+      "geolocation_lng": "-40.285747054799394",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.345194968671564",
+      "geolocation_lng": "-40.42406961317567",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.138787360145038",
+      "geolocation_lng": "-40.187108415631094",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336922604454877",
+      "geolocation_lng": "-40.29515023877819",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.443572087951157",
+      "geolocation_lng": "-40.342914138199625",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.32533788571225",
+      "geolocation_lng": "-40.3952725993111",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.326005034968254",
+      "geolocation_lng": "-40.39257174477917",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.341717829447557",
+      "geolocation_lng": "-40.31338400913676",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.220121049656814",
+      "geolocation_lng": "-40.25935814709449",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.26603217453973",
+      "geolocation_lng": "-40.41676239044317",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.198551431040375",
+      "geolocation_lng": "-40.248576146546235",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.216979953372952",
+      "geolocation_lng": "-40.226139716775265",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.1226556165411",
+      "geolocation_lng": "-40.18403285526327",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.154917607799412",
+      "geolocation_lng": "-40.23661671894863",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.133812951554344",
+      "geolocation_lng": "-40.1963101027502",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.354128480829985",
+      "geolocation_lng": "-40.39533605778881",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.370628183991716",
+      "geolocation_lng": "-40.31462875607145",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.157922373016376",
+      "geolocation_lng": "-40.18629260505508",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.371587482234872",
+      "geolocation_lng": "-40.34419901740105",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.326937891428425",
+      "geolocation_lng": "-40.39468359651902",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.233401611431724",
+      "geolocation_lng": "-40.277454260199676",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.348651042397123",
+      "geolocation_lng": "-40.28488106942989",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-19.93335466444056",
+      "geolocation_lng": "-40.40462891087971",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.036256457919173",
+      "geolocation_lng": "-40.18389941626334",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.368846288894282",
+      "geolocation_lng": "-40.31362325264298",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331614608824214",
+      "geolocation_lng": "-40.27958922356925",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.932943711672127",
+      "geolocation_lng": "-40.14674637585697",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.345039478233197",
+      "geolocation_lng": "-40.36693252427454",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.347555810417376",
+      "geolocation_lng": "-40.2862548626213",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29198",
+      "geolocation_lat": "-19.872481884299027",
+      "geolocation_lng": "-40.092540216246356",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.350384945475593",
+      "geolocation_lng": "-40.307710858302926",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.193615",
+      "geolocation_lng": "-40.266497249999986",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.134018780194964",
+      "geolocation_lng": "-40.31514028850485",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17273461226844",
+      "geolocation_lng": "-40.24785422494091",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.934448414024228",
+      "geolocation_lng": "-40.14896661008739",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.376114247502052",
+      "geolocation_lng": "-40.31506891395086",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.359640206133754",
+      "geolocation_lng": "-40.314225484386654",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.3459749932703",
+      "geolocation_lng": "-40.386599013911294",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.361518840002685",
+      "geolocation_lng": "-40.37336932267029",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.328648268797995",
+      "geolocation_lng": "-40.36933626078446",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.152320428957477",
+      "geolocation_lng": "-40.2780482008411",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.45414410202364",
+      "geolocation_lng": "-40.34547764665281",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.348181496051044",
+      "geolocation_lng": "-40.427408788552434",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.346772149829604",
+      "geolocation_lng": "-40.38870871433787",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.13762462808015",
+      "geolocation_lng": "-40.251492356916195",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29110",
+      "geolocation_lat": "-20.350801834365683",
+      "geolocation_lng": "-40.321850188583966",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.343140606716524",
+      "geolocation_lng": "-40.32127857604863",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29114",
+      "geolocation_lat": "-20.331198410755267",
+      "geolocation_lng": "-40.29139353116207",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.43014735744821",
+      "geolocation_lng": "-40.33563642179532",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.04044747432149",
+      "geolocation_lng": "-40.19420690782915",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.338050143452186",
+      "geolocation_lng": "-40.389623762995676",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.062434864803677",
+      "geolocation_lng": "-40.186823716936445",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.346576302824122",
+      "geolocation_lng": "-40.422111110508325",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29173",
+      "geolocation_lat": "-20.10378452097625",
+      "geolocation_lng": "-40.1816849619713",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29128",
+      "geolocation_lat": "-20.508605999999997",
+      "geolocation_lng": "-40.375251000000006",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.380693795839637",
+      "geolocation_lng": "-40.32187852423338",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.351204014783303",
+      "geolocation_lng": "-40.288932774834514",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.347569812407336",
+      "geolocation_lng": "-40.3388928220445",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.17040330890418",
+      "geolocation_lng": "-40.18823070122337",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.3140643587857",
+      "geolocation_lng": "-40.367886990455354",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.130120759390568",
+      "geolocation_lng": "-40.28565502622826",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.348380748923027",
+      "geolocation_lng": "-40.42792155326908",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.334742968828472",
+      "geolocation_lng": "-40.39668247246933",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.211047190942832",
+      "geolocation_lng": "-40.27503705186423",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.1722884565756",
+      "geolocation_lng": "-40.24614091326677",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.235436569083543",
+      "geolocation_lng": "-40.21812004303716",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.309310995756515",
+      "geolocation_lng": "-40.39110753545227",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.354218018442253",
+      "geolocation_lng": "-40.3375479424305",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.204983947647314",
+      "geolocation_lng": "-40.243837054491486",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.372302430842588",
+      "geolocation_lng": "-40.34374163870069",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.330719883733614",
+      "geolocation_lng": "-40.27489273121507",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.150064315280815",
+      "geolocation_lng": "-40.25418805078197",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.344709161436974",
+      "geolocation_lng": "-40.3202695268613",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.193388623144262",
+      "geolocation_lng": "-40.230087314491065",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.229561",
+      "geolocation_lng": "-40.27388958897177",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35972541393967",
+      "geolocation_lng": "-40.299762827265624",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29150",
+      "geolocation_lat": "-20.321506924769658",
+      "geolocation_lng": "-40.38114399856078",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.04911806035593",
+      "geolocation_lng": "-40.2034294340506",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.330958644370277",
+      "geolocation_lng": "-40.27613729259172",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.819520047064564",
+      "geolocation_lng": "-40.27431504170459",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331829051870628",
+      "geolocation_lng": "-40.27614474438658",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.038969481820388",
+      "geolocation_lng": "-40.18926088786387",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.829595391489963",
+      "geolocation_lng": "-40.26723124926214",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.346619500000003",
+      "geolocation_lng": "-40.31791425",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33559668535439",
+      "geolocation_lng": "-40.29495088165297",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38535004600813",
+      "geolocation_lng": "-40.330379810721944",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.327836763137697",
+      "geolocation_lng": "-40.362026255638725",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.341687813394863",
+      "geolocation_lng": "-40.29190874370927",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.3646537897211",
+      "geolocation_lng": "-40.29875453057503",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.199033221190014",
+      "geolocation_lng": "-40.25079969109582",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.372770615626138",
+      "geolocation_lng": "-40.39415436731037",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.134013636966948",
+      "geolocation_lng": "-40.29998608979163",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.360254810941424",
+      "geolocation_lng": "-40.36833980813816",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.35380336617352",
+      "geolocation_lng": "-40.35119580252609",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.201145380518195",
+      "geolocation_lng": "-40.2729721882972",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.364399045973038",
+      "geolocation_lng": "-40.38940748613163",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.28427976887785",
+      "geolocation_lng": "-40.421342232580095",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.807131577540613",
+      "geolocation_lng": "-40.28009610642237",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29107",
+      "geolocation_lat": "-20.34364502251399",
+      "geolocation_lng": "-40.2960624361249",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.34487402337892",
+      "geolocation_lng": "-40.36686660408404",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.338188844246098",
+      "geolocation_lng": "-40.39805049137157",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.355782003362684",
+      "geolocation_lng": "-40.40628085444868",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.34519785039112",
+      "geolocation_lng": "-40.340176928319025",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.173158",
+      "geolocation_lng": "-40.202570749523865",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.201188379681472",
+      "geolocation_lng": "-40.25230237287215",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.362165768821985",
+      "geolocation_lng": "-40.37079632314665",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.349561217394918",
+      "geolocation_lng": "-40.423126441944305",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.348795363761663",
+      "geolocation_lng": "-40.315752321149475",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.33435975806941",
+      "geolocation_lng": "-40.374435108936325",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.198484946118512",
+      "geolocation_lng": "-40.2702604970937",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.191663382739897",
+      "geolocation_lng": "-40.226301691644075",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196938532558715",
+      "geolocation_lng": "-40.24714669042535",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.254806099778452",
+      "geolocation_lng": "-40.428039123093406",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.23621114126612",
+      "geolocation_lng": "-40.275424130734535",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.19349722275539",
+      "geolocation_lng": "-40.26751252068672",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.332119034772237",
+      "geolocation_lng": "-40.28021591987996",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350310902242025",
+      "geolocation_lng": "-40.29180376885122",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.36524898024622",
+      "geolocation_lng": "-40.32286554196582",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37149293231471",
+      "geolocation_lng": "-40.35038857400169",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.232636725278105",
+      "geolocation_lng": "-40.26672827467008",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.169619151127087",
+      "geolocation_lng": "-40.20871815350825",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.348960861112946",
+      "geolocation_lng": "-40.39561526400083",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.16027426573227",
+      "geolocation_lng": "-40.1903295095501",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.35451147483351",
+      "geolocation_lng": "-40.378791196376234",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.8195901910432",
+      "geolocation_lng": "-40.272844211547074",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.171717413266776",
+      "geolocation_lng": "-40.21293327505907",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.14757113737098",
+      "geolocation_lng": "-40.186293862888824",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.368588271171745",
+      "geolocation_lng": "-40.35806357310418",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29130",
+      "geolocation_lat": "-20.39226538328172",
+      "geolocation_lng": "-40.49733911052043",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34253691036605",
+      "geolocation_lng": "-40.38690569981544",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.373814492242037",
+      "geolocation_lng": "-40.314734427468025",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.184795961156578",
+      "geolocation_lng": "-40.23151751970014",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.338460196349004",
+      "geolocation_lng": "-40.39905285652823",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.442261161023026",
+      "geolocation_lng": "-40.338014747319924",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.330235133749497",
+      "geolocation_lng": "-40.28021067328978",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.390194086635773",
+      "geolocation_lng": "-40.37283040848628",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.831980431105528",
+      "geolocation_lng": "-40.2628161339792",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196633575596053",
+      "geolocation_lng": "-40.26020949555659",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.348422931862288",
+      "geolocation_lng": "-40.318378071855726",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.195720999999995",
+      "geolocation_lng": "-40.275881999999996",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.149636233135237",
+      "geolocation_lng": "-40.2726693655432",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.387552108108938",
+      "geolocation_lng": "-40.37307290971972",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.34500690763148",
+      "geolocation_lng": "-40.30060819274187",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33092233418922",
+      "geolocation_lng": "-40.27524162310864",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.33969477918805",
+      "geolocation_lng": "-40.39553340782184",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.357832628767774",
+      "geolocation_lng": "-40.36914487101718",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.818740713260077",
+      "geolocation_lng": "-40.27345250676042",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.320091648965683",
+      "geolocation_lng": "-40.37920746053219",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.205102311674136",
+      "geolocation_lng": "-40.243825229211424",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.332179834009136",
+      "geolocation_lng": "-40.300572401758856",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.354129729667324",
+      "geolocation_lng": "-40.39494332728781",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.22706153867379",
+      "geolocation_lng": "-40.26530885657755",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34575752187091",
+      "geolocation_lng": "-40.2842392041452",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.17806668379648",
+      "geolocation_lng": "-40.25773365626975",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29129",
+      "geolocation_lat": "-20.487218723229738",
+      "geolocation_lng": "-40.35033952716366",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.351326476409437",
+      "geolocation_lng": "-40.31756580565859",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34993374096406",
+      "geolocation_lng": "-40.28662459024361",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.332275323576436",
+      "geolocation_lng": "-40.28021549819346",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.139592184319053",
+      "geolocation_lng": "-40.182649006342636",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.340008331242583",
+      "geolocation_lng": "-40.29487684612472",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.197632238434583",
+      "geolocation_lng": "-40.25075492503455",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.347163417219864",
+      "geolocation_lng": "-40.36492618541744",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.367255313116345",
+      "geolocation_lng": "-40.31283379125783",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.117948570768128",
+      "geolocation_lng": "-40.27668325904675",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.339797873190218",
+      "geolocation_lng": "-40.302792290637335",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34145764722822",
+      "geolocation_lng": "-40.30478918839463",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.208791379909037",
+      "geolocation_lng": "-40.27288453602528",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29128",
+      "geolocation_lat": "-20.51075273207834",
+      "geolocation_lng": "-40.37656029546754",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.363356953821658",
+      "geolocation_lng": "-40.314581205498506",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.217478150688514",
+      "geolocation_lng": "-40.23176197615076",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29129",
+      "geolocation_lat": "-20.507892516329925",
+      "geolocation_lng": "-40.36100093999937",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34123799470185",
+      "geolocation_lng": "-40.38983130294377",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.23447625599872",
+      "geolocation_lng": "-40.271442052820206",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.345983069379887",
+      "geolocation_lng": "-40.38913290844508",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.382310659055996",
+      "geolocation_lng": "-40.317415131260475",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.327801123533863",
+      "geolocation_lng": "-40.36455803127427",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.356855412665794",
+      "geolocation_lng": "-40.319798515439736",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29117",
+      "geolocation_lat": "-20.342098830220753",
+      "geolocation_lng": "-40.346804901754076",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35164075812929",
+      "geolocation_lng": "-40.29103662648824",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.334612126736626",
+      "geolocation_lng": "-40.28692686030803",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17242248211083",
+      "geolocation_lng": "-40.26110399999999",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.376324605177278",
+      "geolocation_lng": "-40.314616696554005",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.36981585454076",
+      "geolocation_lng": "-40.30560472312609",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.346744961759743",
+      "geolocation_lng": "-40.28421324751094",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.237623498337307",
+      "geolocation_lng": "-40.277129234876526",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.117158784898173",
+      "geolocation_lng": "-40.3186582142651",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.152271651393665",
+      "geolocation_lng": "-40.27050362531018",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.169091360914607",
+      "geolocation_lng": "-40.24642918337344",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.34465188876967",
+      "geolocation_lng": "-40.301083162040314",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.338317536145567",
+      "geolocation_lng": "-40.393252116714244",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.22350885178032",
+      "geolocation_lng": "-40.28245231986845",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.255390999999996",
+      "geolocation_lng": "-40.38255224999999",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.207052167638068",
+      "geolocation_lng": "-40.274429818916154",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.348350360022263",
+      "geolocation_lng": "-40.33778047079835",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.350244195038137",
+      "geolocation_lng": "-40.36510289034932",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.353218998273093",
+      "geolocation_lng": "-40.3968920109271",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.934045123134023",
+      "geolocation_lng": "-40.14527647239599",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33206099673968",
+      "geolocation_lng": "-40.29238444384675",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.12889370400802",
+      "geolocation_lng": "-40.21251553185684",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29173",
+      "geolocation_lat": "-20.19841786346668",
+      "geolocation_lng": "-40.19572262455045",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.14259873924836",
+      "geolocation_lng": "-40.25926895699345",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.360352453353865",
+      "geolocation_lng": "-40.36506799807117",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.199687464885482",
+      "geolocation_lng": "-40.27108215474053",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.151072841471485",
+      "geolocation_lng": "-40.27515216257922",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.369069322227475",
+      "geolocation_lng": "-40.37821266765331",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-19.935509532034697",
+      "geolocation_lng": "-40.40726878435945",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.437086809654957",
+      "geolocation_lng": "-40.34420430759435",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.361977234484268",
+      "geolocation_lng": "-40.316255709820005",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.37136314514616",
+      "geolocation_lng": "-40.35086738342079",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.18681528559065",
+      "geolocation_lng": "-40.25620699526815",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38848219197673",
+      "geolocation_lng": "-40.32419682166255",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.13453711432799",
+      "geolocation_lng": "-40.302878121396354",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.34913982205777",
+      "geolocation_lng": "-40.31683853969919",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.25120701664842",
+      "geolocation_lng": "-40.26469627378966",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.80661480656225",
+      "geolocation_lng": "-40.27972192777053",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.199690901465786",
+      "geolocation_lng": "-40.26087599737426",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.33388934270581",
+      "geolocation_lng": "-40.371414090913895",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.833134971829576",
+      "geolocation_lng": "-40.266998869507674",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.80728863542427",
+      "geolocation_lng": "-40.281872849076294",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.19838450342128",
+      "geolocation_lng": "-40.255972140430785",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.32638304062141",
+      "geolocation_lng": "-40.39069817491357",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.339599146638715",
+      "geolocation_lng": "-40.28325122923693",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.332651062269264",
+      "geolocation_lng": "-40.27822657060944",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.142265920433577",
+      "geolocation_lng": "-40.24539717967962",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29110",
+      "geolocation_lat": "-20.347434022500224",
+      "geolocation_lng": "-40.31861193613618",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.330887362641302",
+      "geolocation_lng": "-40.30042741192431",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.308358167984895",
+      "geolocation_lng": "-40.39053529742823",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17195183236194",
+      "geolocation_lng": "-40.242902732154285",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.373219493922356",
+      "geolocation_lng": "-40.31266172940385",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.339433878286588",
+      "geolocation_lng": "-40.285964572809526",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.345473480433824",
+      "geolocation_lng": "-40.286078447018994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.296298984204242",
+      "geolocation_lng": "-40.372345766763125",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.35885792596023",
+      "geolocation_lng": "-40.34859576643958",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.235680046717494",
+      "geolocation_lng": "-40.28809897080157",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.147966632812",
+      "geolocation_lng": "-40.25744764334359",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.37014445129682",
+      "geolocation_lng": "-40.36722997515405",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34239493958416",
+      "geolocation_lng": "-40.28494223207344",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.17844044463038",
+      "geolocation_lng": "-40.19871368497898",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.246331164579644",
+      "geolocation_lng": "-40.26645811045077",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.32822272616803",
+      "geolocation_lng": "-40.34038121315951",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.243779951987968",
+      "geolocation_lng": "-40.267999345692125",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.348074941308646",
+      "geolocation_lng": "-40.2878025",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196537601708204",
+      "geolocation_lng": "-40.246027962808",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.145791167527012",
+      "geolocation_lng": "-40.24256988311206",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.34197149378904",
+      "geolocation_lng": "-40.330828024461056",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.385497734338603",
+      "geolocation_lng": "-40.32974476237188",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29107",
+      "geolocation_lat": "-20.353428920227216",
+      "geolocation_lng": "-40.302819396851596",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.228990222661288",
+      "geolocation_lng": "-40.278649917350805",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-20.034167337379934",
+      "geolocation_lng": "-40.18653989092176",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35797295862704",
+      "geolocation_lng": "-40.29747321113618",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29116",
+      "geolocation_lat": "-20.33516567742778",
+      "geolocation_lng": "-40.33493790656389",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.37100983198708",
+      "geolocation_lng": "-40.39189681211097",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38435644755586",
+      "geolocation_lng": "-40.318411884680735",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.344410238495048",
+      "geolocation_lng": "-40.4244652014834",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.820653804488938",
+      "geolocation_lng": "-40.284007930203686",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.333511889514277",
+      "geolocation_lng": "-40.28125587899669",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.33291669704248",
+      "geolocation_lng": "-40.37092305430898",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.171794514859418",
+      "geolocation_lng": "-40.25497234347044",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.356431874536895",
+      "geolocation_lng": "-40.372850543250216",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.346877062753947",
+      "geolocation_lng": "-40.375789397228246",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29177",
+      "geolocation_lat": "-20.121981052237828",
+      "geolocation_lng": "-40.31983276186556",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.814127228694613",
+      "geolocation_lng": "-40.26861821638655",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.363575341870902",
+      "geolocation_lng": "-40.301962794143144",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.367504579653186",
+      "geolocation_lng": "-40.3007595063477",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37745799999999",
+      "geolocation_lng": "-40.314145499999995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.21425574406436",
+      "geolocation_lng": "-40.256814748785196",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.440114684184252",
+      "geolocation_lng": "-40.345985389705255",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.340027141944116",
+      "geolocation_lng": "-40.29476312688362",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.324542407751125",
+      "geolocation_lng": "-40.393621125339436",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.250620096604663",
+      "geolocation_lng": "-40.26288672350376",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17215351067581",
+      "geolocation_lng": "-40.24877361226845",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353462505672105",
+      "geolocation_lng": "-40.292131359973574",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.356539012092654",
+      "geolocation_lng": "-40.37840963149576",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.347384075550544",
+      "geolocation_lng": "-40.39642128516032",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.040631430287398",
+      "geolocation_lng": "-40.19106304645422",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.22243499999996",
+      "geolocation_lng": "-40.28257457999996",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.17005623757864",
+      "geolocation_lng": "-40.1874634494778",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.92564251172058",
+      "geolocation_lng": "-40.14516846203447",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29128",
+      "geolocation_lat": "-20.505774467904274",
+      "geolocation_lng": "-40.37942801443398",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.308991117381723",
+      "geolocation_lng": "-40.370583357717564",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.366924086430735",
+      "geolocation_lng": "-40.358434444795066",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.35535468189492",
+      "geolocation_lng": "-40.37732574500956",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.92614672840885",
+      "geolocation_lng": "-40.11347931044473",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.12251617487313",
+      "geolocation_lng": "-40.17905866449679",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37389606998351",
+      "geolocation_lng": "-40.307972246424605",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.34037017268966",
+      "geolocation_lng": "-40.294941032165156",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33637038548694",
+      "geolocation_lng": "-40.283030418370515",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.363081107137212",
+      "geolocation_lng": "-40.313068236804305",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.372226339202083",
+      "geolocation_lng": "-40.34371888232222",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.836848121431164",
+      "geolocation_lng": "-40.2702716100771",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.342389799401943",
+      "geolocation_lng": "-40.28541387139698",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.231816568001584",
+      "geolocation_lng": "-40.268036879997204",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.820245782406687",
+      "geolocation_lng": "-40.28056100613209",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.382051701143588",
+      "geolocation_lng": "-40.317800096728725",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.34948329772603",
+      "geolocation_lng": "-40.42265744453907",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.250677434612918",
+      "geolocation_lng": "-40.2628568080212",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.329737169577164",
+      "geolocation_lng": "-40.393314237539286",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.34193277289172",
+      "geolocation_lng": "-40.312940312805516",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.242752329159284",
+      "geolocation_lng": "-40.26856398848746",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.220277379631465",
+      "geolocation_lng": "-40.2805230896217",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.152115134793867",
+      "geolocation_lng": "-40.194240851956245",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.34213545793487",
+      "geolocation_lng": "-40.388044822431326",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196984765562394",
+      "geolocation_lng": "-40.25211149758685",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.344675465628207",
+      "geolocation_lng": "-40.31351924932872",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.34191981965057",
+      "geolocation_lng": "-40.33093711430894",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.114848414651753",
+      "geolocation_lng": "-40.17885060006342",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.344905522841547",
+      "geolocation_lng": "-40.366932227964504",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29158",
+      "geolocation_lat": "-20.126345014962336",
+      "geolocation_lng": "-40.30141657696308",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.265667711650284",
+      "geolocation_lng": "-40.38965005111683",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.230807850279586",
+      "geolocation_lng": "-40.21517713103553",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.339703770130395",
+      "geolocation_lng": "-40.327549841485194",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.345486359211",
+      "geolocation_lng": "-40.39067957763302",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.358320189004214",
+      "geolocation_lng": "-40.31185113419999",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.340045960150054",
+      "geolocation_lng": "-40.3932143041011",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.825373484542475",
+      "geolocation_lng": "-40.266793776266866",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.375938270188446",
+      "geolocation_lng": "-40.35483754491796",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.344983499296223",
+      "geolocation_lng": "-40.31272110939413",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.819597915067",
+      "geolocation_lng": "-40.27440069650727",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.12656027488083",
+      "geolocation_lng": "-40.30758033204952",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.23247977684809",
+      "geolocation_lng": "-40.28851027782905",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.443489372861336",
+      "geolocation_lng": "-40.341728839761686",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.231730505450784",
+      "geolocation_lng": "-40.22092863179444",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29110",
+      "geolocation_lat": "-20.35148796164709",
+      "geolocation_lng": "-40.32456876715893",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.344131944330453",
+      "geolocation_lng": "-40.28410670054348",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.361321203987732",
+      "geolocation_lng": "-40.31190913413786",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29178",
+      "geolocation_lat": "-20.119701614490147",
+      "geolocation_lng": "-40.31729193686874",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.20072856203472",
+      "geolocation_lng": "-40.25117221094689",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.131452000000003",
+      "geolocation_lng": "-40.195709999999984",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.142998999999996",
+      "geolocation_lng": "-40.19238224999999",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.167120268361987",
+      "geolocation_lng": "-40.272309571750874",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.14355372078598",
+      "geolocation_lng": "-40.18634950626107",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.35923503090211",
+      "geolocation_lng": "-40.31237729525015",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336287573609898",
+      "geolocation_lng": "-40.29760184056369",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.19787918624838",
+      "geolocation_lng": "-40.25695215474054",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.32456225542937",
+      "geolocation_lng": "-40.36449881848596",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.34149611132166",
+      "geolocation_lng": "-40.32607429079036",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.35320101140232",
+      "geolocation_lng": "-40.38158065006511",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.34456524110791",
+      "geolocation_lng": "-40.361746924844596",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.214101945115015",
+      "geolocation_lng": "-40.21469446915124",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29155",
+      "geolocation_lat": "-20.250777371306793",
+      "geolocation_lng": "-40.392202949469656",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.22945923547709",
+      "geolocation_lng": "-40.271072854684725",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.376882288797834",
+      "geolocation_lng": "-40.35244686891778",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.244908190114867",
+      "geolocation_lng": "-40.26650752663173",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.259636390585367",
+      "geolocation_lng": "-40.38735583240549",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.360729725938242",
+      "geolocation_lng": "-40.315576931980054",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.345757483793612",
+      "geolocation_lng": "-40.38673217556522",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.32882608171153",
+      "geolocation_lng": "-40.33607952544587",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.337237063634703",
+      "geolocation_lng": "-40.353034697207256",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.170911372756564",
+      "geolocation_lng": "-40.196117959893826",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.342318329539363",
+      "geolocation_lng": "-40.38764080531499",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.358198",
+      "geolocation_lng": "-40.309965",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.351266205415243",
+      "geolocation_lng": "-40.3199045805161",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.267435015506543",
+      "geolocation_lng": "-40.41526251550655",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-19.934339172307343",
+      "geolocation_lng": "-40.40638843740783",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.344057881420724",
+      "geolocation_lng": "-40.32129870824672",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.362841639241687",
+      "geolocation_lng": "-40.374563339823816",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.932099048193912",
+      "geolocation_lng": "-40.14206333261743",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.221382570877154",
+      "geolocation_lng": "-40.229989498664835",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.3434248061915",
+      "geolocation_lng": "-40.388742207743995",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.198448193000115",
+      "geolocation_lng": "-40.25580230155389",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.196738314184298",
+      "geolocation_lng": "-40.25916131597331",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38394376481561",
+      "geolocation_lng": "-40.32273865860779",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.3654066927163",
+      "geolocation_lng": "-40.29942136465221",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.336554044276664",
+      "geolocation_lng": "-40.2976431794969",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.228318166737292",
+      "geolocation_lng": "-40.27455098119283",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.34447811192954",
+      "geolocation_lng": "-40.38934044316124",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.333409568372673",
+      "geolocation_lng": "-40.28685218987048",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.193193931584972",
+      "geolocation_lng": "-40.230228653830196",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.373935604035285",
+      "geolocation_lng": "-40.31295646665359",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.22824496915154",
+      "geolocation_lng": "-40.27622253932937",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.3487560378608",
+      "geolocation_lng": "-40.28562505435088",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.248599886490805",
+      "geolocation_lng": "-40.26610940787107",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29136",
+      "geolocation_lat": "-20.3588634748383",
+      "geolocation_lng": "-40.43344177763719",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29165",
+      "geolocation_lat": "-20.197492008338543",
+      "geolocation_lng": "-40.25775062421366",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38509349981352",
+      "geolocation_lng": "-40.316053622351234",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.171826143652645",
+      "geolocation_lng": "-40.214077211480465",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.118379684883223",
+      "geolocation_lng": "-40.29729554779567",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.371481057190046",
+      "geolocation_lng": "-40.37923300034128",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.211104756393844",
+      "geolocation_lng": "-40.27697609885461",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.333072694370518",
+      "geolocation_lng": "-40.36040984476969",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.372958491326642",
+      "geolocation_lng": "-40.31035462276658",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.352471905731054",
+      "geolocation_lng": "-40.390651510461375",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.339192475714757",
+      "geolocation_lng": "-40.356278587051186",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331241997630723",
+      "geolocation_lng": "-40.277306748845504",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.352414794534898",
+      "geolocation_lng": "-40.401049001409575",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.21861460776015",
+      "geolocation_lng": "-40.275839372684615",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.38159202552491",
+      "geolocation_lng": "-40.31185253247578",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.333293731092684",
+      "geolocation_lng": "-40.34986362495689",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.141975312178015",
+      "geolocation_lng": "-40.252229822069104",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349484821974762",
+      "geolocation_lng": "-40.284331799852524",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.226607993623357",
+      "geolocation_lng": "-40.28205839480068",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29125",
+      "geolocation_lat": "-20.425691142999938",
+      "geolocation_lng": "-40.32479499999994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.34899885138034",
+      "geolocation_lng": "-40.337282058225995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.37384966630803",
+      "geolocation_lng": "-40.31018884386319",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.34271805759979",
+      "geolocation_lng": "-40.319789632070496",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29193",
+      "geolocation_lat": "-19.830069277735525",
+      "geolocation_lng": "-40.27781980136467",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.230445090756884",
+      "geolocation_lng": "-40.22034176079707",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.372088346465805",
+      "geolocation_lng": "-40.31091396315161",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.338057883647437",
+      "geolocation_lng": "-40.39283830292929",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.33367174787258",
+      "geolocation_lng": "-40.30788633864198",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.238967991661454",
+      "geolocation_lng": "-40.27112012421367",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.359730105427197",
+      "geolocation_lng": "-40.31931276894304",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.434187508166723",
+      "geolocation_lng": "-40.33250743631665",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.244239015263435",
+      "geolocation_lng": "-40.267696647094496",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.06292284021523",
+      "geolocation_lng": "-40.18988166447302",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.256126763093974",
+      "geolocation_lng": "-40.38787687226502",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29105",
+      "geolocation_lat": "-20.36182739231349",
+      "geolocation_lng": "-40.30693082732283",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29125",
+      "geolocation_lat": "-20.421680586530048",
+      "geolocation_lng": "-40.326428271574635",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29107",
+      "geolocation_lat": "-20.416053146430645",
+      "geolocation_lng": "-40.33025520646876",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.340994750939256",
+      "geolocation_lng": "-40.324653184972405",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.34515043578305",
+      "geolocation_lng": "-40.39059559677603",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332925981907845",
+      "geolocation_lng": "-40.36319735480437",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33307895909051",
+      "geolocation_lng": "-40.36429269000976",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.312905045463452",
+      "geolocation_lng": "-40.394581539466806",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29114",
+      "geolocation_lat": "-20.33228346112531",
+      "geolocation_lng": "-40.35261848232968",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.821045780997093",
+      "geolocation_lng": "-40.27274306990721",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29144",
+      "geolocation_lat": "-20.352053318877633",
+      "geolocation_lng": "-40.40263083421162",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.347432823588637",
+      "geolocation_lng": "-40.37973064037306",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33467374610156",
+      "geolocation_lng": "-40.282467001295196",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29110",
+      "geolocation_lat": "-20.34604144044354",
+      "geolocation_lng": "-40.322952990263836",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.338308544623644",
+      "geolocation_lng": "-40.303888262448346",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.38386326800487",
+      "geolocation_lng": "-40.36931739034903",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.344499780042927",
+      "geolocation_lng": "-40.33310096432208",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.340215707994997",
+      "geolocation_lng": "-40.30281646966132",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.136799065698163",
+      "geolocation_lng": "-40.1881985807834",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.336814000000004",
+      "geolocation_lng": "-40.37926049999999",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.397819686717877",
+      "geolocation_lng": "-40.37140195488477",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33132393756407",
+      "geolocation_lng": "-40.27945422911814",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.241574237717167",
+      "geolocation_lng": "-40.269146451861104",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29119",
+      "geolocation_lat": "-20.342175716610083",
+      "geolocation_lng": "-40.324747886076246",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29136",
+      "geolocation_lat": "-20.361685294041422",
+      "geolocation_lng": "-40.425919139419165",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.169586722999952",
+      "geolocation_lng": "-40.20394749999997",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.057766191240052",
+      "geolocation_lng": "-40.19916908130887",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29149",
+      "geolocation_lat": "-20.325447956064743",
+      "geolocation_lng": "-40.39140653229528",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29150",
+      "geolocation_lat": "-20.323033699253443",
+      "geolocation_lng": "-40.375348626654976",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29109",
+      "geolocation_lat": "-20.352040793753737",
+      "geolocation_lng": "-40.31150080676679",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29118",
+      "geolocation_lat": "-20.34789905907156",
+      "geolocation_lng": "-40.344667402746595",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29147",
+      "geolocation_lat": "-20.299293318099114",
+      "geolocation_lng": "-40.38856821619284",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.149539978319464",
+      "geolocation_lng": "-40.26790702489272",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29153",
+      "geolocation_lat": "-20.300660303066483",
+      "geolocation_lng": "-40.370229906013584",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29135",
+      "geolocation_lat": "-20.346543851990003",
+      "geolocation_lng": "-40.422104929397065",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29158",
+      "geolocation_lat": "-20.365172608051445",
+      "geolocation_lng": "-40.39393917169519",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.14345265722205",
+      "geolocation_lng": "-40.244519556754604",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.260147396285134",
+      "geolocation_lng": "-40.41210710912725",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29124",
+      "geolocation_lat": "-20.434494700041764",
+      "geolocation_lng": "-40.34952937151255",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29154",
+      "geolocation_lat": "-20.30967771422106",
+      "geolocation_lng": "-40.38957851670605",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.366917720312966",
+      "geolocation_lng": "-40.315518511659974",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.32691941707496",
+      "geolocation_lng": "-40.271962121009686",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.149415580904844",
+      "geolocation_lng": "-40.19063328616757",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.93085843805348",
+      "geolocation_lng": "-40.13689180690541",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17418336081135",
+      "geolocation_lng": "-40.252782807807655",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349187323189927",
+      "geolocation_lng": "-40.31473125708296",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.339489123894317",
+      "geolocation_lng": "-40.30502891270948",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29162",
+      "geolocation_lat": "-20.197946776299823",
+      "geolocation_lng": "-40.27102284442273",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.344741600708844",
+      "geolocation_lng": "-40.3832650307848",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.390360241090942",
+      "geolocation_lng": "-40.37352471889062",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.331431263583518",
+      "geolocation_lng": "-40.27928747349437",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.221396021923617",
+      "geolocation_lng": "-40.26263346601224",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.328218800578654",
+      "geolocation_lng": "-40.39937077839677",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.218955402135386",
+      "geolocation_lng": "-40.227086344340215",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.229559732998403",
+      "geolocation_lng": "-40.27121384890541",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.155042088550896",
+      "geolocation_lng": "-40.27596556189048",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29171",
+      "geolocation_lat": "-20.13806759612473",
+      "geolocation_lng": "-40.243842500240525",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.364816221279032",
+      "geolocation_lng": "-40.298899997587306",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29192",
+      "geolocation_lat": "-19.832927436600222",
+      "geolocation_lng": "-40.271524869066546",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.36382110785222",
+      "geolocation_lng": "-40.36504200849066",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38080403042645",
+      "geolocation_lng": "-40.31869160577371",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.335215309395263",
+      "geolocation_lng": "-40.29158008599303",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.35085729836917",
+      "geolocation_lng": "-40.28591626773907",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.20553835607949",
+      "geolocation_lng": "-40.24624733611284",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.3557074625416",
+      "geolocation_lng": "-40.29204567829605",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.340351090125907",
+      "geolocation_lng": "-40.30782337148445",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29127",
+      "geolocation_lat": "-20.440632496743135",
+      "geolocation_lng": "-40.35664349999999",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.352807121939303",
+      "geolocation_lng": "-40.303849534032196",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.349783304454846",
+      "geolocation_lng": "-40.2857988994668",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17079353621103",
+      "geolocation_lng": "-40.25013291618097",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.163648866334825",
+      "geolocation_lng": "-40.25206447049897",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.338802670883272",
+      "geolocation_lng": "-40.39707666736946",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29120",
+      "geolocation_lat": "-20.34242240333487",
+      "geolocation_lng": "-40.31531017921448",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29155",
+      "geolocation_lat": "-20.300036217033668",
+      "geolocation_lng": "-40.3725168120482",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.222531874561568",
+      "geolocation_lng": "-40.2740459438475",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.35734110020475",
+      "geolocation_lng": "-40.35845505935145",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29113",
+      "geolocation_lat": "-20.372824740148786",
+      "geolocation_lng": "-40.34390991266672",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.221575417652144",
+      "geolocation_lng": "-40.282442967801785",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29185",
+      "geolocation_lat": "-19.93372623961076",
+      "geolocation_lng": "-40.40376893870382",
+      "geolocation_city": "fundao",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29148",
+      "geolocation_lat": "-20.33071388499538",
+      "geolocation_lng": "-40.402054298086576",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29158",
+      "geolocation_lat": "-20.325461350334926",
+      "geolocation_lng": "-40.4329308071424",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34740398887477",
+      "geolocation_lng": "-40.284174810906066",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.325549099185565",
+      "geolocation_lng": "-40.37740033389242",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.338144531298276",
+      "geolocation_lng": "-40.32998849308994",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29169",
+      "geolocation_lat": "-20.147958439638714",
+      "geolocation_lng": "-40.25839952677597",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.335661306614867",
+      "geolocation_lng": "-40.29628388539581",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29167",
+      "geolocation_lat": "-20.143417369409686",
+      "geolocation_lng": "-40.25076989884006",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.20970770900112",
+      "geolocation_lng": "-40.263179081792",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29170",
+      "geolocation_lat": "-20.157151597076876",
+      "geolocation_lng": "-40.26398578494221",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.331092019607993",
+      "geolocation_lng": "-40.42785796444001",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.21608365335419",
+      "geolocation_lng": "-40.199867403474805",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29161",
+      "geolocation_lat": "-20.234666282012633",
+      "geolocation_lng": "-40.277845369726805",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.17409336081135",
+      "geolocation_lng": "-40.252782807807655",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.1753585",
+      "geolocation_lng": "-40.21197300000001",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29173",
+      "geolocation_lat": "-20.201755663970456",
+      "geolocation_lng": "-40.19827624914612",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.143361719799987",
+      "geolocation_lng": "-40.29912287917389",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.17477138554117",
+      "geolocation_lng": "-40.21689671250546",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.222657479373925",
+      "geolocation_lng": "-40.259011760313044",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.344018378553873",
+      "geolocation_lng": "-40.391851080372234",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.35488574221544",
+      "geolocation_lng": "-40.294435104517625",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.92850010410486",
+      "geolocation_lng": "-40.146937579179024",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33276159746336",
+      "geolocation_lng": "-40.36425046982501",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29194",
+      "geolocation_lat": "-19.819854821868375",
+      "geolocation_lng": "-40.27860723263852",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.336929776353582",
+      "geolocation_lng": "-40.28588174453315",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34567295933538",
+      "geolocation_lng": "-40.28556700609513",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29145",
+      "geolocation_lat": "-20.35418326303404",
+      "geolocation_lng": "-40.39469963438752",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29163",
+      "geolocation_lat": "-20.223069379674232",
+      "geolocation_lng": "-40.22497931131084",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29182",
+      "geolocation_lat": "-20.215052962274775",
+      "geolocation_lng": "-40.23017776626174",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29108",
+      "geolocation_lat": "-20.350012208028105",
+      "geolocation_lng": "-40.313460886663876",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.155940361125005",
+      "geolocation_lng": "-40.2318988639745",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.374454071071032",
+      "geolocation_lng": "-40.3126785444569",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33659018409437",
+      "geolocation_lng": "-40.29424910925344",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.826137864461163",
+      "geolocation_lng": "-40.27185654232294",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.33208914242145",
+      "geolocation_lng": "-40.288268451473314",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29102",
+      "geolocation_lat": "-20.359760004987866",
+      "geolocation_lng": "-40.29452621278776",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29126",
+      "geolocation_lat": "-20.416606799934172",
+      "geolocation_lng": "-40.334441728682116",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.352123511704512",
+      "geolocation_lng": "-40.28839973240022",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29142",
+      "geolocation_lat": "-20.37505987396029",
+      "geolocation_lng": "-40.37559067665314",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34515117410854",
+      "geolocation_lng": "-40.28419939343353",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.357888435259568",
+      "geolocation_lng": "-40.37087463564775",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29104",
+      "geolocation_lat": "-20.378337193968573",
+      "geolocation_lng": "-40.31721225908922",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.15738250193342",
+      "geolocation_lng": "-40.252607755478",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29176",
+      "geolocation_lat": "-20.12689724562871",
+      "geolocation_lng": "-40.31784423936763",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.355996464216943",
+      "geolocation_lng": "-40.34829133168734",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.352059441275486",
+      "geolocation_lng": "-40.36619326846868",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29157",
+      "geolocation_lat": "-20.255062668561465",
+      "geolocation_lng": "-40.38209838081705",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29152",
+      "geolocation_lat": "-20.28078786160157",
+      "geolocation_lng": "-40.387168137038415",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29106",
+      "geolocation_lat": "-20.338022687856895",
+      "geolocation_lng": "-40.301354270000104",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29199",
+      "geolocation_lat": "-19.930508197809953",
+      "geolocation_lng": "-40.15372187445744",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.33832351877326",
+      "geolocation_lng": "-40.364066015175936",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.353604437958158",
+      "geolocation_lng": "-40.287327552477855",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.176972847942544",
+      "geolocation_lng": "-40.23155191971206",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29160",
+      "geolocation_lat": "-20.23063659977496",
+      "geolocation_lng": "-40.27781312432924",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.34771931481967",
+      "geolocation_lng": "-40.28627592000644",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38289289677448",
+      "geolocation_lng": "-40.326849261157676",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29175",
+      "geolocation_lat": "-20.149956450458756",
+      "geolocation_lng": "-40.19059323936763",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29115",
+      "geolocation_lat": "-20.33161278643746",
+      "geolocation_lng": "-40.33478256040109",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29132",
+      "geolocation_lat": "-20.38974298252525",
+      "geolocation_lng": "-40.47763269558996",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.36000557645586",
+      "geolocation_lng": "-40.35435704456196",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.325618257425084",
+      "geolocation_lng": "-40.361849361493235",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29173",
+      "geolocation_lat": "-20.199059165099243",
+      "geolocation_lng": "-40.1969413716887",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29140",
+      "geolocation_lat": "-20.332366603227296",
+      "geolocation_lng": "-40.36425845135877",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29141",
+      "geolocation_lat": "-20.353201307694352",
+      "geolocation_lng": "-40.371039076922976",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33396233040104",
+      "geolocation_lng": "-40.286820768928614",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29111",
+      "geolocation_lat": "-20.34322844030876",
+      "geolocation_lng": "-40.353246012027846",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29164",
+      "geolocation_lat": "-20.216772639155224",
+      "geolocation_lng": "-40.26572541013015",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29172",
+      "geolocation_lat": "-20.173224510675805",
+      "geolocation_lng": "-40.19985352553522",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.33210078613406",
+      "geolocation_lng": "-40.27715704584826",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29166",
+      "geolocation_lat": "-20.171608323619367",
+      "geolocation_lng": "-40.24529478322472",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29187",
+      "geolocation_lat": "-20.03034707614363",
+      "geolocation_lng": "-40.16748193153986",
+      "geolocation_city": "praia grande",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29156",
+      "geolocation_lat": "-20.27110455009337",
+      "geolocation_lng": "-40.41524797904245",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29143",
+      "geolocation_lat": "-20.35612110739445",
+      "geolocation_lng": "-40.38230828213007",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29103",
+      "geolocation_lat": "-20.38621469709014",
+      "geolocation_lng": "-40.32268414005485",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29122",
+      "geolocation_lat": "-20.334881999999944",
+      "geolocation_lng": "-40.30798399999995",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29146",
+      "geolocation_lat": "-20.346382613098324",
+      "geolocation_lng": "-40.3813643070799",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29116",
+      "geolocation_lat": "-20.341705083716832",
+      "geolocation_lng": "-40.338810796086825",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29101",
+      "geolocation_lat": "-20.350955676158108",
+      "geolocation_lng": "-40.28889323833697",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29168",
+      "geolocation_lat": "-20.15370315795173",
+      "geolocation_lng": "-40.24416359011244",
+      "geolocation_city": "serra",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.824901501276038",
+      "geolocation_lng": "-40.27615924651676",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29190",
+      "geolocation_lat": "-19.823467443688507",
+      "geolocation_lng": "-40.265700564359726",
+      "geolocation_city": "aracruz",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29151",
+      "geolocation_lat": "-20.32348331309986",
+      "geolocation_lng": "-40.39082509536519",
+      "geolocation_city": "cariacica",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29100",
+      "geolocation_lat": "-20.333838863618073",
+      "geolocation_lng": "-40.29456584189238",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29130",
+      "geolocation_lat": "-20.390720009844465",
+      "geolocation_lng": "-40.497661444927736",
+      "geolocation_city": "viana",
+      "geolocation_state": "ES"
+    },
+    {
+      "geolocation_zip_code_prefix": "29112",
+      "geolocation_lat": "-20.365800950640022",
+      "geolocation_lng": "-40.351535549944586",
+      "geolocation_city": "vila velha",
+      "geolocation_state": "ES"
+    }
+  ]
+}

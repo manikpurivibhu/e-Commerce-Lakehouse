@@ -1,0 +1,4928 @@
+{
+  "endpoint": "geolocation",
+  "page": 300,
+  "record_count": 703,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "13250",
+      "geolocation_lat": "-23.005460424589582",
+      "geolocation_lng": "-46.84117430566055",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.209421244836133",
+      "geolocation_lng": "-46.78639491737823",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.172056633360274",
+      "geolocation_lng": "-46.90764413041741",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.111833528420757",
+      "geolocation_lng": "-46.88708369608747",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.21191968774893",
+      "geolocation_lng": "-46.87096890703435",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.136020779906513",
+      "geolocation_lng": "-47.0754055217843",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.009975068035047",
+      "geolocation_lng": "-46.82844388463817",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.16192328282069",
+      "geolocation_lng": "-46.91069139122266",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.997565413863743",
+      "geolocation_lng": "-46.997471002223286",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.169179993594152",
+      "geolocation_lng": "-46.91004952538172",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13231",
+      "geolocation_lat": "-23.205037457783554",
+      "geolocation_lng": "-46.775112689484736",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.947437208649042",
+      "geolocation_lng": "-46.973757484482825",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.20467854068309",
+      "geolocation_lng": "-46.87140820901366",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.207512807238995",
+      "geolocation_lng": "-46.847475079255176",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.974449868770222",
+      "geolocation_lng": "-47.00860344332331",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.026183381442877",
+      "geolocation_lng": "-46.99837597877157",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.173312161781027",
+      "geolocation_lng": "-46.88880169868455",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13286",
+      "geolocation_lat": "-23.05168683766501",
+      "geolocation_lng": "-47.02226077488999",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.16239575935413",
+      "geolocation_lng": "-47.02603109163005",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.146487433034782",
+      "geolocation_lng": "-46.807878189238544",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13221",
+      "geolocation_lat": "-23.18992285099929",
+      "geolocation_lng": "-46.837116750324704",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.96347652989317",
+      "geolocation_lng": "-47.005666796520266",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.207840718289994",
+      "geolocation_lng": "-46.84644440876883",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.20907177906978",
+      "geolocation_lng": "-46.881349297939906",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.182108973628058",
+      "geolocation_lng": "-46.85883858451152",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.951275402334563",
+      "geolocation_lng": "-46.97305210424141",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.04003446550333",
+      "geolocation_lng": "-46.97837783279885",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.013786086957744",
+      "geolocation_lng": "-46.81590926982477",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.161401427722154",
+      "geolocation_lng": "-46.91313863336026",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.188951288867113",
+      "geolocation_lng": "-46.81873440243733",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.205453858727545",
+      "geolocation_lng": "-46.89426236421876",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.18737656174625",
+      "geolocation_lng": "-46.84586223980034",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.217109577581997",
+      "geolocation_lng": "-46.79371006873354",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.22776463344724",
+      "geolocation_lng": "-46.83592407375767",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.975715689156438",
+      "geolocation_lng": "-46.994446290360365",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.1892792692307",
+      "geolocation_lng": "-46.85238433640131",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.221064404350372",
+      "geolocation_lng": "-46.83586294737388",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.20165978284791",
+      "geolocation_lng": "-46.8983526547833",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.212923872064078",
+      "geolocation_lng": "-46.8846063816147",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.189668262374116",
+      "geolocation_lng": "-46.96237992999728",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.152302172838567",
+      "geolocation_lng": "-46.967143837375076",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.20556993329269",
+      "geolocation_lng": "-46.83243533880649",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.1859262828207",
+      "geolocation_lng": "-46.960102905649386",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.202409263950575",
+      "geolocation_lng": "-46.87573869885743",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.212719072998983",
+      "geolocation_lng": "-46.85597490867914",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.17671706134222",
+      "geolocation_lng": "-46.88321418414224",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19359388087663",
+      "geolocation_lng": "-46.86372476998565",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.177341669212392",
+      "geolocation_lng": "-46.89539046653665",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.97483932830809",
+      "geolocation_lng": "-47.0008469855265",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-22.990794322920515",
+      "geolocation_lng": "-46.827201177935756",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.21793547905241",
+      "geolocation_lng": "-46.865546412170254",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13282",
+      "geolocation_lat": "-23.032115803066382",
+      "geolocation_lng": "-46.90577209094579",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.196119607508102",
+      "geolocation_lng": "-46.91866946614955",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.213912018870126",
+      "geolocation_lng": "-46.88202214836391",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.95610291634291",
+      "geolocation_lng": "-47.00140158512477",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.192078255481054",
+      "geolocation_lng": "-46.819880775881",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.172024028758713",
+      "geolocation_lng": "-46.91088841212632",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.208846942998512",
+      "geolocation_lng": "-46.76260856546132",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-23.001242854985815",
+      "geolocation_lng": "-47.01239384787744",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.19292385103985",
+      "geolocation_lng": "-46.87642530127315",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.013812772792065",
+      "geolocation_lng": "-46.99069279223626",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.187936454826765",
+      "geolocation_lng": "-46.960125782096775",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.9865337175112",
+      "geolocation_lng": "-47.006020630885175",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.194041343838148",
+      "geolocation_lng": "-46.906281873797546",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.166691125740652",
+      "geolocation_lng": "-47.02591902591485",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.194790717179306",
+      "geolocation_lng": "-46.886243865687426",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.148966656673796",
+      "geolocation_lng": "-47.050428263806346",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.015503481049464",
+      "geolocation_lng": "-46.83401424194886",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.207061640171396",
+      "geolocation_lng": "-46.892326105242724",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.17724005525405",
+      "geolocation_lng": "-46.88998378533085",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.209804634745247",
+      "geolocation_lng": "-46.868353638351934",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-23.000733840637153",
+      "geolocation_lng": "-46.991566899734515",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.152842547290877",
+      "geolocation_lng": "-47.01132214389186",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.180051850395333",
+      "geolocation_lng": "-46.89435490925606",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.204666214661344",
+      "geolocation_lng": "-46.87029631415658",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13226",
+      "geolocation_lat": "-23.24294686687032",
+      "geolocation_lng": "-46.82440181195851",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08199444018698",
+      "geolocation_lng": "-46.95116295767213",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.93768715665699",
+      "geolocation_lng": "-47.00182911677804",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08590483453921",
+      "geolocation_lng": "-46.947526529986746",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.189462699965",
+      "geolocation_lng": "-46.81567668555165",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.224624884698063",
+      "geolocation_lng": "-46.85169542057467",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.011826486895693",
+      "geolocation_lng": "-46.98421979224184",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.207855175280237",
+      "geolocation_lng": "-46.85104353381816",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.175615750216345",
+      "geolocation_lng": "-46.875778434214354",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.02549569713682",
+      "geolocation_lng": "-46.84110052196365",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.209155009723524",
+      "geolocation_lng": "-46.88244791329542",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.21233190036948",
+      "geolocation_lng": "-46.79915390175322",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.211903163792794",
+      "geolocation_lng": "-46.83037785155349",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18293164771546",
+      "geolocation_lng": "-46.919310898611016",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.032993284494133",
+      "geolocation_lng": "-46.97621877976228",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08159896364473",
+      "geolocation_lng": "-46.97945500735758",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.167801717467757",
+      "geolocation_lng": "-46.90997835039532",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.02834311344628",
+      "geolocation_lng": "-46.97583105271932",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13257",
+      "geolocation_lat": "-22.996573761604157",
+      "geolocation_lng": "-46.855654621190645",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.967034929293714",
+      "geolocation_lng": "-47.010072531515256",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.201346007213353",
+      "geolocation_lng": "-46.88585214265111",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.16935000028846",
+      "geolocation_lng": "-46.86814238357662",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13257",
+      "geolocation_lat": "-22.99915368830577",
+      "geolocation_lng": "-46.85371852319147",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.013886670696188",
+      "geolocation_lng": "-46.842920975250735",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.180055368737236",
+      "geolocation_lng": "-46.85925569183529",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.198369774337934",
+      "geolocation_lng": "-46.89929805718728",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.188030963356272",
+      "geolocation_lng": "-46.86720349319065",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.04111039370645",
+      "geolocation_lng": "-46.98540306873215",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.178816",
+      "geolocation_lng": "-46.85962041438651",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.18682114876794",
+      "geolocation_lng": "-46.894262428241746",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.219709816768017",
+      "geolocation_lng": "-46.833958528111815",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.943398726512974",
+      "geolocation_lng": "-46.98292487098467",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.878201123341377",
+      "geolocation_lng": "-46.79386311015629",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.173404460338833",
+      "geolocation_lng": "-46.85288333909471",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.179620531219367",
+      "geolocation_lng": "-46.92237769790514",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-23.008212931211748",
+      "geolocation_lng": "-47.01800150552608",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.016217219663186",
+      "geolocation_lng": "-46.811714550887814",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.02765294200465",
+      "geolocation_lng": "-46.9713103905015",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.224763185348383",
+      "geolocation_lng": "-46.87760246406102",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.227739673873145",
+      "geolocation_lng": "-46.84047008038636",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.207737819868452",
+      "geolocation_lng": "-46.871693994315834",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.17410701861032",
+      "geolocation_lng": "-46.96318109088815",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.93797155403222",
+      "geolocation_lng": "-47.002608202748846",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.950811928574858",
+      "geolocation_lng": "-47.00956561610998",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.0801105168095",
+      "geolocation_lng": "-46.70053200000001",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.099325913015235",
+      "geolocation_lng": "-46.71528839024448",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.969393321844517",
+      "geolocation_lng": "-46.995441886271145",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.20842674593225",
+      "geolocation_lng": "-46.7585163871362",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.978690801301095",
+      "geolocation_lng": "-46.996753958269615",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13287",
+      "geolocation_lat": "-23.053983259450526",
+      "geolocation_lng": "-46.995360502177505",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.197021428530224",
+      "geolocation_lng": "-46.88891362865706",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.214152558410376",
+      "geolocation_lng": "-46.853878257864665",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13231",
+      "geolocation_lat": "-23.19666123411194",
+      "geolocation_lng": "-46.77593830868353",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.20651106520871",
+      "geolocation_lng": "-46.90451401846608",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.20711090062907",
+      "geolocation_lng": "-46.865913617115886",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.16387875253758",
+      "geolocation_lng": "-46.8721438409921",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.98840194366341",
+      "geolocation_lng": "-46.985173926635156",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.028153650189115",
+      "geolocation_lng": "-46.85095087580096",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21067279433323",
+      "geolocation_lng": "-46.878961410496814",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.187436921720888",
+      "geolocation_lng": "-46.8903969790524",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.201927077990646",
+      "geolocation_lng": "-46.88434237679595",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.189179514859408",
+      "geolocation_lng": "-46.892763",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.994763999865384",
+      "geolocation_lng": "-46.993488526166246",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.20413842879002",
+      "geolocation_lng": "-46.86266644517865",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18864732968575",
+      "geolocation_lng": "-46.90961075838798",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.220731634210484",
+      "geolocation_lng": "-46.8422586524862",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.1860816194818",
+      "geolocation_lng": "-46.920670308211676",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.962011597548",
+      "geolocation_lng": "-46.98474680192315",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.191724497627778",
+      "geolocation_lng": "-46.81854362731306",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.08674720037469",
+      "geolocation_lng": "-46.71255619416168",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.212176360558157",
+      "geolocation_lng": "-46.83987287540807",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.186152329736203",
+      "geolocation_lng": "-46.88005804939699",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.211831465714667",
+      "geolocation_lng": "-46.812262033771304",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.204928723642595",
+      "geolocation_lng": "-46.7545485109869",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.1801802015831",
+      "geolocation_lng": "-46.79370160870703",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.20687110665312",
+      "geolocation_lng": "-46.79141038879669",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.980707391773123",
+      "geolocation_lng": "-46.99995065991283",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.179889672043977",
+      "geolocation_lng": "-46.928510109318665",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.189905624473468",
+      "geolocation_lng": "-46.86230955675459",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.01121504644505",
+      "geolocation_lng": "-46.96329198188066",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.185689080084178",
+      "geolocation_lng": "-46.88784387157364",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.984411889931607",
+      "geolocation_lng": "-46.982254907476026",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.086253504299172",
+      "geolocation_lng": "-46.9432110910324",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-23.017433579412657",
+      "geolocation_lng": "-47.01591323987821",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.166660393446023",
+      "geolocation_lng": "-47.02551224609994",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.055346477378965",
+      "geolocation_lng": "-47.01140194310117",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.19029365405067",
+      "geolocation_lng": "-46.88025389720338",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13233",
+      "geolocation_lat": "-23.18634533466054",
+      "geolocation_lng": "-46.76504111000965",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.153818579231405",
+      "geolocation_lng": "-46.85269851122406",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13250",
+      "geolocation_lat": "-23.003082598401466",
+      "geolocation_lng": "-46.84270839663547",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.210176547319538",
+      "geolocation_lng": "-46.855024727855124",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.17893894033121",
+      "geolocation_lng": "-46.877788963788966",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.208785299728927",
+      "geolocation_lng": "-46.89176088383641",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.15838236397324",
+      "geolocation_lng": "-46.86913914182579",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.042296528391553",
+      "geolocation_lng": "-47.003252014522545",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.020960728235334",
+      "geolocation_lng": "-46.84417540227693",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.203656534277794",
+      "geolocation_lng": "-46.87736066374293",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.205497909515866",
+      "geolocation_lng": "-46.89844091603673",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.02239491157752",
+      "geolocation_lng": "-46.85011715865617",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.991128881344856",
+      "geolocation_lng": "-47.00398534883368",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.20838873134622",
+      "geolocation_lng": "-46.91021314695027",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.024103484437088",
+      "geolocation_lng": "-46.93326254812066",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.071703956664674",
+      "geolocation_lng": "-46.932689711143354",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.19013356895962",
+      "geolocation_lng": "-46.891103065641396",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.9829437210498",
+      "geolocation_lng": "-47.00634252889007",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.254825420710688",
+      "geolocation_lng": "-46.85754962296766",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.030399640025372",
+      "geolocation_lng": "-46.97313428296492",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.21130358979164",
+      "geolocation_lng": "-46.86061649388316",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.16366961809683",
+      "geolocation_lng": "-47.08017861740432",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.963710335028644",
+      "geolocation_lng": "-46.99108040804382",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.085639436153475",
+      "geolocation_lng": "-46.97912699493629",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.18199955952455",
+      "geolocation_lng": "-46.889535321945935",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.011886514074245",
+      "geolocation_lng": "-46.825670161975246",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.007132889799557",
+      "geolocation_lng": "-46.82429201009707",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.980059999999998",
+      "geolocation_lng": "-47.012472",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.151629231750253",
+      "geolocation_lng": "-46.91211415805876",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.163457547319528",
+      "geolocation_lng": "-47.05742199708581",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.208200492554205",
+      "geolocation_lng": "-46.792212869048434",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.084569880218577",
+      "geolocation_lng": "-46.98539970285229",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.15530467505724",
+      "geolocation_lng": "-47.033594280467064",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.19234492864724",
+      "geolocation_lng": "-46.81545814305931",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.181348360291747",
+      "geolocation_lng": "-46.98682390270654",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.224862880662425",
+      "geolocation_lng": "-46.88067591672923",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.14556827006742",
+      "geolocation_lng": "-46.93046565474055",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.947035507243275",
+      "geolocation_lng": "-46.97469202555333",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.957144207145568",
+      "geolocation_lng": "-46.97444616831583",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.152069445467095",
+      "geolocation_lng": "-47.05346328573489",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.172302997522745",
+      "geolocation_lng": "-46.89683375560555",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.195435426048725",
+      "geolocation_lng": "-46.85717869637594",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.212499746966518",
+      "geolocation_lng": "-46.887535752015005",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.187547858887303",
+      "geolocation_lng": "-46.88377113217498",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.191351124617697",
+      "geolocation_lng": "-46.89437022924009",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.948941373834174",
+      "geolocation_lng": "-46.97489654214043",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.00101493220248",
+      "geolocation_lng": "-46.823018640190554",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.13879670967747",
+      "geolocation_lng": "-46.91409217721735",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.199784492353945",
+      "geolocation_lng": "-46.882124025535234",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.17270592093459",
+      "geolocation_lng": "-46.85281741160749",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13287",
+      "geolocation_lat": "-23.043735186169496",
+      "geolocation_lng": "-47.00235092073093",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.12810025972553",
+      "geolocation_lng": "-46.808227336177914",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18231604717531",
+      "geolocation_lng": "-46.91543456509314",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.000706215896653",
+      "geolocation_lng": "-46.82039649509659",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.178043947833032",
+      "geolocation_lng": "-46.86537301442671",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.196647294477458",
+      "geolocation_lng": "-46.888813849702856",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.247785086300535",
+      "geolocation_lng": "-46.85384833028447",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.171566600323228",
+      "geolocation_lng": "-46.855506980033354",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13221",
+      "geolocation_lat": "-23.192597809024758",
+      "geolocation_lng": "-46.82558965314333",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.051180084663713",
+      "geolocation_lng": "-46.84498546840059",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-23.000852933642047",
+      "geolocation_lng": "-47.01093525748504",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.091757956351568",
+      "geolocation_lng": "-46.84677252587064",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.13277604306797",
+      "geolocation_lng": "-46.93267284034093",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.15992071973667",
+      "geolocation_lng": "-46.954048179806094",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.232552386874787",
+      "geolocation_lng": "-46.84680030200545",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.139570147359006",
+      "geolocation_lng": "-47.042127849619696",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.011005634733287",
+      "geolocation_lng": "-46.809919008273546",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.19021836597804",
+      "geolocation_lng": "-46.962994741367766",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.149192203230253",
+      "geolocation_lng": "-47.03316140604205",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.97930244479442",
+      "geolocation_lng": "-46.99907647128601",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.973918522043984",
+      "geolocation_lng": "-46.98521556534355",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.20849876464306",
+      "geolocation_lng": "-46.86516436023444",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.19293904302036",
+      "geolocation_lng": "-46.890243245224696",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.180326404486607",
+      "geolocation_lng": "-46.97752838223987",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.16828356815156",
+      "geolocation_lng": "-46.91229852233257",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.159221971983275",
+      "geolocation_lng": "-46.87120955037795",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.979881457967384",
+      "geolocation_lng": "-47.02459627872866",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.149643218968304",
+      "geolocation_lng": "-47.013546662906215",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.216287054958986",
+      "geolocation_lng": "-46.87903565368757",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.15454015724304",
+      "geolocation_lng": "-47.034670317870464",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.202696131000422",
+      "geolocation_lng": "-46.830744477000856",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.201836576172983",
+      "geolocation_lng": "-46.887214981822375",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.146967070468467",
+      "geolocation_lng": "-46.9176079975715",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.1586635858965",
+      "geolocation_lng": "-47.03874220912923",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-23.00064413543753",
+      "geolocation_lng": "-46.83498299259628",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13286",
+      "geolocation_lat": "-23.050484533451986",
+      "geolocation_lng": "-47.02076714654705",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19020690882197",
+      "geolocation_lng": "-46.856773143997145",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.1907425412027",
+      "geolocation_lng": "-46.96190808702167",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.149994552971794",
+      "geolocation_lng": "-46.946297992498806",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.95581205579752",
+      "geolocation_lng": "-46.97862882878333",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.969520675454728",
+      "geolocation_lng": "-47.01048947631477",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.210514237269077",
+      "geolocation_lng": "-46.847368999841706",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.21713231096692",
+      "geolocation_lng": "-46.80663142593899",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.159188148998442",
+      "geolocation_lng": "-47.036869027851786",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.184613968924854",
+      "geolocation_lng": "-46.86086717222569",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.97040163352777",
+      "geolocation_lng": "-47.0018248423444",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.21168488968315",
+      "geolocation_lng": "-46.84714833095055",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.155674836157992",
+      "geolocation_lng": "-46.85369699592128",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.22441919900167",
+      "geolocation_lng": "-46.88352408713726",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.173153437705473",
+      "geolocation_lng": "-46.965341206070796",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-22.99772182324693",
+      "geolocation_lng": "-46.84600032869083",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.95658113500611",
+      "geolocation_lng": "-47.0120363317421",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.008221869553918",
+      "geolocation_lng": "-46.97991201679264",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.009547270754425",
+      "geolocation_lng": "-46.85105169911709",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.19875051708111",
+      "geolocation_lng": "-46.872305964048756",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.22598014821968",
+      "geolocation_lng": "-46.86116415223038",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.141848721072744",
+      "geolocation_lng": "-46.923582376360514",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.02702097362805",
+      "geolocation_lng": "-46.975977026227696",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.14912036886143",
+      "geolocation_lng": "-47.047385728980274",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.177903332506162",
+      "geolocation_lng": "-46.98711472119002",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.02688975780911",
+      "geolocation_lng": "-46.8525860371526",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.06789261032289",
+      "geolocation_lng": "-46.94571622824385",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.2279788099801",
+      "geolocation_lng": "-46.8434854264657",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-23.000698630727772",
+      "geolocation_lng": "-46.83569685605759",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.138554585437824",
+      "geolocation_lng": "-46.92250525428494",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.206991609765176",
+      "geolocation_lng": "-46.780809739108484",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.97829640290257",
+      "geolocation_lng": "-46.99021862612316",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.963437583520154",
+      "geolocation_lng": "-46.990764362645095",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.174920406571196",
+      "geolocation_lng": "-46.85156042331716",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.96992374840491",
+      "geolocation_lng": "-46.99432725827929",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.874383222825116",
+      "geolocation_lng": "-46.786635783318836",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.16582555205776",
+      "geolocation_lng": "-47.02664211313333",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.192100587281477",
+      "geolocation_lng": "-46.90172395628713",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.065748007726288",
+      "geolocation_lng": "-46.951306006396706",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.201980791516988",
+      "geolocation_lng": "-46.83263685434463",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13231",
+      "geolocation_lat": "-23.20195442514243",
+      "geolocation_lng": "-46.780660711351764",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.222406796775036",
+      "geolocation_lng": "-46.85306575774253",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.206197365865343",
+      "geolocation_lng": "-46.75000926470144",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.17833424340701",
+      "geolocation_lng": "-46.874448340412016",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.94391515831964",
+      "geolocation_lng": "-46.989927885527656",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.95972376318969",
+      "geolocation_lng": "-46.98199086894456",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.21187574493622",
+      "geolocation_lng": "-46.85645302455426",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.21592942278528",
+      "geolocation_lng": "-46.81321708805819",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.154203997706563",
+      "geolocation_lng": "-46.95990733919429",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.211836039099904",
+      "geolocation_lng": "-46.86137570119031",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.14905576602804",
+      "geolocation_lng": "-47.04884673105775",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.003842378202283",
+      "geolocation_lng": "-46.828509120568775",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.17331292368278",
+      "geolocation_lng": "-46.88097815349978",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.179334574239743",
+      "geolocation_lng": "-46.897347751312864",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18189608904184",
+      "geolocation_lng": "-46.921414501096514",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.011023032558846",
+      "geolocation_lng": "-46.81601622306892",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.212940411037167",
+      "geolocation_lng": "-46.838332336368126",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.008533181516523",
+      "geolocation_lng": "-46.97993446488549",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.154311704397355",
+      "geolocation_lng": "-46.85299373855958",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.19055059781307",
+      "geolocation_lng": "-46.89699217208146",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.009851665003847",
+      "geolocation_lng": "-46.8465254759321",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.026277185484005",
+      "geolocation_lng": "-46.85291256743532",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.183326068555584",
+      "geolocation_lng": "-46.95996428362875",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.148895133103117",
+      "geolocation_lng": "-46.87260598490064",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.186620255640698",
+      "geolocation_lng": "-46.84568192451951",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.01787602212495",
+      "geolocation_lng": "-46.82017762087368",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.105418660130745",
+      "geolocation_lng": "-46.72676699499163",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.179331902145513",
+      "geolocation_lng": "-46.92873532672223",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.13894854677744",
+      "geolocation_lng": "-46.950435084199384",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.152331168474777",
+      "geolocation_lng": "-46.96779211460571",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.21497377658829",
+      "geolocation_lng": "-46.86778162865706",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.106188721010763",
+      "geolocation_lng": "-46.720539738908315",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.018126853097456",
+      "geolocation_lng": "-46.99660486390274",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.181348360291747",
+      "geolocation_lng": "-46.98682390270654",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.15244318617861",
+      "geolocation_lng": "-46.973342843793304",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.184613795402857",
+      "geolocation_lng": "-46.959492785059254",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.184837606633664",
+      "geolocation_lng": "-46.885451970886535",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13250",
+      "geolocation_lat": "-23.004787664031603",
+      "geolocation_lng": "-46.837264038344614",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.20714892146108",
+      "geolocation_lng": "-46.869622261440405",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.17135505355194",
+      "geolocation_lng": "-46.866286969473116",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.182904282560894",
+      "geolocation_lng": "-46.89163992893425",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.207202511541183",
+      "geolocation_lng": "-46.85039077990652",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.186411454353905",
+      "geolocation_lng": "-46.86169871775622",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.98932235103418",
+      "geolocation_lng": "-46.979745945643344",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.0215868484621",
+      "geolocation_lng": "-46.98850685429047",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.147889032433213",
+      "geolocation_lng": "-46.9341014837834",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.947693220449313",
+      "geolocation_lng": "-46.98256605508066",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.208967435195312",
+      "geolocation_lng": "-46.888430936840095",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.16724812851283",
+      "geolocation_lng": "-46.90740340051348",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.98204025567298",
+      "geolocation_lng": "-47.016952354137224",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.043330335276124",
+      "geolocation_lng": "-47.01645306994055",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.195505393300138",
+      "geolocation_lng": "-46.85706876908647",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.009176676380633",
+      "geolocation_lng": "-46.98637328864908",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.23440915696769",
+      "geolocation_lng": "-46.84390891776342",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.193751840412016",
+      "geolocation_lng": "-46.91425152746847",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.202344881976533",
+      "geolocation_lng": "-46.86642201740811",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.195908729384318",
+      "geolocation_lng": "-46.88367465528881",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.64367266304559",
+      "geolocation_lng": "-46.761547692876896",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.187966881787606",
+      "geolocation_lng": "-46.88893670731154",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.172556986958263",
+      "geolocation_lng": "-46.88403372355594",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.149868692302974",
+      "geolocation_lng": "-46.96441384618211",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.216241468492157",
+      "geolocation_lng": "-46.88671549209416",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.219655810364358",
+      "geolocation_lng": "-46.83813656762497",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.208882048397484",
+      "geolocation_lng": "-46.797175141495956",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.213331156110105",
+      "geolocation_lng": "-46.80424576081212",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.150829480683342",
+      "geolocation_lng": "-47.016164373276595",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.18877644160062",
+      "geolocation_lng": "-46.8632719216053",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13234",
+      "geolocation_lat": "-23.249256988595235",
+      "geolocation_lng": "-46.70396937593584",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.172403875077848",
+      "geolocation_lng": "-46.90766708898491",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.140673448802417",
+      "geolocation_lng": "-46.916562425092444",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.02898318781963",
+      "geolocation_lng": "-46.85275551330924",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.14469948211082",
+      "geolocation_lng": "-46.99444938481736",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.18614456440555",
+      "geolocation_lng": "-46.89333035922379",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.250980608661756",
+      "geolocation_lng": "-46.852801311702805",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13233",
+      "geolocation_lat": "-23.185896208141127",
+      "geolocation_lng": "-46.784554116623376",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.071031138160283",
+      "geolocation_lng": "-46.94380342155668",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.183741959235732",
+      "geolocation_lng": "-46.854910393347396",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.023460927069433",
+      "geolocation_lng": "-46.99870267207269",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.968398889641453",
+      "geolocation_lng": "-46.99983967211136",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.21217155147448",
+      "geolocation_lng": "-46.870381554965576",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.19444948182237",
+      "geolocation_lng": "-46.888550714236445",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.035950021091825",
+      "geolocation_lng": "-46.980503544405344",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.20944392091283",
+      "geolocation_lng": "-46.856824114345905",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.250655294163753",
+      "geolocation_lng": "-46.85277151819058",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21220552346685",
+      "geolocation_lng": "-46.885017733288045",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.16359183670247",
+      "geolocation_lng": "-47.04405209284585",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.88064943922459",
+      "geolocation_lng": "-46.79190816063709",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.21633806726251",
+      "geolocation_lng": "-46.764302322290895",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.21337851402269",
+      "geolocation_lng": "-46.863218628108804",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.166974476965724",
+      "geolocation_lng": "-47.02684060984643",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13238",
+      "geolocation_lat": "-23.238866231999964",
+      "geolocation_lng": "-46.771559999999965",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.883630065984047",
+      "geolocation_lng": "-46.79307155049936",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.012006063298877",
+      "geolocation_lng": "-46.84569937347261",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.217145900629056",
+      "geolocation_lng": "-46.87463715901106",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.004903622681066",
+      "geolocation_lng": "-46.81430119472863",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.153589136274466",
+      "geolocation_lng": "-47.06205456119798",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19598523807219",
+      "geolocation_lng": "-46.85917055305702",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-22.98410196159338",
+      "geolocation_lng": "-47.0270642901007",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13231",
+      "geolocation_lat": "-23.196418602354886",
+      "geolocation_lng": "-46.77915806085281",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.198727708580964",
+      "geolocation_lng": "-46.886640945063064",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.18001769847243",
+      "geolocation_lng": "-46.847704233915586",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.215321917951826",
+      "geolocation_lng": "-46.798597098322546",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.09092473770773",
+      "geolocation_lng": "-46.71463772586638",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.229215635090263",
+      "geolocation_lng": "-46.848662550512",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13257",
+      "geolocation_lat": "-22.984176071818002",
+      "geolocation_lng": "-46.84725821364897",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.187389383865064",
+      "geolocation_lng": "-46.897487601996666",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.206010540683096",
+      "geolocation_lng": "-46.8696700669108",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.144962988054782",
+      "geolocation_lng": "-46.98890721801603",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.15553969525076",
+      "geolocation_lng": "-47.05822123175025",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.186620162098137",
+      "geolocation_lng": "-46.856348383547946",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.214495505062814",
+      "geolocation_lng": "-46.79401941806841",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.191026873160595",
+      "geolocation_lng": "-46.891152273097184",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.197179811832584",
+      "geolocation_lng": "-46.91571910907804",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.215016933666107",
+      "geolocation_lng": "-46.88002076588383",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.151860292053883",
+      "geolocation_lng": "-46.876198163750225",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21404026144041",
+      "geolocation_lng": "-46.87664230197928",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.047567878440717",
+      "geolocation_lng": "-47.011542281291476",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.1037080845378",
+      "geolocation_lng": "-46.733946917376684",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.258394297503095",
+      "geolocation_lng": "-46.861594298946",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.04786408298231",
+      "geolocation_lng": "-46.979765355675454",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.21049583078264",
+      "geolocation_lng": "-46.78467666078402",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.1762332828207",
+      "geolocation_lng": "-46.91225139843603",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.207577537884475",
+      "geolocation_lng": "-46.87768391395926",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.21408611813664",
+      "geolocation_lng": "-46.83324813828847",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.17431619954992",
+      "geolocation_lng": "-46.904808698309175",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.228205634524397",
+      "geolocation_lng": "-46.842746167367274",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.163489638837312",
+      "geolocation_lng": "-47.059149232158",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.949973536145542",
+      "geolocation_lng": "-46.97843160755826",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.25085445184374",
+      "geolocation_lng": "-46.851923467799665",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.02943420872518",
+      "geolocation_lng": "-46.98643278475392",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-23.002271707082944",
+      "geolocation_lng": "-47.00915514548005",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.19527088121069",
+      "geolocation_lng": "-46.887943856916216",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.179927631138572",
+      "geolocation_lng": "-46.85035654010616",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.953716168360224",
+      "geolocation_lng": "-46.97797375670511",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.164519378085863",
+      "geolocation_lng": "-47.078703480925995",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.163261037429475",
+      "geolocation_lng": "-47.00509006238245",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.17324058950318",
+      "geolocation_lng": "-46.853583213428394",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.176011424144527",
+      "geolocation_lng": "-46.93102523774074",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.983687000000003",
+      "geolocation_lng": "-47.001773250000014",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.0708655",
+      "geolocation_lng": "-46.9749015",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.153127764080256",
+      "geolocation_lng": "-46.85576371886375",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.19450524202203",
+      "geolocation_lng": "-46.884400584799984",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.16995771469779",
+      "geolocation_lng": "-46.88782264891217",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.220134419324225",
+      "geolocation_lng": "-46.812162639109154",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.014020495904376",
+      "geolocation_lng": "-46.858331408570635",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.19748746987714",
+      "geolocation_lng": "-46.89003742327876",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.97123086327926",
+      "geolocation_lng": "-46.99632037511768",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.248182652647063",
+      "geolocation_lng": "-46.86604738025735",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.941507386631066",
+      "geolocation_lng": "-46.97928062237577",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19301414229294",
+      "geolocation_lng": "-46.86447918743174",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.182505664723877",
+      "geolocation_lng": "-46.871082412862734",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.18074326646074",
+      "geolocation_lng": "-46.895320784782605",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.16946432889949",
+      "geolocation_lng": "-46.91135371455358",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.977088594438346",
+      "geolocation_lng": "-47.00401753463142",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.192663784568303",
+      "geolocation_lng": "-46.86289217847904",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.19542770486908",
+      "geolocation_lng": "-46.87313078238092",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.19327998473656",
+      "geolocation_lng": "-46.892103216371225",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.215803375563638",
+      "geolocation_lng": "-46.80104671293691",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.007295781291493",
+      "geolocation_lng": "-46.98173075575625",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.15188326046812",
+      "geolocation_lng": "-46.83560122397276",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.94988288876547",
+      "geolocation_lng": "-46.977095802914654",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.01742241126499",
+      "geolocation_lng": "-46.81943955039809",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.228246299851396",
+      "geolocation_lng": "-46.850717405464756",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21250073965947",
+      "geolocation_lng": "-46.88071174885105",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.96254273666022",
+      "geolocation_lng": "-47.14465333456217",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.179762277829045",
+      "geolocation_lng": "-46.85465415124944",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.207739329159278",
+      "geolocation_lng": "-46.856212349298815",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21697804302036",
+      "geolocation_lng": "-46.87567428420568",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.219135312411904",
+      "geolocation_lng": "-46.831535518374174",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.091704999999994",
+      "geolocation_lng": "-46.700122500000006",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.17316759394658",
+      "geolocation_lng": "-46.90218284733692",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.145934705234083",
+      "geolocation_lng": "-47.00882019634729",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.990825939985346",
+      "geolocation_lng": "-46.9904448805124",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-23.001682696515502",
+      "geolocation_lng": "-46.83469508895592",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.20870236052289",
+      "geolocation_lng": "-46.87654774548447",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.218667004991655",
+      "geolocation_lng": "-46.865787611979975",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.21824682347514",
+      "geolocation_lng": "-46.889255887443085",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.938430992439056",
+      "geolocation_lng": "-46.9954294562544",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.169017431235535",
+      "geolocation_lng": "-46.90294872991051",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.03816120890471",
+      "geolocation_lng": "-46.97345402457933",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.938378144038158",
+      "geolocation_lng": "-47.003993288492474",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.211963366091464",
+      "geolocation_lng": "-46.86951221328417",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.183064052455425",
+      "geolocation_lng": "-46.98890652178432",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.04081027797557",
+      "geolocation_lng": "-46.98560381737833",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.163573572353428",
+      "geolocation_lng": "-47.05677895604571",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.085663696612276",
+      "geolocation_lng": "-46.95394928644912",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.195740851780325",
+      "geolocation_lng": "-46.87607128948581",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.098284217675577",
+      "geolocation_lng": "-46.72615751635275",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.215041639736913",
+      "geolocation_lng": "-46.874901962980886",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.231518698466044",
+      "geolocation_lng": "-46.84112767165987",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.203795073036755",
+      "geolocation_lng": "-46.899473753920915",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.209460131542592",
+      "geolocation_lng": "-46.87212376660498",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.037651021091822",
+      "geolocation_lng": "-46.98386398612152",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.204419145161257",
+      "geolocation_lng": "-46.86727526796127",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.881431968518935",
+      "geolocation_lng": "-46.794947362203665",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.020740105537186",
+      "geolocation_lng": "-46.976793015049566",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.153862207859817",
+      "geolocation_lng": "-47.00983673561674",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.206513363999246",
+      "geolocation_lng": "-47.01506435824833",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.181460595620024",
+      "geolocation_lng": "-46.88609904509784",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.005105140827343",
+      "geolocation_lng": "-46.82561680150304",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-22.994561999999945",
+      "geolocation_lng": "-47.01371299999997",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.156333465722202",
+      "geolocation_lng": "-47.04063809186911",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.009841640903247",
+      "geolocation_lng": "-46.82416815042662",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-22.987296758592002",
+      "geolocation_lng": "-47.031621196672006",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.013791999999995",
+      "geolocation_lng": "-46.97658317485142",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.14024877005485",
+      "geolocation_lng": "-47.04039268606002",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.17093445021321",
+      "geolocation_lng": "-46.9110542161559",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.081299092705834",
+      "geolocation_lng": "-46.87850751373421",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.1881040649743",
+      "geolocation_lng": "-46.81645460388693",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.001010359962162",
+      "geolocation_lng": "-46.829039490998774",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.02729102490263",
+      "geolocation_lng": "-46.98001382757757",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.952626256540718",
+      "geolocation_lng": "-47.00943776719878",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.009228445241",
+      "geolocation_lng": "-46.83508135670567",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.18730329858565",
+      "geolocation_lng": "-46.9651406868544",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.185946483755604",
+      "geolocation_lng": "-46.88898862210752",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.21055812111376",
+      "geolocation_lng": "-46.81369349760226",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.20210840413916",
+      "geolocation_lng": "-46.79195947127424",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.182638820156907",
+      "geolocation_lng": "-46.878321730221025",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.231936870521377",
+      "geolocation_lng": "-46.84792372617131",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.087282084405917",
+      "geolocation_lng": "-46.71011062800862",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.04880499639331",
+      "geolocation_lng": "-47.01010747807147",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.20573843493552",
+      "geolocation_lng": "-46.85291442062435",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.180868753274762",
+      "geolocation_lng": "-46.87441449916327",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.154333013330195",
+      "geolocation_lng": "-47.055901683045725",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.104499639870724",
+      "geolocation_lng": "-46.73117347168931",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.20498078074323",
+      "geolocation_lng": "-46.86560480267176",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.172556033037047",
+      "geolocation_lng": "-46.96816760921003",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13279",
+      "geolocation_lat": "-23.017860718863123",
+      "geolocation_lng": "-47.02180197647729",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13250",
+      "geolocation_lat": "-23.001213086853525",
+      "geolocation_lng": "-46.84561247024653",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.008612233780283",
+      "geolocation_lng": "-46.84668382827344",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.969857849881656",
+      "geolocation_lng": "-47.0010989461955",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.0091257059735",
+      "geolocation_lng": "-46.82416049120776",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18107777909783",
+      "geolocation_lng": "-46.93222993088483",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13230",
+      "geolocation_lat": "-23.21161919195732",
+      "geolocation_lng": "-46.7831312135708",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.13558473013528",
+      "geolocation_lng": "-47.080123053645266",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.207176036643727",
+      "geolocation_lng": "-46.866721018725876",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.15343518235325",
+      "geolocation_lng": "-46.9592529461596",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.941992140217096",
+      "geolocation_lng": "-46.978856034588546",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-23.004590021787106",
+      "geolocation_lng": "-46.83283142385716",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.086415934125647",
+      "geolocation_lng": "-46.95035758439718",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.145291304460773",
+      "geolocation_lng": "-47.00560954273192",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.007753198194894",
+      "geolocation_lng": "-46.98838546324282",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.166681182064778",
+      "geolocation_lng": "-46.8696245621503",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.094787327226047",
+      "geolocation_lng": "-46.977868650152914",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.231002511379046",
+      "geolocation_lng": "-46.801777202350024",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.956896976054633",
+      "geolocation_lng": "-46.97846065256484",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.192659727739535",
+      "geolocation_lng": "-46.863227168474786",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.1935756128167",
+      "geolocation_lng": "-46.875340336516864",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.218952984159635",
+      "geolocation_lng": "-46.8775481755439",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.196442274770618",
+      "geolocation_lng": "-46.88673178948581",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.227997311751633",
+      "geolocation_lng": "-46.85683077577614",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.183352922009348",
+      "geolocation_lng": "-46.913542156529545",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.96060328911198",
+      "geolocation_lng": "-46.97869747874423",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.211841815028848",
+      "geolocation_lng": "-46.764680096380786",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.04192691761533",
+      "geolocation_lng": "-47.016531924655666",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.206356282820703",
+      "geolocation_lng": "-46.85197114542107",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.241106661906585",
+      "geolocation_lng": "-46.88936204592819",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.00620306063667",
+      "geolocation_lng": "-46.81483279655609",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.094382672773957",
+      "geolocation_lng": "-46.97788318220901",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.169589469069084",
+      "geolocation_lng": "-46.9141669256447",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.996337408327474",
+      "geolocation_lng": "-46.99170538750879",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.148569252293814",
+      "geolocation_lng": "-46.91523283432384",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.229384327157636",
+      "geolocation_lng": "-46.802452502616084",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.965390266465263",
+      "geolocation_lng": "-47.0063912584982",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.196129905818815",
+      "geolocation_lng": "-46.821850829015894",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.183850182464205",
+      "geolocation_lng": "-46.89985361786904",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.166835700530875",
+      "geolocation_lng": "-46.91345954177962",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.17431619954992",
+      "geolocation_lng": "-46.904808698309175",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.161307151710762",
+      "geolocation_lng": "-46.84589323720597",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19145842270183",
+      "geolocation_lng": "-46.848909519302815",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.03313693754181",
+      "geolocation_lng": "-46.979720767702126",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.033151362354978",
+      "geolocation_lng": "-46.98328460834878",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.17367842322062",
+      "geolocation_lng": "-46.96884225906697",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.198084779906505",
+      "geolocation_lng": "-46.881481627099205",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08084378129148",
+      "geolocation_lng": "-46.981541755756275",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.170430002481492",
+      "geolocation_lng": "-46.86456576908647",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13251",
+      "geolocation_lat": "-23.001559490255225",
+      "geolocation_lng": "-46.83476400442944",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.160443636966953",
+      "geolocation_lng": "-47.03704439938832",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.206428325004346",
+      "geolocation_lng": "-46.866803050233734",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.0630221916734",
+      "geolocation_lng": "-46.97257827808206",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.087823076605666",
+      "geolocation_lng": "-46.885743937417026",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.15577606492675",
+      "geolocation_lng": "-46.85003884925218",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.20766182881374",
+      "geolocation_lng": "-46.88843940176764",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.028650717179307",
+      "geolocation_lng": "-46.987805064112194",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13257",
+      "geolocation_lat": "-22.983687296935685",
+      "geolocation_lng": "-46.84658687009823",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.949564528567812",
+      "geolocation_lng": "-46.981247116650984",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-22.984070832231957",
+      "geolocation_lng": "-47.02630152592134",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.00454081564292",
+      "geolocation_lng": "-46.813310164870444",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.01325957507646",
+      "geolocation_lng": "-46.97728085789717",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.195164033585307",
+      "geolocation_lng": "-46.899170249119805",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.021820974464777",
+      "geolocation_lng": "-46.985735719256766",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.176721421576655",
+      "geolocation_lng": "-46.89622855482135",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.19449049096897",
+      "geolocation_lng": "-46.87598909437926",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.210455063373903",
+      "geolocation_lng": "-46.75352461127652",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.161103216486943",
+      "geolocation_lng": "-46.958767021937476",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13275",
+      "geolocation_lat": "-22.984093844137",
+      "geolocation_lng": "-46.97977222482101",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.01105938649653",
+      "geolocation_lng": "-46.81213661072525",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.22667868002235",
+      "geolocation_lng": "-46.84887259222919",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.082884375616743",
+      "geolocation_lng": "-46.70497233852336",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.165841341392966",
+      "geolocation_lng": "-46.90081455663901",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.0200918190525",
+      "geolocation_lng": "-46.838829268931676",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.184862007430052",
+      "geolocation_lng": "-46.891608252344234",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.18264774770618",
+      "geolocation_lng": "-46.88564869441404",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13271",
+      "geolocation_lat": "-22.98109714498504",
+      "geolocation_lng": "-46.998475020619644",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.19794804025041",
+      "geolocation_lng": "-46.8558584486411",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.191844765596887",
+      "geolocation_lng": "-46.88728211937887",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.168280468492156",
+      "geolocation_lng": "-46.907089459345556",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13205",
+      "geolocation_lat": "-23.248706353597985",
+      "geolocation_lng": "-46.85038023356793",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.005908119516945",
+      "geolocation_lng": "-46.812406985443715",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13255",
+      "geolocation_lat": "-23.01324062938424",
+      "geolocation_lng": "-46.83951022210279",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.1350805",
+      "geolocation_lng": "-47.07773549999999",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.179593545499586",
+      "geolocation_lng": "-46.978709438494306",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13260",
+      "geolocation_lat": "-22.88185982860082",
+      "geolocation_lng": "-46.79292163038438",
+      "geolocation_city": "morungaba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.18787153334493",
+      "geolocation_lng": "-46.96562173332753",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.207423942969584",
+      "geolocation_lng": "-46.84558129322531",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.97487543612634",
+      "geolocation_lng": "-46.99890593063061",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.16653084318197",
+      "geolocation_lng": "-46.922949827918536",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.00116325590525",
+      "geolocation_lng": "-46.827328616827295",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.162678581242524",
+      "geolocation_lng": "-47.007722431836505",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.018682402664446",
+      "geolocation_lng": "-46.97482438784368",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-23.008882654025065",
+      "geolocation_lng": "-46.815675301760706",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13250",
+      "geolocation_lat": "-22.942881150750285",
+      "geolocation_lng": "-46.70264272612543",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.96523673426796",
+      "geolocation_lng": "-46.99073657604375",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.191909478792606",
+      "geolocation_lng": "-46.9109417529863",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.019648766243506",
+      "geolocation_lng": "-46.968857785958285",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.086715719913247",
+      "geolocation_lng": "-46.96281817885412",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.204600612816705",
+      "geolocation_lng": "-46.86502731098164",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.979915878111242",
+      "geolocation_lng": "-47.0117710861478",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.179588329137648",
+      "geolocation_lng": "-46.97831842744788",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.965519239776157",
+      "geolocation_lng": "-46.918708560643545",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13273",
+      "geolocation_lat": "-22.937195714944167",
+      "geolocation_lng": "-46.979049163269174",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.146980379969925",
+      "geolocation_lng": "-47.006336850943605",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.214352263402322",
+      "geolocation_lng": "-46.86623782638934",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13231",
+      "geolocation_lat": "-23.200896749877945",
+      "geolocation_lng": "-46.77748262136485",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.00060699999999",
+      "geolocation_lng": "-46.82601900000001",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.187930643891843",
+      "geolocation_lng": "-46.88273128325339",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13284",
+      "geolocation_lat": "-23.02121805828381",
+      "geolocation_lng": "-46.98449460990251",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.18743227113514",
+      "geolocation_lng": "-46.96227441242085",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.029216753534566",
+      "geolocation_lng": "-46.984008940042756",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.177125030879456",
+      "geolocation_lng": "-46.91223869664964",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08943706272721",
+      "geolocation_lng": "-46.980373212043396",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.16363362946512",
+      "geolocation_lng": "-46.930899763979234",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.209221789511098",
+      "geolocation_lng": "-46.820089950047866",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.065463412708684",
+      "geolocation_lng": "-46.9522927545918",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13285",
+      "geolocation_lat": "-23.041483271163937",
+      "geolocation_lng": "-47.01609962323271",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.1941865858965",
+      "geolocation_lng": "-46.87487599832655",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.184876217035068",
+      "geolocation_lng": "-46.9209411436607",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13220",
+      "geolocation_lat": "-23.20835068781827",
+      "geolocation_lng": "-46.848509029808284",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.14513343104038",
+      "geolocation_lng": "-46.99553545628714",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.97166073753356",
+      "geolocation_lng": "-46.99949729640372",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.1797144787926",
+      "geolocation_lng": "-46.9151717529863",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13222",
+      "geolocation_lat": "-23.19664048556692",
+      "geolocation_lng": "-46.823269644034475",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.191290219545223",
+      "geolocation_lng": "-46.88538438219164",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.002824473564583",
+      "geolocation_lng": "-46.82360927106554",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.18256521787179",
+      "geolocation_lng": "-46.80820201638863",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.004900031515316",
+      "geolocation_lng": "-46.82490685289315",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.154197852905092",
+      "geolocation_lng": "-46.83808106199548",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13216",
+      "geolocation_lat": "-23.154346593109867",
+      "geolocation_lng": "-46.86923276741303",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.011994378296492",
+      "geolocation_lng": "-46.97902973397194",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.981442659416043",
+      "geolocation_lng": "-47.00383173871192",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.2316532077927",
+      "geolocation_lng": "-47.08003048238517",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13221",
+      "geolocation_lat": "-23.191857509904878",
+      "geolocation_lng": "-46.836327359243164",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.179270117952594",
+      "geolocation_lng": "-46.89079995712386",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13232",
+      "geolocation_lat": "-23.21379933531598",
+      "geolocation_lng": "-46.761712762062274",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.14874101641216",
+      "geolocation_lng": "-46.92966003282433",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.14604176103639",
+      "geolocation_lng": "-47.00805332959196",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.215366100467445",
+      "geolocation_lng": "-46.858697312943555",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13206",
+      "geolocation_lat": "-23.21208",
+      "geolocation_lng": "-46.87315143839796",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13238",
+      "geolocation_lat": "-23.246867113322548",
+      "geolocation_lng": "-46.758160088207475",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.195538366988593",
+      "geolocation_lng": "-46.875082477296374",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13289",
+      "geolocation_lat": "-23.038943333114155",
+      "geolocation_lng": "-46.97622014377732",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.162975163454455",
+      "geolocation_lng": "-47.00799720514716",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.207163098291677",
+      "geolocation_lng": "-46.79748886959976",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.18356691144911",
+      "geolocation_lng": "-46.96436829892087",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.195214282820697",
+      "geolocation_lng": "-46.88619410156396",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13236",
+      "geolocation_lat": "-23.230333876442074",
+      "geolocation_lng": "-46.79007495688821",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13214",
+      "geolocation_lat": "-23.21096358793396",
+      "geolocation_lng": "-46.87593670859433",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.18142409506149",
+      "geolocation_lng": "-46.847367347421276",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.980545914882835",
+      "geolocation_lng": "-46.99488222210809",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13278",
+      "geolocation_lat": "-22.983564039100262",
+      "geolocation_lng": "-47.03027182302766",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13272",
+      "geolocation_lat": "-22.942404018060593",
+      "geolocation_lng": "-47.01239769010003",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13240",
+      "geolocation_lat": "-23.10383874430105",
+      "geolocation_lng": "-46.72661519211553",
+      "geolocation_city": "jarinu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13219",
+      "geolocation_lat": "-23.17736658440617",
+      "geolocation_lng": "-46.844179566570475",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13270",
+      "geolocation_lat": "-22.972218005598762",
+      "geolocation_lng": "-47.001456874927904",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13202",
+      "geolocation_lat": "-23.19906819011487",
+      "geolocation_lng": "-46.8784558344394",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13218",
+      "geolocation_lat": "-23.19043992752061",
+      "geolocation_lng": "-46.86973024678256",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13223",
+      "geolocation_lat": "-23.21109744488537",
+      "geolocation_lng": "-46.81510919766353",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.173651585921068",
+      "geolocation_lng": "-46.93060292292215",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08815173910784",
+      "geolocation_lng": "-46.976975936724514",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13224",
+      "geolocation_lat": "-23.21446988859369",
+      "geolocation_lng": "-46.83475770748916",
+      "geolocation_city": "v\u00e1rzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13210",
+      "geolocation_lat": "-23.23043255988195",
+      "geolocation_lng": "-46.88181773792356",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13213",
+      "geolocation_lat": "-23.153862207859817",
+      "geolocation_lng": "-47.00983673561674",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13287",
+      "geolocation_lat": "-23.043205024439775",
+      "geolocation_lng": "-46.99863866399563",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13215",
+      "geolocation_lat": "-23.17337134609617",
+      "geolocation_lng": "-46.89220032209014",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.09192138718329",
+      "geolocation_lng": "-46.95078029516995",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13276",
+      "geolocation_lat": "-22.980572736640276",
+      "geolocation_lng": "-46.99271598240754",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13225",
+      "geolocation_lat": "-23.222845709460728",
+      "geolocation_lng": "-46.84329705398547",
+      "geolocation_city": "varzea paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.018101035232366",
+      "geolocation_lng": "-46.855197245105195",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13208",
+      "geolocation_lat": "-23.195010008993815",
+      "geolocation_lng": "-46.89388535396934",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13256",
+      "geolocation_lat": "-23.015411097983165",
+      "geolocation_lng": "-46.86066721021043",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13283",
+      "geolocation_lat": "-23.00895460084898",
+      "geolocation_lng": "-46.979345872070255",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13212",
+      "geolocation_lat": "-23.18281696586644",
+      "geolocation_lng": "-46.98906794936223",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13238",
+      "geolocation_lat": "-23.229296932113037",
+      "geolocation_lng": "-46.77176826541028",
+      "geolocation_city": "campo limpo paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13201",
+      "geolocation_lat": "-23.178956773241403",
+      "geolocation_lng": "-46.893395965029725",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13207",
+      "geolocation_lat": "-23.20369940567518",
+      "geolocation_lng": "-46.89133090226743",
+      "geolocation_city": "jundia\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.134330278377295",
+      "geolocation_lng": "-47.079477554821366",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13295",
+      "geolocation_lat": "-23.154406093254085",
+      "geolocation_lng": "-47.05832875506377",
+      "geolocation_city": "itupeva",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13209",
+      "geolocation_lat": "-23.188561157626076",
+      "geolocation_lng": "-46.89331291228583",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13290",
+      "geolocation_lat": "-23.08598009705368",
+      "geolocation_lng": "-46.94202693905024",
+      "geolocation_city": "louveira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13203",
+      "geolocation_lat": "-23.218422999999973",
+      "geolocation_lng": "-46.85814499999998",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13254",
+      "geolocation_lat": "-22.996354492042606",
+      "geolocation_lng": "-46.80141132813986",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13253",
+      "geolocation_lat": "-23.007825743904995",
+      "geolocation_lng": "-46.8335011398697",
+      "geolocation_city": "itatiba",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13277",
+      "geolocation_lat": "-22.984872890396314",
+      "geolocation_lng": "-46.99746078009673",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13274",
+      "geolocation_lat": "-22.968277671616747",
+      "geolocation_lng": "-46.97536378218927",
+      "geolocation_city": "valinhos",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13280",
+      "geolocation_lat": "-23.00777796115336",
+      "geolocation_lng": "-46.99051248826651",
+      "geolocation_city": "vinhedo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13211",
+      "geolocation_lat": "-23.18657422872049",
+      "geolocation_lng": "-46.91905008188579",
+      "geolocation_city": "jundiai",
+      "geolocation_state": "SP"
+    }
+  ]
+}

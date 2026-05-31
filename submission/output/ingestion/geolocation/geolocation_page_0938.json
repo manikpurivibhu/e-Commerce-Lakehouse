@@ -1,0 +1,5530 @@
+{
+  "endpoint": "geolocation",
+  "page": 938,
+  "record_count": 789,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.775485089341803",
+      "geolocation_lng": "-53.19693132041398",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.118633527179266",
+      "geolocation_lng": "-52.628811166491694",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.092906999999997",
+      "geolocation_lng": "-52.639758",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.908713",
+      "geolocation_lng": "-52.699344749999995",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.11253467397951",
+      "geolocation_lng": "-52.62267973782225",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.117742702666288",
+      "geolocation_lng": "-52.62374753991545",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.083245111120906",
+      "geolocation_lng": "-52.60462708263838",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89444702429732",
+      "geolocation_lng": "-53.183190799136256",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.08844159684655",
+      "geolocation_lng": "-52.62349209565314",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.872209379384568",
+      "geolocation_lng": "-52.40969324988031",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.07388028104262",
+      "geolocation_lng": "-52.63959943322694",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.06619509585951",
+      "geolocation_lng": "-52.62822172903292",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07805484022401",
+      "geolocation_lng": "-52.638719938849526",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.109612610879097",
+      "geolocation_lng": "-52.713078668454074",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877829947747966",
+      "geolocation_lng": "-52.41102268130941",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.887369548343443",
+      "geolocation_lng": "-52.40067137441169",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.954037268528786",
+      "geolocation_lng": "-52.53574180249351",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.764800848288225",
+      "geolocation_lng": "-53.17928516286707",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.08850191312476",
+      "geolocation_lng": "-52.61273698778522",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89891",
+      "geolocation_lat": "-26.822088110036592",
+      "geolocation_lng": "-53.27510343647335",
+      "geolocation_city": "iraceminha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.09054930848683",
+      "geolocation_lng": "-52.60092117663249",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.109653787560447",
+      "geolocation_lng": "-52.61579539246704",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.098233457917747",
+      "geolocation_lng": "-52.66710681664671",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.993596736584404",
+      "geolocation_lng": "-53.537867675179506",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.09141651527387",
+      "geolocation_lng": "-52.60065838669702",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98835082611322",
+      "geolocation_lng": "-53.53883135212403",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.992009927961483",
+      "geolocation_lng": "-53.527730610766575",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.073037871693536",
+      "geolocation_lng": "-53.24552045290176",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880032081593008",
+      "geolocation_lng": "-52.40605175453452",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.168171147778835",
+      "geolocation_lng": "-53.7070047153123",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.754524683295877",
+      "geolocation_lng": "-53.1765126608416",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.0986855770032",
+      "geolocation_lng": "-52.67805662377238",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.756263915385357",
+      "geolocation_lng": "-53.169491719100606",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96278892428101",
+      "geolocation_lng": "-52.5424694053518",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.887634180919243",
+      "geolocation_lng": "-52.41436587263452",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.780550608338967",
+      "geolocation_lng": "-53.19093130448808",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.17606072051202",
+      "geolocation_lng": "-53.72049028459834",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.888985341046617",
+      "geolocation_lng": "-52.415846465031855",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.883158315718873",
+      "geolocation_lng": "-52.39729213655162",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.902933703918883",
+      "geolocation_lng": "-52.90526401932635",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.0998312301252",
+      "geolocation_lng": "-53.3995749098866",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08121119489303",
+      "geolocation_lng": "-52.99889320412577",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.095974557121405",
+      "geolocation_lng": "-52.64535903641802",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.39585188441069",
+      "geolocation_lng": "-52.729387501157916",
+      "geolocation_city": "jupi\u00e1",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.088309198366222",
+      "geolocation_lng": "-52.58525039264802",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.847140709241597",
+      "geolocation_lng": "-52.98730474677599",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10081876566819",
+      "geolocation_lng": "-52.680563442374584",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.087621421358737",
+      "geolocation_lng": "-52.6191977767587",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.842792272997094",
+      "geolocation_lng": "-52.98581630182356",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89880",
+      "geolocation_lat": "-27.158000517736607",
+      "geolocation_lng": "-52.879861171353035",
+      "geolocation_city": "caxambu do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.904039137367615",
+      "geolocation_lng": "-52.69877396964854",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96224681016141",
+      "geolocation_lng": "-52.53489597887185",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.099344020062183",
+      "geolocation_lng": "-52.60461880029263",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880234226104097",
+      "geolocation_lng": "-52.3854896689191",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.776340543999154",
+      "geolocation_lng": "-53.19106061694495",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0745605",
+      "geolocation_lng": "-52.611165",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.761118471593495",
+      "geolocation_lng": "-53.16761003487692",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.081551856122104",
+      "geolocation_lng": "-52.63476137035071",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89813",
+      "geolocation_lat": "-27.130930737543984",
+      "geolocation_lng": "-52.59713680530344",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12081646711654",
+      "geolocation_lng": "-52.6118909675798",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.63805388515036",
+      "geolocation_lng": "-52.45291922539678",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.9720666986711",
+      "geolocation_lng": "-53.63421918666943",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.081598524284527",
+      "geolocation_lng": "-53.00728931334159",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.101803314980177",
+      "geolocation_lng": "-52.64420168064544",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.926176234790052",
+      "geolocation_lng": "-53.005332201298216",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.902024994288748",
+      "geolocation_lng": "-52.70337598286625",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87543835726101",
+      "geolocation_lng": "-52.40678797582543",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.094951036599902",
+      "geolocation_lng": "-52.646502634671926",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88277114175369",
+      "geolocation_lng": "-52.40981323840348",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.104692677160802",
+      "geolocation_lng": "-52.605437800504355",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89813",
+      "geolocation_lat": "-27.131346374412782",
+      "geolocation_lng": "-52.59650721213524",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.037596691733807",
+      "geolocation_lng": "-52.63419027056052",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.09995934865392",
+      "geolocation_lng": "-53.58756826460351",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.076630835057355",
+      "geolocation_lng": "-53.00532550245381",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.121235050311682",
+      "geolocation_lng": "-52.613262519391604",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.07113220049092",
+      "geolocation_lng": "-53.16361544894161",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87316445775437",
+      "geolocation_lng": "-52.40705273985851",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.171035978020296",
+      "geolocation_lng": "-53.71246021807074",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89215041228561",
+      "geolocation_lng": "-53.164397779658685",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76595460887614",
+      "geolocation_lng": "-53.17165251919313",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89886",
+      "geolocation_lat": "-26.97236132005618",
+      "geolocation_lng": "-53.09458459566671",
+      "geolocation_city": "cunhatai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.069889508799772",
+      "geolocation_lng": "-53.323143833597854",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.846868706965235",
+      "geolocation_lng": "-52.987300995020455",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.846522061424615",
+      "geolocation_lng": "-52.980387884033036",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.166143016954344",
+      "geolocation_lng": "-53.71544796652636",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.91131580960313",
+      "geolocation_lng": "-52.70336212807039",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.894816728595355",
+      "geolocation_lng": "-52.90890352098594",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.926327146486898",
+      "geolocation_lng": "-52.990178912707684",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.06851646013774",
+      "geolocation_lng": "-52.61638813968379",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.985554315914552",
+      "geolocation_lng": "-53.5332632289083",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.081213803343932",
+      "geolocation_lng": "-53.00056023934648",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.095608352930714",
+      "geolocation_lng": "-52.5937968841418",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.983876649780527",
+      "geolocation_lng": "-53.53484580932436",
+      "geolocation_city": "ipor\u00e3 do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89854",
+      "geolocation_lat": "-26.632696866604594",
+      "geolocation_lng": "-52.67394705720618",
+      "geolocation_city": "santiago do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77446436216698",
+      "geolocation_lng": "-53.185724152790414",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.856295892978537",
+      "geolocation_lng": "-52.99452859744322",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.13234076810846",
+      "geolocation_lng": "-52.78622524121357",
+      "geolocation_city": "guatamb\u00fa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0640215",
+      "geolocation_lng": "-52.603719749999996",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.104298364878407",
+      "geolocation_lng": "-52.61955063602778",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.17489778899705",
+      "geolocation_lng": "-53.71338608153791",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89879",
+      "geolocation_lat": "-26.692013995298996",
+      "geolocation_lng": "-53.25241068928439",
+      "geolocation_city": "sao miguel da boa vista",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98858967112016",
+      "geolocation_lng": "-53.533342193880436",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.102392244137004",
+      "geolocation_lng": "-52.64155185100067",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.175339111913562",
+      "geolocation_lng": "-53.716475078897204",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12054995251672",
+      "geolocation_lng": "-52.62031641092154",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.12131125299389",
+      "geolocation_lng": "-52.627195474489255",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880193319939277",
+      "geolocation_lng": "-52.38605069712045",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08252110753213",
+      "geolocation_lng": "-52.624178939531284",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.091818",
+      "geolocation_lng": "-52.61680349999999",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96557739125878",
+      "geolocation_lng": "-52.54303661922079",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.852493137558355",
+      "geolocation_lng": "-52.98375992665126",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.13273114460052",
+      "geolocation_lng": "-52.776902357268774",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89848",
+      "geolocation_lat": "-26.722017430837372",
+      "geolocation_lng": "-52.85810444069019",
+      "geolocation_city": "jardinopolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.087491481265797",
+      "geolocation_lng": "-52.61622724401761",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.07925947667201",
+      "geolocation_lng": "-53.005273551642",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07047407961487",
+      "geolocation_lng": "-52.64295213582668",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89848",
+      "geolocation_lat": "-26.71986286778096",
+      "geolocation_lng": "-52.85939109000185",
+      "geolocation_city": "jardinopolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.9520715163392",
+      "geolocation_lng": "-52.529777099692694",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.07263743011573",
+      "geolocation_lng": "-52.63307124700391",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.971638887831055",
+      "geolocation_lng": "-53.6343179122479",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89871",
+      "geolocation_lat": "-26.728419646931464",
+      "geolocation_lng": "-53.04579208293401",
+      "geolocation_city": "serra alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.130320172683827",
+      "geolocation_lng": "-52.619118326830844",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.102047615396042",
+      "geolocation_lng": "-53.4009683929604",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.100587030327258",
+      "geolocation_lng": "-52.60135675779954",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.743944866798685",
+      "geolocation_lng": "-52.968038269196306",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.86699752169645",
+      "geolocation_lng": "-52.409679264651636",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.09919682891466",
+      "geolocation_lng": "-53.3987490329997",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85185984521626",
+      "geolocation_lng": "-52.985868620517074",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89285989561228",
+      "geolocation_lng": "-53.172611222639176",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.985125013354267",
+      "geolocation_lng": "-53.53331731666271",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.103336679047246",
+      "geolocation_lng": "-52.61647673475986",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.867536053162038",
+      "geolocation_lng": "-52.394803825932115",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89880",
+      "geolocation_lat": "-27.140492999999946",
+      "geolocation_lng": "-52.91398249999996",
+      "geolocation_city": "caxambu do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.096753515153317",
+      "geolocation_lng": "-52.62862679611152",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.074015772679633",
+      "geolocation_lng": "-53.16379890004442",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.111627938318726",
+      "geolocation_lng": "-52.59570337784893",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.766802931063996",
+      "geolocation_lng": "-53.16548400095992",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.069549584539775",
+      "geolocation_lng": "-53.157796756393836",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.082276900830163",
+      "geolocation_lng": "-52.63205386916849",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85254411006967",
+      "geolocation_lng": "-52.99147540975314",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76724140854743",
+      "geolocation_lng": "-53.17664618921",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.092393056861912",
+      "geolocation_lng": "-52.648082108925074",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85120553030093",
+      "geolocation_lng": "-52.994204908027186",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0650870131801",
+      "geolocation_lng": "-52.603649810309754",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.07600053125732",
+      "geolocation_lng": "-52.62012900065942",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.10617717380845",
+      "geolocation_lng": "-52.625533660410895",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.095110384794296",
+      "geolocation_lng": "-52.591253709507725",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98793822239547",
+      "geolocation_lng": "-53.53340356959603",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.400863500762604",
+      "geolocation_lng": "-52.7229131058652",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87820066830552",
+      "geolocation_lng": "-52.39257371042831",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.124290954337333",
+      "geolocation_lng": "-52.616415998715375",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.116067371938183",
+      "geolocation_lng": "-52.62852572807476",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89883",
+      "geolocation_lat": "-27.07577987246501",
+      "geolocation_lng": "-52.98517312738908",
+      "geolocation_city": "aguas de chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.070026303337297",
+      "geolocation_lng": "-52.62359741634356",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.970034592796228",
+      "geolocation_lng": "-53.63764871817513",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.100394727166574",
+      "geolocation_lng": "-52.670482118492565",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.099044006681886",
+      "geolocation_lng": "-52.64015901472713",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880611889814457",
+      "geolocation_lng": "-52.415844377482095",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.63298655158583",
+      "geolocation_lng": "-52.45470486626131",
+      "geolocation_city": "ipua\u00e7u",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.865841165208288",
+      "geolocation_lng": "-52.41183569528102",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.981485336179983",
+      "geolocation_lng": "-53.53443956431221",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89828",
+      "geolocation_lat": "-26.855217475352216",
+      "geolocation_lng": "-52.57203763015068",
+      "geolocation_city": "lajeado grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.089056933182043",
+      "geolocation_lng": "-52.5941145895973",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77208073480325",
+      "geolocation_lng": "-53.189432128683364",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.108163059129676",
+      "geolocation_lng": "-52.62969864847475",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89880",
+      "geolocation_lat": "-27.159018673344406",
+      "geolocation_lng": "-52.88213985996868",
+      "geolocation_city": "caxambu do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.56790792084693",
+      "geolocation_lng": "-52.3307624869244",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07625591306647",
+      "geolocation_lng": "-52.6385150805805",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.395300876806594",
+      "geolocation_lng": "-52.733875108966004",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.569081520148234",
+      "geolocation_lng": "-52.33114327358117",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.100390504397318",
+      "geolocation_lng": "-52.67053158521814",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89878",
+      "geolocation_lat": "-26.778000177448025",
+      "geolocation_lng": "-53.350785621913396",
+      "geolocation_city": "flor do sertao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10242959098399",
+      "geolocation_lng": "-52.60911234139596",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09496392082854",
+      "geolocation_lng": "-52.6704521725321",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.767551042086748",
+      "geolocation_lng": "-53.18727748895805",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76963360186145",
+      "geolocation_lng": "-53.17750768231343",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.098184992325724",
+      "geolocation_lng": "-52.59154785623081",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87709027935286",
+      "geolocation_lng": "-52.40794984862557",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89818",
+      "geolocation_lat": "-26.932595904223348",
+      "geolocation_lng": "-52.837786116893405",
+      "geolocation_city": "nova itaberaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.92031341929771",
+      "geolocation_lng": "-53.006672491959286",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87541692900285",
+      "geolocation_lng": "-52.412538044593354",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77123434958724",
+      "geolocation_lng": "-53.19472437557904",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76899136508345",
+      "geolocation_lng": "-53.18707989490842",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.846209999999928",
+      "geolocation_lng": "-52.98790999999994",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89406431585304",
+      "geolocation_lng": "-53.18206165283763",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.741714709152482",
+      "geolocation_lng": "-52.96821464948016",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960230158279533",
+      "geolocation_lng": "-52.538055897613496",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960648876425136",
+      "geolocation_lng": "-52.5338283197311",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.069016784257933",
+      "geolocation_lng": "-52.62436285051012",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.92810448309948",
+      "geolocation_lng": "-52.99865848240604",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.91585564944274",
+      "geolocation_lng": "-52.702574638296625",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.728473095705898",
+      "geolocation_lng": "-52.71595916943863",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.564334609766167",
+      "geolocation_lng": "-52.53199125103063",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.134305698148065",
+      "geolocation_lng": "-52.789722811419516",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08041156616553",
+      "geolocation_lng": "-52.63872166629482",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.07403259973092",
+      "geolocation_lng": "-52.639587163509134",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.560716004813912",
+      "geolocation_lng": "-52.542074392574136",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.10042028892762",
+      "geolocation_lng": "-52.625246877950296",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.095797718018858",
+      "geolocation_lng": "-52.63644733549709",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87936570393569",
+      "geolocation_lng": "-52.393418257693796",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.168364486445086",
+      "geolocation_lng": "-53.71284149165745",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.563342896706022",
+      "geolocation_lng": "-52.5296641197821",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10803053636831",
+      "geolocation_lng": "-52.67306829700543",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.723895687734434",
+      "geolocation_lng": "-52.72587427758503",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87268296311966",
+      "geolocation_lng": "-52.414117851782606",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.132228273286035",
+      "geolocation_lng": "-52.61641272119576",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.961938217101153",
+      "geolocation_lng": "-52.54338496557686",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.962522519057984",
+      "geolocation_lng": "-52.532338982745195",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.075475422989093",
+      "geolocation_lng": "-53.256633778799795",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.063924983648167",
+      "geolocation_lng": "-52.627609314246705",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.84638662351843",
+      "geolocation_lng": "-52.98333298383681",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.107988170313345",
+      "geolocation_lng": "-52.618522430674666",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.872231846116627",
+      "geolocation_lng": "-52.3978113077675",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.107145225659153",
+      "geolocation_lng": "-52.598165972996895",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88660484116341",
+      "geolocation_lng": "-52.39987680193782",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.168164813569497",
+      "geolocation_lng": "-53.705110823611",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89886",
+      "geolocation_lat": "-26.97291481491147",
+      "geolocation_lng": "-53.09298838545535",
+      "geolocation_city": "cunhatai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873566274969292",
+      "geolocation_lng": "-52.408664745776974",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0745968156674",
+      "geolocation_lng": "-52.60789882993191",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88183931874552",
+      "geolocation_lng": "-52.40214136367509",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89879",
+      "geolocation_lat": "-26.692476099165226",
+      "geolocation_lng": "-53.254677644573945",
+      "geolocation_city": "sao miguel da boa vista",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76304945520739",
+      "geolocation_lng": "-53.16809185370668",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0777278933299",
+      "geolocation_lng": "-52.615414860820394",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.073949562330554",
+      "geolocation_lng": "-52.63465300329704",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.096340055460455",
+      "geolocation_lng": "-53.595513549503096",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89886",
+      "geolocation_lat": "-26.97355682669413",
+      "geolocation_lng": "-53.090214238336856",
+      "geolocation_city": "cunhatai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.109753211005774",
+      "geolocation_lng": "-52.67376937172278",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.1038166487146",
+      "geolocation_lng": "-52.59715315181084",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.9260705021204",
+      "geolocation_lng": "-53.00545053587199",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7286991677439",
+      "geolocation_lng": "-53.51449582910278",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.393592703186116",
+      "geolocation_lng": "-53.08265733215715",
+      "geolocation_city": "campo er\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731014866277402",
+      "geolocation_lng": "-53.51752509706296",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.732199862411164",
+      "geolocation_lng": "-53.508997951711535",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73925232629061",
+      "geolocation_lng": "-53.514457673346854",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60628204952914",
+      "geolocation_lng": "-53.511029111400426",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.352589411593335",
+      "geolocation_lng": "-52.853064673610675",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73100830642222",
+      "geolocation_lng": "-53.51878945404051",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.357104964247853",
+      "geolocation_lng": "-52.84773683705285",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.453916287246614",
+      "geolocation_lng": "-53.492779890455324",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.735629183718274",
+      "geolocation_lng": "-53.5194852265616",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356686348606328",
+      "geolocation_lng": "-52.85477565779896",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60156756744726",
+      "geolocation_lng": "-53.519986957509616",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73151861532055",
+      "geolocation_lng": "-53.51985316120391",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.442474763413305",
+      "geolocation_lng": "-53.600506737305864",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.732511695933766",
+      "geolocation_lng": "-53.521863703760275",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89998",
+      "geolocation_lat": "-26.45973446031485",
+      "geolocation_lng": "-52.822611539879134",
+      "geolocation_city": "novo horizonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729966042184277",
+      "geolocation_lng": "-53.53231224704644",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.532201134029513",
+      "geolocation_lng": "-53.329103721528284",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.457278459012272",
+      "geolocation_lng": "-53.48986787310035",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.3851374020685",
+      "geolocation_lng": "-53.52418228807481",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72634690794888",
+      "geolocation_lng": "-53.5089819067087",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.724473005778844",
+      "geolocation_lng": "-53.52677229043715",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74416270008569",
+      "geolocation_lng": "-53.520707571545124",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89983",
+      "geolocation_lat": "-26.601977999999946",
+      "geolocation_lng": "-53.16834049999996",
+      "geolocation_city": "santa terezinha do progresso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.732778397266777",
+      "geolocation_lng": "-53.519869602092804",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727916911082897",
+      "geolocation_lng": "-53.51693253060835",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.39297899788055",
+      "geolocation_lng": "-53.527323332259755",
+      "geolocation_city": "guaruj\u00e1 do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35931218177632",
+      "geolocation_lng": "-52.83858624008879",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.733080003158058",
+      "geolocation_lng": "-53.51608310844233",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.743987340625054",
+      "geolocation_lng": "-53.51861528318614",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.459159177963816",
+      "geolocation_lng": "-53.504100718548806",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.535497320444097",
+      "geolocation_lng": "-53.33022820372822",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.820158148046534",
+      "geolocation_lng": "-53.499606474525955",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35146609714923",
+      "geolocation_lng": "-52.841417876507485",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729672048223566",
+      "geolocation_lng": "-53.51311673911837",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.678221976531376",
+      "geolocation_lng": "-53.31887271845228",
+      "geolocation_city": "romel\u00e2ndia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.620207420819792",
+      "geolocation_lng": "-53.67422321303323",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734736705378655",
+      "geolocation_lng": "-53.50204263770055",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.742417610211735",
+      "geolocation_lng": "-53.5255402147927",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45538361153788",
+      "geolocation_lng": "-53.49750387995003",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.258916491557166",
+      "geolocation_lng": "-53.63546699214392",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.753046422354593",
+      "geolocation_lng": "-53.522298639779976",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7378634793376",
+      "geolocation_lng": "-53.52320090424592",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7385228706061",
+      "geolocation_lng": "-53.51847018876985",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45406158992694",
+      "geolocation_lng": "-53.495913377019406",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.451837889913072",
+      "geolocation_lng": "-53.49367464240736",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.267233000158285",
+      "geolocation_lng": "-53.63156463169303",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.387007312136006",
+      "geolocation_lng": "-53.524630196524924",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.399630726177463",
+      "geolocation_lng": "-53.086045900753696",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.597826325994806",
+      "geolocation_lng": "-53.524273175400396",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.259058758887175",
+      "geolocation_lng": "-53.63020454740615",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.38363355906312",
+      "geolocation_lng": "-53.53115812807883",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727599999999946",
+      "geolocation_lng": "-53.484568999999965",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.249989752973484",
+      "geolocation_lng": "-53.64178854956046",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.260260737094477",
+      "geolocation_lng": "-53.6371867272757",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.823318669439242",
+      "geolocation_lng": "-53.503615969359004",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35935525532561",
+      "geolocation_lng": "-52.85780923123731",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729975858743533",
+      "geolocation_lng": "-53.50782788034239",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.619953744679734",
+      "geolocation_lng": "-53.67538529862837",
+      "geolocation_city": "para\u00edso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.754059573810384",
+      "geolocation_lng": "-53.50061678683705",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.619706792311792",
+      "geolocation_lng": "-53.67445186547679",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89982",
+      "geolocation_lat": "-26.47411054201157",
+      "geolocation_lng": "-52.96523078139008",
+      "geolocation_city": "sao bernardino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.819439026496365",
+      "geolocation_lng": "-53.499935610750164",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35740935527143",
+      "geolocation_lng": "-52.85015680515327",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.34880918740813",
+      "geolocation_lng": "-53.2769772410583",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.736280907691796",
+      "geolocation_lng": "-53.52864093775339",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72951016752848",
+      "geolocation_lng": "-53.512474784780004",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.719463601155052",
+      "geolocation_lng": "-53.52248473820899",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.620346238504414",
+      "geolocation_lng": "-53.67509457746658",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39614943507175",
+      "geolocation_lng": "-53.08146050165012",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36310514181438",
+      "geolocation_lng": "-52.84761624730215",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726330464825885",
+      "geolocation_lng": "-53.53216749908707",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726843508111347",
+      "geolocation_lng": "-53.51719771747679",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.740802980721035",
+      "geolocation_lng": "-53.51961399527658",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734180452680466",
+      "geolocation_lng": "-53.53299",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.34884500178163",
+      "geolocation_lng": "-53.282919909249394",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.352165961134574",
+      "geolocation_lng": "-52.857715097957296",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.362829096024054",
+      "geolocation_lng": "-52.857428423105866",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25536598518617",
+      "geolocation_lng": "-53.6407424576346",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.538245795799256",
+      "geolocation_lng": "-53.331838146111025",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7367621156657",
+      "geolocation_lng": "-53.5195057728289",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.448542527493153",
+      "geolocation_lng": "-53.506205976260496",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72920384528453",
+      "geolocation_lng": "-53.51970711563256",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.677579742158837",
+      "geolocation_lng": "-53.318653920573944",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728850974278195",
+      "geolocation_lng": "-53.51770681652582",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.358101548992977",
+      "geolocation_lng": "-52.850435022909494",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.451239178043878",
+      "geolocation_lng": "-53.50437612865816",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.351889946131255",
+      "geolocation_lng": "-52.84109303770812",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734117800275655",
+      "geolocation_lng": "-53.51136209909118",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72655016587417",
+      "geolocation_lng": "-53.53335626089628",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.446960816258724",
+      "geolocation_lng": "-53.50299504107208",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.455603459217627",
+      "geolocation_lng": "-53.499748703229095",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.347858630950505",
+      "geolocation_lng": "-53.27200915087758",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.618401707227708",
+      "geolocation_lng": "-53.67844593486431",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.38638088443971",
+      "geolocation_lng": "-53.52623999465541",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726568810122096",
+      "geolocation_lng": "-53.53167258144211",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.250547832461933",
+      "geolocation_lng": "-53.638373336362896",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.741839565657376",
+      "geolocation_lng": "-53.51244494343374",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73407477174454",
+      "geolocation_lng": "-53.521020035056665",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35057095974959",
+      "geolocation_lng": "-52.85258314224707",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.372761364565935",
+      "geolocation_lng": "-52.84890381601281",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.360087709417677",
+      "geolocation_lng": "-52.85245489912852",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45785663285304",
+      "geolocation_lng": "-53.49577396088485",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45246763062952",
+      "geolocation_lng": "-53.49159612801075",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.717816715812088",
+      "geolocation_lng": "-53.523912842214784",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39043765880933",
+      "geolocation_lng": "-53.07850605974925",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.365122321820433",
+      "geolocation_lng": "-52.84921610244104",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356737949218015",
+      "geolocation_lng": "-52.83885908076061",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73098123286992",
+      "geolocation_lng": "-53.51879227910683",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.360666087599018",
+      "geolocation_lng": "-52.84859753744874",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72905102322501",
+      "geolocation_lng": "-53.51747112611932",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74690242360593",
+      "geolocation_lng": "-53.514530044392366",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35361620650349",
+      "geolocation_lng": "-52.84162628547509",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.737279638351925",
+      "geolocation_lng": "-53.51194504010617",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.445427299619222",
+      "geolocation_lng": "-53.512500396471225",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.394132395821185",
+      "geolocation_lng": "-53.08774179140033",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35809943242536",
+      "geolocation_lng": "-52.84871759951516",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.453961068969914",
+      "geolocation_lng": "-53.49822428402456",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71006607940087",
+      "geolocation_lng": "-53.51400025521708",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.730096570705584",
+      "geolocation_lng": "-53.50727154306626",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72912373575331",
+      "geolocation_lng": "-53.51756629978782",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.439649632370344",
+      "geolocation_lng": "-53.60384782773226",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.59553902782456",
+      "geolocation_lng": "-53.51396992537944",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53287704144568",
+      "geolocation_lng": "-53.341890874104635",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89982",
+      "geolocation_lat": "-26.46944164458142",
+      "geolocation_lng": "-52.9672728196085",
+      "geolocation_city": "sao bernardino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728274161363643",
+      "geolocation_lng": "-53.517773555210155",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.443397071377863",
+      "geolocation_lng": "-53.60214047170654",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.354377196203043",
+      "geolocation_lng": "-52.852513283945875",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.539007153014314",
+      "geolocation_lng": "-53.33040155002606",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.477651999999946",
+      "geolocation_lng": "-52.879480999999956",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.458618763590298",
+      "geolocation_lng": "-53.49806562694248",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.748449031925357",
+      "geolocation_lng": "-53.52177697301194",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.394894163533117",
+      "geolocation_lng": "-53.07606290880234",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.750594084090967",
+      "geolocation_lng": "-53.520705388851304",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73776979065195",
+      "geolocation_lng": "-53.52076704398308",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.347833355696103",
+      "geolocation_lng": "-52.84793694870867",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.349797567574637",
+      "geolocation_lng": "-52.850919374949605",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.394383827292213",
+      "geolocation_lng": "-53.53246785203482",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74434139489835",
+      "geolocation_lng": "-53.51880134234752",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.371281946156227",
+      "geolocation_lng": "-52.84911256543364",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60435799107202",
+      "geolocation_lng": "-53.51845764702077",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53321477860024",
+      "geolocation_lng": "-53.32869727164005",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72701682119587",
+      "geolocation_lng": "-53.52143650992388",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.735615261967737",
+      "geolocation_lng": "-53.51831947824641",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.449604672387057",
+      "geolocation_lng": "-53.49851898525382",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.828694131072734",
+      "geolocation_lng": "-53.50263980777091",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.537058171746327",
+      "geolocation_lng": "-53.33109223594004",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.67655952558353",
+      "geolocation_lng": "-53.31845823149302",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.745999407796422",
+      "geolocation_lng": "-53.51042097564958",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89915",
+      "geolocation_lat": "-26.918984999999946",
+      "geolocation_lng": "-53.614915999999965",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73702972540926",
+      "geolocation_lng": "-53.502229166476745",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72947005366452",
+      "geolocation_lng": "-53.523536501973105",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89909",
+      "geolocation_lat": "-26.6549131998767",
+      "geolocation_lng": "-53.43887790780584",
+      "geolocation_city": "barra bonita",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.459239493186573",
+      "geolocation_lng": "-53.49841880075311",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.389485",
+      "geolocation_lng": "-53.078287456368955",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45572250474293",
+      "geolocation_lng": "-53.50211187655846",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.451554283372857",
+      "geolocation_lng": "-53.49804988772108",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.355928936249214",
+      "geolocation_lng": "-52.851478694633826",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.448459517052584",
+      "geolocation_lng": "-53.501280411924256",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356147378153842",
+      "geolocation_lng": "-52.85163932439331",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89982",
+      "geolocation_lat": "-26.47239319784835",
+      "geolocation_lng": "-52.96319973127304",
+      "geolocation_city": "s\u00e3o bernardino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.598264771515325",
+      "geolocation_lng": "-53.524183102103976",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.739379216636483",
+      "geolocation_lng": "-53.51595484778911",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89925",
+      "geolocation_lat": "-26.843126626273513",
+      "geolocation_lng": "-53.58007892116759",
+      "geolocation_city": "belmonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.82228786512957",
+      "geolocation_lng": "-53.501009158748204",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74132243485093",
+      "geolocation_lng": "-53.513334960402766",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.3558981740147",
+      "geolocation_lng": "-52.85691723576095",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74807747400781",
+      "geolocation_lng": "-53.52068888300601",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.403366979985147",
+      "geolocation_lng": "-53.08801708784685",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72030978242587",
+      "geolocation_lng": "-53.521466943529134",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.736668612816707",
+      "geolocation_lng": "-53.52166504010617",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.342460000000003",
+      "geolocation_lng": "-53.27789625",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727864825966225",
+      "geolocation_lng": "-53.51792043332088",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.263567548196672",
+      "geolocation_lng": "-53.62996411955681",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.353928591195743",
+      "geolocation_lng": "-52.851136264718185",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.742858740361637",
+      "geolocation_lng": "-53.501111472548004",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.824117383179534",
+      "geolocation_lng": "-53.501335041808574",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.368113807087866",
+      "geolocation_lng": "-52.845097513658054",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39492561350507",
+      "geolocation_lng": "-53.079418481347496",
+      "geolocation_city": "campo er\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.730191848209966",
+      "geolocation_lng": "-53.51735516726173",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.75069857150826",
+      "geolocation_lng": "-53.4985983190039",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.722397061251097",
+      "geolocation_lng": "-53.53524097169569",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89915",
+      "geolocation_lat": "-26.94010028291069",
+      "geolocation_lng": "-53.622385276666336",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.596393255597913",
+      "geolocation_lng": "-53.533897516784016",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.597215490832173",
+      "geolocation_lng": "-53.530194059216385",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.750316936928943",
+      "geolocation_lng": "-53.52046194978144",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.392638341781883",
+      "geolocation_lng": "-53.08206101993064",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728770489315345",
+      "geolocation_lng": "-53.530821",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.359071723259728",
+      "geolocation_lng": "-52.83975372325974",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.452706961289795",
+      "geolocation_lng": "-53.50073675685349",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.722523871837087",
+      "geolocation_lng": "-53.52076524931789",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45467344084299",
+      "geolocation_lng": "-53.501175271806034",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45090788314336",
+      "geolocation_lng": "-53.497678736528975",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.352522501269405",
+      "geolocation_lng": "-52.84488015485612",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36098700750182",
+      "geolocation_lng": "-52.86216916457964",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25258459672629",
+      "geolocation_lng": "-53.64322881063954",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73245837769766",
+      "geolocation_lng": "-53.50828853332067",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.743908994801583",
+      "geolocation_lng": "-53.504322924438426",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726585314278477",
+      "geolocation_lng": "-53.51555868191944",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.386307581528722",
+      "geolocation_lng": "-53.52500983843466",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.730831187125496",
+      "geolocation_lng": "-53.510856623052796",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454364809493214",
+      "geolocation_lng": "-53.50507806261002",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.742417610211735",
+      "geolocation_lng": "-53.5255402147927",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25088597505746",
+      "geolocation_lng": "-53.63879056337447",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89905",
+      "geolocation_lat": "-26.764143574705038",
+      "geolocation_lng": "-53.64088438043024",
+      "geolocation_city": "bandeirante",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.8254365292848",
+      "geolocation_lng": "-53.5036229040565",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39659897451817",
+      "geolocation_lng": "-53.08332839835836",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72727617174673",
+      "geolocation_lng": "-53.539892690728294",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.739605849847074",
+      "geolocation_lng": "-53.51921210505508",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73000613254437",
+      "geolocation_lng": "-53.51460688672712",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73227221258605",
+      "geolocation_lng": "-53.518667424888754",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71540833175233",
+      "geolocation_lng": "-53.51766347934367",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.353315509290834",
+      "geolocation_lng": "-52.858629451555274",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.5405973128398",
+      "geolocation_lng": "-53.33325377624673",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727180554844125",
+      "geolocation_lng": "-53.525323387634",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.82155769360345",
+      "geolocation_lng": "-53.505632370286584",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74225310727554",
+      "geolocation_lng": "-53.54347752890411",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73397860689551",
+      "geolocation_lng": "-53.51641619655224",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.260784854963735",
+      "geolocation_lng": "-53.63354479063828",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39967155500523",
+      "geolocation_lng": "-53.087543094404666",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.737155515425528",
+      "geolocation_lng": "-53.50292621056687",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728099939123197",
+      "geolocation_lng": "-53.53635760011843",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.358517320560942",
+      "geolocation_lng": "-52.838814954902155",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.456309832700466",
+      "geolocation_lng": "-53.505972114347415",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.732068962759516",
+      "geolocation_lng": "-53.51480896275951",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.351873723068152",
+      "geolocation_lng": "-52.84778351746723",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.3556472652151",
+      "geolocation_lng": "-52.85505242659954",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.445427299619222",
+      "geolocation_lng": "-53.512500396471225",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73281252402477",
+      "geolocation_lng": "-53.52183243894158",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.261538867340317",
+      "geolocation_lng": "-53.64103740178742",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.724591980087244",
+      "geolocation_lng": "-53.517989226892524",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.746995270575283",
+      "geolocation_lng": "-53.51853699012403",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73961000537415",
+      "geolocation_lng": "-53.51719256649922",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.395082146058574",
+      "geolocation_lng": "-53.08673823191713",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.725297189812984",
+      "geolocation_lng": "-53.53616614862498",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73233462120541",
+      "geolocation_lng": "-53.50869696832469",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.534723395736638",
+      "geolocation_lng": "-53.32959929178973",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728850974278195",
+      "geolocation_lng": "-53.51770681652582",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7418310742855",
+      "geolocation_lng": "-53.52326717826272",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73382865667379",
+      "geolocation_lng": "-53.5145058753823",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74062432183438",
+      "geolocation_lng": "-53.517843688721705",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731818937978964",
+      "geolocation_lng": "-53.52544030310105",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.376265762613457",
+      "geolocation_lng": "-52.859985467469365",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.393543080672202",
+      "geolocation_lng": "-53.07914056531026",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731282547319534",
+      "geolocation_lng": "-53.519045537191985",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35753034886613",
+      "geolocation_lng": "-52.85242810087148",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73459651058631",
+      "geolocation_lng": "-53.50945062308793",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.395179285424387",
+      "geolocation_lng": "-53.08091282213639",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.540382443172366",
+      "geolocation_lng": "-53.33321430599415",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.59794799996437",
+      "geolocation_lng": "-53.52213808959956",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73749593101851",
+      "geolocation_lng": "-53.51684002372376",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.738265721860373",
+      "geolocation_lng": "-53.51794429500987",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35853949096897",
+      "geolocation_lng": "-52.850077440446775",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.302880999999946",
+      "geolocation_lng": "-53.613282499999954",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71604202498458",
+      "geolocation_lng": "-53.522030679330214",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.26433594453871",
+      "geolocation_lng": "-53.637494152247235",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.724884587726297",
+      "geolocation_lng": "-53.526733594698506",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60004467800154",
+      "geolocation_lng": "-53.5248932094681",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.617985033901796",
+      "geolocation_lng": "-53.67724312621926",
+      "geolocation_city": "para\u00edso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.38565213815475",
+      "geolocation_lng": "-53.5250589738269",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.59740831973051",
+      "geolocation_lng": "-53.52911449699079",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.393064805916165",
+      "geolocation_lng": "-53.07337049290619",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.723947803938827",
+      "geolocation_lng": "-53.518036839912185",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74993114342096",
+      "geolocation_lng": "-53.500772254719955",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734575399480914",
+      "geolocation_lng": "-53.501796999667",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.736033236147964",
+      "geolocation_lng": "-53.52704512380699",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.462412",
+      "geolocation_lng": "-53.499708",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.44281267026796",
+      "geolocation_lng": "-53.60030074603967",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36012728336896",
+      "geolocation_lng": "-52.85234761919334",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.445849797324993",
+      "geolocation_lng": "-53.51024533438091",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.763061455041683",
+      "geolocation_lng": "-53.50523103062248",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.260574833915843",
+      "geolocation_lng": "-53.634625552734384",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.395996696884016",
+      "geolocation_lng": "-53.088887617781516",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25163809805946",
+      "geolocation_lng": "-53.63965604633661",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727006377735883",
+      "geolocation_lng": "-53.52041810609486",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39397855444408",
+      "geolocation_lng": "-53.08464425872321",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.363951967539872",
+      "geolocation_lng": "-52.85274908797397",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.363313727314182",
+      "geolocation_lng": "-52.8497006732971",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72222582510602",
+      "geolocation_lng": "-53.523364920524045",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.75365681469064",
+      "geolocation_lng": "-53.51881231238047",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.3949662927115",
+      "geolocation_lng": "-53.53238891459745",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734811125083382",
+      "geolocation_lng": "-53.50648960204323",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.358288296150903",
+      "geolocation_lng": "-52.846877403427676",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.598802557416786",
+      "geolocation_lng": "-53.52095580921677",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454412352959803",
+      "geolocation_lng": "-53.498828950116646",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89925",
+      "geolocation_lat": "-26.84396615538411",
+      "geolocation_lng": "-53.58039207353761",
+      "geolocation_city": "belmonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36130527808884",
+      "geolocation_lng": "-52.84518120898499",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53561386952698",
+      "geolocation_lng": "-53.33158337908969",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.4543845594824",
+      "geolocation_lng": "-53.49852322186524",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726311374380998",
+      "geolocation_lng": "-53.524662104428046",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.76352241070989",
+      "geolocation_lng": "-53.5047099522762",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45572250474293",
+      "geolocation_lng": "-53.50211187655846",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.619346292520007",
+      "geolocation_lng": "-53.677089232838185",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72223091200205",
+      "geolocation_lng": "-53.515073876350534",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.459463479478185",
+      "geolocation_lng": "-53.500252193605284",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53720797918352",
+      "geolocation_lng": "-53.326998037840596",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.357358464823875",
+      "geolocation_lng": "-52.83434718941044",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.743265169217395",
+      "geolocation_lng": "-53.52145213179613",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53693999999996",
+      "geolocation_lng": "-53.33105999999998",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72425321332183",
+      "geolocation_lng": "-53.52806101610493",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.753013196346057",
+      "geolocation_lng": "-53.496655231602595",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.7183652218355",
+      "geolocation_lng": "-53.52103543155394",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25324880732361",
+      "geolocation_lng": "-53.639172931852514",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454292749963244",
+      "geolocation_lng": "-53.504455047923805",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.677810143202297",
+      "geolocation_lng": "-53.31807641979652",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.26250995713102",
+      "geolocation_lng": "-53.62394924889291",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.353766632917303",
+      "geolocation_lng": "-52.83704736900713",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.604286092883157",
+      "geolocation_lng": "-53.51714649861316",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.255337835526834",
+      "geolocation_lng": "-53.63317973349727",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.39622479449416",
+      "geolocation_lng": "-53.52957237888599",
+      "geolocation_city": "guaruj\u00e1 do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726563454677695",
+      "geolocation_lng": "-53.52046161405217",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.487667928215455",
+      "geolocation_lng": "-53.67086630383841",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.617591427232068",
+      "geolocation_lng": "-53.67957025491092",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.61985173689044",
+      "geolocation_lng": "-53.678552697492876",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25768140829342",
+      "geolocation_lng": "-53.63624037215985",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.352001894829346",
+      "geolocation_lng": "-52.851827044116874",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.264767849666374",
+      "geolocation_lng": "-53.62871029483357",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.761800586611667",
+      "geolocation_lng": "-53.50636996655364",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53571520729134",
+      "geolocation_lng": "-53.334008455007705",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.249989752973484",
+      "geolocation_lng": "-53.64178854956046",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731781999999995",
+      "geolocation_lng": "-53.53290450802993",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.397707744693815",
+      "geolocation_lng": "-53.083309021224736",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.539887532414138",
+      "geolocation_lng": "-53.329666868630994",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71797602909695",
+      "geolocation_lng": "-53.523473184557886",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.533881432858852",
+      "geolocation_lng": "-53.33140282110671",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71166782080128",
+      "geolocation_lng": "-53.51554932443791",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35557980070987",
+      "geolocation_lng": "-52.83844672173827",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.419719999999984",
+      "geolocation_lng": "-52.90193999999997",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729121406424447",
+      "geolocation_lng": "-53.51847546369303",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.71093638634657",
+      "geolocation_lng": "-53.5182849904207",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.393188695797384",
+      "geolocation_lng": "-53.532005412757464",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74174699846222",
+      "geolocation_lng": "-53.52129338164795",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72655692717421",
+      "geolocation_lng": "-53.52034672572781",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734801708003374",
+      "geolocation_lng": "-53.506506263030936",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731112284509265",
+      "geolocation_lng": "-53.51070833365687",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74345852871901",
+      "geolocation_lng": "-53.50097552678832",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.351643257573937",
+      "geolocation_lng": "-52.849746752726496",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73261337405665",
+      "geolocation_lng": "-53.51976714444607",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.38361963295669",
+      "geolocation_lng": "-53.52769592589951",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.82994933542217",
+      "geolocation_lng": "-53.50122964713564",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454008173793657",
+      "geolocation_lng": "-53.489824771734085",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.46342638612621",
+      "geolocation_lng": "-53.497153130708654",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89998",
+      "geolocation_lat": "-26.444531139665624",
+      "geolocation_lng": "-52.83512307727968",
+      "geolocation_city": "novo horizonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.67780319914834",
+      "geolocation_lng": "-53.3224527798592",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.255469157753108",
+      "geolocation_lng": "-53.640832622472274",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.393812029805563",
+      "geolocation_lng": "-53.074678516978025",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35248979349651",
+      "geolocation_lng": "-52.850706214524905",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.743405023319113",
+      "geolocation_lng": "-53.501092471401655",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.740314373117656",
+      "geolocation_lng": "-53.51285351484454",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72530456070379",
+      "geolocation_lng": "-53.525885726840535",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.718991108310735",
+      "geolocation_lng": "-53.51980608858169",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.372841517920534",
+      "geolocation_lng": "-52.84904954938481",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.618642895766925",
+      "geolocation_lng": "-53.671692996515816",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.716168324544757",
+      "geolocation_lng": "-53.522509167127545",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.749066212533926",
+      "geolocation_lng": "-53.51678810032046",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35376792977097",
+      "geolocation_lng": "-52.848316494431415",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.714593486692827",
+      "geolocation_lng": "-53.5172345417506",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45621885048897",
+      "geolocation_lng": "-53.50529662554329",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729304769770213",
+      "geolocation_lng": "-53.52119545828848",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74104440346756",
+      "geolocation_lng": "-53.520863961228294",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.255469157753108",
+      "geolocation_lng": "-53.640832622472274",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72923508093633",
+      "geolocation_lng": "-53.509071500372904",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.595089392663247",
+      "geolocation_lng": "-53.527721707142405",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.349898047990344",
+      "geolocation_lng": "-53.278996962596686",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.738507787895536",
+      "geolocation_lng": "-53.517000273162324",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.822581843250216",
+      "geolocation_lng": "-53.498157598992115",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.75232648966042",
+      "geolocation_lng": "-53.49817789432037",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.76384698398554",
+      "geolocation_lng": "-53.50479891346295",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726014516782563",
+      "geolocation_lng": "-53.522292909271684",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.39727054913958",
+      "geolocation_lng": "-52.85688709451213",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.8261485285516",
+      "geolocation_lng": "-53.50179426467994",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.347439058382125",
+      "geolocation_lng": "-53.28063244029783",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.534441084920083",
+      "geolocation_lng": "-53.33516575457795",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.453655491308858",
+      "geolocation_lng": "-53.5006076267545",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72888081493196",
+      "geolocation_lng": "-53.516999629736546",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.59945491301595",
+      "geolocation_lng": "-53.524112340790765",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.620637293994324",
+      "geolocation_lng": "-53.67414915313188",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726422575472064",
+      "geolocation_lng": "-53.52611696040938",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.257575457307595",
+      "geolocation_lng": "-53.63006296899352",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.260567067994305",
+      "geolocation_lng": "-53.63854922074092",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.602758710462126",
+      "geolocation_lng": "-53.520724085938994",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72188550278164",
+      "geolocation_lng": "-53.52383872453391",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.403163829648054",
+      "geolocation_lng": "-53.0882393080562",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72740812242712",
+      "geolocation_lng": "-53.51532739029714",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72320167887536",
+      "geolocation_lng": "-53.52772728172465",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.673174937931226",
+      "geolocation_lng": "-53.686834981649106",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356914032478812",
+      "geolocation_lng": "-52.83749250986937",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356434516244395",
+      "geolocation_lng": "-52.85323454123135",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727599999999946",
+      "geolocation_lng": "-53.484568999999965",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.534932519095534",
+      "geolocation_lng": "-53.33547019291912",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.753164752797087",
+      "geolocation_lng": "-53.52381554927931",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.348081066871764",
+      "geolocation_lng": "-53.28173747869831",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.362918342201027",
+      "geolocation_lng": "-52.856687524294465",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.350909952536227",
+      "geolocation_lng": "-52.85326361671185",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.740019216312827",
+      "geolocation_lng": "-53.51642682320816",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60179846650496",
+      "geolocation_lng": "-53.52355182086876",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.26457054440718",
+      "geolocation_lng": "-53.628525439354895",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731014866277402",
+      "geolocation_lng": "-53.51752509706296",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45409774810393",
+      "geolocation_lng": "-53.502571097071694",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.750406227184918",
+      "geolocation_lng": "-53.51546301688952",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.737950578402312",
+      "geolocation_lng": "-53.50167086241254",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727035020837878",
+      "geolocation_lng": "-53.52545255022615",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727262181018187",
+      "geolocation_lng": "-53.53960688013088",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35822885818562",
+      "geolocation_lng": "-52.845949336516874",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.391187281089763",
+      "geolocation_lng": "-53.06752416473879",
+      "geolocation_city": "campo er\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.730898012902504",
+      "geolocation_lng": "-53.5274371111024",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.729510471678484",
+      "geolocation_lng": "-53.52596970810826",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.351743188456922",
+      "geolocation_lng": "-53.27846650808882",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726877192046306",
+      "geolocation_lng": "-53.51950271644535",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36025129416319",
+      "geolocation_lng": "-52.85560847460213",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35282235330953",
+      "geolocation_lng": "-52.848925508309875",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73222872909532",
+      "geolocation_lng": "-53.51979736655018",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25894243728965",
+      "geolocation_lng": "-53.632606825507736",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.61799742047955",
+      "geolocation_lng": "-53.67319027021226",
+      "geolocation_city": "para\u00edso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36791422038195",
+      "geolocation_lng": "-52.846275437128554",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.38502522075761",
+      "geolocation_lng": "-53.5289723222493",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35067239967677",
+      "geolocation_lng": "-52.85040464337225",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.34764013697391",
+      "geolocation_lng": "-53.27620822403551",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.756933049332453",
+      "geolocation_lng": "-53.50005090211027",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.254361345537777",
+      "geolocation_lng": "-53.64090632405186",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.821911160652657",
+      "geolocation_lng": "-53.50523113741991",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.741037350947135",
+      "geolocation_lng": "-53.49915506011551",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89998",
+      "geolocation_lat": "-26.44814868211812",
+      "geolocation_lng": "-52.83189378868771",
+      "geolocation_city": "novo horizonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.456015886862254",
+      "geolocation_lng": "-53.494580929101524",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.259547291089515",
+      "geolocation_lng": "-53.6327765712046",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.395371792052103",
+      "geolocation_lng": "-53.07754326726375",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.360797243955275",
+      "geolocation_lng": "-52.854723863869765",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.739379216636483",
+      "geolocation_lng": "-53.51595484778911",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89905",
+      "geolocation_lat": "-26.771759270653572",
+      "geolocation_lng": "-53.63951937237929",
+      "geolocation_city": "bandeirante",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.739679358782194",
+      "geolocation_lng": "-53.512675578829544",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72723592206697",
+      "geolocation_lng": "-53.520408436925365",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.744596194421305",
+      "geolocation_lng": "-53.51982349207944",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.536274508717234",
+      "geolocation_lng": "-53.328664084517925",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.395112440319895",
+      "geolocation_lng": "-53.08104604988514",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.724071693283108",
+      "geolocation_lng": "-53.5103730075189",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.393774049909002",
+      "geolocation_lng": "-53.06939113641373",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73485026864192",
+      "geolocation_lng": "-53.51448119808564",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.360214683882457",
+      "geolocation_lng": "-52.85236587359329",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.620135367085382",
+      "geolocation_lng": "-53.673049876700496",
+      "geolocation_city": "para\u00edso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.736872499102493",
+      "geolocation_lng": "-53.5011624878934",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.386161677780265",
+      "geolocation_lng": "-53.5262063769762",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89925",
+      "geolocation_lat": "-26.844983202790527",
+      "geolocation_lng": "-53.57961961086056",
+      "geolocation_city": "belmonte",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.733662188561865",
+      "geolocation_lng": "-53.519669692475965",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.351609786783506",
+      "geolocation_lng": "-52.84121686797453",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.357499451007023",
+      "geolocation_lng": "-52.84573703537431",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39652767040658",
+      "geolocation_lng": "-53.08132885245499",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.455611133404215",
+      "geolocation_lng": "-53.4924887175336",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.742681224849864",
+      "geolocation_lng": "-53.51646261386474",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74087756415504",
+      "geolocation_lng": "-53.51898598896387",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.363249799901812",
+      "geolocation_lng": "-52.84775825269784",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.762550093153017",
+      "geolocation_lng": "-53.5033792300518",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734039427449517",
+      "geolocation_lng": "-53.5118729468379",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.676409331362954",
+      "geolocation_lng": "-53.32271225379452",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53723926410307",
+      "geolocation_lng": "-53.33335362439483",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.260203746458657",
+      "geolocation_lng": "-53.634100099128894",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.38855094756462",
+      "geolocation_lng": "-53.077287125379726",
+      "geolocation_city": "campo er\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.34756383448867",
+      "geolocation_lng": "-52.84436277932806",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72804230405873",
+      "geolocation_lng": "-53.52398547577966",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.737266105620876",
+      "geolocation_lng": "-53.51945995556025",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.393309664280928",
+      "geolocation_lng": "-53.53224257418557",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35591048349581",
+      "geolocation_lng": "-52.85358703401799",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.734999509984767",
+      "geolocation_lng": "-53.531461071333474",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35393878157995",
+      "geolocation_lng": "-52.85123021994926",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356657050549128",
+      "geolocation_lng": "-52.85144153390035",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74833004122319",
+      "geolocation_lng": "-53.51827626821046",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.458507109254935",
+      "geolocation_lng": "-53.499168767513126",
+      "geolocation_city": "s\u00e3o jos\u00e9 do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.35505709714923",
+      "geolocation_lng": "-52.850777876507486",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.722668911759147",
+      "geolocation_lng": "-53.51946504677144",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72770753840089",
+      "geolocation_lng": "-53.51657118860669",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.738113705939192",
+      "geolocation_lng": "-53.52592584083784",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73920705089766",
+      "geolocation_lng": "-53.52152283677604",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.455540171452494",
+      "geolocation_lng": "-53.500431127731325",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.738449638351927",
+      "geolocation_lng": "-53.51732245628715",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45488899268364",
+      "geolocation_lng": "-53.50423802578426",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.722709269750098",
+      "geolocation_lng": "-53.52584242261408",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.347610259483087",
+      "geolocation_lng": "-53.27739163365454",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25522278931671",
+      "geolocation_lng": "-53.63756734872961",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.400738133014094",
+      "geolocation_lng": "-53.088142699521136",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.712512999999998",
+      "geolocation_lng": "-53.519006250000004",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.39456327798973",
+      "geolocation_lng": "-53.085698516681184",
+      "geolocation_city": "campo er\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.731099252030194",
+      "geolocation_lng": "-53.53173200343211",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.250783345969296",
+      "geolocation_lng": "-53.63867593157671",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89908",
+      "geolocation_lat": "-26.668131586837294",
+      "geolocation_lng": "-53.32016213751541",
+      "geolocation_city": "romelandia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.4412359119078",
+      "geolocation_lng": "-53.60212917253853",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726027419301662",
+      "geolocation_lng": "-53.52075678094347",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73118472496848",
+      "geolocation_lng": "-53.51865529920569",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72731163868181",
+      "geolocation_lng": "-53.52040149623567",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45436003582587",
+      "geolocation_lng": "-53.498253461643415",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.362783342201027",
+      "geolocation_lng": "-52.85643454982969",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.268040741496545",
+      "geolocation_lng": "-53.63385921030936",
+      "geolocation_city": "dion\u00edsio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.537707938514746",
+      "geolocation_lng": "-53.328454381425146",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356753239483215",
+      "geolocation_lng": "-52.85679433891146",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727360914563207",
+      "geolocation_lng": "-53.52603729731561",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.398236481899346",
+      "geolocation_lng": "-53.07484254882327",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.5032102851256",
+      "geolocation_lng": "-52.81512834908948",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.733564681613494",
+      "geolocation_lng": "-53.53200911102306",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.25585969280153",
+      "geolocation_lng": "-53.63895757353134",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89905",
+      "geolocation_lat": "-26.76864767291371",
+      "geolocation_lng": "-53.63729099999999",
+      "geolocation_city": "bandeirante",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.451333415671638",
+      "geolocation_lng": "-53.50166174350015",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.717681545675003",
+      "geolocation_lng": "-53.51906935513764",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.727139737294003",
+      "geolocation_lng": "-53.51789057886368",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.737633152108643",
+      "geolocation_lng": "-53.52067732638343",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.726943546385918",
+      "geolocation_lng": "-53.518526011647005",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73703538825701",
+      "geolocation_lng": "-53.51417127285329",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.535548612582303",
+      "geolocation_lng": "-53.32820435029913",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.719263",
+      "geolocation_lng": "-53.53219349999999",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.384572867295912",
+      "geolocation_lng": "-53.52513167686008",
+      "geolocation_city": "guaruja do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89935",
+      "geolocation_lat": "-26.443391845271396",
+      "geolocation_lng": "-53.5994699263517",
+      "geolocation_city": "princesa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.732769939618997",
+      "geolocation_lng": "-53.5210519598669",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.82279267073749",
+      "geolocation_lng": "-53.505371400661645",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.534035958814105",
+      "geolocation_lng": "-53.33109376919621",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45556507206463",
+      "geolocation_lng": "-53.500646933036506",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.716108468993617",
+      "geolocation_lng": "-53.52378210513107",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45728058175044",
+      "geolocation_lng": "-53.49943693134178",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.354134832650395",
+      "geolocation_lng": "-52.85160927823306",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45269715622684",
+      "geolocation_lng": "-53.507831912852524",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.73649279042981",
+      "geolocation_lng": "-53.53631648848196",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.459445518975794",
+      "geolocation_lng": "-53.503862596262145",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.452293202189367",
+      "geolocation_lng": "-53.49615165223738",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45138128866659",
+      "geolocation_lng": "-53.498391189467576",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.723856027132662",
+      "geolocation_lng": "-53.52822105366764",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89915",
+      "geolocation_lat": "-26.939560852625807",
+      "geolocation_lng": "-53.62074243854626",
+      "geolocation_city": "santa helena",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.253470420522078",
+      "geolocation_lng": "-53.64040128413654",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.45166134222193",
+      "geolocation_lng": "-53.50150020200312",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.753694181666464",
+      "geolocation_lng": "-53.500627972310845",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.823813225560404",
+      "geolocation_lng": "-53.50264923444753",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.82297738320724",
+      "geolocation_lng": "-53.49966105055969",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.351873723068152",
+      "geolocation_lng": "-52.84778351746723",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.74085783990611",
+      "geolocation_lng": "-53.51898392446076",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.725437682444188",
+      "geolocation_lng": "-53.52041196492775",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.406097278156096",
+      "geolocation_lng": "-53.08920995464903",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.394533752667137",
+      "geolocation_lng": "-53.06467870369423",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53758797355464",
+      "geolocation_lng": "-53.33445484400644",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.249817163457454",
+      "geolocation_lng": "-53.6436234886219",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.346502757106087",
+      "geolocation_lng": "-53.280017315241736",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.356569850972257",
+      "geolocation_lng": "-52.856188869265466",
+      "geolocation_city": "s\u00e3o louren\u00e7o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89985",
+      "geolocation_lat": "-26.349492150713036",
+      "geolocation_lng": "-53.28032080962057",
+      "geolocation_city": "palma sola",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.263594177502412",
+      "geolocation_lng": "-53.63965301913377",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454520134809258",
+      "geolocation_lng": "-53.50094143629907",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.353783258381995",
+      "geolocation_lng": "-52.847304856656415",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89970",
+      "geolocation_lat": "-26.53539442097804",
+      "geolocation_lng": "-53.330815400073256",
+      "geolocation_city": "anchieta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89940",
+      "geolocation_lat": "-26.385070749192295",
+      "geolocation_lng": "-53.52402540996374",
+      "geolocation_city": "guaruj\u00e1 do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.725411614729328",
+      "geolocation_lng": "-53.523067605056546",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.618644448651416",
+      "geolocation_lng": "-53.673806603303525",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89980",
+      "geolocation_lat": "-26.389819691956625",
+      "geolocation_lng": "-53.079829696049515",
+      "geolocation_city": "campo ere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.728315149220016",
+      "geolocation_lng": "-53.52223742223559",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.72701682119587",
+      "geolocation_lng": "-53.52143650992388",
+      "geolocation_city": "s\u00e3o miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.453495785438804",
+      "geolocation_lng": "-53.505411863649464",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89900",
+      "geolocation_lat": "-26.743821277424573",
+      "geolocation_lng": "-53.50833255449856",
+      "geolocation_city": "sao miguel do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89982",
+      "geolocation_lat": "-26.472765609785917",
+      "geolocation_lng": "-52.96514221123156",
+      "geolocation_city": "sao bernardino",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89920",
+      "geolocation_lat": "-26.60055520480528",
+      "geolocation_lng": "-53.52154266268718",
+      "geolocation_city": "guaraciaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.822601399729546",
+      "geolocation_lng": "-53.50623512164144",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89905",
+      "geolocation_lat": "-26.76776677133696",
+      "geolocation_lng": "-53.649425647311304",
+      "geolocation_city": "bandeirante",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89950",
+      "geolocation_lat": "-26.257603499999995",
+      "geolocation_lng": "-53.61449399999999",
+      "geolocation_city": "dionisio cerqueira",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89930",
+      "geolocation_lat": "-26.454436174025155",
+      "geolocation_lng": "-53.49795624019968",
+      "geolocation_city": "sao jose do cedro",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.362306676928892",
+      "geolocation_lng": "-52.85259936773625",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89910",
+      "geolocation_lat": "-26.820923967411655",
+      "geolocation_lng": "-53.50212561861071",
+      "geolocation_city": "descanso",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89990",
+      "geolocation_lat": "-26.36160669776092",
+      "geolocation_lng": "-52.85224696849217",
+      "geolocation_city": "sao lourenco do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89906",
+      "geolocation_lat": "-26.621372602372674",
+      "geolocation_lng": "-53.66936923006808",
+      "geolocation_city": "paraiso",
+      "geolocation_state": "SC"
+    }
+  ]
+}

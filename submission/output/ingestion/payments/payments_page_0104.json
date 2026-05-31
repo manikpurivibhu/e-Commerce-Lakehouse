@@ -1,0 +1,6209 @@
+{
+  "endpoint": "payments",
+  "page": 104,
+  "record_count": 886,
+  "records": [
+    {
+      "order_id": "74fedc6aa056c9359846751fe21a8676",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "171.09"
+    },
+    {
+      "order_id": "b6b3633f97c686d8e188ac6fa29ff20d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "698.85"
+    },
+    {
+      "order_id": "06691ef50a126916cb2d45040258ee3c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "149.43"
+    },
+    {
+      "order_id": "d67ba8aafdc70b372ea99f74795a039d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "126.64"
+    },
+    {
+      "order_id": "fe4033b5e6c7a364a7c3e22083414f85",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "115.42"
+    },
+    {
+      "order_id": "56a97868cb13e5f9af3e4d72256ffa54",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "159.42"
+    },
+    {
+      "order_id": "718cb93721e3506215a31dae8d73074a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "65.06"
+    },
+    {
+      "order_id": "4420eabc0fdae293aa0f049071c5d871",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "72.67"
+    },
+    {
+      "order_id": "9dc7932b1c116c2d56c1a2c52442d0cb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "573.62"
+    },
+    {
+      "order_id": "8a98b899923f5a4f37a74af5c8b1d774",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "284.06"
+    },
+    {
+      "order_id": "eb7efe0b8397cce63c22e0d6bc566dd9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "85.89"
+    },
+    {
+      "order_id": "5b51c10e37ad26b98a3e168dc9be446f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "57.78"
+    },
+    {
+      "order_id": "4696cae9482bc7043c17dad5cd2e50d6",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "45.00"
+    },
+    {
+      "order_id": "21901d247ec987a042a6b89bc3a98bd5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "314.53"
+    },
+    {
+      "order_id": "6105321bd9c6d494502e32dd1d28c53d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "77.28"
+    },
+    {
+      "order_id": "104aeb5f53808a5bae6b96a7784a2b04",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "21.10"
+    },
+    {
+      "order_id": "e9e0b6e4707812a18fce7da5edd5cb41",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "36.78"
+    },
+    {
+      "order_id": "2aed991f5c4a0db2a7aa9bbaf9f4044f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "45.05"
+    },
+    {
+      "order_id": "b78d95a93c70ace32ceafee76789a2f1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "210.48"
+    },
+    {
+      "order_id": "1b546846285271f61f42bf2954352172",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "73.07"
+    },
+    {
+      "order_id": "d77031d6a3c8a52f019764e68f211c69",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "39.95"
+    },
+    {
+      "order_id": "9698ef73f56e1b499f56bf40ef93b0a0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "59.28"
+    },
+    {
+      "order_id": "e2eaf909eb6ba881117aa407992a5ffb",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "115.22"
+    },
+    {
+      "order_id": "40e7e406d2aadf3fb95b04e41909b29a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "142.99"
+    },
+    {
+      "order_id": "da0e581c499ee074995f6e997ae5cb15",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "28.41"
+    },
+    {
+      "order_id": "4064b7bda3dcdab5dc717705f524d3bd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "26.16"
+    },
+    {
+      "order_id": "5a80f55b30d5104aec28b1bc6b59b796",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "128.31"
+    },
+    {
+      "order_id": "8e6f75525b0560b96f0391f462dbb959",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.86"
+    },
+    {
+      "order_id": "2e0c591aeea96a822de207d1a2a5de9a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "506.66"
+    },
+    {
+      "order_id": "61e278d1de3edd9fe7a19d62737ebbf0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "223.02"
+    },
+    {
+      "order_id": "d7b9a152c1afa4cc6369201a7b04dc68",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "183.84"
+    },
+    {
+      "order_id": "8d23fb4e17833d8bf866d3ae3481a3cd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "252.38"
+    },
+    {
+      "order_id": "be1aff1e5ed8adabab251a979e96bdb9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "532.77"
+    },
+    {
+      "order_id": "6f1a5c9e21e2e48b21bbe4519b8cafc9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "119.84"
+    },
+    {
+      "order_id": "e0a7b1bed2f7b6ea6f1ad9fab878cb12",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "370.23"
+    },
+    {
+      "order_id": "1b0bca54c8db32dd715f2c60c63268ca",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "124.42"
+    },
+    {
+      "order_id": "f1d5c2e6867fa93ceee9ef9b34a53cbf",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "9.28"
+    },
+    {
+      "order_id": "4c69bbdad86856084206eaf2d9349122",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "1925.81"
+    },
+    {
+      "order_id": "f3cdcfb1e284df216c693101dfd1f864",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "76.08"
+    },
+    {
+      "order_id": "84725ed03be12141b53a435b57fbd336",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "46.78"
+    },
+    {
+      "order_id": "9cefab6270eb935eb96a97c56b8e7984",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "189.01"
+    },
+    {
+      "order_id": "a2f11c7013b28222f6c33526257ce2bf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.14"
+    },
+    {
+      "order_id": "1749aa0c3e963525049e36964941cee5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "69.03"
+    },
+    {
+      "order_id": "9e4490f14f9c72dc40d107d497fa7573",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "70.02"
+    },
+    {
+      "order_id": "16841c9446266366004dba2af55469d9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "104.95"
+    },
+    {
+      "order_id": "14433250d2268548a917e1a0bdfd19c1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "31.75"
+    },
+    {
+      "order_id": "c5fd5386640ddd76adc482b72d24a02b",
+      "payment_sequential": "4",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "5.79"
+    },
+    {
+      "order_id": "04f352fa3f3b02bb7c523906d577c4b8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "242.54"
+    },
+    {
+      "order_id": "2affd5996127141118380e30fdd8964a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "114.64"
+    },
+    {
+      "order_id": "da1990d1037cd108f89b13fc5db97476",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "181.55"
+    },
+    {
+      "order_id": "e116eac042ce23ba779ba603da515b4f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "127.97"
+    },
+    {
+      "order_id": "482538374ee64ae910d1c2e2d7d58f28",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "11",
+      "payment_value": "129.22"
+    },
+    {
+      "order_id": "cc1ae65f9da3e917ded9ef6cc5325e84",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "143.83"
+    },
+    {
+      "order_id": "1b307ea4f5d5bdc7289afe051242dc2f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "278.06"
+    },
+    {
+      "order_id": "a90f2cf8d5c323e4a3de7437de1ff1b7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "24.77"
+    },
+    {
+      "order_id": "42895607072db349b61edb6cdbc363a3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "213.67"
+    },
+    {
+      "order_id": "c236814f448d4536d236cbe7e34f94b4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "55.83"
+    },
+    {
+      "order_id": "d4e413e096efb5d9b209b28ac79c62b7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "41.84"
+    },
+    {
+      "order_id": "b7a77aac1be341d2f9009b231cd3b4e8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "173.21"
+    },
+    {
+      "order_id": "31d9e006c7c94bccba8798ded8f50034",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "146.37"
+    },
+    {
+      "order_id": "8d5be7c8d0ffed4ce5f1b92cefbc35e1",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "83.41"
+    },
+    {
+      "order_id": "cda873529ca7ab71f677d5ec11a40304",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "75.90"
+    },
+    {
+      "order_id": "b226cacb0f9d03a94be963d2d8ceff65",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "40.72"
+    },
+    {
+      "order_id": "ed35f59756edecbfcefb866146f00905",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "1344.82"
+    },
+    {
+      "order_id": "16bd3fc02551c1d7c7adcfba92b674a2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "163.79"
+    },
+    {
+      "order_id": "c91e35b238a6f290a0ab89a40287fc40",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "132.49"
+    },
+    {
+      "order_id": "953924bfb9b567973c9f02020eb17eab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.35"
+    },
+    {
+      "order_id": "9a1fd7b63a47bfa545b120cece07526d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "57.62"
+    },
+    {
+      "order_id": "69b324e5a47d15d61742ad9e0e3e5f62",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "84.23"
+    },
+    {
+      "order_id": "0010dedd556712d7bb69a19cb7bbd37a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "111.12"
+    },
+    {
+      "order_id": "c2df028c86d4158c1bae5a4028860656",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "142.76"
+    },
+    {
+      "order_id": "12e3ba822961de771f16352fe1c11ef7",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "22.19"
+    },
+    {
+      "order_id": "e987b29cdd5c19069d7c65a4eac2a806",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "72.18"
+    },
+    {
+      "order_id": "d7223bda384121339a1417576984d28e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "492.53"
+    },
+    {
+      "order_id": "169ab175fb915582d84c0c5c95bb0fe3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "741.10"
+    },
+    {
+      "order_id": "fab488165423ae4a65b46569091cf205",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "100.57"
+    },
+    {
+      "order_id": "9e5fc42becc8679682eb9d170dad5705",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "68.22"
+    },
+    {
+      "order_id": "b00226019e5bae10bcb0b8ee041e96d4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "83.70"
+    },
+    {
+      "order_id": "6bf136259829d50a608304ba02fb14b3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "61.05"
+    },
+    {
+      "order_id": "05535f67cf6802000ad3107136cff4bf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "116.45"
+    },
+    {
+      "order_id": "f640183c8895bffdd9fbe37601bcdfdc",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "82.63"
+    },
+    {
+      "order_id": "acfd4e73993d49708599a826d48978dd",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "15.23"
+    },
+    {
+      "order_id": "901a84df9454849d20d02683117105ac",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "88.09"
+    },
+    {
+      "order_id": "9ae8993f1d41f39505759f4683e0d2ad",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "51.84"
+    },
+    {
+      "order_id": "0653cf037de0812e8ba775b4a0ea9c2f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "97.71"
+    },
+    {
+      "order_id": "a3b2f732ed4ec79b2aa8ac4a897122a6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "26.28"
+    },
+    {
+      "order_id": "aa92022889a8c635cd807d74cc6878f5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.46"
+    },
+    {
+      "order_id": "c228fb80043a1ebf0ab361c676972a34",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "15.70"
+    },
+    {
+      "order_id": "177777137ce0af9e9cd2cff572728cca",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "261.46"
+    },
+    {
+      "order_id": "0902d364e14a1dc0b156a550d070cbb6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "257.22"
+    },
+    {
+      "order_id": "a27f62a78cf61c0b88a3897a2e5cd8a6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "80.20"
+    },
+    {
+      "order_id": "eb0393138e2e8b7164947608489f069e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "225.86"
+    },
+    {
+      "order_id": "3dbf83f783c5b8b10a714e9c887347ba",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "121.39"
+    },
+    {
+      "order_id": "9fbb5a7911ef83cac2881f1bbdaf7812",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "236.23"
+    },
+    {
+      "order_id": "1c437b4d4326d36b71e91dd7a7c2c4f6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "263.45"
+    },
+    {
+      "order_id": "ca46dc3fa4fe36c0a82c9e69bcb94fb6",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "531.45"
+    },
+    {
+      "order_id": "4b30471e79d2d257fa289b154967b203",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "65.14"
+    },
+    {
+      "order_id": "c9c197c62cb2a03cfd83624c690744df",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.61"
+    },
+    {
+      "order_id": "38bf87ca0f718d17d331fe70eb7431aa",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "2.62"
+    },
+    {
+      "order_id": "90b1834032530ed03e7bbb0f6f2d7125",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "105.72"
+    },
+    {
+      "order_id": "f76a62e24ff0dd2fdb60bce08e50f30c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "32.70"
+    },
+    {
+      "order_id": "1d6d28833a5f36495de13114e3f5f505",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.05"
+    },
+    {
+      "order_id": "189eace082b66e404c26e75f43bbccfc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "80.02"
+    },
+    {
+      "order_id": "64efffeec4731f7a196d327531aa95a3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "45.09"
+    },
+    {
+      "order_id": "43bd50a07cc1758b29b32804f1a6d552",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "57.67"
+    },
+    {
+      "order_id": "4e53a913dfd522beb67229c2784dde5b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "154.38"
+    },
+    {
+      "order_id": "43f4a8049581a91b58328ac686bb91e5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "124.26"
+    },
+    {
+      "order_id": "a059bf220c121cd3d48e82b036e831d0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "50.23"
+    },
+    {
+      "order_id": "9c20d32da9901199ffd5a24288b6c259",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "222.92"
+    },
+    {
+      "order_id": "4e724a5cf81fb255b3e27cca2632e90f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "83.79"
+    },
+    {
+      "order_id": "6e60f42eb32450c23ec4595056312745",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "60.00"
+    },
+    {
+      "order_id": "b26281af4e5c3a50b10887f626ee883f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "129.88"
+    },
+    {
+      "order_id": "f0879b6057e432d81b2eab159c70a0b5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "96.80"
+    },
+    {
+      "order_id": "702c1e398b49275935f9d3a6e344083d",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "3.85"
+    },
+    {
+      "order_id": "0c1426109d8295a688ee4182016bba59",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "61.11"
+    },
+    {
+      "order_id": "81935e523702224d87bc6b915f51649e",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "39.70"
+    },
+    {
+      "order_id": "07c60b22ef2c61750215fd44cf67f928",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "117.66"
+    },
+    {
+      "order_id": "1184f47611befe5e28db021be60171c7",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "27.75"
+    },
+    {
+      "order_id": "24a31355e0e690141e93c85f2e846368",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "137.23"
+    },
+    {
+      "order_id": "e00a6c9e0c7028b7284c5082d59ae5f6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "138.50"
+    },
+    {
+      "order_id": "34a1e7e0bd6987d552a7b050ad68a314",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "169.92"
+    },
+    {
+      "order_id": "5c097b2906957e90e5958008194041ba",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "88.19"
+    },
+    {
+      "order_id": "8692f02bfa6e672dc1feec8381f8127e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "52.85"
+    },
+    {
+      "order_id": "3b217ebe4d179dfb38b00c9047569dd9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "144.28"
+    },
+    {
+      "order_id": "10dcadee7d291d6dd245b3f85b11fa65",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "23.84"
+    },
+    {
+      "order_id": "ff0b6187cf7193bed62f8974ee957d5f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "106.38"
+    },
+    {
+      "order_id": "6e7e9fd0c7c9256e1119cbb95fd12bce",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "10.08"
+    },
+    {
+      "order_id": "284f45ebbf2b9dae5ad6699417798e08",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "97.20"
+    },
+    {
+      "order_id": "0e308535f2149cdf7ea180fa7495d659",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "309.07"
+    },
+    {
+      "order_id": "0aac3f6d27bb6ca9544b436813cec8aa",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "147.15"
+    },
+    {
+      "order_id": "1d205ebf60a8861d97019102c645668b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "31.75"
+    },
+    {
+      "order_id": "c000556923c9e9f96eb1121213f153b0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "99.43"
+    },
+    {
+      "order_id": "ab82b0d931d692c586fadda4ef9c1397",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "73.34"
+    },
+    {
+      "order_id": "083606af9191f3c3119ed90e616df1ca",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "383.32"
+    },
+    {
+      "order_id": "6b901164a6a34cde6b892a1a3c549294",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "60.63"
+    },
+    {
+      "order_id": "7e838ceff164e744461d1b4633150d7e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "83.42"
+    },
+    {
+      "order_id": "73df5d6adbeea12c8ae03df93f346e86",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "29.27"
+    },
+    {
+      "order_id": "e5e48a59f8f3bf0f381be370b1ccb35e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "49.10"
+    },
+    {
+      "order_id": "b1d12607ff873709c10b5f5076e5b442",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.29"
+    },
+    {
+      "order_id": "665f2994ddf4e79dc7a0dbe27e851e8e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "225.67"
+    },
+    {
+      "order_id": "afb7c0f7929d4ac3b13a200b2137d90b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "64.02"
+    },
+    {
+      "order_id": "593820c7bb9aa1200abb7e6404b2143a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "41.09"
+    },
+    {
+      "order_id": "814707e8df2523bcaaa907ccf2509212",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "141.58"
+    },
+    {
+      "order_id": "dfa0b68ab249dcab78fb4046b7f3050d",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "129.55"
+    },
+    {
+      "order_id": "9e0d565b6426f0ec14ee6e1be3047f8d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "64.86"
+    },
+    {
+      "order_id": "d3d4b84b9e497a1bcec277409c35176b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "186.71"
+    },
+    {
+      "order_id": "309f6784abccce4e6e99672dca8ff4cd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "1702.35"
+    },
+    {
+      "order_id": "b8c5f369bfaa01d560abf962a460e01a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "100.70"
+    },
+    {
+      "order_id": "f237e8ddc05a21386ec9441d40f8e09e",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "11.12"
+    },
+    {
+      "order_id": "3359d2d84d5a8f9b5f53c65f926c5ec1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "96.22"
+    },
+    {
+      "order_id": "42cfc35f78bd1eb6e25d12d8920328f4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "166.99"
+    },
+    {
+      "order_id": "97ed3c46d9b6ed13afaa7d8779322d5b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "65.76"
+    },
+    {
+      "order_id": "d15b470095fbc3ced455be6889f344fc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.00"
+    },
+    {
+      "order_id": "72da19d53265a57c6e81454bb0c7add3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "174.59"
+    },
+    {
+      "order_id": "58b178ec22e2b12ab0757e446b2ec4fd",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "61f4d740ca1d5469d7aeb49f65719f3f",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "68.32"
+    },
+    {
+      "order_id": "34f18b550eaf850333060c58ac00261c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.01"
+    },
+    {
+      "order_id": "01f80c40f143af17e50622fe26ca76c4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "137.27"
+    },
+    {
+      "order_id": "20aac17e27ac5fb3ebbf44a26b0e2d3c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "118.35"
+    },
+    {
+      "order_id": "968cb4fb4acbc42bc8ad87fc3caba34d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "228.14"
+    },
+    {
+      "order_id": "64104832b73ed5ba84d57f80a05cf01d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "233.21"
+    },
+    {
+      "order_id": "b0f913cb83681e8a8563b96b641b3e1b",
+      "payment_sequential": "7",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "79.96"
+    },
+    {
+      "order_id": "98a2a4cca9f2d2ff187a6b456abb7c74",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "52.69"
+    },
+    {
+      "order_id": "9a613bed98997c9e9969a5b93500f491",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "25.39"
+    },
+    {
+      "order_id": "572be93cb31b1fcee2a7fac8071c8208",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "105.87"
+    },
+    {
+      "order_id": "855e755c4e5146e0db241ffade6b94b2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "27.29"
+    },
+    {
+      "order_id": "279976cba5252901895ff5af44890cca",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "577.00"
+    },
+    {
+      "order_id": "8f19b1466924e815b715190893700dec",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "199.51"
+    },
+    {
+      "order_id": "0e8ff627f13a661a3886dc96e386f84e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "25.29"
+    },
+    {
+      "order_id": "af42887f85d980291a066176c4d13709",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "100.00"
+    },
+    {
+      "order_id": "b69321fb7d3000994c5a2b55c4f3cb01",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "26.73"
+    },
+    {
+      "order_id": "8628004441d1bfed0eba2925c11f0a9f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "106.78"
+    },
+    {
+      "order_id": "a8cc5640bb6e6bf0280850917666c4d5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "126.86"
+    },
+    {
+      "order_id": "c919149cd022b45a249fb326d2ee89ab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "137.74"
+    },
+    {
+      "order_id": "89331d59a40d00a147e107abe6fd9778",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "80.00"
+    },
+    {
+      "order_id": "800dec7675338cd2670326aceb153f09",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "167.80"
+    },
+    {
+      "order_id": "3516e5d5f67c23496363aa89756c4cba",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "145.57"
+    },
+    {
+      "order_id": "3a02f2abd527b2a2b0504aa48bc1b7c2",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "73.15"
+    },
+    {
+      "order_id": "0608991422469365a7b98644f2456aed",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "243.72"
+    },
+    {
+      "order_id": "a3631f17471dd636e4886ce7c7f49e04",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "545.14"
+    },
+    {
+      "order_id": "9b8ac5a3f09f1af11380aa4451dc2ac4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "206.88"
+    },
+    {
+      "order_id": "e81f9367113fbd126f1b01da8b50f0f3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "129.58"
+    },
+    {
+      "order_id": "ad6305c54a1fde395aba401db42bf672",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "208.64"
+    },
+    {
+      "order_id": "33fa357691a45c05120f01f4fd386dca",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "66.01"
+    },
+    {
+      "order_id": "534d77dfe962b8d3c624d2f069723b92",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "4e5d55d40118f10ac43d483e9094246a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "87.12"
+    },
+    {
+      "order_id": "2cd8dc22010a36c69e3fba6aa751182f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "116.07"
+    },
+    {
+      "order_id": "61d54e16685b5da6db2e220e6588c376",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "203.23"
+    },
+    {
+      "order_id": "db2591092d4d4eefdacc5957508a3af3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "50.19"
+    },
+    {
+      "order_id": "cf18511cb84b8a7ca3c2b417bf1971a7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "110.42"
+    },
+    {
+      "order_id": "30bed8eaec2c3cb8f77fb3da3b9a8e45",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "118.35"
+    },
+    {
+      "order_id": "a7e2e99e49329dff2ac305e42c7fb59e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "14.67"
+    },
+    {
+      "order_id": "2fb5944fe8b440b6b1e35e1a05eb92cf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "225.43"
+    },
+    {
+      "order_id": "5f498836a73a6ef414a303556f3f83bb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "171.52"
+    },
+    {
+      "order_id": "3575f2d00b5591e5462a2fdf78ce6750",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "270.16"
+    },
+    {
+      "order_id": "fdd678635b39274d95c2c554ab99c6f3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "39.75"
+    },
+    {
+      "order_id": "f4e3efa8e78dfe5fcf02d849dabe3869",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "118.62"
+    },
+    {
+      "order_id": "fc22b5be95b78b75981e0941fde2d34c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "155.63"
+    },
+    {
+      "order_id": "cef5090298d950b6fb6f220e7e1fc9d5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "138.28"
+    },
+    {
+      "order_id": "737b63f784a8e20dbc2a9abd527f3923",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "65.69"
+    },
+    {
+      "order_id": "027b013d2186e25c2b82beb3679d0833",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "139.17"
+    },
+    {
+      "order_id": "8ff2a1bb6ca93be212d4ecf85de7e14f",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "122.37"
+    },
+    {
+      "order_id": "af4406338c93f1ae4eb1ce820f3506bc",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "73.34"
+    },
+    {
+      "order_id": "3ace6f2805072fe7b4512a1e3d11217b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "99.16"
+    },
+    {
+      "order_id": "b646230340125ccb34ad274da72e2d55",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "215.14"
+    },
+    {
+      "order_id": "8c832bb62350baf5d5bf4138f91787e4",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "87.64"
+    },
+    {
+      "order_id": "0e2aae39225d075cc7fdfda12ef5434f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "58.18"
+    },
+    {
+      "order_id": "067f9d27ecdd6f2af735e17be1b064ea",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "114.84"
+    },
+    {
+      "order_id": "ab3a669dbdc7a8d447bb6fc7a158cf94",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "43.17"
+    },
+    {
+      "order_id": "0f30dd4c9af7aabbce81fc381ce2e807",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "56.69"
+    },
+    {
+      "order_id": "270876310226d967a79f278abd5eebdb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "180.80"
+    },
+    {
+      "order_id": "126b4962a09981cf9da3c8dc0470154c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "107.84"
+    },
+    {
+      "order_id": "cab69d0a36811c4945aec2d4f744c8b5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "230.19"
+    },
+    {
+      "order_id": "641b3f1c458e28bcc1ac2e6e5e526489",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.62"
+    },
+    {
+      "order_id": "e4d3feeb8db71932f3211bb585169c4a",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "d9164ce0fa1f133d586e4373c8571614",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "54.50"
+    },
+    {
+      "order_id": "4d9190887b47ff1b89c657c788c038f6",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "12.80"
+    },
+    {
+      "order_id": "0cd74b0dbfef5f1f8dbdcb3128f0dc51",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "176.20"
+    },
+    {
+      "order_id": "ca4ae0f72099b587c67669fa71d105b9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "126.47"
+    },
+    {
+      "order_id": "35133d30b32f389949394cf5ce8ab03e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "16",
+      "payment_value": "167.37"
+    },
+    {
+      "order_id": "222dbd787fceffa6d29b3586ef4f9c11",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "174.14"
+    },
+    {
+      "order_id": "43e4d5ff99bd1ca2d1cecbbf81067f4d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "639.90"
+    },
+    {
+      "order_id": "96dcfa01eb8318b92700f1e4e3709fcc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "54.78"
+    },
+    {
+      "order_id": "f8a9c0be5071e2ca36f561ad567b1800",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "14.98"
+    },
+    {
+      "order_id": "754effa06b71f54d7f439034c128b509",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "737.62"
+    },
+    {
+      "order_id": "a5a76b3c38acb63a4d867b5f3f59f941",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "40.99"
+    },
+    {
+      "order_id": "d8c15550aee132ffe4ed54c7da238e35",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "86.02"
+    },
+    {
+      "order_id": "e697685891b55205f61d598d64db1c1f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "244.06"
+    },
+    {
+      "order_id": "63bd88cac1061f6574789bd7921dd5f2",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "43.71"
+    },
+    {
+      "order_id": "9193ad4fecc33b317e85fa7bc19600b3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "57.43"
+    },
+    {
+      "order_id": "afe9b142aa12b2e05162e32e1e25fd95",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "78.94"
+    },
+    {
+      "order_id": "d79acd725bc4a0f28c6b42a9471d783e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "171.55"
+    },
+    {
+      "order_id": "64fa84c83d247d06bdb6cc81564890e3",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "66.47"
+    },
+    {
+      "order_id": "0ad3d55b3745d0afb5dd2d9f86c25dbb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.01"
+    },
+    {
+      "order_id": "07f83d154c11676890dc6275328ba6c1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "269.93"
+    },
+    {
+      "order_id": "66565684fb831da6924e8cb4b0e1c2ae",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "250.00"
+    },
+    {
+      "order_id": "03515a836bb855b03f7df9dee520a8fc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "106.38"
+    },
+    {
+      "order_id": "35a23162541ebaf7dafa1a7f30cfc9ee",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "48.27"
+    },
+    {
+      "order_id": "a4569e83b396f45f5bad001bce729da0",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "46.89"
+    },
+    {
+      "order_id": "811da02bb93fa66e8ecc0f6b500cf62b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "91.36"
+    },
+    {
+      "order_id": "cb7a163b5a7bfd95bdecd89f04bba256",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "175.25"
+    },
+    {
+      "order_id": "6da34f9b88619e4ba847c49363dfb425",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "116.36"
+    },
+    {
+      "order_id": "bdd09f356f1fb252571e6834bbea357a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "94.77"
+    },
+    {
+      "order_id": "5f126df05a309c7dfe7ab136cb03ae08",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "170.00"
+    },
+    {
+      "order_id": "9dfd36609f9bcc11f7712d98466d9aa5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "216.80"
+    },
+    {
+      "order_id": "5705f0ab5240ded54a1da959e74813c3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "41.01"
+    },
+    {
+      "order_id": "38ece426df6061a1672fecbd2cd3001f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "113.44"
+    },
+    {
+      "order_id": "8413ebc651b8c647366e0e2c61dd63dd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "467.89"
+    },
+    {
+      "order_id": "095d64baca2fe257a3dfe98da12f0460",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "61.06"
+    },
+    {
+      "order_id": "df1b3a108a46e8bea6a2469a6dd24863",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "24.75"
+    },
+    {
+      "order_id": "63c0c13581a5bb9483b698f6bda9fce2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "123.68"
+    },
+    {
+      "order_id": "1d3a68238096f9cec486437166e57716",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "146.25"
+    },
+    {
+      "order_id": "cc3db854dd878770935397762ee0e1ce",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "43.22"
+    },
+    {
+      "order_id": "f64838e53785a6d7f2f0b9814e11a55f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "182.76"
+    },
+    {
+      "order_id": "85728ab380c0bb7e1c0f5f26d1e48cd3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "254.47"
+    },
+    {
+      "order_id": "734fd23f82c457088580cf5a8c9da909",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.44"
+    },
+    {
+      "order_id": "398c8e07a36c8e10448623bb36a16bec",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "55.00"
+    },
+    {
+      "order_id": "2b91a37b71adaff0cc49079ce382939d",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "135.72"
+    },
+    {
+      "order_id": "4bcb31b6a61c7fdbcb397a502edd29a1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "44.10"
+    },
+    {
+      "order_id": "ef759931a1e239c554b2d2a25957e7cd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "252.38"
+    },
+    {
+      "order_id": "302af85f51f58d45da103dc1d801704b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "91.21"
+    },
+    {
+      "order_id": "0fdf3166230480d0c55e5d70a2da40c2",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "15.39"
+    },
+    {
+      "order_id": "a29603735d5063717c14b5f074b32c99",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "62.82"
+    },
+    {
+      "order_id": "8fe92dd4725e5491f940344206b42fe5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "45.67"
+    },
+    {
+      "order_id": "2c115ba9e25f2b8932ec710356d9eca9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "32.96"
+    },
+    {
+      "order_id": "073049331da5458f61598e5d221f4928",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "108.59"
+    },
+    {
+      "order_id": "aff6ce4c3564b24d8ecfa5f9d9c62fb1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "87.00"
+    },
+    {
+      "order_id": "80850824446cd379f755548b967c61b9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "184.88"
+    },
+    {
+      "order_id": "a4521fa62b4f3bbe260aecf4dbc78935",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "652dd239023471248957a1a2d5173b60",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "140.44"
+    },
+    {
+      "order_id": "c263f74f0ce9f6d9e0f4608a22a67dfd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "70.53"
+    },
+    {
+      "order_id": "fdfd424dfca9dd4e5e8a895e20bc97e3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "158.09"
+    },
+    {
+      "order_id": "ad0094254eb3881ba1fc670676ea7c06",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "109.62"
+    },
+    {
+      "order_id": "44c497744f3f3876b15039fac1716dc2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "195.54"
+    },
+    {
+      "order_id": "f698a227c98dd9263f510f1cbdda7985",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "102.84"
+    },
+    {
+      "order_id": "8a3ed0cb80d59a07e9eae72442eeea63",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "171.00"
+    },
+    {
+      "order_id": "60f262077cbc086086e49d225d09114a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "193.90"
+    },
+    {
+      "order_id": "0b7b12a402b064d880d3cb31051f6d29",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "86.83"
+    },
+    {
+      "order_id": "87f1b9ad1e34b07badd5ba188838d127",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "137.47"
+    },
+    {
+      "order_id": "15326c34cf9b21f614aab987f04df16d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "196.07"
+    },
+    {
+      "order_id": "a33491b78e10dbccf1e59fa7d5daf81a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "237.78"
+    },
+    {
+      "order_id": "ca7d7c95b0f170aae8a2ee59e2f24f66",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "20.00"
+    },
+    {
+      "order_id": "68ad8f293045e31f9097444f2814e436",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "51.88"
+    },
+    {
+      "order_id": "21fc87cfedd833f6e6749fd823dc9754",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "28.26"
+    },
+    {
+      "order_id": "c844fe47e745e3199e1f985e6dec1618",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "159.54"
+    },
+    {
+      "order_id": "cfb94976becda338ad4171c3c072561c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "52.23"
+    },
+    {
+      "order_id": "0fe1829613c45b423f51aa8949dd8d57",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "0d6095ca2592bbcc590d4954e29c7924",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "35.19"
+    },
+    {
+      "order_id": "89d027af13df8cb1af1f0da1216481fe",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "66.08"
+    },
+    {
+      "order_id": "f6bacd0dbc1aa8e5256c4bd6e4b08b03",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "56.50"
+    },
+    {
+      "order_id": "2776f1ccb5f02e632cfad6beddf14af8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "133.75"
+    },
+    {
+      "order_id": "361a8e5d36aa919ab0d8de09ee9a3013",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "132.61"
+    },
+    {
+      "order_id": "c85e13fa13301ec2cb996db10353e737",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "68.40"
+    },
+    {
+      "order_id": "8a77c13015238c33f75ceca24b5392a6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "74.16"
+    },
+    {
+      "order_id": "7fae897a23c0c0b24a16aa156a536f91",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "63.62"
+    },
+    {
+      "order_id": "d72d3f4cc43d48736c9d01b802a85bd9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "178.74"
+    },
+    {
+      "order_id": "682332c2474e425ea23c40848faa25e2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "184.93"
+    },
+    {
+      "order_id": "1ae9416cc460b54e019ac44ba53f5b1b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "64.60"
+    },
+    {
+      "order_id": "2dbc4c66728ea83e323443d858586881",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "470.62"
+    },
+    {
+      "order_id": "f9418673303e682d25b8e8a57bb7c4d8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "31.22"
+    },
+    {
+      "order_id": "baff031eabb2b15f770c6ae2f62d76dc",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "102.64"
+    },
+    {
+      "order_id": "f3a5912c19c19f1c1bbbb7a47ed9afc6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "610.92"
+    },
+    {
+      "order_id": "edc2a37b6c40c6ac0a792e46cf248848",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "621.35"
+    },
+    {
+      "order_id": "8e111be7da8066764ce7894bc1623c69",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "68.55"
+    },
+    {
+      "order_id": "567653c46861b54519b6f4cdee500f0a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "70.06"
+    },
+    {
+      "order_id": "c29f77479a4983291796c220560a9646",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "126.42"
+    },
+    {
+      "order_id": "e05d47db6161413ab417d533c1424904",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "81.63"
+    },
+    {
+      "order_id": "65b5c34eac96c508fd60327de50a2d3c",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "22.10"
+    },
+    {
+      "order_id": "8f15948ef0bdb4709a5801084a564c56",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "84.05"
+    },
+    {
+      "order_id": "53595a8aa421790cc9d2e85db64cb3c1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "87.39"
+    },
+    {
+      "order_id": "b53712c11389475059711525053a7f35",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "74.14"
+    },
+    {
+      "order_id": "bca438a94b0b58bd0f7a15666e522042",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "73.49"
+    },
+    {
+      "order_id": "adad66be45caa015d25e03ed17610197",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "153.90"
+    },
+    {
+      "order_id": "4b7f3bc13a8180b1cb4de82745278846",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "225.71"
+    },
+    {
+      "order_id": "9a4705eb98d3d163623b45352b54919a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "268.62"
+    },
+    {
+      "order_id": "d108fd23680159d7981c0da9a46fba79",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "125.90"
+    },
+    {
+      "order_id": "2fd30a0079e9100628c92bb583ff56ec",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.62"
+    },
+    {
+      "order_id": "3b0dd50dc2aa331331704962064c8a8d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "356.79"
+    },
+    {
+      "order_id": "b55d769ec9ecc14f35096c6a4c5d83d7",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "62.34"
+    },
+    {
+      "order_id": "8a096b1a1ab9573d96ff53df946afc68",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "47.29"
+    },
+    {
+      "order_id": "26047bf46b017a9f8e502db4ef972500",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "75.69"
+    },
+    {
+      "order_id": "65eb6250136c43439c237f613a616d06",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "67.22"
+    },
+    {
+      "order_id": "a201df9049369ecb87e5c87029a23e1f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "784.07"
+    },
+    {
+      "order_id": "5043f784269d4557975f07e2ceae445b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "80.21"
+    },
+    {
+      "order_id": "1a2720764e8d2ce638f1696f2951a9cf",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "439.76"
+    },
+    {
+      "order_id": "2ed48d726a289639aa011e94ad6dcf87",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "56.59"
+    },
+    {
+      "order_id": "2ae5260ce606b477a55abe5a13cd5cad",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "1031.69"
+    },
+    {
+      "order_id": "93042fe5b79e4daa53ad9d1b34bd6c15",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "57.58"
+    },
+    {
+      "order_id": "2942de5b4c34fa90c38954a9e86f7fcd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "82.98"
+    },
+    {
+      "order_id": "2195712688ef03e20c8053de61c82493",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "187.49"
+    },
+    {
+      "order_id": "d8393142319e943a9b883adab79e9561",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "57.68"
+    },
+    {
+      "order_id": "bed231219468923a99e746ad42b9ac8c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "82.60"
+    },
+    {
+      "order_id": "f66bba404e7e0fbb79876e72ebee3d76",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "23.27"
+    },
+    {
+      "order_id": "968881fd0bc1fa8d068c381b3484223d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.75"
+    },
+    {
+      "order_id": "dbf30005e577a1120ad6ee6630cd8720",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "85.63"
+    },
+    {
+      "order_id": "0bd81c3fc5ab72f8089147192cfc3f5b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "70.15"
+    },
+    {
+      "order_id": "d6a3975b1c9b18752ebf945128ff9c3f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "36.75"
+    },
+    {
+      "order_id": "de0d5d6bf2003cc68cddbcbb3783b87d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "64.22"
+    },
+    {
+      "order_id": "f119f2d71c96714540bb893bff51e122",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "110.53"
+    },
+    {
+      "order_id": "441c5a5da055ac9043e37bc8b976654f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "111.65"
+    },
+    {
+      "order_id": "e50d7ddc8da687eef58e56ea9444d302",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "144.68"
+    },
+    {
+      "order_id": "5b26d9049a86fab0a83280e17de710ee",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "17.59"
+    },
+    {
+      "order_id": "ef8c51f3610d990552701e064e71291f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "2028.75"
+    },
+    {
+      "order_id": "497b22cf27e02673170a190f5c0f621d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "184.83"
+    },
+    {
+      "order_id": "694b1193d18ad057554bf13679e6a0b8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "51.75"
+    },
+    {
+      "order_id": "264d1f3efc32d8d8243d16c9a582a0b7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "250.61"
+    },
+    {
+      "order_id": "938324ab7faf3c0b99fe286fdda92dd5",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "36.84"
+    },
+    {
+      "order_id": "18a8bb432be9ac26b2115d500adf86bc",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "217.36"
+    },
+    {
+      "order_id": "cd62738b275de1aca104da8e9ee761a8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "269.78"
+    },
+    {
+      "order_id": "02fe1a0806a5041f35fc69f658202c34",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "95.34"
+    },
+    {
+      "order_id": "95a7802de396f3df0c682ddafc8f3152",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "76.79"
+    },
+    {
+      "order_id": "e3433a7caf6767057e8df08f1ac6d457",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "87.13"
+    },
+    {
+      "order_id": "da383ff6aa9558f3bd909b1d76789381",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "69.44"
+    },
+    {
+      "order_id": "5a339130640419f9e00ab4b6ff61dc22",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "163.65"
+    },
+    {
+      "order_id": "72803a35d778ec37f2abb88ea76620c7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "100.86"
+    },
+    {
+      "order_id": "08c182b2e7095965cdf8fb5be1cd5b3f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "65.13"
+    },
+    {
+      "order_id": "b489f7ae130ba3fd26b0a20f8cc81c61",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "153.61"
+    },
+    {
+      "order_id": "272af191d9b4e925f8c0281ac0573753",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "256.31"
+    },
+    {
+      "order_id": "17763f2297211e949e3925cfb2d30cdb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "376.12"
+    },
+    {
+      "order_id": "9752eb052b38b8f258d4547b4eed7e0f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "52.26"
+    },
+    {
+      "order_id": "1f7ff21f05c5258ab082ee51e8b2872e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "151.90"
+    },
+    {
+      "order_id": "acc3d4031cbd2f28ac6b5b71427a054c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "130.75"
+    },
+    {
+      "order_id": "76a8885167de6cebce9e33f8abc9f149",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "72.52"
+    },
+    {
+      "order_id": "23f563c1e12c5d6d279ecc446b5f933b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "185.39"
+    },
+    {
+      "order_id": "56400a721b65efb0da1a9f11ea5b2dc7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "72.16"
+    },
+    {
+      "order_id": "8791bf41384da9d1984f98c71a007e85",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "385.30"
+    },
+    {
+      "order_id": "8200c0f5298c25d0c51f66b1c63b6ebc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "460.84"
+    },
+    {
+      "order_id": "d887b52c6516beb39e8cd44a5f8b60f7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "100.25"
+    },
+    {
+      "order_id": "1228dac9977828d7f61c8785ee414064",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "102.03"
+    },
+    {
+      "order_id": "2c9dc43931bd73d816deb0582edff245",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "298.32"
+    },
+    {
+      "order_id": "9df975b38ffcb2931968b4949c8b29a2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "138.63"
+    },
+    {
+      "order_id": "f877f47f62455df158e69f767fe6b9cf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "118.96"
+    },
+    {
+      "order_id": "83924e024872f99a5ff6ba31d7161b91",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "200.23"
+    },
+    {
+      "order_id": "a29e1c93ee597410428699bb1e339edb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "55.64"
+    },
+    {
+      "order_id": "bf5bcd59f69c6840dc0f1d9732abf47d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "271.38"
+    },
+    {
+      "order_id": "cc7dfc8992e6aaa96f3248ff602ee264",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "132.72"
+    },
+    {
+      "order_id": "c36722bf525388104790764a7917ca07",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "63.65"
+    },
+    {
+      "order_id": "572acae7da06b5b656a1b296d1fb131f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "35.00"
+    },
+    {
+      "order_id": "20824f4d96365315a1f191746a385a0c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "32.69"
+    },
+    {
+      "order_id": "4f53648717b48854fb9db283e2cf5d27",
+      "payment_sequential": "6",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "4.74"
+    },
+    {
+      "order_id": "a9c5d437c9cc6fe13dfe671f0dcc7ebc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "168.08"
+    },
+    {
+      "order_id": "15de6843350851629a5466a37d2b3486",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "108.44"
+    },
+    {
+      "order_id": "70c77e51e0f179d75a64a614135afb6a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "263.47"
+    },
+    {
+      "order_id": "a7b1bca7ec838a8ddb2a1a1403c5d1d2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "0.49"
+    },
+    {
+      "order_id": "66f4d4cb45642e879ba8c00484e13aa8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "101.46"
+    },
+    {
+      "order_id": "a5002a450fa93774a5c3f26f67889bf9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "77.95"
+    },
+    {
+      "order_id": "8f90bd287474f07e918f11e649848539",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "47.53"
+    },
+    {
+      "order_id": "707e74158c5b971316d037bf93366df5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "102.70"
+    },
+    {
+      "order_id": "9b42f8813f6bfa620e0c91a4e132f2c0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "63.12"
+    },
+    {
+      "order_id": "514ed457190c903720b7fd33660c486d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "366.19"
+    },
+    {
+      "order_id": "56f251ca89f74d06076966d5d49b9dc6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "110.40"
+    },
+    {
+      "order_id": "61b99e917a3da2c77c1a3ef38cdf38de",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "62.33"
+    },
+    {
+      "order_id": "69697763300040978b1c88f1bb60ad24",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "190.17"
+    },
+    {
+      "order_id": "6640f59de104f0d99080a84abb0a9bbe",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "103.55"
+    },
+    {
+      "order_id": "63a4d488f28716c95af9ef41eaddca19",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "215.07"
+    },
+    {
+      "order_id": "427985079f72032e3d53ac33888b88e7",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "66.76"
+    },
+    {
+      "order_id": "9edcbab43a1784c6aa3737a7f2fb5dde",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "22.55"
+    },
+    {
+      "order_id": "2b5d5c1847d069c5efeb82f4056c15d8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "257.67"
+    },
+    {
+      "order_id": "064eacf6619a7203b06b7187bf3a3779",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.80"
+    },
+    {
+      "order_id": "5fdcee361d689906697597a4415711b2",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "99.43"
+    },
+    {
+      "order_id": "24f6d178b92691453bffa42151277fbf",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "78.12"
+    },
+    {
+      "order_id": "38acf4355fd1e66ca9b94df9f275b673",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "319.25"
+    },
+    {
+      "order_id": "d68ac2a1fe441368e9bdea2c2a4d5ea6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "42.48"
+    },
+    {
+      "order_id": "78a567dacc45a1f72d4ad754a6cf82b0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "157.45"
+    },
+    {
+      "order_id": "cac424e74cd7f269d55aecca60a99333",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "40.17"
+    },
+    {
+      "order_id": "d5a71b64c3592b5ca24b856cba608940",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "366.24"
+    },
+    {
+      "order_id": "e7b90dc72945b8cb0896e981495522d1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "69.22"
+    },
+    {
+      "order_id": "c52fc1fc33756cfdee5d0cd6fed55765",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "182.63"
+    },
+    {
+      "order_id": "b8b2320bc7303abbc19c6976fe8b2fd6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "112.58"
+    },
+    {
+      "order_id": "570eccb41678dc30af2792b28b86bb45",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "398.85"
+    },
+    {
+      "order_id": "e14ffd08eda953986d92a6cf45978ad3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "55.22"
+    },
+    {
+      "order_id": "096375c5433ecff9fd971ca2bdd40f1b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "58.13"
+    },
+    {
+      "order_id": "67d96fe2be34f84e637cb249cb019726",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "95.30"
+    },
+    {
+      "order_id": "6f3f7659b58b0787d5881b1cad295af2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "291.28"
+    },
+    {
+      "order_id": "d1eeb7258c6971ef8e350b3cf74bb7cf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "189.08"
+    },
+    {
+      "order_id": "8abad7f94ac09beb87ae2286a4964e7e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "340.46"
+    },
+    {
+      "order_id": "d55ebcbe4bbcf9c842471f10b1b82f1a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "103.87"
+    },
+    {
+      "order_id": "38fd5de0bdcbb66b8c100656463bc730",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "83.80"
+    },
+    {
+      "order_id": "068b6cedb09dad00249cb7fc310bc067",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "151.96"
+    },
+    {
+      "order_id": "c547c9add673a922b5bf997e06202754",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "64.23"
+    },
+    {
+      "order_id": "3311d98897ca2c0c66c09cb3e4c45447",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "57.73"
+    },
+    {
+      "order_id": "518a27a223dd20b3d2030d2a5d9574e8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "312.59"
+    },
+    {
+      "order_id": "b0930bbc1fdf3886c30a8066bb647148",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "29.47"
+    },
+    {
+      "order_id": "579332417ec95ade5b2e5ebe06de5d2d",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "116.27"
+    },
+    {
+      "order_id": "1aa3c5dc3d9668e8fa8a0af87a8dbe55",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "72.14"
+    },
+    {
+      "order_id": "1eee90122489f645e511e11ab3ffeedf",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "53.99"
+    },
+    {
+      "order_id": "6711fee36dd6c08f101b5b21eb439ddb",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "168.40"
+    },
+    {
+      "order_id": "468bd6899c762e315ec2a00f6d936b8d",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "26.68"
+    },
+    {
+      "order_id": "b8eaf5e9d1583c47190523695464e441",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "54.25"
+    },
+    {
+      "order_id": "c36078aedc2e7cf1108ddc431667f517",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "148.15"
+    },
+    {
+      "order_id": "71c0d1686c9b5556355dc29a0f5cf8dd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "98.20"
+    },
+    {
+      "order_id": "e6f93bd585302afc87091c7d85c21ffe",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "39.91"
+    },
+    {
+      "order_id": "0b405b8ecc88bad4a3f2eee0fba1419f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "165.25"
+    },
+    {
+      "order_id": "3d2dcb01fbc5f4d34251dfc216cb2034",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "61.73"
+    },
+    {
+      "order_id": "62b0218b2b5a838f1aa7f1fcd11a59d4",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "146.83"
+    },
+    {
+      "order_id": "02950daa1214da108fb29cb5a0a3f74e",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "38.09"
+    },
+    {
+      "order_id": "01ae5e4c5d2549f7c05000a2f5856c28",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "55.60"
+    },
+    {
+      "order_id": "e75f1da586f734da31fb56a851068857",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "77.57"
+    },
+    {
+      "order_id": "bd34c0a8e58e5e3a0116f8be431a86ff",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "913.70"
+    },
+    {
+      "order_id": "fd95894b24d15538aa7d85f7039d81bd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "255.36"
+    },
+    {
+      "order_id": "f9f15e02ed74cf8a21b8266a55498942",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "112.94"
+    },
+    {
+      "order_id": "8138944aa954bbc7c286a30839130583",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "758.93"
+    },
+    {
+      "order_id": "1b88975e652b474825e1d68839f836be",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "51.54"
+    },
+    {
+      "order_id": "79f0079f45f137b3a4d31ebbd20de6c2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "75.53"
+    },
+    {
+      "order_id": "465c2e1bee4561cb39e0db8c5993aafc",
+      "payment_sequential": "6",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "13.40"
+    },
+    {
+      "order_id": "b512ddc51c7e887830f3e11d3a4d0f9f",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "82.21"
+    },
+    {
+      "order_id": "cc91a8e555c5d0b61066e4be9483fa57",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "239.57"
+    },
+    {
+      "order_id": "f0de831f6d96e0046743adce5f86c695",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "74.88"
+    },
+    {
+      "order_id": "3b6521c57fb29190883e68aaccc86cde",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "288.38"
+    },
+    {
+      "order_id": "39444c4357a54def3a087956dbb17e62",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "41.00"
+    },
+    {
+      "order_id": "eed639faf065efbc912dfe75efef590f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "442.74"
+    },
+    {
+      "order_id": "62dd8e5f0825db70280fd7e07e599900",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "113.96"
+    },
+    {
+      "order_id": "ef6ab439f4c596638239ac71cf5fb391",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "236.65"
+    },
+    {
+      "order_id": "2dfa14496bfd2a02b3ab479a58171bc6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "79.32"
+    },
+    {
+      "order_id": "a4003270744e89d81a5b5b0a2abce572",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "54.77"
+    },
+    {
+      "order_id": "4c48c455b847c7a5d291a519e1e42d28",
+      "payment_sequential": "2",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "26.48"
+    },
+    {
+      "order_id": "ff36dfa12cb7e25f1e145ad701e2f994",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "80.21"
+    },
+    {
+      "order_id": "912013de8efa1e912b59b103a537071f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "117.73"
+    },
+    {
+      "order_id": "a8f5ea0830ac9ffd1d2864434bcddb70",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "2075.48"
+    },
+    {
+      "order_id": "28fbe65f18578f91f026300af5e6bdbc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "110.25"
+    },
+    {
+      "order_id": "0a8c76aaf89178fd0f7655214a6b5223",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "74.17"
+    },
+    {
+      "order_id": "31aac8ab69f5fdbc7c0ae9b6e1beee30",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "28.77"
+    },
+    {
+      "order_id": "d1c8a4c31e8c7baecf7db50c988e5527",
+      "payment_sequential": "2",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "584.33"
+    },
+    {
+      "order_id": "4069c489933782af79afcd3a0e4d693c",
+      "payment_sequential": "11",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "11.37"
+    },
+    {
+      "order_id": "b3ccff708b4d00e9f5ddbbadfdf427b3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "48.69"
+    },
+    {
+      "order_id": "656689d74b6f04ec228f13e98fc9b15b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "548.90"
+    },
+    {
+      "order_id": "7fbae6a6c7e8dc9e1ba716644c416dd9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "74.03"
+    },
+    {
+      "order_id": "cfe7b4c34db01ec6e038ce0d1f4e75c9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "44.69"
+    },
+    {
+      "order_id": "05547569f5543318997d30464eeb74e7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "207.62"
+    },
+    {
+      "order_id": "f1ef0cea033ae487dc3ebc664cb10d1b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "59.36"
+    },
+    {
+      "order_id": "e3530cef4397fa883a4cebaf1c967a80",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "164.21"
+    },
+    {
+      "order_id": "c88b1d1b157a9999ce368f218a407141",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "42.77"
+    },
+    {
+      "order_id": "a739bf4717343c5f9c84196b61a9c53f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.83"
+    },
+    {
+      "order_id": "c0b30438008f3085a4b78b9cd36ade63",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "23.78"
+    },
+    {
+      "order_id": "12110189ef70d77e946c6a0bd7b945a8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "39.23"
+    },
+    {
+      "order_id": "ebe03df05336a64593a9d06ed6b09db5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "183.10"
+    },
+    {
+      "order_id": "7723b5b9aece2fe48715a349e72ce1df",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "75.17"
+    },
+    {
+      "order_id": "a17aee38be3194baacef391d7ef26415",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "37.77"
+    },
+    {
+      "order_id": "262b5cf0ac08cc1c0d26d129b41f870e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "41.83"
+    },
+    {
+      "order_id": "8413ac0b09301d03b78adeca5840866f",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "2.23"
+    },
+    {
+      "order_id": "c05002c71f007c6a4056ca538113e991",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "5.08"
+    },
+    {
+      "order_id": "b4991992f14d4f5d1283bfe1922df009",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "126.54"
+    },
+    {
+      "order_id": "8ad2cc00eef89bdf0cb90d5bff14d90e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "403.81"
+    },
+    {
+      "order_id": "cffc3fce7450b2db5f6294229289299b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "43.69"
+    },
+    {
+      "order_id": "0cf1684e713ddfe42529ec72206b25b3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "551.49"
+    },
+    {
+      "order_id": "3c58bffb70dcf45f12bdf66a3c215905",
+      "payment_sequential": "8",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "6.20"
+    },
+    {
+      "order_id": "8a7f0e6d9767d52a05dd48229e24d766",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "158.72"
+    },
+    {
+      "order_id": "bc1407516b972c301cdd874626028952",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "72.16"
+    },
+    {
+      "order_id": "bd6ab28252f15e7c57f212a725aa1c37",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "69.97"
+    },
+    {
+      "order_id": "21446a89bd1b60e7daab9013a9b1f6de",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "55.62"
+    },
+    {
+      "order_id": "8a5fc33c79bf3f4d9bbcc3dceb6b67c4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "269.73"
+    },
+    {
+      "order_id": "9ba1d15b07227b24bacaa5bfc9e39b66",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "64.32"
+    },
+    {
+      "order_id": "6e8e402e44bcfbea3974580d3f442a33",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "43.71"
+    },
+    {
+      "order_id": "18eadded4d37d643ad53765a205ad45b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "46.72"
+    },
+    {
+      "order_id": "0e92646f0fb7e56168e677965e18c1f4",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "76.36"
+    },
+    {
+      "order_id": "27b286dd0016893043cae6da2f07a2a5",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "26.35"
+    },
+    {
+      "order_id": "72378705715d65c4c66b78effc08aae8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "173.88"
+    },
+    {
+      "order_id": "47aa4816b27ba60ec948cd019cc1afc1",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "71.91"
+    },
+    {
+      "order_id": "b5b0b49d9903b852bf6c638643a89dc3",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "334.86"
+    },
+    {
+      "order_id": "08fa8b49ff198d1332df4668087150ed",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "50.00"
+    },
+    {
+      "order_id": "71853944ebfe6bd5f5de0302cba14354",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "29.18"
+    },
+    {
+      "order_id": "9b020e5824739b6431c878d26e85143a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "96.80"
+    },
+    {
+      "order_id": "dd2be9f213e992cb42d67cb32952f8f0",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "95.21"
+    },
+    {
+      "order_id": "494df7e03a951e947ea15c177503ef84",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "111.18"
+    },
+    {
+      "order_id": "865e82f5110c9e32b37dc8909994c6da",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "31.38"
+    },
+    {
+      "order_id": "aef44b8c84ba0725db5b3c5bd7b29200",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "1.90"
+    },
+    {
+      "order_id": "9980a5ade25fc8add3023440935ef36d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "609.24"
+    },
+    {
+      "order_id": "67937bb4e0c9a4156fe47c89382d33e7",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "90.07"
+    },
+    {
+      "order_id": "0a393be90b03100dcea4aa21f2e027ec",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "231.94"
+    },
+    {
+      "order_id": "22d764197653b8e72e86fa89109d3a07",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "35.93"
+    },
+    {
+      "order_id": "0562a20526fecdaa1eb5019bc3920cd9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "73.72"
+    },
+    {
+      "order_id": "50af5eb21dfe120d3a7950feee50d90d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "24.22"
+    },
+    {
+      "order_id": "343c79502b5f394194fbf53ba4a561c1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "56.50"
+    },
+    {
+      "order_id": "8a2e7843f87846d9318900e87497574e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "166.54"
+    },
+    {
+      "order_id": "7f9b0e95f333a0afb5cce5b78afa17c5",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "5.89"
+    },
+    {
+      "order_id": "ee92bc34f8de7fa0c865952a83834964",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "313.55"
+    },
+    {
+      "order_id": "e6293b688f0d1387e634ae8841feca17",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "125.08"
+    },
+    {
+      "order_id": "c5976da90bd31c7f760891b7db4e0c9b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.68"
+    },
+    {
+      "order_id": "5dfb8335958a3157a733c424ba959ced",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "399.22"
+    },
+    {
+      "order_id": "d9bb91a82e6e6e885f8509496e458d53",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "78.91"
+    },
+    {
+      "order_id": "e2da042c42ce790c81ef3a9f666a92b6",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "67.33"
+    },
+    {
+      "order_id": "942560c0452cea75a56bf3d4736511f9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "166.99"
+    },
+    {
+      "order_id": "5e24cd2a73451af2660215702f8abc57",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "230.57"
+    },
+    {
+      "order_id": "4799c38fa3f9263d65b42c5f923538c6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "181.84"
+    },
+    {
+      "order_id": "61e6dc4087b12fa0d151b2c4d537e355",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "149.59"
+    },
+    {
+      "order_id": "7401e9523d2377080c54f7ac11967b95",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "154.36"
+    },
+    {
+      "order_id": "0baa34fb7824f076c177df17da43b62b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "34.68"
+    },
+    {
+      "order_id": "784dc805e40803fed828b9fbf45b4858",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "72.77"
+    },
+    {
+      "order_id": "62c57504fe094246c5feb3cbc8692aab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "110.42"
+    },
+    {
+      "order_id": "90087834f1b051b9e44f4fdbe2aebd8a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "174.28"
+    },
+    {
+      "order_id": "05cd95d42f28b378b5abde39c13473df",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "34.59"
+    },
+    {
+      "order_id": "50016ee0bec18cb823bd67b9c438267f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "73.02"
+    },
+    {
+      "order_id": "7cd5af34e77c36b52c7af3c605135722",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "423.19"
+    },
+    {
+      "order_id": "66a78e85c6861534eb1d18df457530db",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "35.36"
+    },
+    {
+      "order_id": "6f79ab44c1626d8b73b8797f179b9c0a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "27.99"
+    },
+    {
+      "order_id": "edc5c94770796f4212d272830dd17840",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "42.58"
+    },
+    {
+      "order_id": "9a817712555d1bbd18414531f1211275",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "1348.66"
+    },
+    {
+      "order_id": "850a1a50b15538e71f05dab30ce0099d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "130.57"
+    },
+    {
+      "order_id": "1d2405e906478ce05adcbe8878f77bce",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "238.69"
+    },
+    {
+      "order_id": "50bc730e6b9b604528b9e2af69b9fe5b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "169.70"
+    },
+    {
+      "order_id": "2146afbdb82c47a7d5e459bfee91e760",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "103.48"
+    },
+    {
+      "order_id": "2c024a45efe2ae33a9efefcb6e75e92d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "72.14"
+    },
+    {
+      "order_id": "f4a9a8dac06f384b1b71b01d433a1a5b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "58.59"
+    },
+    {
+      "order_id": "6ea54477ac162f4f343694737cf53f82",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "182.45"
+    },
+    {
+      "order_id": "afc72297ba4fcad6dd5bbd73e9cfa715",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "121.49"
+    },
+    {
+      "order_id": "c3fbba8f64cc6b2e99abc0e00d5ade2b",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "1400.33"
+    },
+    {
+      "order_id": "539089aba239767ab6256f0eb9a48c75",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "20.38"
+    },
+    {
+      "order_id": "2779755b606fbe6d1b4b843771756dfe",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "66.34"
+    },
+    {
+      "order_id": "83eec8a1bf27d833e0d2f468cf456ab1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "2314.82"
+    },
+    {
+      "order_id": "7c544ec2abdd2f2470ffdaf4215d8706",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "155.67"
+    },
+    {
+      "order_id": "9dbaf3879dfddfc43171aaf9a9c0a82a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "61.73"
+    },
+    {
+      "order_id": "1ea11b975aea60ca92fa0559184d3d34",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "12.69"
+    },
+    {
+      "order_id": "89e551559b137dc03d8b5cd618b523e8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "71.05"
+    },
+    {
+      "order_id": "d050bb999c176f3275ed9876c64e0033",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.18"
+    },
+    {
+      "order_id": "dc0faa2850ff8a9f74623864b2e6214b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "340.73"
+    },
+    {
+      "order_id": "18226871b4bd351a6beee8c8310748e2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "91.18"
+    },
+    {
+      "order_id": "ab463224aae0075d819f1a6a7d99e9ab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "65.40"
+    },
+    {
+      "order_id": "5b5270acff888d4eaf14966f98eabd54",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "276.76"
+    },
+    {
+      "order_id": "8be6c4274ca6e725ec732002b95ccab5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "139.32"
+    },
+    {
+      "order_id": "98851e1a5afa44197e521fc8656fa598",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "201.84"
+    },
+    {
+      "order_id": "468c8b5d4cee2be214b52f9602980779",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "270.00"
+    },
+    {
+      "order_id": "42630f2be2de37afca07bfdecb0b90a4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "116.94"
+    },
+    {
+      "order_id": "368df49737936bddc9d47a700a1920b9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "93.19"
+    },
+    {
+      "order_id": "74afb33a8db1143adbf0e62541a4ca25",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "118.96"
+    },
+    {
+      "order_id": "a70c2731036432f7c710356af12518ee",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "134.18"
+    },
+    {
+      "order_id": "8e25d7ae5953ee779b0bb0a71e434b4c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "236.97"
+    },
+    {
+      "order_id": "b7fa03eeccba341d5ab0dc86bfb1b08c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "103.05"
+    },
+    {
+      "order_id": "1a6b1c532300b42629e52ada22f26ccf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "68.94"
+    },
+    {
+      "order_id": "cface3d9f0cffca04d1a90e042db06a3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "130.62"
+    },
+    {
+      "order_id": "fedcd9f7ccdc8cba3a18defedd1a5547",
+      "payment_sequential": "6",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "8.60"
+    },
+    {
+      "order_id": "a54b6622315e2bf96c8f5656b0a9dd15",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "56.78"
+    },
+    {
+      "order_id": "01f9f30f42a15cb09e70666d0df18856",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "66.06"
+    },
+    {
+      "order_id": "6e9583ad9400699e091e33534fa84aa4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "236.29"
+    },
+    {
+      "order_id": "b25487d8a6e4f29c0775a2a7d3c81610",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "135.51"
+    },
+    {
+      "order_id": "ae59c14f258eb3a13024c976485ca68f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.89"
+    },
+    {
+      "order_id": "44c536f6ba15a4faf44a3b9aa9ee803b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "920.94"
+    },
+    {
+      "order_id": "827ae2d7b97c04f655e43e23aee5211e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "157.30"
+    },
+    {
+      "order_id": "a38f658be81cb0101121c8a7fdc5efae",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "94.40"
+    },
+    {
+      "order_id": "af9f47d85cb6d0717a873ddb331a1b6b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "38.91"
+    },
+    {
+      "order_id": "d1c3d911ad830cab7d16ad8acfc36a46",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "251.94"
+    },
+    {
+      "order_id": "2e238e6200c0ad4183d34d99feac7321",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "101.64"
+    },
+    {
+      "order_id": "7532f61a8fc7649fe822d89af2ff0a76",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "36.35"
+    },
+    {
+      "order_id": "ce2c9e84f00cfcc06d866288b23d051e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "87.95"
+    },
+    {
+      "order_id": "ead00e0026023c03ce71d6d072050bf6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "48.13"
+    },
+    {
+      "order_id": "a6d06e627f72acfc190254c5b4757637",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "913.70"
+    },
+    {
+      "order_id": "2a3762b415e231ea52cc41aa0c4530fd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "34.06"
+    },
+    {
+      "order_id": "06eed67b7a87cac349143f3319c2b9fe",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "192.32"
+    },
+    {
+      "order_id": "d19cf6ec40b00db56211b4db0a663266",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "244.50"
+    },
+    {
+      "order_id": "264ce11c5e766e56fad7ef4046030511",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "82.92"
+    },
+    {
+      "order_id": "8ba268235fbb748f118500dc2f8f9781",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "246.38"
+    },
+    {
+      "order_id": "86d715fc34a3dcdaa28d66fab140f969",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "68.32"
+    },
+    {
+      "order_id": "dda1bffaed62982b5b1608c765989f75",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "123.21"
+    },
+    {
+      "order_id": "c4e9cf40a9cece6172750e47ddc74b20",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "44.52"
+    },
+    {
+      "order_id": "d220d9ce04a20db90d0cf9b2ab34ed7f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "224.19"
+    },
+    {
+      "order_id": "35066d34d3d361931bd8dbad2a94bb0e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "70.97"
+    },
+    {
+      "order_id": "028dc52e12ddda803ec1e35eb0b7b0d9",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "61.72"
+    },
+    {
+      "order_id": "334835dee6d2994b7a4c3a396763520b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "177.49"
+    },
+    {
+      "order_id": "9e46071b97517d67ca29999622adb3ac",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "28.09"
+    },
+    {
+      "order_id": "4d70edd024b83dac3189ecc2c9d802b7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "67.65"
+    },
+    {
+      "order_id": "b3a60e4531d82485b6ed7c49ba266c66",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "173.00"
+    },
+    {
+      "order_id": "c5e06e750cf18e0c0a71e1d5ae97f749",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "187.08"
+    },
+    {
+      "order_id": "d062df7045ef15cdfd841bb52d798a0e",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "97.23"
+    },
+    {
+      "order_id": "51d33e03b53c86c11bb49dac397b1a46",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "224.10"
+    },
+    {
+      "order_id": "e8b796d802e4323ebd1f364b69141f60",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "83.79"
+    },
+    {
+      "order_id": "ea6de7eb6a7e8b6c49c41fe6bbd4e6e8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "31.84"
+    },
+    {
+      "order_id": "21a3f15754b759c91fff4535aaeb3486",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "1224.03"
+    },
+    {
+      "order_id": "b50261ba6fd497d968f45d9687e27e84",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "120.11"
+    },
+    {
+      "order_id": "35c31bbf66e9a7ff9c29f0e1ff07af3c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "97.09"
+    },
+    {
+      "order_id": "1b93c74fca59a2ccbd51e3fdcb15d36a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "67.27"
+    },
+    {
+      "order_id": "eaae5bd20fb15d85aa673d9b7c0e8ca5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "148.33"
+    },
+    {
+      "order_id": "a229f8f10db36361d958831698ea6e68",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "132.45"
+    },
+    {
+      "order_id": "eed4f2d2a85ee44d1b55652ec08dc645",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "110.61"
+    },
+    {
+      "order_id": "ecab7448f4b42657c66bc603971693c1",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "152.58"
+    },
+    {
+      "order_id": "dc12f9e8414131e62897902a78e0286e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "85.84"
+    },
+    {
+      "order_id": "e137f3b8d8f48a149df7322275e474c5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "43.93"
+    },
+    {
+      "order_id": "881b1412b8cff1e5c88e905fdedd7605",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "91.89"
+    },
+    {
+      "order_id": "f255802c9fa377d64b1699bcf855a608",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "54.00"
+    },
+    {
+      "order_id": "d5e6b060ecc28faa0d97b0202f739106",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "102.70"
+    },
+    {
+      "order_id": "833161948da9dc7becc70ebebb93ef4b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "214.04"
+    },
+    {
+      "order_id": "b32380b35702c76f59411aff8963a676",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "96.80"
+    },
+    {
+      "order_id": "424082e645209b3418f1b60266c28976",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "287.10"
+    },
+    {
+      "order_id": "d78f157135db9ba4f043330c2b62dfb4",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "359.11"
+    },
+    {
+      "order_id": "b0b0d3285e59abf2f6c9d7e1bf761323",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "3044.12"
+    },
+    {
+      "order_id": "b38a6a796d97abf00c33609a618732b2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "84.52"
+    },
+    {
+      "order_id": "1193dc51dc3e6edfa7bb886fa7f5192b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "157.22"
+    },
+    {
+      "order_id": "021d35119e0e191a4fa47715d479b6f8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "97.08"
+    },
+    {
+      "order_id": "9f3dfb593f24a7bbc85f61b1690fcc28",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "122.27"
+    },
+    {
+      "order_id": "1f6ed5c41056590e82cd3764a809e2f2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "267.45"
+    },
+    {
+      "order_id": "fbf96285c7d996a4ddcc48002f857af1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "133.83"
+    },
+    {
+      "order_id": "c85fe66e2c1cb66a9461604acc956de9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "66.29"
+    },
+    {
+      "order_id": "ded23cb7c51665ec4015e629297ebaea",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "63.42"
+    },
+    {
+      "order_id": "8678b97b317b045765dcbdf85bcb74fb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "61.75"
+    },
+    {
+      "order_id": "7b8ef69133bb95128e53e14329bdb03a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "227.62"
+    },
+    {
+      "order_id": "57c69ed198726d2114eb47ca8c2d64c4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "185.34"
+    },
+    {
+      "order_id": "3e8de743dd3009df8fc34e0555124ed8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.78"
+    },
+    {
+      "order_id": "e1b1c48c3b7d0f02d03e3f09d85a9dd6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "120.33"
+    },
+    {
+      "order_id": "26c9592d7817db41a41b0fd3e65219f3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "98.13"
+    },
+    {
+      "order_id": "e79ce960e58239f855503114732d9d09",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "48.73"
+    },
+    {
+      "order_id": "36683f777b9845c20b2721501c1e67dc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "76.00"
+    },
+    {
+      "order_id": "56ce64b53ec3bb5b0525f21506619f8e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "66.64"
+    },
+    {
+      "order_id": "a95624561ff5062159952d1631e5b622",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "71.63"
+    },
+    {
+      "order_id": "283882195739ec4b5092b247f052f6d6",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "25.41"
+    },
+    {
+      "order_id": "5ac5d1317f3d5cb2aafc061720b4ebdd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "79.33"
+    },
+    {
+      "order_id": "5e1ee454abff53066b6f4b3455890977",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "142.10"
+    },
+    {
+      "order_id": "f6cb852e20e90f3e19b230d78b0bb97b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "76.66"
+    },
+    {
+      "order_id": "3d899cef0274e49a294ab4ee8bd2f9a1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "116.26"
+    },
+    {
+      "order_id": "db37f3a504d63cd9e2fb6133c80e0219",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "147.15"
+    },
+    {
+      "order_id": "ff85477840bd0948f7a91e3af61963ec",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "24.47"
+    },
+    {
+      "order_id": "1d7ee49ee66da430b533a85af951430c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "213.76"
+    },
+    {
+      "order_id": "39d8500c0e37306e6bf2c13d7f298972",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "43.77"
+    },
+    {
+      "order_id": "d23555007fbb6b414f8bb5ae6854782a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "245.68"
+    },
+    {
+      "order_id": "f5d82c89a8e580c89d24d874bdb6da0f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "78.71"
+    },
+    {
+      "order_id": "acda113f032ffc47eafcaad99a617bd9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "133.83"
+    },
+    {
+      "order_id": "93dac07d310a7f6ef301a01a2bd2e33d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "76.66"
+    },
+    {
+      "order_id": "3e71c6639efc622b22bea76bc198841e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "132.00"
+    },
+    {
+      "order_id": "4e007faa0b64196f3b99b484f462e2f1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "160.67"
+    },
+    {
+      "order_id": "ed41c1516f84bad938d8f086a1503029",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.77"
+    },
+    {
+      "order_id": "e339dedb65f3cb8513ffe6dfa54addae",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "63.10"
+    },
+    {
+      "order_id": "acf02c5ab56a3df0a845ccd5cec4e057",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "102.64"
+    },
+    {
+      "order_id": "034a3d1faac58f35a7364de005209f13",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "66.85"
+    },
+    {
+      "order_id": "5b767b3bdf9b75abf789c32a244105d7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "285.85"
+    },
+    {
+      "order_id": "eeb5a5b729f6a175765204cb5c364ee5",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "116.43"
+    },
+    {
+      "order_id": "75c72037b139a024cbebfdce5f58d213",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "65.71"
+    },
+    {
+      "order_id": "048860a9cc82e1ab85c2d34174944cc8",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "71.05"
+    },
+    {
+      "order_id": "eb4194a9e5d967e208c0fa8fd834cf0a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "89.74"
+    },
+    {
+      "order_id": "d1dc1009ec8edc0f30c6a3477a57a143",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "35.00"
+    },
+    {
+      "order_id": "533e104c4193cf07d264603f7800fb71",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "44.51"
+    },
+    {
+      "order_id": "2df2cf698fc8633cca4e90baa85fdf0b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "48.95"
+    },
+    {
+      "order_id": "343c609ca3ddf3294e1e2d54ce6d9a76",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "61.69"
+    },
+    {
+      "order_id": "eab659d04f2bba5abfe11a2e6ef92bd0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "50.22"
+    },
+    {
+      "order_id": "ce4ba4deb893a9919c6fb459e3d59fcd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "156.85"
+    },
+    {
+      "order_id": "fcb8a446d79e5b682882d9e73014526f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "138.81"
+    },
+    {
+      "order_id": "9e3239dcd0d89b2b4e9315e93f265c84",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "82.12"
+    },
+    {
+      "order_id": "16b2fea16c665281ed07933ee9b9f095",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "91.19"
+    },
+    {
+      "order_id": "32751a5c3421cf9ebf41c8b2d0d07634",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "401.37"
+    },
+    {
+      "order_id": "33b7a15ce8edde0ee1be98069f2f5fc7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "139.62"
+    },
+    {
+      "order_id": "7018b49455a47164272f9272d400f363",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "115.36"
+    },
+    {
+      "order_id": "91bcd07862432971bbbe7b27698fe59d",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "139.69"
+    },
+    {
+      "order_id": "13d7a56c8538c342f96bc88730ef2919",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "302.95"
+    },
+    {
+      "order_id": "a7052bcfd0db0734e92716ce1a188143",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "61.63"
+    },
+    {
+      "order_id": "0c921abc41428f29f1b5d4c52714fe44",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "43.13"
+    },
+    {
+      "order_id": "846ddcf1c6b8e75dc7639b3ba919937c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "105.87"
+    },
+    {
+      "order_id": "5a69efb2f5e59a71c1bd5f89be84b23f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "121.96"
+    },
+    {
+      "order_id": "3bdb9c65ca79d76edc98ae76864b3d00",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "156.08"
+    },
+    {
+      "order_id": "06f69fec6e098f6350cefea19ca51ff4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "103.26"
+    },
+    {
+      "order_id": "ad075cd488e1c655afdbd461e1946cda",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "65.09"
+    },
+    {
+      "order_id": "91dd5af14efa32795fa00503841506c5",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "169.15"
+    },
+    {
+      "order_id": "f1b8058b666097152bfa8495286f8c61",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "36.73"
+    },
+    {
+      "order_id": "3e24f7d95766568a604655166cde923a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "65.06"
+    },
+    {
+      "order_id": "abe83805a67ed7f77964c988b79f5598",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "111.92"
+    },
+    {
+      "order_id": "6a8f2976398f920ad337da439b22b202",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "46.54"
+    },
+    {
+      "order_id": "c60d18a54f71a95ef52f69836e66473f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "418.04"
+    },
+    {
+      "order_id": "e2005caf6477eb1b0a0bcce785ecbb5d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "297.48"
+    },
+    {
+      "order_id": "0918eb0a00743c2cfeb69cce4fe4fe1e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "44.52"
+    },
+    {
+      "order_id": "24642ed9b8393cd8355bcc2e7cc6e7ff",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "123.10"
+    },
+    {
+      "order_id": "c4e4f418e16546c854c899cde06a3385",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "126.74"
+    },
+    {
+      "order_id": "7d62309ce7160a95af5b22f91e039c75",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.49"
+    },
+    {
+      "order_id": "abf477397730e4da1404a016e901f543",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "117.85"
+    },
+    {
+      "order_id": "24385282a9d0bd77f93f0dd5accbb592",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "139.00"
+    },
+    {
+      "order_id": "4334cbad2570eb17ab0f2be70bcc22b7",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "23.78"
+    },
+    {
+      "order_id": "53ad0f90be4c36080d70c96aa70eafe9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "103.75"
+    },
+    {
+      "order_id": "9e4429e3ca6daefcb5a085302eb4d9a9",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "600.43"
+    },
+    {
+      "order_id": "b2a075b61f56f754745f60eeca7c0f63",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "93.65"
+    },
+    {
+      "order_id": "11177b43d0995dfa2114ceefa2c0cc16",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "175.87"
+    },
+    {
+      "order_id": "ebabc8ac474d11be84da632d48790ac2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "82.33"
+    },
+    {
+      "order_id": "31491a6bf618385b8b23b9924a119e4c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "21.77"
+    },
+    {
+      "order_id": "57d9af1de34ab593d3ecb3c06abfc12a",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "243.11"
+    },
+    {
+      "order_id": "c012d344cb9c8788cdbf60b4e4d1fc43",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "83.70"
+    },
+    {
+      "order_id": "6232b520aa859c47ba46e5213737f418",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "95.65"
+    },
+    {
+      "order_id": "e12b47202bb4acb32f6862d4d9666a6c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "201.08"
+    },
+    {
+      "order_id": "301c441176beabdc9ef015807d9290aa",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "109.42"
+    },
+    {
+      "order_id": "01d3d4cb8c553d507dfd26fbd8b41e95",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "149.10"
+    },
+    {
+      "order_id": "8ab162fc692c0698b0c3de0c76efc41b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "40.76"
+    },
+    {
+      "order_id": "f1411a1d5c32efefafd71fce9773de51",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "286.64"
+    },
+    {
+      "order_id": "2a757a7ab0204f779c01da4557d982ad",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "98.00"
+    },
+    {
+      "order_id": "1c6538c8fc11f02d495ed84516f5c645",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "89.45"
+    },
+    {
+      "order_id": "4ed7bfce6beab8e845d01d46439d9ad9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "64.14"
+    },
+    {
+      "order_id": "ef6f25d7157243ccf3dea7d938259533",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "81.12"
+    },
+    {
+      "order_id": "fc20b8e282da6f3fbcdd3a3cedecb723",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "3782.19"
+    },
+    {
+      "order_id": "c24d2f7d4ac8f5e961e730da59972c7d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "59.93"
+    },
+    {
+      "order_id": "06b7df1d1d3dd3e36628fc7078908592",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "200.63"
+    },
+    {
+      "order_id": "a8f801a1403d5a8903d000d45686cd91",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "58.28"
+    },
+    {
+      "order_id": "8f3f26027859349e29776a53fcf17963",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "29.95"
+    },
+    {
+      "order_id": "c663dda98ce9577e802b009d257edeae",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "21.38"
+    },
+    {
+      "order_id": "b534b99a55f093b594d8306e8774590f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "116.63"
+    },
+    {
+      "order_id": "4ff0384bb5e2b09d746a503c071f2d8c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "138.08"
+    },
+    {
+      "order_id": "bb7212057f59214702cd81a6bba10fdf",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "157.03"
+    },
+    {
+      "order_id": "4154d7944db36e9140645486ce34027f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "32.24"
+    },
+    {
+      "order_id": "92fca7ed7b7df4695007bd7f227e3333",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "52.57"
+    },
+    {
+      "order_id": "2291ee4be39fe350accf088e1b57a5d1",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "48.79"
+    },
+    {
+      "order_id": "7e680cdc973a1bda4710a1fc19e990a7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "69.90"
+    },
+    {
+      "order_id": "b8783952ffb07e62bcd0b709e8977f60",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "48.08"
+    },
+    {
+      "order_id": "f0a5b7c94819c69d12a1c0458ec74756",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "80.40"
+    },
+    {
+      "order_id": "fb2dccfadca8cd6ebddc5d10ae48d1f7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "1134.44"
+    },
+    {
+      "order_id": "e3db241d7377ac91f1253454bdbeafe4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "64.11"
+    },
+    {
+      "order_id": "36783db8698edf3ba7585d93b5a1c4bf",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "48.13"
+    },
+    {
+      "order_id": "fff6889749958e42b47a7977a4cf0ea0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "123.60"
+    },
+    {
+      "order_id": "ba794dc7ba00e8dcbe6e0f729be0b845",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "330.62"
+    },
+    {
+      "order_id": "78db0b29049b6795343e2a8ba2f48ff7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "84.54"
+    },
+    {
+      "order_id": "9e8253539b3ac1fc283b3d570f7b53ae",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "231.40"
+    },
+    {
+      "order_id": "ce22c4e0009f3c42ea02d36a32e2b91b",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "76.17"
+    },
+    {
+      "order_id": "4fbc2bd17fd14bf9e9b4f28f96351edf",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "27.86"
+    },
+    {
+      "order_id": "69dca366b923580fca5a6c04992098c2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "165.71"
+    },
+    {
+      "order_id": "195aef69980a745473d3fa7be3523f58",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "105.29"
+    },
+    {
+      "order_id": "f474a46ca16058fe246cdabe215c66da",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "189.68"
+    },
+    {
+      "order_id": "de120713387a2f5797786ebd0795ef04",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "23.40"
+    },
+    {
+      "order_id": "37d089b7d517ada3881ba31935310e4f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "114.25"
+    },
+    {
+      "order_id": "cf101c3abd3c061ca9f78c1bbb1125af",
+      "payment_sequential": "3",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "8.46"
+    },
+    {
+      "order_id": "293f88e33dd760720e689b394b3fadcb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "71.92"
+    },
+    {
+      "order_id": "d8893f2dcbccd15e2dd6d29ef69636ae",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "38.11"
+    },
+    {
+      "order_id": "d0bff47153ef056bb4f884a2ec2f0691",
+      "payment_sequential": "2",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "41.89"
+    },
+    {
+      "order_id": "189711984919a2bdda375153d796d096",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "0.54"
+    },
+    {
+      "order_id": "976967517bb3199cd529dd524e39e82a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "64.42"
+    },
+    {
+      "order_id": "2c3bfbf5ecf75f13c01dd54f87ebbc36",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "96.80"
+    },
+    {
+      "order_id": "ce447c4109907439fcfc1013c8a242d4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "194.38"
+    },
+    {
+      "order_id": "fefeb61b51f4a30efa5d44a833e3a797",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "48.79"
+    },
+    {
+      "order_id": "1409fa8d66178147ed431573330397c0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "441.32"
+    },
+    {
+      "order_id": "ce0a53468ddde09e79f73edba370ceec",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "81.89"
+    },
+    {
+      "order_id": "ad44597ced31488d80422a8f55428c6c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "38.71"
+    },
+    {
+      "order_id": "f861cd4fdb01ef5140e9a260279f0a26",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "150.03"
+    },
+    {
+      "order_id": "92dd2476d7296d1f17c077f2dd00e94d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "117.26"
+    },
+    {
+      "order_id": "063f2375ecf74934d05e78a476f92cb5",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "93.50"
+    },
+    {
+      "order_id": "16a02781e79ebfb2354323d102e53b8a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "75.07"
+    },
+    {
+      "order_id": "5c5372ed5680de60cbf2fe6c15deb92a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "52.78"
+    },
+    {
+      "order_id": "67ba689f4426cad886c40eaf487258b1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "93.26"
+    },
+    {
+      "order_id": "1e90f6912f47b660fa57730f3885af08",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "127.71"
+    },
+    {
+      "order_id": "b17fd4c033b06e8d888de8ea6105ef9d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "103.10"
+    },
+    {
+      "order_id": "7b6e1f2c12c784e2ddc7c71547cb6502",
+      "payment_sequential": "1",
+      "payment_type": "debit_card",
+      "payment_installments": "1",
+      "payment_value": "23.29"
+    },
+    {
+      "order_id": "1096a1eeabcd71f259a741685744a77a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "102.03"
+    },
+    {
+      "order_id": "573131fe2b7df5e3ce4d88bf7702f6d0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "15.53"
+    },
+    {
+      "order_id": "e035b961b5292eb21034e4462013fa66",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "39.04"
+    },
+    {
+      "order_id": "c1deab56eafcb4bec7703bbe7bd25137",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "8.70"
+    },
+    {
+      "order_id": "6eb2780615aa0cfbaaef6c8d0aec411a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "158.30"
+    },
+    {
+      "order_id": "4dacdd4bc2de0f5f0aa9e11a735e8e33",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "138.02"
+    },
+    {
+      "order_id": "e055ea75678450065cbfb7af8fc4d16e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "110.44"
+    },
+    {
+      "order_id": "44dda2cb3f0a0d9e29546d8afcb6c27a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "135.49"
+    },
+    {
+      "order_id": "0e631eca89e976f885d1ef7f7a4a4698",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "108.89"
+    },
+    {
+      "order_id": "ba19b234cabc645ff31e7c3a0076de18",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "27.84"
+    },
+    {
+      "order_id": "fd86c80924b4be8fb7f58c4ecc680dae",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "76.10"
+    },
+    {
+      "order_id": "ae647800f7009520d784c9c9ab2de7be",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "309.22"
+    },
+    {
+      "order_id": "bc307d2f421c01c51c15f828da785142",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "147.67"
+    },
+    {
+      "order_id": "108f58a6439933a88e7950ee7b46ec11",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "54.13"
+    },
+    {
+      "order_id": "87a330a52c9e677f1252f2f17e54cf65",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "56.69"
+    },
+    {
+      "order_id": "4198c92e06d92792e49f119f659e723e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "1294.26"
+    },
+    {
+      "order_id": "60cb4dff7b70f5122c9ecd1fe2058b38",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "110.19"
+    },
+    {
+      "order_id": "b31eac1961980ead26d0df38911ac5e6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "71.15"
+    },
+    {
+      "order_id": "8b21fb2df5ea38807dc254552c40cf84",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "86.00"
+    },
+    {
+      "order_id": "c2544ad612ec331d963be4a4daa7fcfc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "106.95"
+    },
+    {
+      "order_id": "3781ac3dce6816dac8729c87afbb910a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "67.67"
+    },
+    {
+      "order_id": "b4180badf3ac49892e23d6e0276f1e84",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "76.36"
+    },
+    {
+      "order_id": "bf727ca6dd2dd84c2edcbebf0a33b4c9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "70.14"
+    },
+    {
+      "order_id": "05fcb26e37b34aa73157fa81401b6b15",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "79.19"
+    },
+    {
+      "order_id": "0f121110b75ef7c38c79d67833c49830",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "956.86"
+    },
+    {
+      "order_id": "8b0da5e289d763ef6aa842f3927d6421",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "105.08"
+    },
+    {
+      "order_id": "59c89c6f877fc8863ea3527950e3ae68",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "90.95"
+    },
+    {
+      "order_id": "59de68e3ef040153cc9ea7978eaec149",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "65.71"
+    },
+    {
+      "order_id": "3e94e8193697342790ce0f1f8876fdc7",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "41.69"
+    },
+    {
+      "order_id": "989c8bed4ad2e187516317b3e12f44c0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "169.62"
+    },
+    {
+      "order_id": "4f259869d5c650af6f847b027032515b",
+      "payment_sequential": "1",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "176.56"
+    },
+    {
+      "order_id": "ace1fa00a0f5414248ce3e4c1ccc0c0f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "34.05"
+    },
+    {
+      "order_id": "8da1b0cac91830c54472e2f91579aeff",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "186.27"
+    },
+    {
+      "order_id": "7e1143a7f790cb46901efe6d2c3401b3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "28.76"
+    },
+    {
+      "order_id": "9bdf0443f07f3b2fcff74937bf1df6d2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "150.36"
+    },
+    {
+      "order_id": "10a00d04ca3504e6a7804ccc87050e81",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "248.73"
+    },
+    {
+      "order_id": "b87c9466fb7a6b04a632222b07c1922d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "125.42"
+    },
+    {
+      "order_id": "d81f58104990dbe67a63f3001b38b218",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "238.38"
+    },
+    {
+      "order_id": "a722dd5ab3a3cf4065a47d75a502fdab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "226.70"
+    },
+    {
+      "order_id": "974f9f87a3bad01b2ac72fe987505e9b",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "91.18"
+    },
+    {
+      "order_id": "312384a598132f165ae6f58bc210f8fb",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "45.00"
+    },
+    {
+      "order_id": "f0e01d6f2b6f8e6d1284230a837c26c1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "135.05"
+    },
+    {
+      "order_id": "c0412e955e8866bd36d56c196d1c9d82",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "132.24"
+    },
+    {
+      "order_id": "ab1e451ac61a9e1ed83028e67458d722",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "168.20"
+    },
+    {
+      "order_id": "cbb44ec1d51ce52987925f28f64ba2c3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "47.59"
+    },
+    {
+      "order_id": "2ab10ab526351fd3b05219e9eb4f7d9f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "366.73"
+    },
+    {
+      "order_id": "df8ab61cb615d551483618533aceb364",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "713.65"
+    },
+    {
+      "order_id": "66eee0f0bae09aa30b023e20bc83ee80",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "162.29"
+    },
+    {
+      "order_id": "31b39339d93a6949e2f2addf798d8904",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "114.49"
+    },
+    {
+      "order_id": "6d4616de4341417e17978fe57aec1c46",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "19.18"
+    },
+    {
+      "order_id": "81f667f73efffe2771ab8b77d326f1ee",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "94.30"
+    },
+    {
+      "order_id": "064558d37369c187c5e1e37eb534ba4d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "48.71"
+    },
+    {
+      "order_id": "80b088ae48ba538f0d70f0eeb541ccfb",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "88.36"
+    },
+    {
+      "order_id": "9bb6a265f3bbeee30eefc244d21ae1d3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "120.09"
+    },
+    {
+      "order_id": "02661696e065aa02977870f3a87940ab",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "92.57"
+    },
+    {
+      "order_id": "ed60085e92e2aa3debf49159deb34da7",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "90.88"
+    },
+    {
+      "order_id": "f733e2c200f38406f8a21125a05a5670",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "83.23"
+    },
+    {
+      "order_id": "16ec508e18e1d4949fb54daf2539f7bd",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "109.33"
+    },
+    {
+      "order_id": "1ad1ca4550bd6dbd299d8538a86e5400",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "43.05"
+    },
+    {
+      "order_id": "887fd510f45be7bea78ff0a3b0b334e2",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "76.29"
+    },
+    {
+      "order_id": "914ee15dc01a54f3bcb1df425276d627",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "141.78"
+    },
+    {
+      "order_id": "7e3db8d87e79e50d7a08312194e1cf01",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "164.46"
+    },
+    {
+      "order_id": "8ddf10ae2f0c4148e4cd1fbd889a7ebc",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "150.14"
+    },
+    {
+      "order_id": "88eaab55607693a963f94efbf5ed8f1f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "159.36"
+    },
+    {
+      "order_id": "8a54c9464b6ee0a6fe3502c6a6547eca",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "148.97"
+    },
+    {
+      "order_id": "573de7df35639ded5e09b11ea2542d17",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "86.25"
+    },
+    {
+      "order_id": "8da21fa53a570d0624c7a5d0c14c617a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "252.68"
+    },
+    {
+      "order_id": "7f1a31c40930c708c3439ddaff502b79",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "37.37"
+    },
+    {
+      "order_id": "01e4121d4b2dcfb2ba6b8f367652aee8",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "110.69"
+    },
+    {
+      "order_id": "93b055de61a2d8f6fb20ae3a2ca073f5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "189.25"
+    },
+    {
+      "order_id": "29667756c1c215acb0eb87fa48bde75f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "76.74"
+    },
+    {
+      "order_id": "a2189edb3c692c5c1ff9dfcb7a4c2208",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "268.13"
+    },
+    {
+      "order_id": "3fa77b110b9ab22eac07c61566e1370f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "38.96"
+    },
+    {
+      "order_id": "ff269db61cf306545ee8f5ada41a4a3f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "74.16"
+    },
+    {
+      "order_id": "93c244c6bb63cafcde3117a2b2a5e151",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "195.86"
+    },
+    {
+      "order_id": "262bf694d9c87de7844dd80b98fcfef3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "372.08"
+    },
+    {
+      "order_id": "8f82cbff74ca9eba2273adac86c08a2d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "48.38"
+    },
+    {
+      "order_id": "fbf5670723916ebf3bd62b1e33ed3ea6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "302.46"
+    },
+    {
+      "order_id": "ef6f87b9bee14a58053b754eb1be1fef",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "37.00"
+    },
+    {
+      "order_id": "803e822a03730624352b85d6bb2727c3",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "298.22"
+    },
+    {
+      "order_id": "d19f4ab4bd008d9b26f5eb3afc6cc251",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "26.77"
+    },
+    {
+      "order_id": "9a87b7f9b871b4725233e41e08811caa",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "93.97"
+    },
+    {
+      "order_id": "6a87a0371f263aa8c1779c2c115c1427",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "83.09"
+    },
+    {
+      "order_id": "df982d6b3644712f7d5070f053c8009a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "153.87"
+    },
+    {
+      "order_id": "a4052a184e5a78c6be9f09a9fed53279",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "179.32"
+    },
+    {
+      "order_id": "bc2b2f5f5aad2762906c62abe09d5677",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "114.13"
+    },
+    {
+      "order_id": "bd1d2815016a0d22c926101c1c99d140",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "94.99"
+    },
+    {
+      "order_id": "1092bd1c4047de3d8b0445f8539f4dc6",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "86.15"
+    },
+    {
+      "order_id": "aba440032be16b32505c6e14bb755b0c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "36.11"
+    },
+    {
+      "order_id": "31001a77165dd554fcc32640defe98a1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "104.85"
+    },
+    {
+      "order_id": "ba1e49527baf8b4ad4b501e9dcaa9f6d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "124.52"
+    },
+    {
+      "order_id": "e0657085c2b6297a32f39efa200cdf72",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "26.37"
+    },
+    {
+      "order_id": "31bc09fdbd701a7a4f9b55b5955b8687",
+      "payment_sequential": "6",
+      "payment_type": "voucher",
+      "payment_installments": "1",
+      "payment_value": "77.99"
+    },
+    {
+      "order_id": "691688405bcee3ff9023639514498962",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "356.53"
+    },
+    {
+      "order_id": "807f4ef550f104708e2190eca7e4c37a",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "3",
+      "payment_value": "205.71"
+    },
+    {
+      "order_id": "4b186efcda6f283e9c4a71332f6d3ad0",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "57.51"
+    },
+    {
+      "order_id": "c11717d999ffc510a6441df946f0a94d",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "9",
+      "payment_value": "96.90"
+    },
+    {
+      "order_id": "f593228a7a25e9633ff78a4ce0d0d4cc",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "8",
+      "payment_value": "165.80"
+    },
+    {
+      "order_id": "387c2c33e495538e94878a500bf8e6d5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "87.58"
+    },
+    {
+      "order_id": "d5639d8a973cec351be75a3186835068",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "160.89"
+    },
+    {
+      "order_id": "0020262c8a370bd5a174ea6a2a267321",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "100.55"
+    },
+    {
+      "order_id": "c9b01bef18eb84888f0fd071b8413b38",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "6",
+      "payment_value": "238.16"
+    },
+    {
+      "order_id": "9ac048d7ffebba67d54456aa9ec07d7e",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "60.69"
+    },
+    {
+      "order_id": "20824837882dd673707e0adfcaec1bc1",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "84.23"
+    },
+    {
+      "order_id": "38d11c87fc409de31e930084abb0c7a4",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "7",
+      "payment_value": "91.03"
+    },
+    {
+      "order_id": "40ec2cf5cb1eb0bf1ea2b117552fecb5",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "90.28"
+    },
+    {
+      "order_id": "d41f1036712e18ee525939d08b7a1c98",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "3.57"
+    },
+    {
+      "order_id": "60aed0a4eba0e424eb3cac85017fd752",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "10",
+      "payment_value": "170.14"
+    },
+    {
+      "order_id": "0872d0faafe0cb56e6f2c594cca1522c",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "127.92"
+    },
+    {
+      "order_id": "3531718b24dfd5022fb0d101e10e33b9",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "194.11"
+    },
+    {
+      "order_id": "2e3d96522c8c378d4135c12a65c977aa",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "47.62"
+    },
+    {
+      "order_id": "c45067032fd84f4cf408730ff5205568",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "198.94"
+    },
+    {
+      "order_id": "7159096c5aa9be77f7f0c26c01ee9793",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "4",
+      "payment_value": "280.65"
+    },
+    {
+      "order_id": "0406037ad97740d563a178ecc7a2075c",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "363.31"
+    },
+    {
+      "order_id": "7b905861d7c825891d6347454ea7863f",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "2",
+      "payment_value": "96.80"
+    },
+    {
+      "order_id": "32609bbb3dd69b3c066a6860554a77bf",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "1",
+      "payment_value": "47.77"
+    },
+    {
+      "order_id": "b8b61059626efa996a60be9bb9320e10",
+      "payment_sequential": "1",
+      "payment_type": "credit_card",
+      "payment_installments": "5",
+      "payment_value": "369.54"
+    },
+    {
+      "order_id": "28bbae6599b09d39ca406b747b6632b1",
+      "payment_sequential": "1",
+      "payment_type": "boleto",
+      "payment_installments": "1",
+      "payment_value": "191.58"
+    }
+  ]
+}

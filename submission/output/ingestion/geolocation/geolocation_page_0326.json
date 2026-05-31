@@ -1,0 +1,5369 @@
+{
+  "endpoint": "geolocation",
+  "page": 326,
+  "record_count": 766,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61334383604788",
+      "geolocation_lng": "-46.69759325643482",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.6060965",
+      "geolocation_lng": "-46.703301749999994",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7324947188866",
+      "geolocation_lng": "-46.91295563069568",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.44764415572656",
+      "geolocation_lng": "-46.79981473141008",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.188810368002102",
+      "geolocation_lng": "-46.75849864947116",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.723667842747854",
+      "geolocation_lng": "-46.89701863105875",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13913",
+      "geolocation_lat": "-22.660989666259717",
+      "geolocation_lng": "-46.946893959295046",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.12728599999995",
+      "geolocation_lng": "-46.68861499999997",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.445288157437105",
+      "geolocation_lng": "-46.82440745520487",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.4277141222135",
+      "geolocation_lng": "-46.80994251901004",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.749240322819606",
+      "geolocation_lng": "-46.917896882491505",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.711433580985926",
+      "geolocation_lng": "-46.79441180221197",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.701904716436353",
+      "geolocation_lng": "-46.76972335821817",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.435009699983002",
+      "geolocation_lng": "-46.832280171013466",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.719621560176574",
+      "geolocation_lng": "-46.88771097176615",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.44073687117395",
+      "geolocation_lng": "-46.82136822060025",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.6957358252388",
+      "geolocation_lng": "-46.767449081005594",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.713804367363377",
+      "geolocation_lng": "-46.786992144694494",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.743974845653483",
+      "geolocation_lng": "-46.898708773243534",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.713028965279793",
+      "geolocation_lng": "-46.785868776613974",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.190505238122775",
+      "geolocation_lng": "-46.74652025967106",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.48428514048586",
+      "geolocation_lng": "-46.633767896017225",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.443368639827494",
+      "geolocation_lng": "-46.83226584683231",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.698428783513194",
+      "geolocation_lng": "-46.76098994991049",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.186356106296213",
+      "geolocation_lng": "-46.74395660020811",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.197612478280977",
+      "geolocation_lng": "-46.77088336838698",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.75523112013947",
+      "geolocation_lng": "-46.91528167283514",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.1211145699711",
+      "geolocation_lng": "-46.68843394278019",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.483301297332947",
+      "geolocation_lng": "-46.63398357220662",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.752038538766826",
+      "geolocation_lng": "-46.89261798742693",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.71396267984338",
+      "geolocation_lng": "-46.813566771897314",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.709983390661098",
+      "geolocation_lng": "-46.81426467693271",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59535597913193",
+      "geolocation_lng": "-46.52542079940334",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.42973284748474",
+      "geolocation_lng": "-46.81638062301469",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702539771856422",
+      "geolocation_lng": "-46.76013117346645",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702077555369616",
+      "geolocation_lng": "-46.767291883432385",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.521909441183922",
+      "geolocation_lng": "-46.6501344154123",
+      "geolocation_city": "lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19255761534374",
+      "geolocation_lng": "-46.74093703343706",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.613991506520865",
+      "geolocation_lng": "-46.707234642795335",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.191516000000004",
+      "geolocation_lng": "-46.74262950000001",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.716701249409745",
+      "geolocation_lng": "-46.89477692874186",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.472633015423874",
+      "geolocation_lng": "-46.63089861961467",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.479823123227572",
+      "geolocation_lng": "-46.62216751246871",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.713577896560935",
+      "geolocation_lng": "-46.76308016674055",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.62074109785789",
+      "geolocation_lng": "-46.69961162359886",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.43132717669432",
+      "geolocation_lng": "-46.82926707666979",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.711346972105293",
+      "geolocation_lng": "-46.776597232327866",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.1977548381489",
+      "geolocation_lng": "-46.75175786627417",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.723524846103672",
+      "geolocation_lng": "-46.84555854475786",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.60186501347077",
+      "geolocation_lng": "-46.70025990350239",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.583136814954397",
+      "geolocation_lng": "-46.528241562965796",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.46286590117434",
+      "geolocation_lng": "-46.621082419937416",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.709861979456434",
+      "geolocation_lng": "-46.768250451843734",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73876748923253",
+      "geolocation_lng": "-46.880814727204",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.70615746794391",
+      "geolocation_lng": "-46.7809803702464",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.194557900937234",
+      "geolocation_lng": "-46.7545280559848",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.699774152374626",
+      "geolocation_lng": "-46.76958431181838",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13977",
+      "geolocation_lat": "-22.445756473272045",
+      "geolocation_lng": "-46.836155214289604",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.613455602833376",
+      "geolocation_lng": "-46.708248766172275",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.712239447146125",
+      "geolocation_lng": "-46.7769131650822",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.4859646816806",
+      "geolocation_lng": "-46.63739676446577",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.6025789253419",
+      "geolocation_lng": "-46.53037340053949",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.476394027952157",
+      "geolocation_lng": "-46.62128819927754",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71171847709754",
+      "geolocation_lng": "-46.77226206884188",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.723493863644702",
+      "geolocation_lng": "-46.84583351408122",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.613398397166613",
+      "geolocation_lng": "-46.701925207888465",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.720150152374625",
+      "geolocation_lng": "-46.76255777906977",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.725009",
+      "geolocation_lng": "-46.807659",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.720485325252117",
+      "geolocation_lng": "-46.89071316250806",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.746266217012543",
+      "geolocation_lng": "-46.91331798821546",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.743111006739465",
+      "geolocation_lng": "-46.91374499340612",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.710789418113876",
+      "geolocation_lng": "-46.78316021872159",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.437206715644724",
+      "geolocation_lng": "-46.835366731408385",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.190198377376994",
+      "geolocation_lng": "-46.757290205196966",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.59732710038004",
+      "geolocation_lng": "-46.70540694610438",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.470782854646583",
+      "geolocation_lng": "-46.612338975134485",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.427600642016674",
+      "geolocation_lng": "-46.82798195652877",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.714769742728524",
+      "geolocation_lng": "-46.77916608529118",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.111363303517898",
+      "geolocation_lng": "-46.682848150742096",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.50415992031202",
+      "geolocation_lng": "-46.623121036974645",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.5819926755198",
+      "geolocation_lng": "-46.523373386032645",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.186170774145594",
+      "geolocation_lng": "-46.745617941904534",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.718528999999997",
+      "geolocation_lng": "-46.77800342307482",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.715379806826707",
+      "geolocation_lng": "-46.777583803075814",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.595707270033163",
+      "geolocation_lng": "-46.52890046032279",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.704408000000004",
+      "geolocation_lng": "-46.80629775",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74929516724533",
+      "geolocation_lng": "-46.8967232918728",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.687971746859514",
+      "geolocation_lng": "-46.98315336058057",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71427143381034",
+      "geolocation_lng": "-46.76666225007212",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.44322799999999",
+      "geolocation_lng": "-46.82733422261727",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71996999187278",
+      "geolocation_lng": "-46.784896331467365",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.709047060875356",
+      "geolocation_lng": "-46.77426774079674",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.621651178451486",
+      "geolocation_lng": "-46.70945924561171",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.746367386078624",
+      "geolocation_lng": "-46.89722537360856",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.433720167276366",
+      "geolocation_lng": "-46.827282744693804",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.527877138574457",
+      "geolocation_lng": "-46.64922790291372",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74099834116533",
+      "geolocation_lng": "-46.89337596195221",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13919",
+      "geolocation_lat": "-22.711427610659843",
+      "geolocation_lng": "-46.98280136096224",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.198130847229113",
+      "geolocation_lng": "-46.76637288616669",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59476144318303",
+      "geolocation_lng": "-46.530471101250164",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.424349735402306",
+      "geolocation_lng": "-46.819000299761285",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.484826101179966",
+      "geolocation_lng": "-46.63812765002005",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192733440704735",
+      "geolocation_lng": "-46.76877518643174",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.204822201564216",
+      "geolocation_lng": "-46.746622127120716",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.481740320930065",
+      "geolocation_lng": "-46.62395086426956",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.456090199214273",
+      "geolocation_lng": "-46.80624228409351",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58197454273974",
+      "geolocation_lng": "-46.519785880500315",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.62469196963457",
+      "geolocation_lng": "-46.69999245242996",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.429573251321955",
+      "geolocation_lng": "-46.83892806825067",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42635093656901",
+      "geolocation_lng": "-46.8329122165941",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7471710518942",
+      "geolocation_lng": "-46.90362908968486",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.201462918152945",
+      "geolocation_lng": "-46.764337025083655",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.71002810713256",
+      "geolocation_lng": "-46.7659738709389",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.704190239252068",
+      "geolocation_lng": "-46.75095040313922",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58912936356255",
+      "geolocation_lng": "-46.52916516340018",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.4383802123379",
+      "geolocation_lng": "-46.82274199986667",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.421525503206063",
+      "geolocation_lng": "-46.82307283467504",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.44102459836529",
+      "geolocation_lng": "-46.82716817842348",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.714239017275577",
+      "geolocation_lng": "-46.804933185174214",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.741998421428193",
+      "geolocation_lng": "-46.92107899707847",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71765145969133",
+      "geolocation_lng": "-46.78222822216593",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.434689916875",
+      "geolocation_lng": "-46.814417346980456",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.43632002644204",
+      "geolocation_lng": "-46.83426822894922",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.424191883042514",
+      "geolocation_lng": "-46.83100348664359",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61638678489816",
+      "geolocation_lng": "-46.70055671120669",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.180670920245557",
+      "geolocation_lng": "-46.74769730719305",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.69810902637194",
+      "geolocation_lng": "-47.018186858589644",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.523455375618077",
+      "geolocation_lng": "-46.64556987242764",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.200732092343255",
+      "geolocation_lng": "-46.755137569064836",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.597235404586353",
+      "geolocation_lng": "-46.52700205822799",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.708422923746767",
+      "geolocation_lng": "-46.75299384697701",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.1930701805655",
+      "geolocation_lng": "-46.74951498798585",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.433524896131505",
+      "geolocation_lng": "-46.83070530944933",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.72280696893043",
+      "geolocation_lng": "-46.8463389480685",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742244022914694",
+      "geolocation_lng": "-46.90349337235142",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.7153589775232",
+      "geolocation_lng": "-46.764739414103495",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.614214886683413",
+      "geolocation_lng": "-46.69950937427521",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.448533030579515",
+      "geolocation_lng": "-46.8033355444165",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.445109000000006",
+      "geolocation_lng": "-46.8118395",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.200165021045642",
+      "geolocation_lng": "-46.75404794787929",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.72706680818374",
+      "geolocation_lng": "-46.781974783886916",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.701776972243074",
+      "geolocation_lng": "-46.766860522621045",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.604829873160597",
+      "geolocation_lng": "-46.70613930904841",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.184809935405973",
+      "geolocation_lng": "-46.74332037154996",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58769913866018",
+      "geolocation_lng": "-46.523725327917994",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.50309972291171",
+      "geolocation_lng": "-46.629873777088285",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.753254226077495",
+      "geolocation_lng": "-46.91551681639936",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.437238087723223",
+      "geolocation_lng": "-46.818538991160594",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.596850036184026",
+      "geolocation_lng": "-46.52906278399139",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.474923820761042",
+      "geolocation_lng": "-46.63142818172282",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74157482692225",
+      "geolocation_lng": "-46.91025291346112",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.439070188847385",
+      "geolocation_lng": "-46.82228894345274",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.44332990299161",
+      "geolocation_lng": "-46.822198576126034",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.739426336553585",
+      "geolocation_lng": "-46.896467837121875",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.436686321993474",
+      "geolocation_lng": "-46.83638291794257",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.60986001781393",
+      "geolocation_lng": "-46.53057395818489",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73592721768751",
+      "geolocation_lng": "-46.884497469019706",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13916",
+      "geolocation_lat": "-22.689285086877447",
+      "geolocation_lng": "-46.99724966264639",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.43931021099579",
+      "geolocation_lng": "-46.815049666132275",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.743272864443874",
+      "geolocation_lng": "-46.91660457977239",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.417010180496934",
+      "geolocation_lng": "-46.82291234889913",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.194821632557336",
+      "geolocation_lng": "-46.749833049441094",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13909",
+      "geolocation_lat": "-22.69821970967748",
+      "geolocation_lng": "-46.72253176103637",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.710798503462446",
+      "geolocation_lng": "-46.79379394463038",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71778472292603",
+      "geolocation_lng": "-46.782124046318465",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.581589398577403",
+      "geolocation_lng": "-46.527200037324825",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.475091316744557",
+      "geolocation_lng": "-46.634608602545235",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.426346813098274",
+      "geolocation_lng": "-46.825336800515394",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.724930294181767",
+      "geolocation_lng": "-46.80909425290897",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.590416583624698",
+      "geolocation_lng": "-46.525312342278575",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.948016275638636",
+      "geolocation_lng": "-45.469304217058784",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.185698512661045",
+      "geolocation_lng": "-46.76190576598532",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.583426282531757",
+      "geolocation_lng": "-46.523103263176786",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.712250729672782",
+      "geolocation_lng": "-46.76556819011488",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.582550142453215",
+      "geolocation_lng": "-46.5186507507686",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47341982078337",
+      "geolocation_lng": "-46.62236381530027",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.708646674863143",
+      "geolocation_lng": "-46.81055089578569",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.714075036329696",
+      "geolocation_lng": "-46.77489092633619",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.596594431281115",
+      "geolocation_lng": "-46.52904661099049",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.455437218475836",
+      "geolocation_lng": "-46.81327725477828",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61436492461723",
+      "geolocation_lng": "-46.70238010945663",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.431490251116625",
+      "geolocation_lng": "-46.81199954654795",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.190010666118045",
+      "geolocation_lng": "-46.74653298318356",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.181379523382834",
+      "geolocation_lng": "-46.74151368521018",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.702246406890136",
+      "geolocation_lng": "-46.77325190022503",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.52115314015475",
+      "geolocation_lng": "-46.646506739170256",
+      "geolocation_city": "lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.597983902747025",
+      "geolocation_lng": "-46.52841886916527",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.713862652230386",
+      "geolocation_lng": "-46.76855471732351",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.69777954731953",
+      "geolocation_lng": "-46.769840999999985",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.713970683045734",
+      "geolocation_lng": "-46.791553201771634",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.608575864273803",
+      "geolocation_lng": "-46.701305135581975",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.455857256823013",
+      "geolocation_lng": "-46.8143985254208",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.722140175519566",
+      "geolocation_lng": "-46.75963478735128",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.60236495870559",
+      "geolocation_lng": "-46.53107202953508",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.426853545646484",
+      "geolocation_lng": "-46.814121184899136",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.709819658946223",
+      "geolocation_lng": "-46.805684229614826",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.468169239010408",
+      "geolocation_lng": "-46.63063846238944",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.704540393309532",
+      "geolocation_lng": "-46.7800075781361",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.705932582682262",
+      "geolocation_lng": "-46.967081557523",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73474974093521",
+      "geolocation_lng": "-46.896818977940036",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.447996561785033",
+      "geolocation_lng": "-46.82294258489886",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.59596569025909",
+      "geolocation_lng": "-46.71386430544174",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.6194342344166",
+      "geolocation_lng": "-46.71493118396783",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.710238695450467",
+      "geolocation_lng": "-46.80713958078411",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.69553383219706",
+      "geolocation_lng": "-47.01742760021038",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.709703438129775",
+      "geolocation_lng": "-46.803526182634826",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.204028250140567",
+      "geolocation_lng": "-46.746669357523004",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.732133070020126",
+      "geolocation_lng": "-46.89606896052715",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.590276016440686",
+      "geolocation_lng": "-46.52709126025095",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192344783705312",
+      "geolocation_lng": "-46.78059139525686",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.60603321149515",
+      "geolocation_lng": "-46.708563295718214",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.704942583126535",
+      "geolocation_lng": "-46.766464827081805",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.476552603343357",
+      "geolocation_lng": "-46.6343337109676",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.42797162218148",
+      "geolocation_lng": "-46.812498859923",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70533717929483",
+      "geolocation_lng": "-46.7684190678631",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.48196145641689",
+      "geolocation_lng": "-46.596006570112706",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59297736346216",
+      "geolocation_lng": "-46.52866302494913",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.71412251773248",
+      "geolocation_lng": "-46.89431380295209",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.706581064948914",
+      "geolocation_lng": "-46.769406474609",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.631166937021277",
+      "geolocation_lng": "-46.70000468819943",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.701302653903827",
+      "geolocation_lng": "-46.77577570344507",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.737270952377163",
+      "geolocation_lng": "-46.887283617196246",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.433211432700794",
+      "geolocation_lng": "-46.825970850765714",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192500550980608",
+      "geolocation_lng": "-46.778866933434664",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.613743026920208",
+      "geolocation_lng": "-46.69911982223439",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.200645057658576",
+      "geolocation_lng": "-46.760908019599235",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.70013797613822",
+      "geolocation_lng": "-46.77265562115524",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.612655479174368",
+      "geolocation_lng": "-46.698159819959805",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.737730363719635",
+      "geolocation_lng": "-46.87787095986677",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.455089834627024",
+      "geolocation_lng": "-46.810180870096374",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.718906002450833",
+      "geolocation_lng": "-46.77767504955107",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.44144714597176",
+      "geolocation_lng": "-46.81942074724489",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.472930379161127",
+      "geolocation_lng": "-46.630861786766864",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13911",
+      "geolocation_lat": "-22.698804582499385",
+      "geolocation_lng": "-46.988907932991744",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.70537118818163",
+      "geolocation_lng": "-46.77691107077728",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.475057900231356",
+      "geolocation_lng": "-46.61583070725508",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.12021717977519",
+      "geolocation_lng": "-46.68524495367291",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.613879299466973",
+      "geolocation_lng": "-46.69810688178191",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73531275120386",
+      "geolocation_lng": "-46.87822029667008",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702258786987656",
+      "geolocation_lng": "-46.769628913477355",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.71134338482811",
+      "geolocation_lng": "-46.811672348363615",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.523001430080576",
+      "geolocation_lng": "-46.64857701947392",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.704827583213333",
+      "geolocation_lng": "-46.808464747995686",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.721921576083034",
+      "geolocation_lng": "-46.88861448583398",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.71610378890722",
+      "geolocation_lng": "-46.89256384389149",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.440268109775154",
+      "geolocation_lng": "-46.81636539022485",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.696870182265013",
+      "geolocation_lng": "-46.764624629367574",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.719123107777882",
+      "geolocation_lng": "-46.889488769794355",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702129716437035",
+      "geolocation_lng": "-46.76496685821853",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.52180801019624",
+      "geolocation_lng": "-46.65184064659648",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.587089005529013",
+      "geolocation_lng": "-46.52599611662798",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.72704957891768",
+      "geolocation_lng": "-46.89548320632338",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.704721082982314",
+      "geolocation_lng": "-46.76410374632121",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.427354259518623",
+      "geolocation_lng": "-46.82501485654029",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.636685483207348",
+      "geolocation_lng": "-46.725693716342576",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.120065404001174",
+      "geolocation_lng": "-46.68453181555598",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196449885964604",
+      "geolocation_lng": "-46.75194477220536",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.426624220545264",
+      "geolocation_lng": "-46.83672139325045",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19344558024241",
+      "geolocation_lng": "-46.746352187759314",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.713773580590896",
+      "geolocation_lng": "-46.892260473742766",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.44104672331002",
+      "geolocation_lng": "-46.82446199999998",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.743911643717073",
+      "geolocation_lng": "-46.90319941747758",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.413514662532496",
+      "geolocation_lng": "-46.83971838150868",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.754781721530676",
+      "geolocation_lng": "-46.915559667112376",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.523810334942926",
+      "geolocation_lng": "-46.64964242363607",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.7137205589763",
+      "geolocation_lng": "-46.814180275463094",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.4771671335433",
+      "geolocation_lng": "-46.61703679291628",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.178504167806043",
+      "geolocation_lng": "-46.74838955174738",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.17791433264534",
+      "geolocation_lng": "-46.74750938181696",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.708827754371285",
+      "geolocation_lng": "-46.79421129629514",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.43339049021506",
+      "geolocation_lng": "-46.82132876188798",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.712699462115523",
+      "geolocation_lng": "-46.76562744393788",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.685989735200447",
+      "geolocation_lng": "-46.67904621025866",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13909",
+      "geolocation_lat": "-22.70075019543297",
+      "geolocation_lng": "-46.721061720721295",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.703901946707852",
+      "geolocation_lng": "-46.76965722759532",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47877612674754",
+      "geolocation_lng": "-46.619575635508326",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74450040760623",
+      "geolocation_lng": "-46.901948886916294",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74163999999996",
+      "geolocation_lng": "-46.90940999999998",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70804731664949",
+      "geolocation_lng": "-46.81853156505985",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.43689390999443",
+      "geolocation_lng": "-46.826330222004465",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.71038324562872",
+      "geolocation_lng": "-46.79411373313523",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.433188630817043",
+      "geolocation_lng": "-46.81677445036584",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13911",
+      "geolocation_lat": "-22.701503588118207",
+      "geolocation_lng": "-46.99328346003806",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.20213269034118",
+      "geolocation_lng": "-46.74765232339481",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.699863199001665",
+      "geolocation_lng": "-46.758984265883825",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.71483463168682",
+      "geolocation_lng": "-46.813152447400356",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42363024300002",
+      "geolocation_lng": "-46.822379525726866",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.735832075726545",
+      "geolocation_lng": "-46.89723008711928",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.525820551462406",
+      "geolocation_lng": "-46.64029930625544",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.52233970475087",
+      "geolocation_lng": "-46.64825758448127",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.488277925168184",
+      "geolocation_lng": "-46.62821751909592",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.418043793511416",
+      "geolocation_lng": "-46.83421280704841",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.416614109026106",
+      "geolocation_lng": "-46.822177925959814",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.43654252399495",
+      "geolocation_lng": "-46.81201186065729",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.488777791236",
+      "geolocation_lng": "-46.6297292722571",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.702313724392663",
+      "geolocation_lng": "-46.99110887039065",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.706001188181617",
+      "geolocation_lng": "-46.96396478711987",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42421281523402",
+      "geolocation_lng": "-46.8317970988325",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192837334011458",
+      "geolocation_lng": "-46.76069849194604",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.426800985696413",
+      "geolocation_lng": "-46.82740711424818",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58592999049709",
+      "geolocation_lng": "-46.521512274642944",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.438032883139762",
+      "geolocation_lng": "-46.81139335236282",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.450418804725082",
+      "geolocation_lng": "-46.81123213111461",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.445029996229287",
+      "geolocation_lng": "-46.82214257298636",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.725068834940114",
+      "geolocation_lng": "-46.892293797814816",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42350211091504",
+      "geolocation_lng": "-46.823215113184034",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.427136412353274",
+      "geolocation_lng": "-46.81598881444031",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47261935600671",
+      "geolocation_lng": "-46.60459942092528",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.735106364897987",
+      "geolocation_lng": "-46.892727567638545",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196111422163405",
+      "geolocation_lng": "-46.771148418153274",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59007283233363",
+      "geolocation_lng": "-46.522282970605765",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.620412702992812",
+      "geolocation_lng": "-46.70171047827405",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13916",
+      "geolocation_lat": "-22.68515714404579",
+      "geolocation_lng": "-46.99644516727364",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.433358617474635",
+      "geolocation_lng": "-46.814544368122256",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.708551848440848",
+      "geolocation_lng": "-46.813406073959094",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.435980458267945",
+      "geolocation_lng": "-46.82920787469731",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.444361367680525",
+      "geolocation_lng": "-46.83264338675459",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702158375324625",
+      "geolocation_lng": "-46.756410889343925",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13916",
+      "geolocation_lat": "-22.687625022476805",
+      "geolocation_lng": "-46.99956466971552",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.725032752149577",
+      "geolocation_lng": "-46.809092766028044",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.593192713365568",
+      "geolocation_lng": "-46.530363196122956",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702270756592977",
+      "geolocation_lng": "-46.76846781917596",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19636723225183",
+      "geolocation_lng": "-46.75219259430345",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.420747654944872",
+      "geolocation_lng": "-46.81910445678163",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.4251029937638",
+      "geolocation_lng": "-46.81988286442772",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.44587200656518",
+      "geolocation_lng": "-46.81786523245411",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42582674910463",
+      "geolocation_lng": "-46.83053863279219",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.637203960224188",
+      "geolocation_lng": "-46.73087330076088",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.113010623757702",
+      "geolocation_lng": "-46.68176703560451",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.515624806274047",
+      "geolocation_lng": "-46.64138869632824",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.447024076515238",
+      "geolocation_lng": "-46.82475845072479",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.522864316107068",
+      "geolocation_lng": "-46.6500671410398",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74874106824702",
+      "geolocation_lng": "-46.89986521524058",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.580384091345298",
+      "geolocation_lng": "-46.52269320111871",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.435169587145065",
+      "geolocation_lng": "-46.821233331846805",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.708565727999343",
+      "geolocation_lng": "-46.76962370621502",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.437444205057847",
+      "geolocation_lng": "-46.82145240543074",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7474822748512",
+      "geolocation_lng": "-46.915950822185316",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.696878388359263",
+      "geolocation_lng": "-46.7646419884131",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.735771266887795",
+      "geolocation_lng": "-46.8967033632656",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702853723844406",
+      "geolocation_lng": "-46.76492543366609",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.419643687354217",
+      "geolocation_lng": "-46.83185915824999",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.115066570408302",
+      "geolocation_lng": "-46.68363288297843",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.470092253729273",
+      "geolocation_lng": "-46.60633623081952",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.696875841640356",
+      "geolocation_lng": "-46.76463660112311",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.69724547737896",
+      "geolocation_lng": "-46.99908143005942",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.116102067425686",
+      "geolocation_lng": "-46.68372358940387",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.700546067718868",
+      "geolocation_lng": "-46.77322781334758",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.749618995438535",
+      "geolocation_lng": "-46.91821132381958",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.480877576956424",
+      "geolocation_lng": "-46.63487899290666",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.524973687274844",
+      "geolocation_lng": "-46.63867033467465",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.176071611742067",
+      "geolocation_lng": "-46.747927238663145",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.116133856279713",
+      "geolocation_lng": "-46.68372994717467",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.741675334578776",
+      "geolocation_lng": "-46.89124782976566",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.732811663150827",
+      "geolocation_lng": "-46.89585090030552",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73678606039096",
+      "geolocation_lng": "-46.881698186926556",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7515602635586",
+      "geolocation_lng": "-46.8923274894217",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.187079879479096",
+      "geolocation_lng": "-46.74866061913306",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.444984525193842",
+      "geolocation_lng": "-46.80576355312361",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.43121800500909",
+      "geolocation_lng": "-46.82836029215453",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.72436125657618",
+      "geolocation_lng": "-46.8972628171112",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59021440967553",
+      "geolocation_lng": "-46.53261520599847",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196081572379583",
+      "geolocation_lng": "-46.75373886702809",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.18903646337101",
+      "geolocation_lng": "-46.74709683698521",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.483722218950557",
+      "geolocation_lng": "-46.633469406530786",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.71453169025909",
+      "geolocation_lng": "-46.76909969455827",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19533040190524",
+      "geolocation_lng": "-46.74292180270992",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70915399396765",
+      "geolocation_lng": "-46.817035815165504",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42421039266692",
+      "geolocation_lng": "-46.82837552168057",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.710445655945794",
+      "geolocation_lng": "-46.80845786881692",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.606745453958204",
+      "geolocation_lng": "-46.704408992716914",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.488201349113563",
+      "geolocation_lng": "-46.629217294438256",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.469944967159265",
+      "geolocation_lng": "-46.613273418521636",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.474467792306264",
+      "geolocation_lng": "-46.61319449611589",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.725611961778636",
+      "geolocation_lng": "-46.8942887864313",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.73037143239915",
+      "geolocation_lng": "-46.86157143867712",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.586653173883104",
+      "geolocation_lng": "-46.52961047819767",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74345965329233",
+      "geolocation_lng": "-46.89792253445786",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.199506784106514",
+      "geolocation_lng": "-46.76577530254214",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.70558293142173",
+      "geolocation_lng": "-46.7515217216965",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.595170847874858",
+      "geolocation_lng": "-46.52888499746086",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.415496120757894",
+      "geolocation_lng": "-46.81765603807405",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.43607926647164",
+      "geolocation_lng": "-46.81082261611281",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.474963683609005",
+      "geolocation_lng": "-46.632617449173",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742422994734028",
+      "geolocation_lng": "-46.916562931079355",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.75039916688123",
+      "geolocation_lng": "-46.897625254360484",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.195957819004906",
+      "geolocation_lng": "-46.74577650238412",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.2013848640837",
+      "geolocation_lng": "-46.759466364877355",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.694076859282138",
+      "geolocation_lng": "-46.767251870938914",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13911",
+      "geolocation_lat": "-22.70190029117295",
+      "geolocation_lng": "-46.98380522946329",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74787855124895",
+      "geolocation_lng": "-46.89984293260243",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.59893401407549",
+      "geolocation_lng": "-46.704710818241786",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70352960909152",
+      "geolocation_lng": "-46.8103754503343",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.713793361340965",
+      "geolocation_lng": "-46.786889801939616",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.471148400825477",
+      "geolocation_lng": "-46.61733469835309",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.5879146755424",
+      "geolocation_lng": "-46.523402726030966",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58913470707656",
+      "geolocation_lng": "-46.51948712780107",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.7058096017082",
+      "geolocation_lng": "-46.98279498182236",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.4252528834458",
+      "geolocation_lng": "-46.83918878655535",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.447641724651074",
+      "geolocation_lng": "-46.79872723624399",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.450655483658828",
+      "geolocation_lng": "-46.80008113386406",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.469214096015563",
+      "geolocation_lng": "-46.631168978244766",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.200489768039784",
+      "geolocation_lng": "-46.760932502196795",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.733935798518146",
+      "geolocation_lng": "-46.89317566158083",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.205040837591508",
+      "geolocation_lng": "-46.750323690611836",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74160247666782",
+      "geolocation_lng": "-46.90249822788961",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.197120708185256",
+      "geolocation_lng": "-46.75139090500538",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.43681126694902",
+      "geolocation_lng": "-46.83209886224638",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.414342867049964",
+      "geolocation_lng": "-46.81873979587415",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.472185934752478",
+      "geolocation_lng": "-46.631238756877714",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.477207273025705",
+      "geolocation_lng": "-46.6324206512727",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.201414844551206",
+      "geolocation_lng": "-46.75804107687098",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.71371696150087",
+      "geolocation_lng": "-46.89561811298292",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.589706600177607",
+      "geolocation_lng": "-46.529765535804195",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.483565460277205",
+      "geolocation_lng": "-46.595334013889484",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.704411949766275",
+      "geolocation_lng": "-46.765728560505494",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.428046964378336",
+      "geolocation_lng": "-46.82028714141559",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.447270008183434",
+      "geolocation_lng": "-46.82389497040093",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196007880582332",
+      "geolocation_lng": "-46.74771632547368",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59735361380385",
+      "geolocation_lng": "-46.52879839350185",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.437123751503297",
+      "geolocation_lng": "-46.83068211057749",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.744026895960157",
+      "geolocation_lng": "-46.890849290060686",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.198361544793137",
+      "geolocation_lng": "-46.76120219194911",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.62058394727034",
+      "geolocation_lng": "-46.69953146836219",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.612336344711185",
+      "geolocation_lng": "-46.70131688565407",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.712734403831714",
+      "geolocation_lng": "-46.81553644670786",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.188488584991497",
+      "geolocation_lng": "-46.74678288806924",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.200664693618663",
+      "geolocation_lng": "-46.753618496491114",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.593363511369397",
+      "geolocation_lng": "-46.70525790999816",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.72724454352778",
+      "geolocation_lng": "-46.780984590331755",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73271920380496",
+      "geolocation_lng": "-46.896476871118836",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.701125419931873",
+      "geolocation_lng": "-46.763349401610014",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.62272447168838",
+      "geolocation_lng": "-46.70110075222737",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702937202955123",
+      "geolocation_lng": "-46.75976686427403",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.699543500000004",
+      "geolocation_lng": "-46.76603399999999",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.581151113162267",
+      "geolocation_lng": "-46.523599463635385",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.680320521784317",
+      "geolocation_lng": "-46.77895484110451",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.477521184118807",
+      "geolocation_lng": "-46.63351100855862",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73672570643821",
+      "geolocation_lng": "-46.89628612182457",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.698984938946225",
+      "geolocation_lng": "-46.99544400054826",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192466703681937",
+      "geolocation_lng": "-46.74678024748883",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196334786579854",
+      "geolocation_lng": "-46.7587484248859",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.185747058779086",
+      "geolocation_lng": "-46.75988113003784",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.712208207108382",
+      "geolocation_lng": "-46.793704052299816",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13919",
+      "geolocation_lat": "-22.711821223700177",
+      "geolocation_lng": "-46.978814374257134",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.686575491935486",
+      "geolocation_lng": "-46.97851153411914",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.699574308904186",
+      "geolocation_lng": "-46.76152003358529",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.610897735381137",
+      "geolocation_lng": "-46.70187717092109",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61106805277502",
+      "geolocation_lng": "-46.701571724988256",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70941056425642",
+      "geolocation_lng": "-46.80410882445607",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.602540628819607",
+      "geolocation_lng": "-46.525993172736094",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.6245310534043",
+      "geolocation_lng": "-46.70004371130039",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.436800379888005",
+      "geolocation_lng": "-46.836548656897165",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.75061169666784",
+      "geolocation_lng": "-46.91678889361549",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.697739352335862",
+      "geolocation_lng": "-46.761127834861824",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59003207374573",
+      "geolocation_lng": "-46.523560597510084",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.44686264660252",
+      "geolocation_lng": "-46.58128815534796",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.487616472576704",
+      "geolocation_lng": "-46.6352377246307",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.437627224211333",
+      "geolocation_lng": "-46.81331740205846",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.610497556955227",
+      "geolocation_lng": "-46.700730715315146",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58200004665579",
+      "geolocation_lng": "-46.52483054665579",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.434852477090722",
+      "geolocation_lng": "-46.830331634054915",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47506890562122",
+      "geolocation_lng": "-46.6346900327623",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.724627606591067",
+      "geolocation_lng": "-46.89316046663729",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.431972434332817",
+      "geolocation_lng": "-46.82628929827054",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.713566689422372",
+      "geolocation_lng": "-46.77787987024641",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.43224094932696",
+      "geolocation_lng": "-46.83033177584199",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.598276510747727",
+      "geolocation_lng": "-46.528191035954485",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.609827125454423",
+      "geolocation_lng": "-46.7039173513763",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.5124572092448",
+      "geolocation_lng": "-46.64218651559816",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19762938942642",
+      "geolocation_lng": "-46.75216021214256",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.5205213627639",
+      "geolocation_lng": "-46.64743742591188",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70030142270183",
+      "geolocation_lng": "-46.761279898840044",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.43540174438033",
+      "geolocation_lng": "-46.81175950232656",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.57744629190336",
+      "geolocation_lng": "-46.522983995186266",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.740891526322606",
+      "geolocation_lng": "-46.87630662343233",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74976524637415",
+      "geolocation_lng": "-46.90552586297089",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.712433667116493",
+      "geolocation_lng": "-46.89711755570504",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.7063182739339",
+      "geolocation_lng": "-46.77032883319867",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.744578319188452",
+      "geolocation_lng": "-46.91148110207173",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.448503766057865",
+      "geolocation_lng": "-46.58101987275089",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.747841156969542",
+      "geolocation_lng": "-46.898290047243194",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.4339259845551",
+      "geolocation_lng": "-46.814950722474855",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.736775879036074",
+      "geolocation_lng": "-46.88921213014101",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61232999999993",
+      "geolocation_lng": "-46.701869999999985",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.414297419061846",
+      "geolocation_lng": "-46.84011886159347",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742718374455045",
+      "geolocation_lng": "-46.89512050781712",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.69547147867064",
+      "geolocation_lng": "-46.76952806433782",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.70506020122337",
+      "geolocation_lng": "-46.75403811587512",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.718669399809066",
+      "geolocation_lng": "-46.891641474081126",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.733970259807606",
+      "geolocation_lng": "-46.88830548102566",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.483996870702693",
+      "geolocation_lng": "-46.59209104307553",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.695978987341693",
+      "geolocation_lng": "-46.765010378283016",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.188887913445125",
+      "geolocation_lng": "-46.738706938892186",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.426929641449572",
+      "geolocation_lng": "-46.81609897926605",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.61030443812325",
+      "geolocation_lng": "-46.70734508025567",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.75151770881758",
+      "geolocation_lng": "-46.902492679569306",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.736924101516397",
+      "geolocation_lng": "-46.88008342877041",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.469170083704025",
+      "geolocation_lng": "-46.61565540734935",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.447432524737334",
+      "geolocation_lng": "-46.8240621224096",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.475494912547646",
+      "geolocation_lng": "-46.63360303484203",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.12019598675072",
+      "geolocation_lng": "-46.68280499930127",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.685868988273565",
+      "geolocation_lng": "-46.78046335602688",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742785819294877",
+      "geolocation_lng": "-46.89732084243797",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.705729797561606",
+      "geolocation_lng": "-46.749188740720705",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.706329935051095",
+      "geolocation_lng": "-46.76954096710717",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.590057389976003",
+      "geolocation_lng": "-46.514023062407695",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.185913601310478",
+      "geolocation_lng": "-46.76086254138355",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42308552744226",
+      "geolocation_lng": "-46.82473413047688",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.701461731057762",
+      "geolocation_lng": "-46.7678988702464",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47823330604405",
+      "geolocation_lng": "-46.632814948496176",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.446815128022077",
+      "geolocation_lng": "-46.80168951598969",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.59401933407238",
+      "geolocation_lng": "-46.702484846536436",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.193760468746785",
+      "geolocation_lng": "-46.75725256618718",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.193042957850512",
+      "geolocation_lng": "-46.76400773117077",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.698584360259343",
+      "geolocation_lng": "-46.763170695165016",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70566923212653",
+      "geolocation_lng": "-46.769500406582445",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70058994594959",
+      "geolocation_lng": "-46.75910835906899",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.725018446873474",
+      "geolocation_lng": "-46.8942110079667",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.594753743131502",
+      "geolocation_lng": "-46.519649094412934",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.715801545985972",
+      "geolocation_lng": "-46.77312620881269",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.4904603879994",
+      "geolocation_lng": "-46.64956357453535",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192149431327667",
+      "geolocation_lng": "-46.745311083633865",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.686687402728204",
+      "geolocation_lng": "-46.98702909706461",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.588955979116516",
+      "geolocation_lng": "-46.51702358563173",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196488618677485",
+      "geolocation_lng": "-46.74384482413881",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.482138494474285",
+      "geolocation_lng": "-46.591682471113295",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.69502821870851",
+      "geolocation_lng": "-46.98136078129148",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.427594468413414",
+      "geolocation_lng": "-46.81420547250531",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.596949999999936",
+      "geolocation_lng": "-46.697119999999984",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742053876587427",
+      "geolocation_lng": "-46.902118849997414",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.618169734003327",
+      "geolocation_lng": "-46.733261091864875",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.120258668338582",
+      "geolocation_lng": "-46.6859489888413",
+      "geolocation_city": "santo ant\u00f4nio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47547970557924",
+      "geolocation_lng": "-46.63375510452609",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.413582902477188",
+      "geolocation_lng": "-46.84018257704344",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.484564121876204",
+      "geolocation_lng": "-46.635365897652186",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73777824920004",
+      "geolocation_lng": "-46.88071501597498",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.438850699981582",
+      "geolocation_lng": "-46.815766615405856",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.584341999999946",
+      "geolocation_lng": "-46.69377199999997",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.202758381151405",
+      "geolocation_lng": "-46.756022985654376",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.723552923546404",
+      "geolocation_lng": "-46.89043297714679",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.474495653365718",
+      "geolocation_lng": "-46.613629043761975",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.707655910352585",
+      "geolocation_lng": "-46.765310207599995",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192340779495723",
+      "geolocation_lng": "-46.776689311968056",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.694041638802222",
+      "geolocation_lng": "-46.76869969445682",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13911",
+      "geolocation_lat": "-22.702509681731367",
+      "geolocation_lng": "-46.99295469092338",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70402285311498",
+      "geolocation_lng": "-46.769773417038174",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.413779966647642",
+      "geolocation_lng": "-46.817546874849675",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.708154210658435",
+      "geolocation_lng": "-46.81928388842403",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42523992004917",
+      "geolocation_lng": "-46.8371003960096",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.195101508228987",
+      "geolocation_lng": "-46.75150284682002",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.588076082470568",
+      "geolocation_lng": "-46.52188722109994",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.11696433549776",
+      "geolocation_lng": "-46.685604629226624",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19367432411855",
+      "geolocation_lng": "-46.74799453337253",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74175401124028",
+      "geolocation_lng": "-46.892501845599355",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.428376685224777",
+      "geolocation_lng": "-46.838248944214826",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19337313116848",
+      "geolocation_lng": "-46.74227789535601",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47470344348938",
+      "geolocation_lng": "-46.61554880287092",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19179343520897",
+      "geolocation_lng": "-46.74415345900976",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.710843988835535",
+      "geolocation_lng": "-46.777746511164466",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.483555295997494",
+      "geolocation_lng": "-46.6249534793951",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.41500411816806",
+      "geolocation_lng": "-46.822354985034096",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.724367835738892",
+      "geolocation_lng": "-46.897856039601876",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.4190977278721",
+      "geolocation_lng": "-46.82195276718364",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.429918625959935",
+      "geolocation_lng": "-46.815802416843816",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.199526367661946",
+      "geolocation_lng": "-46.75728322899439",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58878503813416",
+      "geolocation_lng": "-46.5271716340104",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.686115787627195",
+      "geolocation_lng": "-46.679974508837724",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.592484851308527",
+      "geolocation_lng": "-46.52854224144326",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70250552743382",
+      "geolocation_lng": "-46.76586012192795",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.740337607469066",
+      "geolocation_lng": "-46.88930671972877",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.4261212876927",
+      "geolocation_lng": "-46.837443700008556",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73765517332077",
+      "geolocation_lng": "-46.87867019385681",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.11629180337156",
+      "geolocation_lng": "-46.68375616259126",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.70329206725363",
+      "geolocation_lng": "-46.98873992540692",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.605320968522495",
+      "geolocation_lng": "-46.70570055246249",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71574699193371",
+      "geolocation_lng": "-46.77299003112537",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.705452921461085",
+      "geolocation_lng": "-46.775493596456734",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.609197628368612",
+      "geolocation_lng": "-46.70503676172887",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.744304124785927",
+      "geolocation_lng": "-46.89981738329793",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.195197254761844",
+      "geolocation_lng": "-46.76417575188856",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.433679616550357",
+      "geolocation_lng": "-46.818462531556186",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.437750944295285",
+      "geolocation_lng": "-46.81103913878947",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.740346247323583",
+      "geolocation_lng": "-46.87803934647877",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.18200985335356",
+      "geolocation_lng": "-46.74261577610467",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47145350037365",
+      "geolocation_lng": "-46.60308582758514",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.588540975875908",
+      "geolocation_lng": "-46.526061346278375",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.203920571285654",
+      "geolocation_lng": "-46.74497444606875",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.424231646005406",
+      "geolocation_lng": "-46.83119486929753",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.520679122234068",
+      "geolocation_lng": "-46.64591691136104",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.429287697248647",
+      "geolocation_lng": "-46.82738553378856",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.113304217959936",
+      "geolocation_lng": "-46.682050342285955",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.622049377938207",
+      "geolocation_lng": "-46.70986503155469",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.749966",
+      "geolocation_lng": "-46.90198124999999",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.193665595844617",
+      "geolocation_lng": "-46.76639773212699",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70637043774896",
+      "geolocation_lng": "-46.81546223664434",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.432225391178505",
+      "geolocation_lng": "-46.80997935973096",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.612695330635727",
+      "geolocation_lng": "-46.69811567680261",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.121452706387625",
+      "geolocation_lng": "-46.687847246455185",
+      "geolocation_city": "santo antonio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.6016350283795",
+      "geolocation_lng": "-46.52597661222059",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.41424912076611",
+      "geolocation_lng": "-46.82313501232395",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.1852544255131",
+      "geolocation_lng": "-46.761433466561066",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.712887749273367",
+      "geolocation_lng": "-46.78710185629662",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.614535446015356",
+      "geolocation_lng": "-46.69997982514857",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.189918340560297",
+      "geolocation_lng": "-46.76088760223787",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.52422169471292",
+      "geolocation_lng": "-46.64379938908568",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.590301620771243",
+      "geolocation_lng": "-46.51982717281139",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.43845049708807",
+      "geolocation_lng": "-46.813211806577804",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.482645523004983",
+      "geolocation_lng": "-46.59472381172847",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.697465793784968",
+      "geolocation_lng": "-46.998453274626385",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.431840205232177",
+      "geolocation_lng": "-46.8257150846316",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.18589389284319",
+      "geolocation_lng": "-46.74651476157872",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.61244296347934",
+      "geolocation_lng": "-46.533116863135774",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.707384616324344",
+      "geolocation_lng": "-46.77408690484674",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.712533129089703",
+      "geolocation_lng": "-46.80165730903657",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70135485206877",
+      "geolocation_lng": "-46.75832330016162",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.603502393117108",
+      "geolocation_lng": "-46.704706064656264",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.467576364573578",
+      "geolocation_lng": "-46.61141904110782",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.48566122929829",
+      "geolocation_lng": "-46.592549766834914",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.520958147818828",
+      "geolocation_lng": "-46.64642624814787",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.702230188181616",
+      "geolocation_lng": "-46.76121146142304",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.682421924850665",
+      "geolocation_lng": "-46.77785249964052",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.53470531267839",
+      "geolocation_lng": "-46.65081447576769",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.719244704905137",
+      "geolocation_lng": "-46.88975683507314",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192445748404005",
+      "geolocation_lng": "-46.76361720144245",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.707382593760386",
+      "geolocation_lng": "-46.81283687320909",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59247479999226",
+      "geolocation_lng": "-46.517296427589415",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.716131280599",
+      "geolocation_lng": "-46.76798414501704",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.4417366909695",
+      "geolocation_lng": "-46.82991676819858",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.68769574355125",
+      "geolocation_lng": "-46.98371105398464",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.733572203889658",
+      "geolocation_lng": "-46.88476702019512",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.744082378896433",
+      "geolocation_lng": "-46.90046875469152",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.721254818803835",
+      "geolocation_lng": "-46.838581720326246",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.197608906854228",
+      "geolocation_lng": "-46.754561807788406",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.684175287264104",
+      "geolocation_lng": "-46.98039440285077",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.482446293446284",
+      "geolocation_lng": "-46.596560305372236",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.434195047116713",
+      "geolocation_lng": "-46.82464008606513",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.742078210387763",
+      "geolocation_lng": "-46.90219474827941",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73462667831074",
+      "geolocation_lng": "-46.89808848468146",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.614016233103552",
+      "geolocation_lng": "-46.691302525068146",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.416553282122194",
+      "geolocation_lng": "-46.82757509056977",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.199185378642888",
+      "geolocation_lng": "-46.74512823466557",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.58972688718995",
+      "geolocation_lng": "-46.518294096075294",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42203111853501",
+      "geolocation_lng": "-46.8202219382182",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.709053886202334",
+      "geolocation_lng": "-46.781021755207995",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.68338778712026",
+      "geolocation_lng": "-46.678970716529946",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.68429887139166",
+      "geolocation_lng": "-46.67913512176917",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.187079879479096",
+      "geolocation_lng": "-46.74866061913306",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.594995257141473",
+      "geolocation_lng": "-46.53030537862741",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.449221540540304",
+      "geolocation_lng": "-46.802007067683974",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.190732999999994",
+      "geolocation_lng": "-46.75812074999999",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13995",
+      "geolocation_lat": "-22.115323240502",
+      "geolocation_lng": "-46.68356782401913",
+      "geolocation_city": "santo ant\u00f4nio do jardim",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196006971528508",
+      "geolocation_lng": "-46.743481174330135",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.584913885882123",
+      "geolocation_lng": "-46.52900377659391",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.439282499437347",
+      "geolocation_lng": "-46.82519345279059",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.596247560658266",
+      "geolocation_lng": "-46.528920410028825",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.20045049430857",
+      "geolocation_lng": "-46.75446611701912",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74184506651979",
+      "geolocation_lng": "-46.90422000775165",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.202388905910638",
+      "geolocation_lng": "-46.767522852240475",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.421816564918455",
+      "geolocation_lng": "-46.82141679389762",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.70238909950397",
+      "geolocation_lng": "-46.75521383312073",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.712046525190125",
+      "geolocation_lng": "-46.811870615754366",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.704995361400783",
+      "geolocation_lng": "-46.806286221763145",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.708656538044565",
+      "geolocation_lng": "-46.98574548393901",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42402172416776",
+      "geolocation_lng": "-46.82307033423805",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-23.510957935004935",
+      "geolocation_lng": "-47.616364993736234",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13916",
+      "geolocation_lat": "-22.682812821129545",
+      "geolocation_lng": "-46.9976281525985",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.523929639826513",
+      "geolocation_lng": "-46.64756741512481",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.597209075162443",
+      "geolocation_lng": "-46.527121322934015",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.720984777426025",
+      "geolocation_lng": "-46.89413144090743",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.704129806093285",
+      "geolocation_lng": "-46.76492006126262",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.601053707744242",
+      "geolocation_lng": "-46.703202815569284",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.714764182064783",
+      "geolocation_lng": "-46.79137070719597",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.698018276024445",
+      "geolocation_lng": "-46.774191250369036",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.193292022718513",
+      "geolocation_lng": "-46.74662940920678",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.185344054875454",
+      "geolocation_lng": "-46.74886200843896",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13977",
+      "geolocation_lat": "-22.447260053676533",
+      "geolocation_lng": "-46.83912453568845",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13973",
+      "geolocation_lat": "-22.43824180946191",
+      "geolocation_lng": "-46.82054977463723",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.71873705815329",
+      "geolocation_lng": "-46.783415137324404",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.5897605277841",
+      "geolocation_lng": "-46.5258443876461",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19528920352163",
+      "geolocation_lng": "-46.74336412578112",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.71804051972306",
+      "geolocation_lng": "-46.76523112374359",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.611237028588274",
+      "geolocation_lng": "-46.701269929787934",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70867643130018",
+      "geolocation_lng": "-46.81319247584975",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.43852072989674",
+      "geolocation_lng": "-46.83125355170937",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.71687138703724",
+      "geolocation_lng": "-46.88535134122971",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.472484093803406",
+      "geolocation_lng": "-46.61783361060175",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.59571952493754",
+      "geolocation_lng": "-46.53215875565329",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.740600284291613",
+      "geolocation_lng": "-46.895074307752175",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.425764461867047",
+      "geolocation_lng": "-46.83385928513315",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.443676238356193",
+      "geolocation_lng": "-46.825185264165164",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73922242646405",
+      "geolocation_lng": "-46.88016709225301",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13902",
+      "geolocation_lat": "-22.687237863953534",
+      "geolocation_lng": "-46.72661043197676",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.20213269034118",
+      "geolocation_lng": "-46.74765232339481",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.71429357601077",
+      "geolocation_lng": "-46.76444607124237",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42055632887986",
+      "geolocation_lng": "-46.830355801104155",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.425910371401812",
+      "geolocation_lng": "-46.81484651239466",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.712691530671115",
+      "geolocation_lng": "-46.76437132070518",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.205928057698507",
+      "geolocation_lng": "-46.75680241736117",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.192066948097118",
+      "geolocation_lng": "-46.75320782477526",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.42244811490716",
+      "geolocation_lng": "-46.822730933124106",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13970",
+      "geolocation_lat": "-22.43956786909785",
+      "geolocation_lng": "-46.824754540230686",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.703978891482457",
+      "geolocation_lng": "-46.767627728143566",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13900",
+      "geolocation_lat": "-22.70817294393789",
+      "geolocation_lng": "-46.77494926519132",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.71653353054143",
+      "geolocation_lng": "-46.766911347099665",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.740661906154916",
+      "geolocation_lng": "-46.894396538807925",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.198109631246144",
+      "geolocation_lng": "-46.75268756069189",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.194929992078883",
+      "geolocation_lng": "-46.741763747875765",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.196763906584867",
+      "geolocation_lng": "-46.74922104576488",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7435443227452",
+      "geolocation_lng": "-46.894007873989246",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13917",
+      "geolocation_lat": "-22.700048438212413",
+      "geolocation_lng": "-47.025130928545934",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.7538765",
+      "geolocation_lng": "-46.915848",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.69773755453289",
+      "geolocation_lng": "-46.770528378988985",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.709503665560593",
+      "geolocation_lng": "-46.768395908130884",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13904",
+      "geolocation_lat": "-22.718328409855673",
+      "geolocation_lng": "-46.7773729024991",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.726312925022814",
+      "geolocation_lng": "-46.90104881515224",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.720006141449847",
+      "geolocation_lng": "-46.89157551457156",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.522864316107068",
+      "geolocation_lng": "-46.6500671410398",
+      "geolocation_city": "lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.69406005384041",
+      "geolocation_lng": "-46.76559985152051",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.696459239800333",
+      "geolocation_lng": "-46.769693809740886",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.71159084550469",
+      "geolocation_lng": "-46.80784470089375",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.610568892675687",
+      "geolocation_lng": "-46.701400427882234",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13974",
+      "geolocation_lat": "-22.43867427010326",
+      "geolocation_lng": "-46.83150344829061",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.436685591009606",
+      "geolocation_lng": "-46.81178318347385",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.600768578134875",
+      "geolocation_lng": "-46.70376249763406",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13971",
+      "geolocation_lat": "-22.420977434967405",
+      "geolocation_lng": "-46.82051273340113",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.605438212587735",
+      "geolocation_lng": "-46.705678037242485",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.600893503632342",
+      "geolocation_lng": "-46.70473838014528",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.587589074176147",
+      "geolocation_lng": "-46.52635045974911",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.729554401459367",
+      "geolocation_lng": "-46.894958805345254",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.610920610046747",
+      "geolocation_lng": "-46.701587661117195",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.486809052149763",
+      "geolocation_lng": "-46.63203463124476",
+      "geolocation_city": "\u00e1guas de lind\u00f3ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47249885118784",
+      "geolocation_lng": "-46.61804316546073",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.594867546735237",
+      "geolocation_lng": "-46.52574484237723",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.198981179989744",
+      "geolocation_lng": "-46.74844082296566",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13908",
+      "geolocation_lat": "-22.68555639399118",
+      "geolocation_lng": "-46.781082535921314",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.179535850955656",
+      "geolocation_lng": "-46.74634956054646",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.68612888996072",
+      "geolocation_lng": "-46.67906781760109",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.197207941080485",
+      "geolocation_lng": "-46.76518674764714",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.70984148488078",
+      "geolocation_lng": "-46.81450430114255",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13972",
+      "geolocation_lat": "-22.42765181964685",
+      "geolocation_lng": "-46.809980143287305",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.705470147094502",
+      "geolocation_lng": "-46.98538005107044",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.623788766028042",
+      "geolocation_lng": "-46.70152718082402",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.751441666878126",
+      "geolocation_lng": "-46.91604626062458",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.199464315257345",
+      "geolocation_lng": "-46.746626918707626",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19323691056721",
+      "geolocation_lng": "-46.75025248565458",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.18054866744724",
+      "geolocation_lng": "-46.74420472455428",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13940",
+      "geolocation_lat": "-22.47907111512941",
+      "geolocation_lng": "-46.63218448749626",
+      "geolocation_city": "aguas de lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.730378267106225",
+      "geolocation_lng": "-46.898838748015166",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13910",
+      "geolocation_lat": "-22.688456840938255",
+      "geolocation_lng": "-46.67834054075285",
+      "geolocation_city": "monte alegre do sul",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.19873770705459",
+      "geolocation_lng": "-46.75315707389702",
+      "geolocation_city": "espirito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13903",
+      "geolocation_lat": "-22.708588071985442",
+      "geolocation_lng": "-46.76524364154282",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13905",
+      "geolocation_lat": "-22.710798545097838",
+      "geolocation_lng": "-46.781097134196976",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13913",
+      "geolocation_lat": "-22.692180478215683",
+      "geolocation_lng": "-46.98122416763806",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.610334520021226",
+      "geolocation_lng": "-46.70112177729319",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13912",
+      "geolocation_lat": "-22.69321806729758",
+      "geolocation_lng": "-46.98562663691969",
+      "geolocation_city": "jaguari\u00fana",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13916",
+      "geolocation_lat": "-22.686809039413685",
+      "geolocation_lng": "-46.997658492642394",
+      "geolocation_city": "jaguariuna",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13990",
+      "geolocation_lat": "-22.198374740867113",
+      "geolocation_lng": "-46.73970173058228",
+      "geolocation_city": "esp\u00edrito santo do pinhal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.523984240232",
+      "geolocation_lng": "-46.64498105763744",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.74052282291175",
+      "geolocation_lng": "-46.89391908886871",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13920",
+      "geolocation_lat": "-22.73689118947981",
+      "geolocation_lng": "-46.88274348434498",
+      "geolocation_city": "pedreira",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13960",
+      "geolocation_lat": "-22.60119742726803",
+      "geolocation_lng": "-46.53126956250912",
+      "geolocation_city": "socorro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13901",
+      "geolocation_lat": "-22.698650126839397",
+      "geolocation_lng": "-46.777941099226716",
+      "geolocation_city": "amparo",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13930",
+      "geolocation_lat": "-22.619758617608152",
+      "geolocation_lng": "-46.70539393122988",
+      "geolocation_city": "serra negra",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13950",
+      "geolocation_lat": "-22.52444737313276",
+      "geolocation_lng": "-46.638328818820995",
+      "geolocation_city": "lindoia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "13976",
+      "geolocation_lat": "-22.42682338250117",
+      "geolocation_lng": "-46.83268337356994",
+      "geolocation_city": "itapira",
+      "geolocation_state": "SP"
+    }
+  ]
+}

@@ -1,0 +1,5880 @@
+{
+  "endpoint": "geolocation",
+  "page": 282,
+  "record_count": 839,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "12603",
+      "geolocation_lat": "-22.72685877768481",
+      "geolocation_lng": "-45.111066171244744",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12603",
+      "geolocation_lat": "-22.728916069103846",
+      "geolocation_lng": "-45.11550364224708",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12606",
+      "geolocation_lat": "-22.745178712187645",
+      "geolocation_lng": "-45.11062514960467",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12600",
+      "geolocation_lat": "-22.72977830835593",
+      "geolocation_lng": "-45.12313680599",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12630",
+      "geolocation_lat": "-22.670487597553258",
+      "geolocation_lng": "-44.998419735356926",
+      "geolocation_city": "cachoeira paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12630",
+      "geolocation_lat": "-22.671612409220483",
+      "geolocation_lng": "-45.02513048071099",
+      "geolocation_city": "cachoeira paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12608",
+      "geolocation_lat": "-22.746188122981337",
+      "geolocation_lng": "-45.12983774406577",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12600",
+      "geolocation_lat": "-22.730291140717863",
+      "geolocation_lng": "-45.12005324770619",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12609",
+      "geolocation_lat": "-22.74937763641869",
+      "geolocation_lng": "-45.11752895129548",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12606",
+      "geolocation_lat": "-22.743206087554817",
+      "geolocation_lng": "-45.10042066755537",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12630",
+      "geolocation_lat": "-22.668295735501168",
+      "geolocation_lng": "-45.00990227852153",
+      "geolocation_city": "cachoeira paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12602",
+      "geolocation_lat": "-22.705959635033704",
+      "geolocation_lng": "-45.13287040980434",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12603",
+      "geolocation_lat": "-22.72170033166945",
+      "geolocation_lng": "-45.109477770471436",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12690",
+      "geolocation_lat": "-22.670080186998582",
+      "geolocation_lng": "-44.851765651151204",
+      "geolocation_city": "silveiras",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12605",
+      "geolocation_lat": "-22.750333071614005",
+      "geolocation_lng": "-45.087654426308525",
+      "geolocation_city": "lorena",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.584851916180966",
+      "geolocation_lng": "-44.96871571204341",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.558215967276404",
+      "geolocation_lng": "-44.93554670046076",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.560972573976017",
+      "geolocation_lng": "-44.957802138023254",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.583578662502166",
+      "geolocation_lng": "-44.967592257285474",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56840491395926",
+      "geolocation_lng": "-44.967507658203",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.591332063275473",
+      "geolocation_lng": "-44.96545138343239",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577927804605018",
+      "geolocation_lng": "-44.95825089647411",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560072422413437",
+      "geolocation_lng": "-44.96785931224349",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.564457262264277",
+      "geolocation_lng": "-44.964579595980254",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577450868185096",
+      "geolocation_lng": "-44.957813155930126",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.580286008516186",
+      "geolocation_lng": "-44.98166493312763",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56594570558614",
+      "geolocation_lng": "-44.96140104291539",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561980103984574",
+      "geolocation_lng": "-44.971437720364754",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.558413620002973",
+      "geolocation_lng": "-44.942923697146966",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.58119348404407",
+      "geolocation_lng": "-44.95375194448614",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569880351370497",
+      "geolocation_lng": "-44.96043662002689",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.576227841796996",
+      "geolocation_lng": "-44.96564651762937",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56533417610107",
+      "geolocation_lng": "-44.964983772154774",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.560450637653254",
+      "geolocation_lng": "-44.9447599729826",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.578555043695406",
+      "geolocation_lng": "-44.96410095617349",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.572684735581667",
+      "geolocation_lng": "-44.96049839207305",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561122531742388",
+      "geolocation_lng": "-44.96983041506512",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57551938773155",
+      "geolocation_lng": "-44.9608894782157",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577171636966945",
+      "geolocation_lng": "-44.95792306702637",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.580567779906513",
+      "geolocation_lng": "-44.96814454731953",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.56492857856469",
+      "geolocation_lng": "-44.929277799471556",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.556246147056477",
+      "geolocation_lng": "-44.96031864586569",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.586730873160604",
+      "geolocation_lng": "-44.97602914432454",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.5862241806798",
+      "geolocation_lng": "-44.97363230529749",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560194899306467",
+      "geolocation_lng": "-44.96919890164642",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.563845999999998",
+      "geolocation_lng": "-44.94922420038666",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57269897224308",
+      "geolocation_lng": "-44.96606239355992",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.588826544487546",
+      "geolocation_lng": "-44.9752802910919",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.568236885211437",
+      "geolocation_lng": "-44.963675593229034",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.570109422319366",
+      "geolocation_lng": "-44.96136749231851",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58294327699232",
+      "geolocation_lng": "-44.964772386894836",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.583672297535884",
+      "geolocation_lng": "-44.97570129378496",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.570203875070842",
+      "geolocation_lng": "-44.96729756841629",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56253680904841",
+      "geolocation_lng": "-44.9654847747706",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.58970297545029",
+      "geolocation_lng": "-44.96540993399948",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.56172083074763",
+      "geolocation_lng": "-44.95984643159378",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.56642637456584",
+      "geolocation_lng": "-44.947290994569705",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.560674091869114",
+      "geolocation_lng": "-44.9568927865716",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.55699946391513",
+      "geolocation_lng": "-44.94658617698303",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.57701709686078",
+      "geolocation_lng": "-44.94780563641869",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.586392529834388",
+      "geolocation_lng": "-44.96402050375092",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.564058609936232",
+      "geolocation_lng": "-44.96777941490435",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58244111073923",
+      "geolocation_lng": "-44.9814716194818",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569022582289826",
+      "geolocation_lng": "-44.9627300774424",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58619085206878",
+      "geolocation_lng": "-44.97373322745107",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.565319580068117",
+      "geolocation_lng": "-44.93266362392521",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.580244220093494",
+      "geolocation_lng": "-44.96807836164807",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575240526275632",
+      "geolocation_lng": "-44.96062433527528",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.561232296735007",
+      "geolocation_lng": "-44.939702369002795",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.5711540313636",
+      "geolocation_lng": "-44.96237668942238",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.5795264096601",
+      "geolocation_lng": "-44.97463585720467",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56881889821645",
+      "geolocation_lng": "-44.96306115709082",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579472220930207",
+      "geolocation_lng": "-44.96167135206878",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580359003592143",
+      "geolocation_lng": "-44.96278622581505",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.55855955684287",
+      "geolocation_lng": "-44.96847361537069",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.555384461830233",
+      "geolocation_lng": "-44.95930200928006",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562067499307513",
+      "geolocation_lng": "-44.96497712836861",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580308162646407",
+      "geolocation_lng": "-44.96525254524206",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.562589230670916",
+      "geolocation_lng": "-44.9288831296867",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.567916399388313",
+      "geolocation_lng": "-44.956809021091836",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.559933592855263",
+      "geolocation_lng": "-44.934610758984896",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.574621271896124",
+      "geolocation_lng": "-44.958349204125376",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58134295614129",
+      "geolocation_lng": "-44.9608844258373",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577367604218367",
+      "geolocation_lng": "-44.963912818483465",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56145634620893",
+      "geolocation_lng": "-44.97025823157776",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.566639305291766",
+      "geolocation_lng": "-44.9461498010144",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58839476242137",
+      "geolocation_lng": "-44.97536675881468",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.586942650845405",
+      "geolocation_lng": "-44.974709769634735",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58515629947858",
+      "geolocation_lng": "-44.968853022732",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57369593880038",
+      "geolocation_lng": "-44.97215170741515",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.564596984493924",
+      "geolocation_lng": "-44.924323762267925",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.563925648075443",
+      "geolocation_lng": "-44.93671763128278",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.585844755756263",
+      "geolocation_lng": "-44.97021760589181",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.589186887769493",
+      "geolocation_lng": "-44.96242803022379",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58475134554541",
+      "geolocation_lng": "-44.96696184982155",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.57908863696695",
+      "geolocation_lng": "-44.9692943993883",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579611695250755",
+      "geolocation_lng": "-44.96394389938831",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57679619317329",
+      "geolocation_lng": "-44.957482386894824",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57245989064575",
+      "geolocation_lng": "-44.970439704137554",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.56208962062619",
+      "geolocation_lng": "-44.953582796394045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.582360991049576",
+      "geolocation_lng": "-44.974630742401324",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55938455005991",
+      "geolocation_lng": "-44.960643243539685",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.583064502353487",
+      "geolocation_lng": "-44.98224301038793",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.570388247892215",
+      "geolocation_lng": "-44.96195772593491",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.578687060646036",
+      "geolocation_lng": "-44.97158847954272",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58345033666111",
+      "geolocation_lng": "-44.979081463788965",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582980179604977",
+      "geolocation_lng": "-44.96313290372134",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.578832561746257",
+      "geolocation_lng": "-44.989102288649065",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56215808563325",
+      "geolocation_lng": "-44.96577484424903",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560178526196545",
+      "geolocation_lng": "-44.97053480066543",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.578218360811345",
+      "geolocation_lng": "-44.95894293796528",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582277748542907",
+      "geolocation_lng": "-44.964010094783305",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562694429366935",
+      "geolocation_lng": "-44.96977539133824",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56560287616372",
+      "geolocation_lng": "-44.96179969661808",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.561536659012916",
+      "geolocation_lng": "-44.94071425440876",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.579920461278796",
+      "geolocation_lng": "-44.95556553344108",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55658542112763",
+      "geolocation_lng": "-44.9627616633693",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.565476061083967",
+      "geolocation_lng": "-44.9459000646403",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56032972979076",
+      "geolocation_lng": "-44.94159540993025",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575586222468253",
+      "geolocation_lng": "-44.95912330778181",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.55709863164847",
+      "geolocation_lng": "-44.9464724166192",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.557591774914844",
+      "geolocation_lng": "-44.94063565958797",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.573864497922532",
+      "geolocation_lng": "-44.97216901387847",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.564320420599852",
+      "geolocation_lng": "-44.966821686350755",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.55950931459398",
+      "geolocation_lng": "-44.93484087600797",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559939741782348",
+      "geolocation_lng": "-44.96047264178324",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.558954411045082",
+      "geolocation_lng": "-44.95567873535692",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58121948903572",
+      "geolocation_lng": "-44.9772117171793",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.588219875382308",
+      "geolocation_lng": "-44.97159008479998",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58948995420967",
+      "geolocation_lng": "-44.97376401985106",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.5624081071323",
+      "geolocation_lng": "-44.96723631673982",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.577938795169946",
+      "geolocation_lng": "-44.985809650297156",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580878662502176",
+      "geolocation_lng": "-44.9633848411045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56594322057803",
+      "geolocation_lng": "-44.959920400295005",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.573870176524863",
+      "geolocation_lng": "-44.97327984901035",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.582908122046575",
+      "geolocation_lng": "-44.98133251378063",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.59100760264757",
+      "geolocation_lng": "-44.9648094780259",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.583969130446082",
+      "geolocation_lng": "-44.96201036594723",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56753520174818",
+      "geolocation_lng": "-44.96410836134041",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.56866377629982",
+      "geolocation_lng": "-44.96584436081136",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58571447016561",
+      "geolocation_lng": "-44.965865970713864",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563192403082784",
+      "geolocation_lng": "-44.96752446730433",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58051344463038",
+      "geolocation_lng": "-44.961673463500496",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.5766785858965",
+      "geolocation_lng": "-44.95948465084541",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569804387183297",
+      "geolocation_lng": "-44.958431069248064",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.562685118094784",
+      "geolocation_lng": "-44.95702596871692",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.554045913487595",
+      "geolocation_lng": "-44.923645580509714",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.55807699999999",
+      "geolocation_lng": "-44.94673125",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586895220093485",
+      "geolocation_lng": "-44.96637841993188",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.5659672158285",
+      "geolocation_lng": "-44.94595881033253",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.56900568275727",
+      "geolocation_lng": "-44.933343694702494",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561136706359257",
+      "geolocation_lng": "-44.97090547807145",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.556378019715105",
+      "geolocation_lng": "-44.959620950712235",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.562859005854644",
+      "geolocation_lng": "-44.94888878187995",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.589116826533555",
+      "geolocation_lng": "-44.974773701915865",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.566705580068113",
+      "geolocation_lng": "-44.94399196280801",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55649525028365",
+      "geolocation_lng": "-44.9595806608412",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.584369635033706",
+      "geolocation_lng": "-44.9541673842691",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.5766895656414",
+      "geolocation_lng": "-44.969273491949906",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.57881251817763",
+      "geolocation_lng": "-44.95129679877662",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577024784081964",
+      "geolocation_lng": "-44.960284665149615",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57152261226845",
+      "geolocation_lng": "-44.966215021784315",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.571936231819706",
+      "geolocation_lng": "-44.9580981399045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.560906519092338",
+      "geolocation_lng": "-44.93839151226722",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.561844668330554",
+      "geolocation_lng": "-44.954762794333234",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.5761792032437",
+      "geolocation_lng": "-44.96008104056982",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.580357168005634",
+      "geolocation_lng": "-44.97264505089139",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575971608661767",
+      "geolocation_lng": "-44.97061161073925",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.57698899694158",
+      "geolocation_lng": "-44.95048614418032",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.568449101921548",
+      "geolocation_lng": "-44.96650453521622",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57417385798558",
+      "geolocation_lng": "-44.96583102082069",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572790302527547",
+      "geolocation_lng": "-44.971275861359615",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586629337497822",
+      "geolocation_lng": "-44.96976210061169",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.568059907608966",
+      "geolocation_lng": "-44.96151248043822",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.587958915687633",
+      "geolocation_lng": "-44.97227972178512",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58415287048701",
+      "geolocation_lng": "-44.97215191362641",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.574200370709168",
+      "geolocation_lng": "-44.967616594594304",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572179544644552",
+      "geolocation_lng": "-44.97070243160291",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577963228143574",
+      "geolocation_lng": "-44.95834160352587",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.57651396586643",
+      "geolocation_lng": "-44.951801710514204",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56545052359122",
+      "geolocation_lng": "-44.960911897816096",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.559221388325152",
+      "geolocation_lng": "-44.943812026096275",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.564251804951205",
+      "geolocation_lng": "-44.96060781201039",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58370898596058",
+      "geolocation_lng": "-44.976906647259376",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.55774501059961",
+      "geolocation_lng": "-44.94619341379132",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.561619668330554",
+      "geolocation_lng": "-44.9548008270818",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575370220441542",
+      "geolocation_lng": "-44.9597749671849",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576661560361273",
+      "geolocation_lng": "-44.95957562531019",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.582543662502164",
+      "geolocation_lng": "-44.970715341104494",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56573346221332",
+      "geolocation_lng": "-44.96181239777639",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.566808181003857",
+      "geolocation_lng": "-44.95714785953045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56788599417162",
+      "geolocation_lng": "-44.9546450342778",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562976865947242",
+      "geolocation_lng": "-44.9742467463212",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.59288637080939",
+      "geolocation_lng": "-44.96636294911716",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56288790442523",
+      "geolocation_lng": "-44.97056954375556",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56026842131686",
+      "geolocation_lng": "-44.94309393228112",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.560184026498995",
+      "geolocation_lng": "-44.93516504876174",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.572491803961107",
+      "geolocation_lng": "-44.95763663681169",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.5690321485872",
+      "geolocation_lng": "-44.96021861944291",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575832073503232",
+      "geolocation_lng": "-44.9610381148976",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586631648724428",
+      "geolocation_lng": "-44.969475145358764",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.581409148119704",
+      "geolocation_lng": "-44.96948089356198",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56016760829401",
+      "geolocation_lng": "-44.97052408494628",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56856181127011",
+      "geolocation_lng": "-44.95921360851754",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.589962878988988",
+      "geolocation_lng": "-44.97098480169081",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.56725368942238",
+      "geolocation_lng": "-44.93977454593457",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559434608256772",
+      "geolocation_lng": "-44.960415749917935",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.574657273385633",
+      "geolocation_lng": "-44.97268977254891",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.558004363970856",
+      "geolocation_lng": "-44.94296118983721",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57304972078598",
+      "geolocation_lng": "-44.959502147931204",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.576578642795333",
+      "geolocation_lng": "-44.97213211809682",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55624692757676",
+      "geolocation_lng": "-44.96384213634351",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559653178271883",
+      "geolocation_lng": "-44.957765859242315",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58158236875318",
+      "geolocation_lng": "-44.970582970017155",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575647220930215",
+      "geolocation_lng": "-44.95920896142302",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.581624457672124",
+      "geolocation_lng": "-44.95220556272721",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559666448237053",
+      "geolocation_lng": "-44.96279763558198",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.577754384124873",
+      "geolocation_lng": "-44.974782502914195",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.573755754371277",
+      "geolocation_lng": "-44.96121463113855",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.561538040226118",
+      "geolocation_lng": "-44.93606999371346",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.578495977523193",
+      "geolocation_lng": "-44.95181638856828",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58494143820654",
+      "geolocation_lng": "-44.971577242812884",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562918752813257",
+      "geolocation_lng": "-44.971445428838294",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.581465443793654",
+      "geolocation_lng": "-44.97368273757863",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.573565727999338",
+      "geolocation_lng": "-44.96542529003407",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.566292529492912",
+      "geolocation_lng": "-44.94222388064896",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.560486202608345",
+      "geolocation_lng": "-44.94350635567545",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.587504390789977",
+      "geolocation_lng": "-44.97332624770619",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.574647362196334",
+      "geolocation_lng": "-44.96490047100231",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575009722429602",
+      "geolocation_lng": "-44.970534956750136",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572340669715526",
+      "geolocation_lng": "-44.96918304149114",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.564173478215686",
+      "geolocation_lng": "-44.94625317346643",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57619634575354",
+      "geolocation_lng": "-44.95905094786411",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.5678074454671",
+      "geolocation_lng": "-44.9459525954758",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563689498362507",
+      "geolocation_lng": "-44.966248805914375",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.56338792125327",
+      "geolocation_lng": "-44.92995770363712",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.5636145037509",
+      "geolocation_lng": "-44.944975173466446",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.578671122933354",
+      "geolocation_lng": "-44.95056640343546",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56880141687346",
+      "geolocation_lng": "-44.96776810283338",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57419044685208",
+      "geolocation_lng": "-44.959569265335546",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.562007087213505",
+      "geolocation_lng": "-44.95703597579584",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58834660723258",
+      "geolocation_lng": "-44.973429366032946",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.577526349028794",
+      "geolocation_lng": "-44.96907667448835",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.563014719363455",
+      "geolocation_lng": "-44.955711806765045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58468442200349",
+      "geolocation_lng": "-44.9763425711557",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.567423714957602",
+      "geolocation_lng": "-44.94298678642738",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.568030278995327",
+      "geolocation_lng": "-44.943465919613324",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.558507659671946",
+      "geolocation_lng": "-44.96951100570835",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580429559816846",
+      "geolocation_lng": "-44.9598816911209",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57269897224308",
+      "geolocation_lng": "-44.96606239355992",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.578991161302156",
+      "geolocation_lng": "-44.95608586762194",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.583767050687634",
+      "geolocation_lng": "-44.962527532072045",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.57085619317328",
+      "geolocation_lng": "-44.96009387968147",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.561747774078125",
+      "geolocation_lng": "-44.959051864562255",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.55951477707964",
+      "geolocation_lng": "-44.94467004223118",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559484621242962",
+      "geolocation_lng": "-44.96092726910336",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.584694746321208",
+      "geolocation_lng": "-44.97020323175025",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.559663468954227",
+      "geolocation_lng": "-44.92374680810927",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.568915252842068",
+      "geolocation_lng": "-44.96080446058631",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.5718141855928",
+      "geolocation_lng": "-44.96043721988934",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.55873768006909",
+      "geolocation_lng": "-44.968899079550894",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.557758636451823",
+      "geolocation_lng": "-44.96260707123548",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.581237489035733",
+      "geolocation_lng": "-44.97685982653354",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56794638511029",
+      "geolocation_lng": "-44.9618523557239",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579553965029717",
+      "geolocation_lng": "-44.96408175437128",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.576937029141902",
+      "geolocation_lng": "-44.96837122883605",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.565311140993224",
+      "geolocation_lng": "-44.94622510775145",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.579617091956397",
+      "geolocation_lng": "-44.97371098319432",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.578095103454885",
+      "geolocation_lng": "-44.95804808085016",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559516575653074",
+      "geolocation_lng": "-44.96064839267509",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.59161855318043",
+      "geolocation_lng": "-44.96963294600862",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.584278472387304",
+      "geolocation_lng": "-44.96270093005944",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.571780398725835",
+      "geolocation_lng": "-44.90288052669099",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.592491773139848",
+      "geolocation_lng": "-44.96601609286116",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561870672773946",
+      "geolocation_lng": "-44.96926568082403",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.58309599710524",
+      "geolocation_lng": "-44.982975881650916",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.583548048012027",
+      "geolocation_lng": "-44.95518652761269",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.55437116788651",
+      "geolocation_lng": "-44.92275765767645",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.58410089823001",
+      "geolocation_lng": "-44.949267791146525",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.573973282859416",
+      "geolocation_lng": "-44.96017704168096",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569777387183294",
+      "geolocation_lng": "-44.958198043712855",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.580176903139225",
+      "geolocation_lng": "-44.951731863581315",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.571281637400407",
+      "geolocation_lng": "-44.963076419543825",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58192833028446",
+      "geolocation_lng": "-44.974049626146915",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.585448785249824",
+      "geolocation_lng": "-44.96784891791768",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57498295747967",
+      "geolocation_lng": "-44.96395759093229",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57618247515726",
+      "geolocation_lng": "-44.969551973079795",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.571297276992322",
+      "geolocation_lng": "-44.96690538689482",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.564877441419025",
+      "geolocation_lng": "-44.966576628366504",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.579631444630376",
+      "geolocation_lng": "-44.969913937965266",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.558757373766408",
+      "geolocation_lng": "-44.957621669533154",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.565296371398016",
+      "geolocation_lng": "-44.94650265306134",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.567861760199662",
+      "geolocation_lng": "-44.94225326588382",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56358593553652",
+      "geolocation_lng": "-44.96055570969177",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575206524842734",
+      "geolocation_lng": "-44.97389185928214",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57670553344108",
+      "geolocation_lng": "-44.970722308355924",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56212491479598",
+      "geolocation_lng": "-44.940793263950574",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586560669715535",
+      "geolocation_lng": "-44.9698028993883",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.575850103525877",
+      "geolocation_lng": "-44.955954435051076",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57579684920631",
+      "geolocation_lng": "-44.95889924396126",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.562720528997673",
+      "geolocation_lng": "-44.94971999125744",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57757262447346",
+      "geolocation_lng": "-44.971005001529214",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.561471786057478",
+      "geolocation_lng": "-44.95724373445875",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.582799717179302",
+      "geolocation_lng": "-44.978321168474785",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575920622513685",
+      "geolocation_lng": "-44.961712701807365",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.568138764930257",
+      "geolocation_lng": "-44.96088840848397",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57659930391252",
+      "geolocation_lng": "-44.96348147821569",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12723",
+      "geolocation_lat": "-22.560501195394984",
+      "geolocation_lng": "-44.931592980293146",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.57392586372553",
+      "geolocation_lng": "-44.95810513113856",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.573094553147918",
+      "geolocation_lng": "-44.962805818483474",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.570348662502173",
+      "geolocation_lng": "-44.96779484110451",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562958865947245",
+      "geolocation_lng": "-44.9741556880374",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.579652494027386",
+      "geolocation_lng": "-44.95599859172487",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586420304749247",
+      "geolocation_lng": "-44.96825026824973",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.563525649721164",
+      "geolocation_lng": "-44.93720147966539",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57777241548848",
+      "geolocation_lng": "-44.971321049541245",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575866720785974",
+      "geolocation_lng": "-44.96196364793121",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.569312926613716",
+      "geolocation_lng": "-44.96560349661035",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.587538515955934",
+      "geolocation_lng": "-44.97514944448615",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.579598849847073",
+      "geolocation_lng": "-44.95176637024642",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55641863962808",
+      "geolocation_lng": "-44.96265039621217",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575348282820695",
+      "geolocation_lng": "-44.96695433152522",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55821771284021",
+      "geolocation_lng": "-44.9625214483617",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.59079047016561",
+      "geolocation_lng": "-44.96780644517865",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.576626451007016",
+      "geolocation_lng": "-44.95598529586244",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.565909776848084",
+      "geolocation_lng": "-44.951708503750915",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.57906220260834",
+      "geolocation_lng": "-44.97903001540768",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569529103304976",
+      "geolocation_lng": "-44.96015658497753",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569743598389977",
+      "geolocation_lng": "-44.95839543075192",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.578580634745244",
+      "geolocation_lng": "-44.950546189422376",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575156527612698",
+      "geolocation_lng": "-44.96056490230251",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572864083819027",
+      "geolocation_lng": "-44.96973632139765",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.57893767998731",
+      "geolocation_lng": "-44.97488547945643",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580657444630386",
+      "geolocation_lng": "-44.96173293796529",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.583520586733215",
+      "geolocation_lng": "-44.96337251457095",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.564584415994034",
+      "geolocation_lng": "-44.96660329016102",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.5575290839386",
+      "geolocation_lng": "-44.960235729145836",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582023467109842",
+      "geolocation_lng": "-44.96665795526254",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576069330284458",
+      "geolocation_lng": "-44.95787220996592",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.562201827235928",
+      "geolocation_lng": "-44.93810274493788",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.576727181051474",
+      "geolocation_lng": "-44.95596250982172",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.582941370246402",
+      "geolocation_lng": "-44.95840023980034",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.583589695250758",
+      "geolocation_lng": "-44.96467298320735",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561591830140234",
+      "geolocation_lng": "-44.96521840008081",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.56888578487307",
+      "geolocation_lng": "-44.967021477193676",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.586213256745996",
+      "geolocation_lng": "-44.9629980196631",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569133976686473",
+      "geolocation_lng": "-44.961348384124875",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58338432944774",
+      "geolocation_lng": "-44.97674739439665",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56226384424905",
+      "geolocation_lng": "-44.96571491436675",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57838423251876",
+      "geolocation_lng": "-44.95898695845239",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.578686424086822",
+      "geolocation_lng": "-44.97182438926077",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579933746321206",
+      "geolocation_lng": "-44.96009508964741",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57940922093021",
+      "geolocation_lng": "-44.96185135206878",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.589193792864812",
+      "geolocation_lng": "-44.97458970728798",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.562743487273455",
+      "geolocation_lng": "-44.944909447331774",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.567786812647928",
+      "geolocation_lng": "-44.90620868408595",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579161639563292",
+      "geolocation_lng": "-44.96007529104216",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58738660560335",
+      "geolocation_lng": "-44.965752511656746",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.556502078938568",
+      "geolocation_lng": "-44.925390424812456",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.573125534826048",
+      "geolocation_lng": "-44.962725792948255",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57767235720467",
+      "geolocation_lng": "-44.97108254954122",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56088365109378",
+      "geolocation_lng": "-44.96332685705663",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561799815203067",
+      "geolocation_lng": "-44.967654436651905",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560703962062572",
+      "geolocation_lng": "-44.968278691057414",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.573841717728847",
+      "geolocation_lng": "-44.972358350279336",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.579071634717458",
+      "geolocation_lng": "-44.97412316310959",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576706832361936",
+      "geolocation_lng": "-44.95751112031851",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.576762540106174",
+      "geolocation_lng": "-44.969385991949906",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.561531957577696",
+      "geolocation_lng": "-44.942097708739354",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56118098145911",
+      "geolocation_lng": "-44.934491050967544",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.5900914141035",
+      "geolocation_lng": "-44.96780884915458",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.576812684430717",
+      "geolocation_lng": "-44.95121013044607",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.578725608661763",
+      "geolocation_lng": "-44.97178161073922",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57181436303305",
+      "geolocation_lng": "-44.969038491257436",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.561234670819424",
+      "geolocation_lng": "-44.960341664358204",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.561740722452342",
+      "geolocation_lng": "-44.937139169292514",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563122346540684",
+      "geolocation_lng": "-44.963437941944164",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.579505983194323",
+      "geolocation_lng": "-44.973761908043606",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.56994481228607",
+      "geolocation_lng": "-44.95667379839447",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.566790361648064",
+      "geolocation_lng": "-44.94353537246812",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.564720881063103",
+      "geolocation_lng": "-44.960705759713726",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560840293640744",
+      "geolocation_lng": "-44.97052702192854",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.565129766842023",
+      "geolocation_lng": "-44.97508164771789",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.580212500000005",
+      "geolocation_lng": "-44.95248900000001",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.581476056213962",
+      "geolocation_lng": "-44.96537913527215",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58808885005601",
+      "geolocation_lng": "-44.96487472913562",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.560135364327394",
+      "geolocation_lng": "-44.95949740716189",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.558664793978693",
+      "geolocation_lng": "-44.940944138323495",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.573009152880797",
+      "geolocation_lng": "-44.971322807866535",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561613050587752",
+      "geolocation_lng": "-44.96485632187559",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.581741457123858",
+      "geolocation_lng": "-44.95577089924409",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.565843989201177",
+      "geolocation_lng": "-44.96159825173742",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56726622009349",
+      "geolocation_lng": "-44.962000894396645",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.58410826991772",
+      "geolocation_lng": "-44.95162109765898",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576583675847775",
+      "geolocation_lng": "-44.961974318934416",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.590253969473117",
+      "geolocation_lng": "-44.967350215794305",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.574797973079793",
+      "geolocation_lng": "-44.97048568942237",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.555836904359765",
+      "geolocation_lng": "-44.96096493781155",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.564319857060433",
+      "geolocation_lng": "-44.95654696794389",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.570496392057745",
+      "geolocation_lng": "-44.90336623415445",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.573811159147336",
+      "geolocation_lng": "-44.95737901003352",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.558198138957408",
+      "geolocation_lng": "-44.94525337958789",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575346857897156",
+      "geolocation_lng": "-44.95692218650817",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560016057546225",
+      "geolocation_lng": "-44.96301708423143",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.56834250341239",
+      "geolocation_lng": "-44.966831598823866",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.588850186740704",
+      "geolocation_lng": "-44.96300422696141",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58892961665482",
+      "geolocation_lng": "-44.96494420484624",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.564614010726775",
+      "geolocation_lng": "-44.95834440004726",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.581042422027377",
+      "geolocation_lng": "-44.96089596787062",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.567716376911513",
+      "geolocation_lng": "-44.94160715153789",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.574078612268448",
+      "geolocation_lng": "-44.964616547319544",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58076369525076",
+      "geolocation_lng": "-44.963732399388306",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575170524842726",
+      "geolocation_lng": "-44.97380185928214",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.571759286051066",
+      "geolocation_lng": "-44.955696521381874",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.581660446852077",
+      "geolocation_lng": "-44.974919655981296",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576039669715538",
+      "geolocation_lng": "-44.95779329003407",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.567550175688137",
+      "geolocation_lng": "-44.94253855176294",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57488838200781",
+      "geolocation_lng": "-44.960673398495466",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.560233175688136",
+      "geolocation_lng": "-44.969830763806335",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58682652894113",
+      "geolocation_lng": "-44.97116500266687",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.567487031946268",
+      "geolocation_lng": "-44.956641426519674",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563601818803797",
+      "geolocation_lng": "-44.96314167006682",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575752291297626",
+      "geolocation_lng": "-44.975083314585184",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56080929126065",
+      "geolocation_lng": "-44.94260595757772",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56428885972797",
+      "geolocation_lng": "-44.965017616978024",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.556400883432385",
+      "geolocation_lng": "-44.941951995700826",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56240601809484",
+      "geolocation_lng": "-44.96596580938873",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56126496236859",
+      "geolocation_lng": "-44.970185961717355",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.571449606440066",
+      "geolocation_lng": "-44.969225102689144",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579619720785978",
+      "geolocation_lng": "-44.961041231750244",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.581967168750722",
+      "geolocation_lng": "-44.97626286768579",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.57760427950866",
+      "geolocation_lng": "-44.97886744419239",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577909804605007",
+      "geolocation_lng": "-44.95832289647413",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563578608661764",
+      "geolocation_lng": "-44.96401501901436",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586760136274453",
+      "geolocation_lng": "-44.96794981057763",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563112648767774",
+      "geolocation_lng": "-44.96285452074595",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.561556134052758",
+      "geolocation_lng": "-44.94598696127881",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.587215374689816",
+      "geolocation_lng": "-44.97633367208146",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.579400503750907",
+      "geolocation_lng": "-44.9806902171793",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.558673825093127",
+      "geolocation_lng": "-44.941603837622786",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57280912282796",
+      "geolocation_lng": "-44.97183532454921",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.579932311278178",
+      "geolocation_lng": "-44.97585848218193",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559586107546142",
+      "geolocation_lng": "-44.95588105043723",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.572234199001667",
+      "geolocation_lng": "-44.962795273241404",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.584022658895492",
+      "geolocation_lng": "-44.96310861740434",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56227252983439",
+      "geolocation_lng": "-44.97336500346243",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58242899916328",
+      "geolocation_lng": "-44.98014958312655",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57600678438053",
+      "geolocation_lng": "-44.96796334379685",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.584920210892808",
+      "geolocation_lng": "-44.97661158808471",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.571182781291487",
+      "geolocation_lng": "-44.96028063142703",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563126827559127",
+      "geolocation_lng": "-44.965884396338545",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.573502092931886",
+      "geolocation_lng": "-44.957259798778985",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.566713521784315",
+      "geolocation_lng": "-44.95722308381903",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.566058617260104",
+      "geolocation_lng": "-44.96093249847079",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580924636966948",
+      "geolocation_lng": "-44.96324189938832",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.558731731081032",
+      "geolocation_lng": "-44.960238516024184",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56026768026323",
+      "geolocation_lng": "-44.935117339974326",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582496304749235",
+      "geolocation_lng": "-44.96512162614689",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56804600488308",
+      "geolocation_lng": "-44.959088577864264",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.570661728834416",
+      "geolocation_lng": "-44.95442759038851",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.567689050794232",
+      "geolocation_lng": "-44.90865536530194",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.586664668237834",
+      "geolocation_lng": "-44.96416130311288",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57056852844941",
+      "geolocation_lng": "-44.968102989035714",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.585302452522676",
+      "geolocation_lng": "-44.9689753881118",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.588505025535223",
+      "geolocation_lng": "-44.965972744791976",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56222378187086",
+      "geolocation_lng": "-44.938247068556834",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58995912822437",
+      "geolocation_lng": "-44.97402835775294",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58954147155058",
+      "geolocation_lng": "-44.96899953649949",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58440861143172",
+      "geolocation_lng": "-44.97107223466443",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.564160186230172",
+      "geolocation_lng": "-44.9471868718722",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.571802723007682",
+      "geolocation_lng": "-44.9556805947833",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561402212814937",
+      "geolocation_lng": "-44.964014573745395",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.577257215650086",
+      "geolocation_lng": "-44.95228483443939",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.562983534874608",
+      "geolocation_lng": "-44.941275481261556",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.588095684147447",
+      "geolocation_lng": "-44.96500713965717",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.578917214569937",
+      "geolocation_lng": "-44.970104514787366",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.583591999999996",
+      "geolocation_lng": "-44.96615825520799",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577076502914196",
+      "geolocation_lng": "-44.95929648903572",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582206806826708",
+      "geolocation_lng": "-44.96052964585376",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.575801196307307",
+      "geolocation_lng": "-44.97499182848949",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.563493364166643",
+      "geolocation_lng": "-44.94582061140316",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580243214265113",
+      "geolocation_lng": "-44.95887739148247",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.560097530842004",
+      "geolocation_lng": "-44.936782675017696",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.581024012409948",
+      "geolocation_lng": "-44.969655038925225",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575960272000657",
+      "geolocation_lng": "-44.96185937760401",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58093781390584",
+      "geolocation_lng": "-44.960856862030795",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.582775755756266",
+      "geolocation_lng": "-44.964768105891785",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.56534534332621",
+      "geolocation_lng": "-44.93238940161001",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.562597598389985",
+      "geolocation_lng": "-44.93460426602803",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.57043857868314",
+      "geolocation_lng": "-44.9612430925616",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.562855969274583",
+      "geolocation_lng": "-44.97056509377555",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.56074070795582",
+      "geolocation_lng": "-44.959415969260164",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.5864143119626",
+      "geolocation_lng": "-44.968290768249744",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.566717565641394",
+      "geolocation_lng": "-44.95756058381903",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.58244819317329",
+      "geolocation_lng": "-44.960554828611016",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572930017485135",
+      "geolocation_lng": "-44.97337651234924",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.573856379268832",
+      "geolocation_lng": "-44.94885183097637",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.563542503750913",
+      "geolocation_lng": "-44.959840826533565",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.576381721622706",
+      "geolocation_lng": "-44.96332452899766",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55976480368316",
+      "geolocation_lng": "-44.95525685620529",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.572977395781635",
+      "geolocation_lng": "-44.96339082361936",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.585469922099808",
+      "geolocation_lng": "-44.97525359602073",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.585055888424044",
+      "geolocation_lng": "-44.96312406119799",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.56093245606415",
+      "geolocation_lng": "-44.95757850200392",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.563655716822865",
+      "geolocation_lng": "-44.972555050795826",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.562289108214593",
+      "geolocation_lng": "-44.93867407934411",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.581183195394978",
+      "geolocation_lng": "-44.96266151970684",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.584059727999346",
+      "geolocation_lng": "-44.97073423175024",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.56246397673651",
+      "geolocation_lng": "-44.922633570198236",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.56495635276127",
+      "geolocation_lng": "-44.94358889578163",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.584077326038994",
+      "geolocation_lng": "-44.95502697836758",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.578080165416356",
+      "geolocation_lng": "-44.96668308909916",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.583127111575955",
+      "geolocation_lng": "-44.97519082944774",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.569340023313515",
+      "geolocation_lng": "-44.961886283513195",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.560036796393774",
+      "geolocation_lng": "-44.95691966181693",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.577472911737566",
+      "geolocation_lng": "-44.96708172967279",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12721",
+      "geolocation_lat": "-22.559105818483477",
+      "geolocation_lng": "-44.945248101996675",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.560430207079804",
+      "geolocation_lng": "-44.95830369616355",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.589230997778305",
+      "geolocation_lng": "-44.96369864141036",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.58396549999999",
+      "geolocation_lng": "-44.948537999999985",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.574928720329964",
+      "geolocation_lng": "-44.948278620454744",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58560938328815",
+      "geolocation_lng": "-44.97416847530149",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.579195746321208",
+      "geolocation_lng": "-44.96512256411219",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.566814820761056",
+      "geolocation_lng": "-44.95856573497988",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.590389021928537",
+      "geolocation_lng": "-44.96304110199666",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.580514806826717",
+      "geolocation_lng": "-44.96066817138898",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.567822239800336",
+      "geolocation_lng": "-44.94231124132954",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.568788202160803",
+      "geolocation_lng": "-44.956995876895924",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.584595746321202",
+      "geolocation_lng": "-44.97050473175025",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.580100224706722",
+      "geolocation_lng": "-44.98389299978169",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58770838965419",
+      "geolocation_lng": "-44.968350189382534",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.584035813759538",
+      "geolocation_lng": "-44.95499482687091",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.561445742886225",
+      "geolocation_lng": "-44.9715450471245",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.57369875797797",
+      "geolocation_lng": "-44.973096658202984",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.55878592570366",
+      "geolocation_lng": "-44.958813822397474",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.563998454937302",
+      "geolocation_lng": "-44.92861064949726",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.559799813113372",
+      "geolocation_lng": "-44.95783671980279",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12705",
+      "geolocation_lat": "-22.572549702464116",
+      "geolocation_lng": "-44.96457479003406",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57773205689882",
+      "geolocation_lng": "-44.960595747706186",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12722",
+      "geolocation_lat": "-22.55976575767782",
+      "geolocation_lng": "-44.93540359269881",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.577882910399616",
+      "geolocation_lng": "-44.958287128885175",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.55811579925158",
+      "geolocation_lng": "-44.968793972651795",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.562769598308105",
+      "geolocation_lng": "-44.94811062445837",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.582201596503634",
+      "geolocation_lng": "-44.9547594691559",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.57961352844941",
+      "geolocation_lng": "-44.96564547071385",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.58946133028447",
+      "geolocation_lng": "-44.969712684430704",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12704",
+      "geolocation_lat": "-22.579683485429044",
+      "geolocation_lng": "-44.983381651682116",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12712",
+      "geolocation_lat": "-22.557164473498304",
+      "geolocation_lng": "-44.96068959150286",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12730",
+      "geolocation_lat": "-22.57567077407813",
+      "geolocation_lng": "-44.95589521204341",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12720",
+      "geolocation_lat": "-22.56168687871009",
+      "geolocation_lng": "-44.94499494863946",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.58276158115402",
+      "geolocation_lng": "-44.974460125847635",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12701",
+      "geolocation_lat": "-22.575413285519804",
+      "geolocation_lng": "-44.95965917030006",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12760",
+      "geolocation_lat": "-22.515054075549187",
+      "geolocation_lng": "-44.89214174207894",
+      "geolocation_city": "lavrinhas",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12711",
+      "geolocation_lat": "-22.56098043708344",
+      "geolocation_lng": "-44.968081133861034",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12703",
+      "geolocation_lat": "-22.581289445467096",
+      "geolocation_lng": "-44.976901782820704",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12710",
+      "geolocation_lat": "-22.56568009325409",
+      "geolocation_lng": "-44.96296671801601",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12702",
+      "geolocation_lat": "-22.584212444630378",
+      "geolocation_lng": "-44.96848293796527",
+      "geolocation_city": "cruzeiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67526016650983",
+      "geolocation_lng": "-44.444586218674296",
+      "geolocation_city": "arape\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.53169799999999",
+      "geolocation_lng": "-44.75401199999999",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.53571460245063",
+      "geolocation_lng": "-44.76674296324506",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.671984270072418",
+      "geolocation_lng": "-44.448341260399026",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.681822130220606",
+      "geolocation_lng": "-44.31777546316097",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.681898539665283",
+      "geolocation_lng": "-44.322433307140884",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.679701131301954",
+      "geolocation_lng": "-44.31774992657436",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.675043088236592",
+      "geolocation_lng": "-44.3163576217547",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.645508973312598",
+      "geolocation_lng": "-44.5834815133437",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.6704186121341",
+      "geolocation_lng": "-44.30846146816888",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.676987271883096",
+      "geolocation_lng": "-44.31720692714567",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64672122477939",
+      "geolocation_lng": "-44.57616214097431",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.675395665468123",
+      "geolocation_lng": "-44.31645664922853",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64563882696123",
+      "geolocation_lng": "-44.576624014173326",
+      "geolocation_city": "s\u00e3o jos\u00e9 do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.540825922531965",
+      "geolocation_lng": "-44.776263118415",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.675977983145486",
+      "geolocation_lng": "-44.312783581460025",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581497869787796",
+      "geolocation_lng": "-44.6995162923868",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.69099377645393",
+      "geolocation_lng": "-44.32167078915128",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.692049682418656",
+      "geolocation_lng": "-44.32184141175337",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.542308670709932",
+      "geolocation_lng": "-44.77540665680457",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.57963145210175",
+      "geolocation_lng": "-44.69035621952248",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64454379248352",
+      "geolocation_lng": "-44.57771571728718",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683040409902198",
+      "geolocation_lng": "-44.322002867609044",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.677815773941308",
+      "geolocation_lng": "-44.31892457202948",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.53999055446934",
+      "geolocation_lng": "-44.77266533856568",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.58014323896087",
+      "geolocation_lng": "-44.69339461246695",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.69048622614429",
+      "geolocation_lng": "-44.31763836483725",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644603843809055",
+      "geolocation_lng": "-44.578005254957105",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68128091829792",
+      "geolocation_lng": "-44.319812716340415",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68123460899035",
+      "geolocation_lng": "-44.31454927382933",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.677752182951913",
+      "geolocation_lng": "-44.31765904263823",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.672529817110433",
+      "geolocation_lng": "-44.448352032885545",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67229931840616",
+      "geolocation_lng": "-44.447463056492694",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.57995592808621",
+      "geolocation_lng": "-44.69618352020369",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581968211050423",
+      "geolocation_lng": "-44.69016069744039",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683849018776463",
+      "geolocation_lng": "-44.322182896752174",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.543723891443083",
+      "geolocation_lng": "-44.77775219061278",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.589457826324665",
+      "geolocation_lng": "-44.695447984536585",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.537242638578675",
+      "geolocation_lng": "-44.777072955699495",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68196832404143",
+      "geolocation_lng": "-44.324665865887155",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68453601491024",
+      "geolocation_lng": "-44.323809866489185",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.535618295136462",
+      "geolocation_lng": "-44.76832516940044",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68310413918579",
+      "geolocation_lng": "-44.325150506500705",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581241157406065",
+      "geolocation_lng": "-44.693098796315056",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.681802997987646",
+      "geolocation_lng": "-44.32412992992672",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.678287956514144",
+      "geolocation_lng": "-44.318560067205624",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.545851512256878",
+      "geolocation_lng": "-44.77969145833812",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.6745020719869",
+      "geolocation_lng": "-44.44955091535735",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.67717607557355",
+      "geolocation_lng": "-44.317938176368244",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581853576208225",
+      "geolocation_lng": "-44.69366337384474",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683657295679883",
+      "geolocation_lng": "-44.323196848309145",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.70034681955059",
+      "geolocation_lng": "-44.32024207241734",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.588554581331707",
+      "geolocation_lng": "-44.69504439359426",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.69204847067621",
+      "geolocation_lng": "-44.32172506528242",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.55982712065502",
+      "geolocation_lng": "-44.83204110512417",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.58152763064897",
+      "geolocation_lng": "-44.701641806032185",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68588502755311",
+      "geolocation_lng": "-44.328843432471864",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.70017114097593",
+      "geolocation_lng": "-44.31957275820879",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.6818",
+      "geolocation_lng": "-44.324496",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.684068826407753",
+      "geolocation_lng": "-44.32453436762824",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.529483999999997",
+      "geolocation_lng": "-44.74461149999999",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.690190899474107",
+      "geolocation_lng": "-44.3181721795475",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68942349268303",
+      "geolocation_lng": "-44.32197703716251",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.535608507756656",
+      "geolocation_lng": "-44.761299080329",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.697006043875355",
+      "geolocation_lng": "-44.321012999999994",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.690827211690042",
+      "geolocation_lng": "-44.32135544551927",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.541636002965525",
+      "geolocation_lng": "-44.77456384611435",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64695426757471",
+      "geolocation_lng": "-44.57744070118134",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.643574803221288",
+      "geolocation_lng": "-44.578209978390774",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.535092067602033",
+      "geolocation_lng": "-44.77353036906263",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.536309205587422",
+      "geolocation_lng": "-44.77226796078978",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.680591961576063",
+      "geolocation_lng": "-44.31933513776422",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581037214168127",
+      "geolocation_lng": "-44.697123018447044",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.534927906484207",
+      "geolocation_lng": "-44.77333596757893",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.679367326202883",
+      "geolocation_lng": "-44.32216838524671",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.643578539974595",
+      "geolocation_lng": "-44.57893658976678",
+      "geolocation_city": "s\u00e3o jos\u00e9 do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.536206999999997",
+      "geolocation_lng": "-44.772569999999995",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.58021242771559",
+      "geolocation_lng": "-44.6970875014283",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.684817482857053",
+      "geolocation_lng": "-44.325179224285556",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.707685235504464",
+      "geolocation_lng": "-44.31941499096626",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.662606917820728",
+      "geolocation_lng": "-44.303631219651216",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644632342892688",
+      "geolocation_lng": "-44.58299204990262",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683137398047755",
+      "geolocation_lng": "-44.32231816399162",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.681065341497135",
+      "geolocation_lng": "-44.319510736546334",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68394703507072",
+      "geolocation_lng": "-44.32228635601565",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.681789886629755",
+      "geolocation_lng": "-44.3224523214221",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.584183217131226",
+      "geolocation_lng": "-44.69512139231405",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.642846717727437",
+      "geolocation_lng": "-44.578744359108214",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.539849999999944",
+      "geolocation_lng": "-44.77096999999998",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.690605150077445",
+      "geolocation_lng": "-44.32072175693357",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.745045999999945",
+      "geolocation_lng": "-44.55832399999997",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644367981224438",
+      "geolocation_lng": "-44.58190274999998",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.692852932065293",
+      "geolocation_lng": "-44.323508135639436",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.580393797147735",
+      "geolocation_lng": "-44.699787712617585",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.706611667872856",
+      "geolocation_lng": "-44.31977876980404",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.597766340071324",
+      "geolocation_lng": "-44.692159640309065",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644936",
+      "geolocation_lng": "-44.58296699999998",
+      "geolocation_city": "s\u00e3o jos\u00e9 do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.689164229272375",
+      "geolocation_lng": "-44.31987126218566",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67325332722068",
+      "geolocation_lng": "-44.4493021222216",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.580482499999995",
+      "geolocation_lng": "-44.697451499999985",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.534381610515553",
+      "geolocation_lng": "-44.77503733056343",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.679765168273875",
+      "geolocation_lng": "-44.32237286518817",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.536244149607594",
+      "geolocation_lng": "-44.76211578683546",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.643322178856767",
+      "geolocation_lng": "-44.57697971542708",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.648460376382324",
+      "geolocation_lng": "-44.57493446784063",
+      "geolocation_city": "s\u00e3o jos\u00e9 do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.705838640968587",
+      "geolocation_lng": "-44.319953079792256",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.673641535643192",
+      "geolocation_lng": "-44.44892826478242",
+      "geolocation_city": "arape\u00ed",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64474508261192",
+      "geolocation_lng": "-44.578086108753084",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.581201826153823",
+      "geolocation_lng": "-44.70118416126743",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.692515232851537",
+      "geolocation_lng": "-44.323189404669655",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67250737671123",
+      "geolocation_lng": "-44.447894910326845",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.67634345689552",
+      "geolocation_lng": "-44.317786204218194",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644796218545697",
+      "geolocation_lng": "-44.57913472268179",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.646497082961773",
+      "geolocation_lng": "-44.576614199951095",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.546741824787485",
+      "geolocation_lng": "-44.777589855477366",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.67682992139925",
+      "geolocation_lng": "-44.318310233582544",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.67498407263629",
+      "geolocation_lng": "-44.22481428087649",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.580326549570685",
+      "geolocation_lng": "-44.69794182620378",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683966012683385",
+      "geolocation_lng": "-44.322222385835474",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.53590419199725",
+      "geolocation_lng": "-44.773410455950525",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68405937531512",
+      "geolocation_lng": "-44.3261806916031",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.58010608770793",
+      "geolocation_lng": "-44.69802856529732",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.546735937536937",
+      "geolocation_lng": "-44.77745593753693",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67634652343829",
+      "geolocation_lng": "-44.4331093038682",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.536382826709648",
+      "geolocation_lng": "-44.7624157504796",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.70427656469861",
+      "geolocation_lng": "-44.31918314315126",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.644516620012705",
+      "geolocation_lng": "-44.58314629601017",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67452925910505",
+      "geolocation_lng": "-44.44531445259056",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.679377327745893",
+      "geolocation_lng": "-44.31854098742826",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12830",
+      "geolocation_lat": "-22.64422108096767",
+      "geolocation_lng": "-44.5761460657155",
+      "geolocation_city": "sao jose do barreiro",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12870",
+      "geolocation_lat": "-22.67354353633415",
+      "geolocation_lng": "-44.449126875918815",
+      "geolocation_city": "arapei",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.538097021973137",
+      "geolocation_lng": "-44.77081135926294",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.686021327035217",
+      "geolocation_lng": "-44.32886612950723",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.68225831791357",
+      "geolocation_lng": "-44.32522635762515",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12820",
+      "geolocation_lat": "-22.58482567218496",
+      "geolocation_lng": "-44.695340010957636",
+      "geolocation_city": "areias",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.677325727841616",
+      "geolocation_lng": "-44.318560963769634",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.536506455442662",
+      "geolocation_lng": "-44.77482494662378",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12800",
+      "geolocation_lat": "-22.535633999300224",
+      "geolocation_lng": "-44.76828797532838",
+      "geolocation_city": "queluz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12850",
+      "geolocation_lat": "-22.683867761015254",
+      "geolocation_lng": "-44.32229668327095",
+      "geolocation_city": "bananal",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.112774381969185",
+      "geolocation_lng": "-46.5488845105504",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.94787403161499",
+      "geolocation_lng": "-46.55188741483248",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.115437999999997",
+      "geolocation_lng": "-46.48591350000001",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12900",
+      "geolocation_lat": "-22.956690604218366",
+      "geolocation_lng": "-46.54087248750651",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.97993113988114",
+      "geolocation_lng": "-46.54209659755325",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.055885440949236",
+      "geolocation_lng": "-46.35910657270963",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12954",
+      "geolocation_lat": "-23.098863635889415",
+      "geolocation_lng": "-46.54789512763439",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.977575758814687",
+      "geolocation_lng": "-46.54184893963871",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12951",
+      "geolocation_lat": "-23.1317637171793",
+      "geolocation_lng": "-46.5835637149576",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.11784026933307",
+      "geolocation_lng": "-46.485444420692694",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.116930993623352",
+      "geolocation_lng": "-46.55396439133822",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12917",
+      "geolocation_lat": "-22.982083697711065",
+      "geolocation_lng": "-46.54603041908749",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12950",
+      "geolocation_lat": "-23.148137084655747",
+      "geolocation_lng": "-46.58367661296094",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12900",
+      "geolocation_lat": "-22.956201366608397",
+      "geolocation_lng": "-46.542261175198426",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.11874641347494",
+      "geolocation_lng": "-46.47878303521032",
+      "geolocation_city": "bom jesus dos perd\u00f5es",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.06407809372401",
+      "geolocation_lng": "-46.37684543109381",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12990",
+      "geolocation_lat": "-22.7948459815486",
+      "geolocation_lng": "-46.44274854864501",
+      "geolocation_city": "pedra bela",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.120273860118864",
+      "geolocation_lng": "-46.56362790244673",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12917",
+      "geolocation_lat": "-22.978120500000003",
+      "geolocation_lng": "-46.546460999999994",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.11114432944774",
+      "geolocation_lng": "-46.546011350683806",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12951",
+      "geolocation_lat": "-23.13159585455911",
+      "geolocation_lng": "-46.58933606252161",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12946",
+      "geolocation_lat": "-23.1505830119393",
+      "geolocation_lng": "-46.54642294477694",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12902",
+      "geolocation_lat": "-22.953931938475748",
+      "geolocation_lng": "-46.54743392807689",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12914",
+      "geolocation_lat": "-22.971647510075705",
+      "geolocation_lng": "-46.533618411706854",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.951354185668755",
+      "geolocation_lng": "-46.550419419791154",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12980",
+      "geolocation_lat": "-22.9362091419113",
+      "geolocation_lng": "-46.27513561550051",
+      "geolocation_city": "joanopolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.136475281528618",
+      "geolocation_lng": "-46.46407916684776",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12944",
+      "geolocation_lat": "-23.10083372439267",
+      "geolocation_lng": "-46.55334887039065",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12950",
+      "geolocation_lat": "-23.137526294477468",
+      "geolocation_lng": "-46.58146683014024",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12902",
+      "geolocation_lat": "-22.959020162389553",
+      "geolocation_lng": "-46.54623353255462",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12941",
+      "geolocation_lat": "-23.118713999999994",
+      "geolocation_lng": "-46.537147034380986",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12927",
+      "geolocation_lat": "-22.914602528997676",
+      "geolocation_lng": "-46.53513511809683",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.110672499999993",
+      "geolocation_lng": "-46.533104999999985",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12945",
+      "geolocation_lat": "-23.10981252899768",
+      "geolocation_lng": "-46.53698483819031",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12900",
+      "geolocation_lat": "-22.96197796280801",
+      "geolocation_lng": "-46.54373418927815",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.946012455450422",
+      "geolocation_lng": "-46.52383551318598",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.13952712612359",
+      "geolocation_lng": "-46.46280445719635",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12951",
+      "geolocation_lat": "-23.126298463788963",
+      "geolocation_lng": "-46.58541271717928",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12947",
+      "geolocation_lat": "-23.140907819477953",
+      "geolocation_lng": "-46.555005087723465",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.937061112176707",
+      "geolocation_lng": "-46.517808926270554",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12944",
+      "geolocation_lat": "-23.11277852838985",
+      "geolocation_lng": "-46.56540023418613",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12913",
+      "geolocation_lat": "-22.95750491772243",
+      "geolocation_lng": "-46.52488623678449",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.129521436243564",
+      "geolocation_lng": "-46.471861265078935",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12935",
+      "geolocation_lat": "-22.903212678095926",
+      "geolocation_lng": "-46.38232959310745",
+      "geolocation_city": "vargem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12914",
+      "geolocation_lat": "-22.95785193949449",
+      "geolocation_lng": "-46.53898240368748",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12914",
+      "geolocation_lat": "-22.965399846562086",
+      "geolocation_lng": "-46.535290501939265",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12950",
+      "geolocation_lat": "-23.144008904235744",
+      "geolocation_lng": "-46.577675021928535",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12914",
+      "geolocation_lat": "-22.9650502326957",
+      "geolocation_lng": "-46.53557111306886",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.117628059120527",
+      "geolocation_lng": "-46.550407777684796",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12951",
+      "geolocation_lat": "-23.127716409660092",
+      "geolocation_lng": "-46.582043033729526",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12914",
+      "geolocation_lat": "-22.965495747157924",
+      "geolocation_lng": "-46.5376410992267",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.04688442395815",
+      "geolocation_lng": "-46.342941706591795",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12990",
+      "geolocation_lat": "-22.796001158666726",
+      "geolocation_lng": "-46.44369395352156",
+      "geolocation_city": "pedra bela",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.13664308068061",
+      "geolocation_lng": "-46.46588540799106",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12926",
+      "geolocation_lat": "-22.92600310699993",
+      "geolocation_lng": "-46.53286499999996",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.94377768942237",
+      "geolocation_lng": "-46.55971612975358",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.055126865752523",
+      "geolocation_lng": "-46.356648404961284",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.974149598389985",
+      "geolocation_lng": "-46.54329082070518",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12908",
+      "geolocation_lat": "-22.934583000000003",
+      "geolocation_lng": "-46.54834199999999",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.120789501439177",
+      "geolocation_lng": "-46.560677218614494",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12947",
+      "geolocation_lat": "-23.133248779906506",
+      "geolocation_lng": "-46.55439363099435",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12922",
+      "geolocation_lat": "-22.90774829507456",
+      "geolocation_lng": "-46.55604212556484",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.123396661016944",
+      "geolocation_lng": "-46.475697332288384",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12946",
+      "geolocation_lat": "-23.134639452680457",
+      "geolocation_lng": "-46.54978283819031",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12906",
+      "geolocation_lat": "-22.942196570221622",
+      "geolocation_lng": "-46.547278923710046",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12954",
+      "geolocation_lat": "-23.034284639875214",
+      "geolocation_lng": "-46.54102832982555",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12900",
+      "geolocation_lat": "-22.951865545934552",
+      "geolocation_lng": "-46.54252262476193",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12908",
+      "geolocation_lat": "-22.935270696677396",
+      "geolocation_lng": "-46.54635421714601",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12906",
+      "geolocation_lat": "-23.03308124427309",
+      "geolocation_lng": "-46.52682932607695",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12917",
+      "geolocation_lat": "-22.981605139199438",
+      "geolocation_lng": "-46.54578215719375",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12980",
+      "geolocation_lat": "-22.928654322573426",
+      "geolocation_lng": "-46.26959244414756",
+      "geolocation_city": "joanopolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12941",
+      "geolocation_lat": "-23.117451513016977",
+      "geolocation_lng": "-46.54524250963852",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12944",
+      "geolocation_lat": "-23.109970033585306",
+      "geolocation_lng": "-46.553576500692486",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.97485394477461",
+      "geolocation_lng": "-46.53742456036129",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.055124496133715",
+      "geolocation_lng": "-46.35498340475599",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.118534544549583",
+      "geolocation_lng": "-46.568437512349256",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12908",
+      "geolocation_lat": "-22.936347009144423",
+      "geolocation_lng": "-46.5480907723935",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12948",
+      "geolocation_lat": "-23.22017151832604",
+      "geolocation_lng": "-46.59456789751276",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12941",
+      "geolocation_lat": "-23.118661634745244",
+      "geolocation_lng": "-46.545796021784305",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12949",
+      "geolocation_lat": "-23.152178935681707",
+      "geolocation_lng": "-46.580130527179314",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.11390755590767",
+      "geolocation_lng": "-46.542579705522954",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12946",
+      "geolocation_lat": "-23.13543652510253",
+      "geolocation_lng": "-46.553651800998324",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.9140527529863",
+      "geolocation_lng": "-46.52677450637664",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12980",
+      "geolocation_lat": "-22.92759243846573",
+      "geolocation_lng": "-46.26797999463945",
+      "geolocation_city": "joanopolis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.94510863113857",
+      "geolocation_lng": "-46.561990322090146",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.10207669830917",
+      "geolocation_lng": "-46.55459623535692",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12904",
+      "geolocation_lat": "-22.945906215101836",
+      "geolocation_lng": "-46.548503978908165",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12908",
+      "geolocation_lat": "-22.936030826533553",
+      "geolocation_lng": "-46.546353707600005",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12910",
+      "geolocation_lat": "-22.944636974464775",
+      "geolocation_lng": "-46.5300500553696",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12910",
+      "geolocation_lat": "-22.95148999870467",
+      "geolocation_lng": "-46.52907224902849",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12910",
+      "geolocation_lat": "-22.936770502914186",
+      "geolocation_lng": "-46.532571182064785",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.114859602571908",
+      "geolocation_lng": "-46.558740813795104",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12908",
+      "geolocation_lat": "-22.931106334112354",
+      "geolocation_lng": "-46.53680533294381",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12906",
+      "geolocation_lat": "-22.93488362531018",
+      "geolocation_lng": "-46.554854055917865",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12946",
+      "geolocation_lat": "-23.142091200675104",
+      "geolocation_lng": "-46.552058586588984",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12902",
+      "geolocation_lat": "-22.96643312705506",
+      "geolocation_lng": "-46.550644818891435",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12912",
+      "geolocation_lat": "-22.94671938995326",
+      "geolocation_lng": "-46.53961817124474",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12904",
+      "geolocation_lat": "-22.944128668330553",
+      "geolocation_lng": "-46.55065085636796",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12922",
+      "geolocation_lat": "-22.916673398003336",
+      "geolocation_lng": "-46.554757334439394",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12960",
+      "geolocation_lat": "-23.18258370723467",
+      "geolocation_lng": "-46.39602763154268",
+      "geolocation_city": "nazar\u00e9 paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.116601084655745",
+      "geolocation_lng": "-46.55234816833055",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12960",
+      "geolocation_lat": "-23.17431218902001",
+      "geolocation_lng": "-46.430219054426644",
+      "geolocation_city": "nazare paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.115049221859174",
+      "geolocation_lng": "-46.55664128846836",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.165428194353385",
+      "geolocation_lng": "-46.45537023303765",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.93696594670785",
+      "geolocation_lng": "-46.52206436802471",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.11311914293956",
+      "geolocation_lng": "-46.55633919677996",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12970",
+      "geolocation_lat": "-23.055153709456203",
+      "geolocation_lng": "-46.356023811597574",
+      "geolocation_city": "piracaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12943",
+      "geolocation_lat": "-23.13303983152522",
+      "geolocation_lng": "-46.568457780599005",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.94678528930897",
+      "geolocation_lng": "-46.525318129885676",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12960",
+      "geolocation_lat": "-23.182297276094417",
+      "geolocation_lng": "-46.39948611688533",
+      "geolocation_city": "nazare paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.128956000000002",
+      "geolocation_lng": "-46.559900383432385",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.98392938190317",
+      "geolocation_lng": "-46.53057456994057",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12943",
+      "geolocation_lat": "-23.128521454065435",
+      "geolocation_lng": "-46.56822281695427",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12943",
+      "geolocation_lat": "-23.130432838738574",
+      "geolocation_lng": "-46.56667685429047",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.126435884817358",
+      "geolocation_lng": "-46.557741336257074",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.944342542314867",
+      "geolocation_lng": "-46.56071524428835",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12912",
+      "geolocation_lat": "-22.946078242022036",
+      "geolocation_lng": "-46.53789594962203",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12906",
+      "geolocation_lat": "-22.958663468417594",
+      "geolocation_lng": "-46.54669197347912",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12944",
+      "geolocation_lat": "-23.111073303364265",
+      "geolocation_lng": "-46.5592483447112",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12922",
+      "geolocation_lat": "-22.90941252484273",
+      "geolocation_lng": "-46.55891832056095",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.114705668330547",
+      "geolocation_lng": "-46.555173692192334",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-22.982517",
+      "geolocation_lng": "-46.53101925",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12910",
+      "geolocation_lat": "-22.94613392555786",
+      "geolocation_lng": "-46.53138063621757",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12945",
+      "geolocation_lat": "-23.11429839439665",
+      "geolocation_lng": "-46.54058601165676",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12935",
+      "geolocation_lat": "-22.914431404756897",
+      "geolocation_lng": "-46.38010184059069",
+      "geolocation_city": "vargem",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.117526959877566",
+      "geolocation_lng": "-46.553226116764385",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12929",
+      "geolocation_lat": "-22.937728631138558",
+      "geolocation_lng": "-46.51510662392519",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12942",
+      "geolocation_lat": "-23.126744305283363",
+      "geolocation_lng": "-46.56016815754117",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12940",
+      "geolocation_lat": "-23.114263976686473",
+      "geolocation_lng": "-46.553499654596315",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12945",
+      "geolocation_lat": "-23.11488050291419",
+      "geolocation_lng": "-46.533231623780964",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12944",
+      "geolocation_lat": "-23.110941456575603",
+      "geolocation_lng": "-46.55471486955392",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12926",
+      "geolocation_lat": "-22.918810036223462",
+      "geolocation_lng": "-46.54704529708868",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12912",
+      "geolocation_lat": "-22.959772268025926",
+      "geolocation_lng": "-46.530526174018554",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12952",
+      "geolocation_lat": "-23.14492333670709",
+      "geolocation_lng": "-46.539830386938746",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12910",
+      "geolocation_lat": "-22.937582629575047",
+      "geolocation_lng": "-46.5313973913257",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12947",
+      "geolocation_lat": "-23.142626550592507",
+      "geolocation_lng": "-46.56073132472027",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12955",
+      "geolocation_lat": "-23.174570999999943",
+      "geolocation_lng": "-46.476561499999974",
+      "geolocation_city": "bom jesus dos perdoes",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12980",
+      "geolocation_lat": "-22.9408559404171",
+      "geolocation_lng": "-46.27575295079885",
+      "geolocation_city": "joan\u00f3polis",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12903",
+      "geolocation_lat": "-22.947440556367575",
+      "geolocation_lng": "-46.56351254040515",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12902",
+      "geolocation_lat": "-22.957571118102656",
+      "geolocation_lng": "-46.54955430195178",
+      "geolocation_city": "braganca paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12941",
+      "geolocation_lat": "-23.155123867751215",
+      "geolocation_lng": "-46.54954016370629",
+      "geolocation_city": "atibaia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12960",
+      "geolocation_lat": "-23.16434679556599",
+      "geolocation_lng": "-46.39430681455196",
+      "geolocation_city": "nazar\u00e9 paulista",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "12916",
+      "geolocation_lat": "-23.00169030030584",
+      "geolocation_lng": "-46.52612150291418",
+      "geolocation_city": "bragan\u00e7a paulista",
+      "geolocation_state": "SP"
+    }
+  ]
+}

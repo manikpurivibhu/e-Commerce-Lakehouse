@@ -1,0 +1,5887 @@
+{
+  "endpoint": "geolocation",
+  "page": 794,
+  "record_count": 840,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.650522429328168",
+      "geolocation_lng": "-47.79978552027318",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73092",
+      "geolocation_lat": "-15.668321562437905",
+      "geolocation_lng": "-47.83170451258692",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.642381052795317",
+      "geolocation_lng": "-47.777497566020216",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.638933580443267",
+      "geolocation_lng": "-47.826416925815245",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.652147295829806",
+      "geolocation_lng": "-47.788594047350095",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.654594661564111",
+      "geolocation_lng": "-47.8114284647465",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.649997722093122",
+      "geolocation_lng": "-47.82521264199242",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.651898214337539",
+      "geolocation_lng": "-47.797610584402754",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.64811972989085",
+      "geolocation_lng": "-47.80987561970648",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.647670261670422",
+      "geolocation_lng": "-47.806354992604454",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.661032423785095",
+      "geolocation_lng": "-47.804235931867524",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657529795448523",
+      "geolocation_lng": "-47.793666646893904",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.644556566175211",
+      "geolocation_lng": "-47.784680806749954",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.658138030293003",
+      "geolocation_lng": "-47.79368563267491",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.64334119822386",
+      "geolocation_lng": "-47.7870540794577",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.654755870191615",
+      "geolocation_lng": "-47.80772562629841",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.653091831291329",
+      "geolocation_lng": "-47.80749038462634",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.65176441269057",
+      "geolocation_lng": "-47.7976998356747",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.64428060413007",
+      "geolocation_lng": "-47.78149905705783",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657657442269054",
+      "geolocation_lng": "-47.798340284902224",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.658545501755956",
+      "geolocation_lng": "-47.79421981455152",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.648506857613675",
+      "geolocation_lng": "-47.79473514950423",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73070",
+      "geolocation_lat": "-15.636334496997883",
+      "geolocation_lng": "-47.84624231788506",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.650662772162624",
+      "geolocation_lng": "-47.799815239932244",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.649010826143222",
+      "geolocation_lng": "-47.804326808474215",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.647704625220896",
+      "geolocation_lng": "-47.809671657743955",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.643477206279945",
+      "geolocation_lng": "-47.78215944659628",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.64502943752104",
+      "geolocation_lng": "-47.827915699818746",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.659210243752213",
+      "geolocation_lng": "-47.799448443152215",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73092",
+      "geolocation_lat": "-15.668423999999996",
+      "geolocation_lng": "-47.8191825",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73010",
+      "geolocation_lat": "-15.64789083866554",
+      "geolocation_lng": "-47.78803576038266",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73020",
+      "geolocation_lat": "-15.659132096508095",
+      "geolocation_lng": "-47.810595162542036",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.644152434017755",
+      "geolocation_lng": "-47.78122736711914",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.659869468519634",
+      "geolocation_lng": "-47.80517078017929",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.655195707622005",
+      "geolocation_lng": "-47.79290844181791",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.639981774956196",
+      "geolocation_lng": "-47.823114894090445",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.649239828413705",
+      "geolocation_lng": "-47.80884641322046",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.648219841226918",
+      "geolocation_lng": "-47.818277434142296",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.654421432283185",
+      "geolocation_lng": "-47.805468960243054",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.64811628592515",
+      "geolocation_lng": "-47.82525148335452",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.644233046520396",
+      "geolocation_lng": "-47.77439357812816",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657446869963438",
+      "geolocation_lng": "-47.80177452936566",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73035",
+      "geolocation_lat": "-15.643910515159385",
+      "geolocation_lng": "-47.80545520722244",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.650978327879967",
+      "geolocation_lng": "-47.80229299063692",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.641956905329359",
+      "geolocation_lng": "-47.788763376703294",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.65725141531068",
+      "geolocation_lng": "-47.8034016503765",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.651524744534337",
+      "geolocation_lng": "-47.8107787468566",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73092",
+      "geolocation_lat": "-15.666075000000003",
+      "geolocation_lng": "-47.82041549999998",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.648791554592616",
+      "geolocation_lng": "-47.80533423050409",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.649775848926046",
+      "geolocation_lng": "-47.82008994244092",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.65594478606273",
+      "geolocation_lng": "-47.804476150486984",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.649693834936443",
+      "geolocation_lng": "-47.801901809962324",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.659024045940704",
+      "geolocation_lng": "-47.79539157513147",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.648252810591005",
+      "geolocation_lng": "-47.809785500472934",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73036",
+      "geolocation_lat": "-15.643277999999992",
+      "geolocation_lng": "-47.80433249999999",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.658789031724824",
+      "geolocation_lng": "-47.80321806893878",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657378303389828",
+      "geolocation_lng": "-47.80292072564973",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.644749500000003",
+      "geolocation_lng": "-47.801758500000005",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.636345099191113",
+      "geolocation_lng": "-47.83053031643827",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.643800668383003",
+      "geolocation_lng": "-47.77375873335362",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.646049260841783",
+      "geolocation_lng": "-47.785529045059356",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73010",
+      "geolocation_lat": "-15.64770142326595",
+      "geolocation_lng": "-47.7902851973489",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.6425686181933",
+      "geolocation_lng": "-47.79069699787024",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73011",
+      "geolocation_lat": "-15.649577999999996",
+      "geolocation_lng": "-47.79034200000001",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73092",
+      "geolocation_lat": "-15.668891999999994",
+      "geolocation_lng": "-47.81872349999999",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73092",
+      "geolocation_lat": "-15.662695500000002",
+      "geolocation_lng": "-47.834469",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.640983936105952",
+      "geolocation_lng": "-47.824924694398234",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.659905803453315",
+      "geolocation_lng": "-47.804379360690675",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.63630977960869",
+      "geolocation_lng": "-47.83054978749012",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.65318972353765",
+      "geolocation_lng": "-47.806378588765966",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73020",
+      "geolocation_lat": "-15.658879445586077",
+      "geolocation_lng": "-47.80973077607058",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73035",
+      "geolocation_lat": "-15.64147028414855",
+      "geolocation_lng": "-47.80380191269436",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.641799460400186",
+      "geolocation_lng": "-47.78957028196531",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73020",
+      "geolocation_lat": "-15.657424132958587",
+      "geolocation_lng": "-47.81100111442997",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73070",
+      "geolocation_lat": "-15.632008682617371",
+      "geolocation_lng": "-47.84813460552454",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.641716035144404",
+      "geolocation_lng": "-47.77607227143326",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.65520859253625",
+      "geolocation_lng": "-47.7918449350725",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.648318764748508",
+      "geolocation_lng": "-47.776885170476106",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73010",
+      "geolocation_lat": "-15.651575937754464",
+      "geolocation_lng": "-47.793778489625744",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.656748810004931",
+      "geolocation_lng": "-47.79652483137448",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.643114013912408",
+      "geolocation_lng": "-47.8285123243772",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73070",
+      "geolocation_lat": "-15.636879085750111",
+      "geolocation_lng": "-47.84474897016383",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.649613189793227",
+      "geolocation_lng": "-47.78190443119197",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.647820919937118",
+      "geolocation_lng": "-47.81997834612891",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.64515579113242",
+      "geolocation_lng": "-47.776335930046294",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73080",
+      "geolocation_lat": "-15.6273829895136",
+      "geolocation_lng": "-47.83754971381032",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.656056812048691",
+      "geolocation_lng": "-47.803362891552766",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.644128115358852",
+      "geolocation_lng": "-47.793954909344144",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.645738268959336",
+      "geolocation_lng": "-47.784599966140085",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73045",
+      "geolocation_lat": "-15.643020225757603",
+      "geolocation_lng": "-47.779104253003474",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73080",
+      "geolocation_lat": "-15.628575585570687",
+      "geolocation_lng": "-47.82818183221465",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.645639570266935",
+      "geolocation_lng": "-47.770040525828016",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.654611595568497",
+      "geolocation_lng": "-47.792569177456656",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657378303389828",
+      "geolocation_lng": "-47.80292072564973",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.643215564081302",
+      "geolocation_lng": "-47.78442466341274",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73035",
+      "geolocation_lat": "-15.639385390673349",
+      "geolocation_lng": "-47.803485720979",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.649077045418085",
+      "geolocation_lng": "-47.78173839402445",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.648916711746338",
+      "geolocation_lng": "-47.79944961080741",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.647566379709907",
+      "geolocation_lng": "-47.77283979154776",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.648252810591005",
+      "geolocation_lng": "-47.809785500472934",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.645278490507822",
+      "geolocation_lng": "-47.77027248101565",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.657833657120518",
+      "geolocation_lng": "-47.79900199015334",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73050",
+      "geolocation_lat": "-15.646675052271284",
+      "geolocation_lng": "-47.77329486932177",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.646398178574607",
+      "geolocation_lng": "-47.78362684401358",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.660420438815752",
+      "geolocation_lng": "-47.802010098867214",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.655632716745604",
+      "geolocation_lng": "-47.79415668984143",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.645045865072229",
+      "geolocation_lng": "-47.797439002194146",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.649659",
+      "geolocation_lng": "-47.80440225000001",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.64227",
+      "geolocation_lng": "-47.783762999999986",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.643793882218873",
+      "geolocation_lng": "-47.78594151738825",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.64404146199734",
+      "geolocation_lng": "-47.823968535122894",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73035",
+      "geolocation_lat": "-15.640756891941587",
+      "geolocation_lng": "-47.80604769389983",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.658742490209857",
+      "geolocation_lng": "-47.79399441438411",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.653801385540657",
+      "geolocation_lng": "-47.7913347657684",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73035",
+      "geolocation_lat": "-15.637963970287347",
+      "geolocation_lng": "-47.807901426692816",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73025",
+      "geolocation_lat": "-15.656190638684937",
+      "geolocation_lng": "-47.802117277102546",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.653278982837065",
+      "geolocation_lng": "-47.81115001422226",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.652545129808368",
+      "geolocation_lng": "-47.80737437370158",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.641655317715378",
+      "geolocation_lng": "-47.8239510808418",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.645037128579542",
+      "geolocation_lng": "-47.78941817394653",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73030",
+      "geolocation_lat": "-15.648255765726336",
+      "geolocation_lng": "-47.80863759355205",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73062",
+      "geolocation_lat": "-15.647882067272675",
+      "geolocation_lng": "-47.82574315969692",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73010",
+      "geolocation_lat": "-15.648746560352278",
+      "geolocation_lng": "-47.78821961570528",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73010",
+      "geolocation_lat": "-15.65237329251258",
+      "geolocation_lng": "-47.79085576518729",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.646927785731165",
+      "geolocation_lng": "-47.797708164748194",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.643789656625449",
+      "geolocation_lng": "-47.796328268737014",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73005",
+      "geolocation_lat": "-15.648119311693247",
+      "geolocation_lng": "-47.79682102156509",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.656277603983504",
+      "geolocation_lng": "-47.789982146621256",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73041",
+      "geolocation_lat": "-15.646059000000003",
+      "geolocation_lng": "-47.78604899999999",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.63878720701162",
+      "geolocation_lng": "-47.821989341978025",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73060",
+      "geolocation_lat": "-15.640514691813745",
+      "geolocation_lng": "-47.82774546020596",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73040",
+      "geolocation_lat": "-15.647221606093945",
+      "geolocation_lng": "-47.78539450129312",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73015",
+      "geolocation_lat": "-15.65843283302135",
+      "geolocation_lng": "-47.79637599388147",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.654091048625503",
+      "geolocation_lng": "-47.86089188525851",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.672033250411904",
+      "geolocation_lng": "-47.85475574786079",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.672414283773383",
+      "geolocation_lng": "-47.85675675937277",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.65470982627375",
+      "geolocation_lng": "-47.86749822344592",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.625981699343898",
+      "geolocation_lng": "-47.85743049225665",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.657407709960983",
+      "geolocation_lng": "-47.86757036848409",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.666840837798057",
+      "geolocation_lng": "-47.85011947127258",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.667702500094501",
+      "geolocation_lng": "-47.853900193600204",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.656857460193194",
+      "geolocation_lng": "-47.857695059860085",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.67469738870239",
+      "geolocation_lng": "-47.85707936344162",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73100",
+      "geolocation_lat": "-15.640870915999926",
+      "geolocation_lng": "-47.776245727999935",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73100",
+      "geolocation_lat": "-15.794858769465863",
+      "geolocation_lng": "-47.84825510580426",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.673251439450228",
+      "geolocation_lng": "-47.8563966340424",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.662599667325651",
+      "geolocation_lng": "-47.851528341228224",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.657733680678115",
+      "geolocation_lng": "-47.861942972348345",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.654428679202066",
+      "geolocation_lng": "-47.867618218520136",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.662249999999995",
+      "geolocation_lng": "-47.856798000000005",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.65924747941368",
+      "geolocation_lng": "-47.85737738521165",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.656449489756628",
+      "geolocation_lng": "-47.85638517883851",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.673050856727203",
+      "geolocation_lng": "-47.84891788569383",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.655342457152985",
+      "geolocation_lng": "-47.871797613688955",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.657867738945324",
+      "geolocation_lng": "-47.8629804169508",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73100",
+      "geolocation_lat": "-15.79097126360479",
+      "geolocation_lng": "-47.853632747129275",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.666840837798057",
+      "geolocation_lng": "-47.85011947127258",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.6606569773664",
+      "geolocation_lng": "-47.85442032967872",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.65364490451199",
+      "geolocation_lng": "-47.85761586510528",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.656798634989238",
+      "geolocation_lng": "-47.86505280509888",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.656546864780733",
+      "geolocation_lng": "-47.86662172242967",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73150",
+      "geolocation_lat": "-15.791400649460424",
+      "geolocation_lng": "-47.84936509587982",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.667556277765534",
+      "geolocation_lng": "-47.854167304151645",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.6606569773664",
+      "geolocation_lng": "-47.85442032967872",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.750139076317202",
+      "geolocation_lng": "-47.92451551278193",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.658549820462618",
+      "geolocation_lng": "-47.861404947200725",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.662610898872526",
+      "geolocation_lng": "-47.85324674483397",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.67558455404695",
+      "geolocation_lng": "-47.85652894324573",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.673446740917862",
+      "geolocation_lng": "-47.848468556993666",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.657733680678115",
+      "geolocation_lng": "-47.861942972348345",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.657676520411856",
+      "geolocation_lng": "-47.86756616832079",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73100",
+      "geolocation_lat": "-15.793252742166256",
+      "geolocation_lng": "-47.84844969830916",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.656653241678312",
+      "geolocation_lng": "-47.867466991646545",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.662610898872526",
+      "geolocation_lng": "-47.85324674483397",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.65774890684269",
+      "geolocation_lng": "-47.862982158080506",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73105",
+      "geolocation_lat": "-15.668300591137513",
+      "geolocation_lng": "-47.85107027734124",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.687127618933868",
+      "geolocation_lng": "-47.8263635190533",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.685562563533363",
+      "geolocation_lng": "-47.82474665647142",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.688303689793681",
+      "geolocation_lng": "-47.82789426762396",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.693088754664736",
+      "geolocation_lng": "-47.81638998260929",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.692863760167496",
+      "geolocation_lng": "-47.81790562399352",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.694204611616495",
+      "geolocation_lng": "-47.816009266085494",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.68789150660022",
+      "geolocation_lng": "-47.82919591068546",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.686141811983527",
+      "geolocation_lng": "-47.82702191595006",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.690049160991848",
+      "geolocation_lng": "-47.83188492621493",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.692967596949668",
+      "geolocation_lng": "-47.81777221344427",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.68789150660022",
+      "geolocation_lng": "-47.82919591068546",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.687795613148014",
+      "geolocation_lng": "-47.81796385236496",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.689063413126215",
+      "geolocation_lng": "-47.81545327671583",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.688816231294677",
+      "geolocation_lng": "-47.8157800796181",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.685976071087614",
+      "geolocation_lng": "-47.825594666641244",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.68847177294806",
+      "geolocation_lng": "-47.83012576322488",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.69278601594533",
+      "geolocation_lng": "-47.82008560107553",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.68833031212242",
+      "geolocation_lng": "-47.83077412534239",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.69232708174116",
+      "geolocation_lng": "-47.8165052374541",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.688138448742492",
+      "geolocation_lng": "-47.82861783601443",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.687869594240608",
+      "geolocation_lng": "-47.8259320021013",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.693365112364098",
+      "geolocation_lng": "-47.81707430245048",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73251",
+      "geolocation_lat": "-15.67044853931117",
+      "geolocation_lng": "-47.81596285510468",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.685976071087614",
+      "geolocation_lng": "-47.825594666641244",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.688401042535238",
+      "geolocation_lng": "-47.830449944283636",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.687127618933868",
+      "geolocation_lng": "-47.8263635190533",
+      "geolocation_city": "sobradinho",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73270",
+      "geolocation_lat": "-15.793031232298508",
+      "geolocation_lng": "-47.84911632722603",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.690716060024975",
+      "geolocation_lng": "-47.82583411391082",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.691738770594863",
+      "geolocation_lng": "-47.8243617832206",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.686141811983527",
+      "geolocation_lng": "-47.82702191595006",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.688762158427476",
+      "geolocation_lng": "-47.821913006990336",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.692428461429152",
+      "geolocation_lng": "-47.82449797869316",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.691241250725653",
+      "geolocation_lng": "-47.82574071281676",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.68786341823107",
+      "geolocation_lng": "-47.82665806984607",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73270",
+      "geolocation_lat": "-15.791959749927877",
+      "geolocation_lng": "-47.85185859714924",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.689754467406349",
+      "geolocation_lng": "-47.81566496248138",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73250",
+      "geolocation_lat": "-15.57796552252159",
+      "geolocation_lng": "-48.00730195946881",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73252",
+      "geolocation_lat": "-15.687143367721015",
+      "geolocation_lng": "-47.82642038304518",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613219754370055",
+      "geolocation_lng": "-47.634797899818615",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612180691171176",
+      "geolocation_lng": "-47.64791849543519",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.62299518535027",
+      "geolocation_lng": "-47.65010744842545",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.61706353109528",
+      "geolocation_lng": "-47.634433329453685",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73356",
+      "geolocation_lat": "-15.619731592551638",
+      "geolocation_lng": "-47.6395410537256",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.61270126756338",
+      "geolocation_lng": "-47.648157241483034",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.62301124106531",
+      "geolocation_lng": "-47.64980573478033",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620227423988942",
+      "geolocation_lng": "-47.64977399908583",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624190038979675",
+      "geolocation_lng": "-47.64854974325019",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.611210325260576",
+      "geolocation_lng": "-47.633274789892056",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614704342663645",
+      "geolocation_lng": "-47.64660856640503",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.615439457508433",
+      "geolocation_lng": "-47.640270679886555",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.617388250950242",
+      "geolocation_lng": "-47.64849455391337",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613745096652934",
+      "geolocation_lng": "-47.642274424755655",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.617702740796958",
+      "geolocation_lng": "-47.659496962808355",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73357",
+      "geolocation_lat": "-15.61875818505566",
+      "geolocation_lng": "-47.6394289901286",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73365",
+      "geolocation_lat": "-15.749689954498127",
+      "geolocation_lng": "-47.927246494460064",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.616488462605245",
+      "geolocation_lng": "-47.6556822934456",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.618470620548102",
+      "geolocation_lng": "-47.64631883992103",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.631361570878148",
+      "geolocation_lng": "-47.659263929992285",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.622266835071855",
+      "geolocation_lng": "-47.66082498289879",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.603870928539795",
+      "geolocation_lng": "-47.656419542154545",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.62453387504214",
+      "geolocation_lng": "-47.6589051586263",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73380",
+      "geolocation_lat": "-15.615533616607808",
+      "geolocation_lng": "-47.674256132592944",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619752500771948",
+      "geolocation_lng": "-47.64812614337434",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615722946927505",
+      "geolocation_lng": "-47.64922659323284",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624601094703728",
+      "geolocation_lng": "-47.64825928656461",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612490499185402",
+      "geolocation_lng": "-47.646909235493744",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.621102227979877",
+      "geolocation_lng": "-47.638023380979085",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.622282819650113",
+      "geolocation_lng": "-47.64081515518393",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.612839735127432",
+      "geolocation_lng": "-47.65597462652713",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.63121473832217",
+      "geolocation_lng": "-47.65581236528401",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.79624733250617",
+      "geolocation_lng": "-47.848455938513546",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614007588120955",
+      "geolocation_lng": "-47.64924381002888",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613446166445817",
+      "geolocation_lng": "-47.64237873097309",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.620958174783626",
+      "geolocation_lng": "-47.6363271560958",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.622767770528244",
+      "geolocation_lng": "-47.642751576389394",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.620516785346316",
+      "geolocation_lng": "-47.661423361906124",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626684376214566",
+      "geolocation_lng": "-47.65266525550071",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.605276823003603",
+      "geolocation_lng": "-47.654377487357394",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616144125393818",
+      "geolocation_lng": "-47.64608073183512",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.614880941494285",
+      "geolocation_lng": "-47.66215116380478",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.7956531648681",
+      "geolocation_lng": "-47.848177912978315",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.61847490513572",
+      "geolocation_lng": "-47.65869163419628",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.614685542724551",
+      "geolocation_lng": "-47.64135686835927",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73357",
+      "geolocation_lat": "-15.618374394637643",
+      "geolocation_lng": "-47.63910806931485",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.6122027330878",
+      "geolocation_lng": "-47.64749748930476",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.625852542258624",
+      "geolocation_lng": "-47.65835689291497",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.631470882401096",
+      "geolocation_lng": "-47.65708065494618",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.617282956494629",
+      "geolocation_lng": "-47.64500441486118",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.626763766665226",
+      "geolocation_lng": "-47.648499944187336",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.605326859428972",
+      "geolocation_lng": "-47.657174244848925",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.602978153685966",
+      "geolocation_lng": "-47.656376480861866",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626034212379587",
+      "geolocation_lng": "-47.653859306389954",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73380",
+      "geolocation_lat": "-15.607080264661294",
+      "geolocation_lng": "-47.67051357598044",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.611789616592677",
+      "geolocation_lng": "-47.64344463260664",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618404313803579",
+      "geolocation_lng": "-47.657524798175736",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.643825462315931",
+      "geolocation_lng": "-47.64502003338382",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620559819423521",
+      "geolocation_lng": "-47.648048033484905",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.617242030116216",
+      "geolocation_lng": "-47.645939729301645",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623934578045304",
+      "geolocation_lng": "-47.64771145351574",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618424977074005",
+      "geolocation_lng": "-47.658439054809065",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.632883849788882",
+      "geolocation_lng": "-47.65715294062988",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.610594458369935",
+      "geolocation_lng": "-47.630203155876174",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.622885540698665",
+      "geolocation_lng": "-47.64275869958519",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.612758072639037",
+      "geolocation_lng": "-47.63311774115972",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624601094703728",
+      "geolocation_lng": "-47.64825928656461",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.629053070986268",
+      "geolocation_lng": "-47.64798170621061",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.628126264170815",
+      "geolocation_lng": "-47.65551900187939",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.628653059440252",
+      "geolocation_lng": "-47.645128046190784",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.626488451005118",
+      "geolocation_lng": "-47.66269046602345",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.6121168956449",
+      "geolocation_lng": "-47.64903000979686",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.622858744607889",
+      "geolocation_lng": "-47.63734552661763",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.605276823003603",
+      "geolocation_lng": "-47.654377487357394",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.627726810450175",
+      "geolocation_lng": "-47.65506128756329",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73368",
+      "geolocation_lat": "-15.74972997671513",
+      "geolocation_lng": "-47.92717447281999",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618202413769888",
+      "geolocation_lng": "-47.6611606514832",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.61067128661468",
+      "geolocation_lng": "-47.64327029172369",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.61706458888776",
+      "geolocation_lng": "-47.63302291111223",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.611794322860064",
+      "geolocation_lng": "-47.658424461000905",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615964192514552",
+      "geolocation_lng": "-47.64422630424369",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.61679917386857",
+      "geolocation_lng": "-47.649484607658586",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.610361409147673",
+      "geolocation_lng": "-47.64325500000001",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.628130170707303",
+      "geolocation_lng": "-47.65009210561746",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.604603987602228",
+      "geolocation_lng": "-47.64630525885417",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73366",
+      "geolocation_lat": "-15.748649225633415",
+      "geolocation_lng": "-47.9250662008776",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616211291566454",
+      "geolocation_lng": "-47.64484362109252",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.628273081377314",
+      "geolocation_lng": "-47.653619184447635",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.603644042154537",
+      "geolocation_lng": "-47.6564135714602",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.62741366237446",
+      "geolocation_lng": "-47.65495461327932",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.623397112912839",
+      "geolocation_lng": "-47.64144738105879",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.616219339018988",
+      "geolocation_lng": "-47.660855941360765",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620255981597236",
+      "geolocation_lng": "-47.6489618921",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.628030859515777",
+      "geolocation_lng": "-47.64669363750333",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.62187138684146",
+      "geolocation_lng": "-47.66092901983145",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.618564787154506",
+      "geolocation_lng": "-47.64446374320262",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626418400100256",
+      "geolocation_lng": "-47.65315373086449",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612980662895263",
+      "geolocation_lng": "-47.64806372069096",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623736576955116",
+      "geolocation_lng": "-47.646144749222785",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619049682860696",
+      "geolocation_lng": "-47.647001229006406",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626773034919337",
+      "geolocation_lng": "-47.65250243037945",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.619766411856324",
+      "geolocation_lng": "-47.632064411856334",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.627971917337277",
+      "geolocation_lng": "-47.64782336259122",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.628215112668302",
+      "geolocation_lng": "-47.64835441293593",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626034212379587",
+      "geolocation_lng": "-47.653859306389954",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.632605989716534",
+      "geolocation_lng": "-47.65713805526885",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.61472218676497",
+      "geolocation_lng": "-47.64620439751002",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.62085075502178",
+      "geolocation_lng": "-47.648180427690534",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.605016713216326",
+      "geolocation_lng": "-47.646696249675585",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619201827174559",
+      "geolocation_lng": "-47.648292270050234",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.628082766326",
+      "geolocation_lng": "-47.65730098717279",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614270958717295",
+      "geolocation_lng": "-47.64394008074179",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.625527576466194",
+      "geolocation_lng": "-47.64623474868337",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.631684092757348",
+      "geolocation_lng": "-47.65559022083494",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.621975760435683",
+      "geolocation_lng": "-47.648750522498595",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613409624535278",
+      "geolocation_lng": "-47.64162381532283",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.61360339121959",
+      "geolocation_lng": "-47.65820300155956",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.622735050353072",
+      "geolocation_lng": "-47.64448165226737",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73357",
+      "geolocation_lat": "-15.617401091981938",
+      "geolocation_lng": "-47.63808314396208",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616983147692196",
+      "geolocation_lng": "-47.64570506824994",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73380",
+      "geolocation_lat": "-15.601425355987958",
+      "geolocation_lng": "-47.6923517529286",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620539059065493",
+      "geolocation_lng": "-47.6484700861186",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615632440655558",
+      "geolocation_lng": "-47.64563377689091",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624372624038871",
+      "geolocation_lng": "-47.644713211340395",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.613878233119918",
+      "geolocation_lng": "-47.64627671819801",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73356",
+      "geolocation_lat": "-15.620110350044037",
+      "geolocation_lng": "-47.64077151859532",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620667530756691",
+      "geolocation_lng": "-47.646005292542576",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.615601282350015",
+      "geolocation_lng": "-47.64024135803998",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.616879470665324",
+      "geolocation_lng": "-47.63401674671004",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.607131537521356",
+      "geolocation_lng": "-47.64592553747237",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618178719001596",
+      "geolocation_lng": "-47.65626860601732",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.621902898296927",
+      "geolocation_lng": "-47.640602211509396",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619253958286572",
+      "geolocation_lng": "-47.647159192811564",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.63018727003297",
+      "geolocation_lng": "-47.659401362421015",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.644626822049297",
+      "geolocation_lng": "-47.64499821418316",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615712243094029",
+      "geolocation_lng": "-47.6494277361036",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.626012169624548",
+      "geolocation_lng": "-47.65908945563168",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.619381803028544",
+      "geolocation_lng": "-47.633885746638576",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.630481040778193",
+      "geolocation_lng": "-47.65735656209021",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626004659477996",
+      "geolocation_lng": "-47.65391358143037",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.613052806655473",
+      "geolocation_lng": "-47.64642085150234",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.615506510208949",
+      "geolocation_lng": "-47.66076501549069",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.62227878998705",
+      "geolocation_lng": "-47.64813805885397",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.603870928539795",
+      "geolocation_lng": "-47.656419542154545",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73375",
+      "geolocation_lat": "-15.791086703582103",
+      "geolocation_lng": "-47.85647009498981",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.6144878059683",
+      "geolocation_lng": "-47.64485421055742",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619495879836997",
+      "geolocation_lng": "-47.64767289904348",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617245053620453",
+      "geolocation_lng": "-47.64262517708693",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.6103722082763",
+      "geolocation_lng": "-47.643250786614665",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.621706178541077",
+      "geolocation_lng": "-47.64863249193346",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612082098085112",
+      "geolocation_lng": "-47.64963629035777",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.624449126167328",
+      "geolocation_lng": "-47.6427313371232",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.622022885583995",
+      "geolocation_lng": "-47.63950453925606",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616747417749334",
+      "geolocation_lng": "-47.644880647311105",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.615367739233312",
+      "geolocation_lng": "-47.64264820797752",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615733650760983",
+      "geolocation_lng": "-47.64902545036208",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612967272584692",
+      "geolocation_lng": "-47.6483696892875",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.61794659629613",
+      "geolocation_lng": "-47.65636969097238",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623281000501272",
+      "geolocation_lng": "-47.644220700396254",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620958613484055",
+      "geolocation_lng": "-47.64613727019086",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614792856671992",
+      "geolocation_lng": "-47.64507708106567",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.795554164868093",
+      "geolocation_lng": "-47.848128412978326",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.621998320613713",
+      "geolocation_lng": "-47.66081672091546",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624565340332047",
+      "geolocation_lng": "-47.648987571690114",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.626899588278468",
+      "geolocation_lng": "-47.64580771045182",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.619894137232835",
+      "geolocation_lng": "-47.63747343066043",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618202413769888",
+      "geolocation_lng": "-47.6611606514832",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.624353503442622",
+      "geolocation_lng": "-47.65883644953569",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.628126264170815",
+      "geolocation_lng": "-47.65551900187939",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.618334881253094",
+      "geolocation_lng": "-47.649259914860465",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623470768644193",
+      "geolocation_lng": "-47.64602760486171",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.620529244694891",
+      "geolocation_lng": "-47.64867217293145",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619446766975916",
+      "geolocation_lng": "-47.64860440488272",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617382511403257",
+      "geolocation_lng": "-47.6414029585151",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.613343160664751",
+      "geolocation_lng": "-47.64613403617989",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619771636308377",
+      "geolocation_lng": "-47.64770208317765",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.61928964644051",
+      "geolocation_lng": "-47.64635085612488",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.62196517307328",
+      "geolocation_lng": "-47.640843891917015",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.796148332506164",
+      "geolocation_lng": "-47.84840643851353",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618566966589052",
+      "geolocation_lng": "-47.65641175369738",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.62063476662664",
+      "geolocation_lng": "-47.646633405026066",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.625327057645324",
+      "geolocation_lng": "-47.644622586992284",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623719845938297",
+      "geolocation_lng": "-47.646471694386896",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.60358707825506",
+      "geolocation_lng": "-47.657593852220046",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615511828276913",
+      "geolocation_lng": "-47.64809876927095",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.62872121012527",
+      "geolocation_lng": "-47.65792634304102",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.629268039310567",
+      "geolocation_lng": "-47.66249014991777",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614731108815633",
+      "geolocation_lng": "-47.64600231306251",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.617560895229062",
+      "geolocation_lng": "-47.64512247703891",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.61349435735296",
+      "geolocation_lng": "-47.633496145588424",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.6174412292789",
+      "geolocation_lng": "-47.65863552194352",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73375",
+      "geolocation_lat": "-15.793587616557861",
+      "geolocation_lng": "-47.84715299831669",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.629863532480103",
+      "geolocation_lng": "-47.660885287936544",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.622444262458075",
+      "geolocation_lng": "-47.64476398267744",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615959730280982",
+      "geolocation_lng": "-47.64432782005736",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.795852223151915",
+      "geolocation_lng": "-47.84826685469451",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617332233263316",
+      "geolocation_lng": "-47.632003417937725",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.615601282350015",
+      "geolocation_lng": "-47.64024135803998",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.613407681435737",
+      "geolocation_lng": "-47.644599895380054",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618067540717703",
+      "geolocation_lng": "-47.656260664711326",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.614922343805292",
+      "geolocation_lng": "-47.63614307943645",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.615907068238704",
+      "geolocation_lng": "-47.63839942334628",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.623123382112908",
+      "geolocation_lng": "-47.63819433931779",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.67317494379583",
+      "geolocation_lng": "-47.64700356322969",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619533353450647",
+      "geolocation_lng": "-47.64696558458582",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73357",
+      "geolocation_lat": "-15.61833571996042",
+      "geolocation_lng": "-47.63912740665346",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.619431202649059",
+      "geolocation_lng": "-47.66277395055175",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.6103722082763",
+      "geolocation_lng": "-47.643250786614665",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626411162346793",
+      "geolocation_lng": "-47.654347023531166",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.638202000000005",
+      "geolocation_lng": "-47.63633850000001",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.617811862575095",
+      "geolocation_lng": "-47.645637451466534",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.63078339347333",
+      "geolocation_lng": "-47.65314419939493",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.612093697271709",
+      "geolocation_lng": "-47.64943419683746",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.62930343690076",
+      "geolocation_lng": "-47.6484057731897",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.621804777734608",
+      "geolocation_lng": "-47.64667867016793",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.627784770241353",
+      "geolocation_lng": "-47.653355046029624",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.618283869672226",
+      "geolocation_lng": "-47.632523973098785",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.621925120146622",
+      "geolocation_lng": "-47.641278944618676",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.616321309020485",
+      "geolocation_lng": "-47.6398745962885",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619452120349468",
+      "geolocation_lng": "-47.64850335995693",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617191899459508",
+      "geolocation_lng": "-47.63239877778866",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73380",
+      "geolocation_lat": "-15.620611500000004",
+      "geolocation_lng": "-47.679291000000006",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626300188493897",
+      "geolocation_lng": "-47.65337083102617",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613009349551193",
+      "geolocation_lng": "-47.63285146011457",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.610948206455628",
+      "geolocation_lng": "-47.630258052338874",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.628944355702664",
+      "geolocation_lng": "-47.653988511845206",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.616479804737889",
+      "geolocation_lng": "-47.65596097212079",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.791340651527493",
+      "geolocation_lng": "-47.85042946456409",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.628805326291833",
+      "geolocation_lng": "-47.65535976155301",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.626829410493277",
+      "geolocation_lng": "-47.65240233921951",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.612307729975084",
+      "geolocation_lng": "-47.63224963955408",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.632961910859615",
+      "geolocation_lng": "-47.65818145233582",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.622129660863601",
+      "geolocation_lng": "-47.64575781246497",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.633558469678693",
+      "geolocation_lng": "-47.65610911695501",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623660927144154",
+      "geolocation_lng": "-47.64759360642535",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.643925632282603",
+      "geolocation_lng": "-47.64501730598374",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.618461707147157",
+      "geolocation_lng": "-47.64651760876209",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619958288540209",
+      "geolocation_lng": "-47.6494481888809",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.605326859428972",
+      "geolocation_lng": "-47.657174244848925",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.615915107945302",
+      "geolocation_lng": "-47.64534297819412",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616234496189476",
+      "geolocation_lng": "-47.64443754018964",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.61562434116175",
+      "geolocation_lng": "-47.6398749467551",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619645259549278",
+      "geolocation_lng": "-47.64463062851436",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.629644938038146",
+      "geolocation_lng": "-47.659297378201636",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.621458075563426",
+      "geolocation_lng": "-47.66306589462808",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.629108843041019",
+      "geolocation_lng": "-47.657771289874724",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.623141705393603",
+      "geolocation_lng": "-47.64725638866405",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.610232058756452",
+      "geolocation_lng": "-47.629992687473944",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.610885604476508",
+      "geolocation_lng": "-47.63277137584905",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.624266391514151",
+      "geolocation_lng": "-47.64670447652661",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.622448723473088",
+      "geolocation_lng": "-47.64466294068738",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617604352528273",
+      "geolocation_lng": "-47.64187164311025",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.61663543445875",
+      "geolocation_lng": "-47.6318611316766",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.61677242227251",
+      "geolocation_lng": "-47.66097370305349",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.620019091273088",
+      "geolocation_lng": "-47.6564134448679",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.626116336134887",
+      "geolocation_lng": "-47.64516806369177",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.615928969169389",
+      "geolocation_lng": "-47.642363652055295",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.618553562291826",
+      "geolocation_lng": "-47.65674418026857",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73360",
+      "geolocation_lat": "-15.627237351442393",
+      "geolocation_lng": "-47.64531261420504",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73320",
+      "geolocation_lat": "-15.795077164868104",
+      "geolocation_lng": "-47.84789538744309",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.615923228264414",
+      "geolocation_lng": "-47.66020729133513",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.610884005707629",
+      "geolocation_lng": "-47.65811977589083",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.613685120141545",
+      "geolocation_lng": "-47.656663355559",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.615935861910632",
+      "geolocation_lng": "-47.64032820177657",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617091588879978",
+      "geolocation_lng": "-47.63148391112002",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.615064282288424",
+      "geolocation_lng": "-47.64072941161324",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73340",
+      "geolocation_lat": "-15.605016713216326",
+      "geolocation_lng": "-47.646696249675585",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619285185421267",
+      "geolocation_lng": "-47.646451898210714",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.618334881253094",
+      "geolocation_lng": "-47.649259914860465",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.612726037060654",
+      "geolocation_lng": "-47.6324492114371",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619528000077269",
+      "geolocation_lng": "-47.647066629508345",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.614162167031068",
+      "geolocation_lng": "-47.646176443938806",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.63188956114564",
+      "geolocation_lng": "-47.66006997689813",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73370",
+      "geolocation_lat": "-15.674862337142379",
+      "geolocation_lng": "-47.647694741062274",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.616043136300924",
+      "geolocation_lng": "-47.648336858953925",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73367",
+      "geolocation_lat": "-15.746776995816397",
+      "geolocation_lng": "-47.922967987823625",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.614895836195213",
+      "geolocation_lng": "-47.661581441494285",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.623270256398055",
+      "geolocation_lng": "-47.63868128406316",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73358",
+      "geolocation_lat": "-15.617123087675107",
+      "geolocation_lng": "-47.641977513453575",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73330",
+      "geolocation_lat": "-15.790879487650752",
+      "geolocation_lng": "-47.85039567969886",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.61761978150433",
+      "geolocation_lng": "-47.64390995509819",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73355",
+      "geolocation_lat": "-15.613975387432848",
+      "geolocation_lng": "-47.633488882245075",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73350",
+      "geolocation_lat": "-15.619049682860696",
+      "geolocation_lng": "-47.647001229006406",
+      "geolocation_city": "brasilia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73403",
+      "geolocation_lat": "-15.79291375965141",
+      "geolocation_lng": "-47.855619952824675",
+      "geolocation_city": "bras\u00edlia",
+      "geolocation_state": "DF"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.796758370945645",
+      "geolocation_lng": "-47.455629864948236",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134031989630474",
+      "geolocation_lng": "-47.51351624236543",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.148684736984286",
+      "geolocation_lng": "-47.518616259544594",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.447729083692307",
+      "geolocation_lng": "-47.58730736061539",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.133527196087206",
+      "geolocation_lng": "-47.521406875574826",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.448000499999992",
+      "geolocation_lng": "-47.58607124999999",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.131746215197756",
+      "geolocation_lng": "-47.51397099181818",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.434039999999982",
+      "geolocation_lng": "-47.60473273399998",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.980008322372788",
+      "geolocation_lng": "-47.77846316061065",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.791087595432895",
+      "geolocation_lng": "-47.46299269919056",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.79443861558779",
+      "geolocation_lng": "-47.458334558617295",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.184155999999945",
+      "geolocation_lng": "-47.51488699999996",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13400635072301",
+      "geolocation_lng": "-47.521614346593964",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.144134499999993",
+      "geolocation_lng": "-47.51911125000001",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.162306829522409",
+      "geolocation_lng": "-48.284721582380605",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13323855451329",
+      "geolocation_lng": "-47.51591278680931",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73753",
+      "geolocation_lat": "-15.46086239399978",
+      "geolocation_lng": "-47.62225461187454",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.184155999999945",
+      "geolocation_lng": "-47.51490049999995",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.166043227351787",
+      "geolocation_lng": "-48.288069668630484",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.138561926351015",
+      "geolocation_lng": "-47.51387236060617",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.775463664979132",
+      "geolocation_lng": "-47.264627071928544",
+      "geolocation_city": "teresina de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.165261141019663",
+      "geolocation_lng": "-48.28713594245136",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137999771885726",
+      "geolocation_lng": "-47.518061287021865",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134808604579026",
+      "geolocation_lng": "-47.52299002781653",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.782693847651851",
+      "geolocation_lng": "-47.27210584827316",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.132117520296806",
+      "geolocation_lng": "-47.51399734250263",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.058861739616109",
+      "geolocation_lng": "-48.16387411287314",
+      "geolocation_city": "mimoso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.980792168683728",
+      "geolocation_lng": "-47.78200885238313",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.797469999999976",
+      "geolocation_lng": "-47.46025999999995",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13526732821606",
+      "geolocation_lng": "-47.51639070005196",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.981667360505135",
+      "geolocation_lng": "-47.78028311107051",
+      "geolocation_city": "\u00e1gua fria de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.653911999999945",
+      "geolocation_lng": "-47.227570999999955",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.41778069462389",
+      "geolocation_lng": "-47.62054231507347",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.928482999999947",
+      "geolocation_lng": "-47.80218049999996",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.982426371591776",
+      "geolocation_lng": "-47.785669667956334",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136513447023766",
+      "geolocation_lng": "-47.514245946114634",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.781528392432227",
+      "geolocation_lng": "-47.271741338147855",
+      "geolocation_city": "teresina de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.05573948230819",
+      "geolocation_lng": "-48.15711553930609",
+      "geolocation_city": "mimoso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137781962040329",
+      "geolocation_lng": "-47.51751024083196",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135610993038688",
+      "geolocation_lng": "-47.518656424981025",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73753",
+      "geolocation_lat": "-15.448000499999992",
+      "geolocation_lng": "-47.58607124999999",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73752",
+      "geolocation_lat": "-15.454584999999952",
+      "geolocation_lng": "-47.60120021499995",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.790150999999994",
+      "geolocation_lng": "-47.456070749999995",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134869067211428",
+      "geolocation_lng": "-47.518361730358684",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135723999999996",
+      "geolocation_lng": "-47.517384367045906",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.164209263728974",
+      "geolocation_lng": "-48.28333840478877",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.704664848016337",
+      "geolocation_lng": "-47.513095876291125",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.781685953059124",
+      "geolocation_lng": "-47.26678525353624",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136209673171525",
+      "geolocation_lng": "-47.519121044382494",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135965236074826",
+      "geolocation_lng": "-47.5154934611508",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.792290508224202",
+      "geolocation_lng": "-47.453931421251404",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136354697720455",
+      "geolocation_lng": "-47.51161726639035",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.156347440210329",
+      "geolocation_lng": "-48.070022685717795",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.169858520058314",
+      "geolocation_lng": "-48.28954859751182",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13605793091261",
+      "geolocation_lng": "-47.52269918575417",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.184155999999945",
+      "geolocation_lng": "-47.51490049999995",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.166226803601779",
+      "geolocation_lng": "-48.291608143869354",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.166961516799578",
+      "geolocation_lng": "-48.282942397125254",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.455870023152656",
+      "geolocation_lng": "-47.6068348203799",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.150608058562097",
+      "geolocation_lng": "-48.07396738493438",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.164247423987527",
+      "geolocation_lng": "-48.284932781858586",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137758037190679",
+      "geolocation_lng": "-47.51923123245379",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.133701519557883",
+      "geolocation_lng": "-47.516491044255936",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.155391719661774",
+      "geolocation_lng": "-48.28149025179248",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134860171120708",
+      "geolocation_lng": "-47.51389001238551",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13480290114636",
+      "geolocation_lng": "-47.523556172108485",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134092871172788",
+      "geolocation_lng": "-47.52149701680206",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.455866237336116",
+      "geolocation_lng": "-47.605686180894914",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.133527196087206",
+      "geolocation_lng": "-47.521406875574826",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.147784000000005",
+      "geolocation_lng": "-47.519777250000004",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.059843316791547",
+      "geolocation_lng": "-48.16289617278501",
+      "geolocation_city": "mimoso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.150989456163165",
+      "geolocation_lng": "-48.07413981722594",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.056876942481688",
+      "geolocation_lng": "-48.16129864576953",
+      "geolocation_city": "mimoso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.471942110050778",
+      "geolocation_lng": "-47.60400685657375",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13104249827816",
+      "geolocation_lng": "-47.52176186120218",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.448000499999992",
+      "geolocation_lng": "-47.58607124999999",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.17408377964279",
+      "geolocation_lng": "-48.28621442759339",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135157905206906",
+      "geolocation_lng": "-47.50979748673983",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.162535763782033",
+      "geolocation_lng": "-48.28483144659431",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.169717479941669",
+      "geolocation_lng": "-48.28963590248819",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.979947832751726",
+      "geolocation_lng": "-47.783311947334475",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.132745834840934",
+      "geolocation_lng": "-47.511828973981096",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.981884458896163",
+      "geolocation_lng": "-47.781959832103226",
+      "geolocation_city": "\u00e1gua fria de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.710795804916177",
+      "geolocation_lng": "-47.52461701842023",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.707215351938475",
+      "geolocation_lng": "-47.52460365040033",
+      "geolocation_city": "sao joao dalianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13566499302476",
+      "geolocation_lng": "-47.51832099302477",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.377870999999946",
+      "geolocation_lng": "-48.26239099999995",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.434638170190517",
+      "geolocation_lng": "-47.625626963405686",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.698994367677507",
+      "geolocation_lng": "-47.5226272863796",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.707215351938475",
+      "geolocation_lng": "-47.52460365040033",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.699586923609402",
+      "geolocation_lng": "-47.51976494823838",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134889101461392",
+      "geolocation_lng": "-47.51647551374297",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134536927377127",
+      "geolocation_lng": "-47.51822449037127",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136031177949686",
+      "geolocation_lng": "-47.51768681629933",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.178483107278032",
+      "geolocation_lng": "-48.2892032026599",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.78785657492958",
+      "geolocation_lng": "-47.45983035803943",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.15643979215469",
+      "geolocation_lng": "-48.27845567580215",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.448000499999992",
+      "geolocation_lng": "-47.58607124999999",
+      "geolocation_city": "planaltina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.058881",
+      "geolocation_lng": "-48.160057499999986",
+      "geolocation_city": "mimoso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137169265642818",
+      "geolocation_lng": "-47.520201774886196",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.17364974190188",
+      "geolocation_lng": "-48.285700137582886",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.705363651018027",
+      "geolocation_lng": "-47.52500067528853",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.45610126722649",
+      "geolocation_lng": "-47.608690979313344",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.140547999999999",
+      "geolocation_lng": "-47.516625",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.175396387597756",
+      "geolocation_lng": "-48.28664505045172",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.154546500000004",
+      "geolocation_lng": "-48.28027725000001",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.457427299684863",
+      "geolocation_lng": "-47.610123386830345",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.795582774775575",
+      "geolocation_lng": "-47.460669249867976",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.705153127612894",
+      "geolocation_lng": "-47.52522886820167",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.797815186922922",
+      "geolocation_lng": "-47.45896011704643",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.706978772875168",
+      "geolocation_lng": "-47.51798729493692",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134619203824323",
+      "geolocation_lng": "-47.5161594070669",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.979614483673009",
+      "geolocation_lng": "-47.779171039913244",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.699202292157814",
+      "geolocation_lng": "-47.51956705504643",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.159878199968603",
+      "geolocation_lng": "-48.28517070772236",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.453298508442591",
+      "geolocation_lng": "-47.60023195392617",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.143923000000004",
+      "geolocation_lng": "-47.51985600000001",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.69938781242642",
+      "geolocation_lng": "-47.51960570510239",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73780",
+      "geolocation_lat": "-14.97563438757054",
+      "geolocation_lng": "-47.786435462197495",
+      "geolocation_city": "agua fria de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73750",
+      "geolocation_lat": "-15.455870023152656",
+      "geolocation_lng": "-47.6068348203799",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.174115836659816",
+      "geolocation_lng": "-48.26765268806294",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.158956151054912",
+      "geolocation_lng": "-48.283550722538074",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134288858151185",
+      "geolocation_lng": "-47.51646521058381",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.167939413177999",
+      "geolocation_lng": "-48.27503250640402",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.155509040085278",
+      "geolocation_lng": "-48.07409605012205",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73751",
+      "geolocation_lat": "-15.419250000000002",
+      "geolocation_lng": "-47.617071749999994",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.781276698879234",
+      "geolocation_lng": "-47.266368998893554",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.172545055503132",
+      "geolocation_lng": "-48.28716958840928",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13775046648485",
+      "geolocation_lng": "-47.51753114447853",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.776078996855226",
+      "geolocation_lng": "-47.26638635323093",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.707215351938475",
+      "geolocation_lng": "-47.52460365040033",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.170457786697286",
+      "geolocation_lng": "-48.286510936799004",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73795",
+      "geolocation_lat": "-13.784768999999992",
+      "geolocation_lng": "-47.271901500000006",
+      "geolocation_city": "teresina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73755",
+      "geolocation_lat": "-15.482401380999931",
+      "geolocation_lng": "-47.58963499999993",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.161507954439655",
+      "geolocation_lng": "-48.28667728873342",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.14760847307724",
+      "geolocation_lng": "-48.0796854331339",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.132690775943644",
+      "geolocation_lng": "-47.51776275178222",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13316469312883",
+      "geolocation_lng": "-47.513504967328814",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.16531442779423",
+      "geolocation_lng": "-48.28567230038376",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134769330983563",
+      "geolocation_lng": "-47.52630725739263",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.138829892914917",
+      "geolocation_lng": "-47.51766217356842",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135729006961322",
+      "geolocation_lng": "-47.51917406303109",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.164494009743628",
+      "geolocation_lng": "-48.29104698153571",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.172300824791343",
+      "geolocation_lng": "-48.28544299213957",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.795148144543708",
+      "geolocation_lng": "-47.45529845315905",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.705935964436788",
+      "geolocation_lng": "-47.52953641990257",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.7868464863114",
+      "geolocation_lng": "-47.45866273172254",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.158410093699558",
+      "geolocation_lng": "-48.287874286051654",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.795315585150295",
+      "geolocation_lng": "-47.456751389743154",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.149830534862541",
+      "geolocation_lng": "-48.07475625999473",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73752",
+      "geolocation_lat": "-15.457427299684863",
+      "geolocation_lng": "-47.610123386830345",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.161704362245171",
+      "geolocation_lng": "-48.28313342219353",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.130049449566426",
+      "geolocation_lng": "-47.50767675376847",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.707468370143074",
+      "geolocation_lng": "-47.532996735296344",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.16561507568085",
+      "geolocation_lng": "-48.29260661885268",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.715472163488023",
+      "geolocation_lng": "-47.524800234331394",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73752",
+      "geolocation_lat": "-15.453773150644903",
+      "geolocation_lng": "-47.59848682427039",
+      "geolocation_city": "planaltina de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.1293295",
+      "geolocation_lng": "-47.507955749999994",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.701859739276257",
+      "geolocation_lng": "-47.52601575430659",
+      "geolocation_city": "sao joao d alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.794240938141508",
+      "geolocation_lng": "-47.45671929050046",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.156527236046824",
+      "geolocation_lng": "-48.06887863917431",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73752",
+      "geolocation_lat": "-15.453298508442591",
+      "geolocation_lng": "-47.60023195392617",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135610993038688",
+      "geolocation_lng": "-47.518985831012884",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.166264649141597",
+      "geolocation_lng": "-48.2764719576669",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135333686725815",
+      "geolocation_lng": "-47.52360083071034",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135636037634224",
+      "geolocation_lng": "-47.51399587760189",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73752",
+      "geolocation_lat": "-15.448000499999992",
+      "geolocation_lng": "-47.58607124999999",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.79787297388315",
+      "geolocation_lng": "-47.46032910391752",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136649838101324",
+      "geolocation_lng": "-47.5143910539152",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.796740689248743",
+      "geolocation_lng": "-47.45565600310887",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135580835410797",
+      "geolocation_lng": "-47.51401152466923",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.138935798481326",
+      "geolocation_lng": "-47.52198795009492",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.158347316697371",
+      "geolocation_lng": "-48.278327271600645",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137802646652291",
+      "geolocation_lng": "-47.51920858670715",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.717645885377495",
+      "geolocation_lng": "-47.522382995227055",
+      "geolocation_city": "sao joao d alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.789053164008543",
+      "geolocation_lng": "-47.457072339898254",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.150793844859122",
+      "geolocation_lng": "-48.07663291719721",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.79705603897385",
+      "geolocation_lng": "-47.45812334419273",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.1615145246489",
+      "geolocation_lng": "-48.28656231007163",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.797798053695788",
+      "geolocation_lng": "-47.457946683789764",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.153692841324144",
+      "geolocation_lng": "-48.07335010036867",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.707854486417562",
+      "geolocation_lng": "-47.51258809319616",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.154277679481169",
+      "geolocation_lng": "-48.279225106784004",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.156007900961946",
+      "geolocation_lng": "-48.27994565467849",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.792816772817586",
+      "geolocation_lng": "-47.462411400580855",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73730",
+      "geolocation_lat": "-15.060680928586716",
+      "geolocation_lng": "-48.163350832884376",
+      "geolocation_city": "mimoso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134056926032942",
+      "geolocation_lng": "-47.515166140135875",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.701586542932839",
+      "geolocation_lng": "-47.52289190767578",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.796943636270258",
+      "geolocation_lng": "-47.45479749706476",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.713205071464674",
+      "geolocation_lng": "-47.526488354036",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.135753887724793",
+      "geolocation_lng": "-47.51898121617904",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.797418501665325",
+      "geolocation_lng": "-47.46109246573159",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.129942781485022",
+      "geolocation_lng": "-47.50917384564803",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13566499302476",
+      "geolocation_lng": "-47.51735900697524",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134873935430429",
+      "geolocation_lng": "-47.52027385208588",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.15474761049475",
+      "geolocation_lng": "-48.27684562250854",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.163592829505902",
+      "geolocation_lng": "-48.29226367082009",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.147770499999993",
+      "geolocation_lng": "-47.51981775",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.16119521937818",
+      "geolocation_lng": "-48.28214938397904",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134288858151185",
+      "geolocation_lng": "-47.51646521058381",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.179357545233415",
+      "geolocation_lng": "-48.286993502824764",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.799474887767241",
+      "geolocation_lng": "-47.45951066330173",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134843817200755",
+      "geolocation_lng": "-47.51286300971774",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.721574628687288",
+      "geolocation_lng": "-47.524720499999994",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73740",
+      "geolocation_lat": "-14.152284475354447",
+      "geolocation_lng": "-48.07741542384268",
+      "geolocation_city": "colinas do sul",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.179286188850602",
+      "geolocation_lng": "-48.287059545434396",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73754",
+      "geolocation_lat": "-15.49434999999994",
+      "geolocation_lng": "-47.63636545999998",
+      "geolocation_city": "planaltina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73790",
+      "geolocation_lat": "-13.794022552778253",
+      "geolocation_lng": "-47.45989670180221",
+      "geolocation_city": "cavalcante",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137168030024057",
+      "geolocation_lng": "-47.52101901501201",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.156447707355923",
+      "geolocation_lng": "-48.27844102198365",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.136666392427147",
+      "geolocation_lng": "-47.51445552009523",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.167048146279669",
+      "geolocation_lng": "-48.28024018175829",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137472217547751",
+      "geolocation_lng": "-47.520949622105",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.13425063178843",
+      "geolocation_lng": "-47.514064819574656",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.699166411000567",
+      "geolocation_lng": "-47.51967734144487",
+      "geolocation_city": "s\u00e3o jo\u00e3o d'alian\u00e7a",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.137490180612282",
+      "geolocation_lng": "-47.51839820553177",
+      "geolocation_city": "alto paraiso de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.161186450758299",
+      "geolocation_lng": "-48.282123443478554",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73700",
+      "geolocation_lat": "-15.160417583277491",
+      "geolocation_lng": "-48.28337737249248",
+      "geolocation_city": "padre bernardo",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.138508127904194",
+      "geolocation_lng": "-47.52036642820675",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73760",
+      "geolocation_lat": "-14.703356009480995",
+      "geolocation_lng": "-47.521585578454356",
+      "geolocation_city": "sao joao d'alianca",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73770",
+      "geolocation_lat": "-14.134056926032942",
+      "geolocation_lng": "-47.515166140135875",
+      "geolocation_city": "alto para\u00edso de goi\u00e1s",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.557216770385951",
+      "geolocation_lng": "-47.34055093354615",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.562419694850668",
+      "geolocation_lng": "-47.33345632170458",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556702086040726",
+      "geolocation_lng": "-47.334031019706856",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.776217119514687",
+      "geolocation_lng": "-47.6139809656205",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03653845193694",
+      "geolocation_lng": "-46.768223464210635",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.55108062753189",
+      "geolocation_lng": "-47.33063696655892",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.775702206944914",
+      "geolocation_lng": "-47.61264151614647",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77244617773619",
+      "geolocation_lng": "-47.60222835047718",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.294948500000004",
+      "geolocation_lng": "-46.393848000000006",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.805912790286563",
+      "geolocation_lng": "-46.93256342551353",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.553021149177061",
+      "geolocation_lng": "-47.3241998652476",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772075206214886",
+      "geolocation_lng": "-47.61619593712907",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.544016983528115",
+      "geolocation_lng": "-47.327249307279835",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.402076801154202",
+      "geolocation_lng": "-46.31241993083256",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76556570510006",
+      "geolocation_lng": "-47.61247335255001",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768019477110446",
+      "geolocation_lng": "-47.61891038902302",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.547786186019325",
+      "geolocation_lng": "-47.343799365092885",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772660060123968",
+      "geolocation_lng": "-47.607909347416964",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.553790591176615",
+      "geolocation_lng": "-47.34041344463037",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.034161737152411",
+      "geolocation_lng": "-46.76878299683809",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.254380796434232",
+      "geolocation_lng": "-46.89363185077107",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.545389081324787",
+      "geolocation_lng": "-47.327974910560606",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.542258821090886",
+      "geolocation_lng": "-47.32998518608184",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.77309091094324",
+      "geolocation_lng": "-47.611432072825856",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.531023629205333",
+      "geolocation_lng": "-47.32132908035659",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.807079527072002",
+      "geolocation_lng": "-46.9253831146755",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.779152879462593",
+      "geolocation_lng": "-47.61434781672579",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.405047649473435",
+      "geolocation_lng": "-46.31411054831136",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.034705151178697",
+      "geolocation_lng": "-46.77376022246997",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73825",
+      "geolocation_lat": "-15.041628876397244",
+      "geolocation_lng": "-47.055246278739105",
+      "geolocation_city": "vila boa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773047262017908",
+      "geolocation_lng": "-47.61847009560966",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73814",
+      "geolocation_lat": "-15.557404665643705",
+      "geolocation_lng": "-47.19865656770206",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73865",
+      "geolocation_lat": "-13.290689544230373",
+      "geolocation_lng": "-46.400708098560166",
+      "geolocation_city": "divinopolis de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.037110615767757",
+      "geolocation_lng": "-46.76527303767039",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.770506985696045",
+      "geolocation_lng": "-47.6075047846319",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403212754423757",
+      "geolocation_lng": "-46.31156842109661",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.044907317050832",
+      "geolocation_lng": "-46.76742224076744",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032500632110471",
+      "geolocation_lng": "-46.76726325271995",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.537755357845619",
+      "geolocation_lng": "-47.33059474494657",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.775268164446256",
+      "geolocation_lng": "-47.61949335111361",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549624702464115",
+      "geolocation_lng": "-47.33457220912923",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.540456205295179",
+      "geolocation_lng": "-47.34382022313928",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535187182705736",
+      "geolocation_lng": "-47.34321179615932",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.54857830304361",
+      "geolocation_lng": "-47.32495559686627",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556263862340563",
+      "geolocation_lng": "-47.33083478919734",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541663809048414",
+      "geolocation_lng": "-47.34169173258697",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.551876999999944",
+      "geolocation_lng": "-47.33178199999995",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.54939576521897",
+      "geolocation_lng": "-47.34718935274402",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.773096663840974",
+      "geolocation_lng": "-47.609002604888836",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771105195869193",
+      "geolocation_lng": "-47.6101089158909",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73820",
+      "geolocation_lat": "-13.740236970417643",
+      "geolocation_lng": "-46.880682499223525",
+      "geolocation_city": "nova roma",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.533400910931396",
+      "geolocation_lng": "-47.33749969082719",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.26123464819962",
+      "geolocation_lng": "-46.88879872633652",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.56126666833055",
+      "geolocation_lng": "-47.33809896670315",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.53730232944774",
+      "geolocation_lng": "-47.35051350874258",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.76441372535338",
+      "geolocation_lng": "-47.60723492187446",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.550913557903426",
+      "geolocation_lng": "-47.32889322180665",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.552311752149581",
+      "geolocation_lng": "-47.32527104954124",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.037139801832543",
+      "geolocation_lng": "-46.769537949667836",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038016249096007",
+      "geolocation_lng": "-46.764595798676424",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.544578530671112",
+      "geolocation_lng": "-47.340094752005356",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.39625060703707",
+      "geolocation_lng": "-46.319600006357874",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.260195033167369",
+      "geolocation_lng": "-46.892228261647745",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.540490204830048",
+      "geolocation_lng": "-47.33800404870452",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.764137105897237",
+      "geolocation_lng": "-47.60480125303025",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.770480237770034",
+      "geolocation_lng": "-47.60340663745079",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.543009251294079",
+      "geolocation_lng": "-47.33608869764526",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763517609638807",
+      "geolocation_lng": "-47.61713368313207",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.03827499240757",
+      "geolocation_lng": "-46.76390192754085",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73809",
+      "geolocation_lat": "-15.530606047833842",
+      "geolocation_lng": "-47.32904327211205",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.564006098897242",
+      "geolocation_lng": "-47.33778462051079",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.032660619009077",
+      "geolocation_lng": "-46.77771537991748",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.25816937224369",
+      "geolocation_lng": "-46.889168389591376",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.038148302363158",
+      "geolocation_lng": "-46.76453238888178",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.765238425875324",
+      "geolocation_lng": "-47.610397822359545",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.756535890399878",
+      "geolocation_lng": "-47.61060873600899",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.562343051222593",
+      "geolocation_lng": "-47.330908847029185",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73803",
+      "geolocation_lat": "-15.543873114170365",
+      "geolocation_lng": "-47.35243986850223",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.557325513107836",
+      "geolocation_lng": "-47.3339956866744",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.768317137872145",
+      "geolocation_lng": "-47.61085308954555",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73890",
+      "geolocation_lat": "-14.611790999999947",
+      "geolocation_lng": "-46.808881999999954",
+      "geolocation_city": "flores de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.530948045361011",
+      "geolocation_lng": "-47.319004692217725",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.771908449040552",
+      "geolocation_lng": "-47.605671264933726",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.04411374169118",
+      "geolocation_lng": "-46.76362200255366",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.041170554086722",
+      "geolocation_lng": "-46.76909148643514",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.54377939002448",
+      "geolocation_lng": "-47.311739109975505",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73804",
+      "geolocation_lat": "-15.567847558804925",
+      "geolocation_lng": "-47.33638248024869",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.535971327473836",
+      "geolocation_lng": "-47.34100018359542",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772749365630794",
+      "geolocation_lng": "-47.60631357991043",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.549991173576522",
+      "geolocation_lng": "-47.32417466069438",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.543611601996663",
+      "geolocation_lng": "-47.35857649209415",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.541524070372862",
+      "geolocation_lng": "-47.346478889790625",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.534904003058976",
+      "geolocation_lng": "-47.33387352269389",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.556981062755863",
+      "geolocation_lng": "-47.33801007175825",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73830",
+      "geolocation_lat": "-13.258533303806763",
+      "geolocation_lng": "-46.88626352856717",
+      "geolocation_city": "monte alegre de goias",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.760124885444927",
+      "geolocation_lng": "-47.604646869719055",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73840",
+      "geolocation_lat": "-13.025358",
+      "geolocation_lng": "-46.76841899999998",
+      "geolocation_city": "campos belos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.525612499999966",
+      "geolocation_lng": "-47.27180740299997",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73805",
+      "geolocation_lat": "-15.532753419208985",
+      "geolocation_lng": "-47.34325876379938",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.546067627531885",
+      "geolocation_lng": "-47.329197941023686",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.555386438320935",
+      "geolocation_lng": "-47.33790111628058",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.403333712828095",
+      "geolocation_lng": "-46.31158903922765",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.54431070941768",
+      "geolocation_lng": "-47.33131797530148",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.553350604467845",
+      "geolocation_lng": "-47.33028068376134",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.763565426587014",
+      "geolocation_lng": "-47.60944020214828",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.541583718647328",
+      "geolocation_lng": "-47.32849648240488",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.401886795808853",
+      "geolocation_lng": "-46.312904582158566",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73870",
+      "geolocation_lat": "-15.800500601364437",
+      "geolocation_lng": "-46.929776828046315",
+      "geolocation_city": "cabeceiras",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772981054411538",
+      "geolocation_lng": "-47.60439533344395",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.546682707744237",
+      "geolocation_lng": "-47.3393406530671",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.558323489324186",
+      "geolocation_lng": "-47.338344000000006",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.765209363976847",
+      "geolocation_lng": "-47.60765010559606",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73807",
+      "geolocation_lat": "-15.542822824192703",
+      "geolocation_lng": "-47.321774331189225",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.777780837054415",
+      "geolocation_lng": "-47.61937694942504",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.541787419931882",
+      "geolocation_lng": "-47.33653545045877",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73850",
+      "geolocation_lat": "-16.772059360292975",
+      "geolocation_lng": "-47.61028478559371",
+      "geolocation_city": "cristalina",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73801",
+      "geolocation_lat": "-15.531244813919429",
+      "geolocation_lng": "-47.33653260098483",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73860",
+      "geolocation_lat": "-13.404379739454958",
+      "geolocation_lng": "-46.31235121134296",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73813",
+      "geolocation_lat": "-15.556380472867607",
+      "geolocation_lng": "-47.335098108141445",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73808",
+      "geolocation_lat": "-15.539623701627402",
+      "geolocation_lng": "-47.3017347665763",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    },
+    {
+      "geolocation_zip_code_prefix": "73802",
+      "geolocation_lat": "-15.554651071713508",
+      "geolocation_lng": "-47.337887457605135",
+      "geolocation_city": "formosa",
+      "geolocation_state": "GO"
+    }
+  ]
+}

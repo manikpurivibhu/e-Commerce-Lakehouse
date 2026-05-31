@@ -1,0 +1,4746 @@
+{
+  "endpoint": "geolocation",
+  "page": 937,
+  "record_count": 677,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "89871",
+      "geolocation_lat": "-26.727852179347604",
+      "geolocation_lng": "-53.04164355317827",
+      "geolocation_city": "serra alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.45688273917804",
+      "geolocation_lng": "-52.68495768343768",
+      "geolocation_city": "galvao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.570300494908324",
+      "geolocation_lng": "-52.32972836936711",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.1045658650895",
+      "geolocation_lng": "-52.59887860927102",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.875323535030372",
+      "geolocation_lng": "-52.40768892054671",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.100514083767806",
+      "geolocation_lng": "-52.67055649270073",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09701599829615",
+      "geolocation_lng": "-52.670998283523616",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.073652744301388",
+      "geolocation_lng": "-53.324935112416824",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89872",
+      "geolocation_lat": "-26.774372543901922",
+      "geolocation_lng": "-53.05269201039944",
+      "geolocation_city": "modelo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877911024339642",
+      "geolocation_lng": "-52.402916835619045",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.927060421276945",
+      "geolocation_lng": "-52.998543",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11629950249984",
+      "geolocation_lng": "-52.59700482180349",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.06646381716145",
+      "geolocation_lng": "-52.605637764077805",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.901992494214554",
+      "geolocation_lng": "-52.70352752094897",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.847502897932657",
+      "geolocation_lng": "-52.9852742420463",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.111913777331498",
+      "geolocation_lng": "-52.60210464863311",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.780035716986784",
+      "geolocation_lng": "-53.1929523717791",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.081127687240734",
+      "geolocation_lng": "-52.63457551296297",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89882",
+      "geolocation_lat": "-27.07194449968045",
+      "geolocation_lng": "-52.86677048685879",
+      "geolocation_city": "planalto alegre",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8730571085527",
+      "geolocation_lng": "-52.40325239050199",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.876296487899218",
+      "geolocation_lng": "-52.39958582587161",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.888624999999998",
+      "geolocation_lng": "-52.39503675",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85337718612747",
+      "geolocation_lng": "-53.001007305850415",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.962963843925866",
+      "geolocation_lng": "-52.532269327232385",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.111262265067",
+      "geolocation_lng": "-52.610583411738176",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.956545530564835",
+      "geolocation_lng": "-52.537507023581796",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.06771130625499",
+      "geolocation_lng": "-53.32351561037984",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.089671660656297",
+      "geolocation_lng": "-52.62586504406989",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77056354752555",
+      "geolocation_lng": "-53.18724356523163",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11995452478788",
+      "geolocation_lng": "-52.60343553601731",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.8896436818339",
+      "geolocation_lng": "-53.16747616071713",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.104548836493443",
+      "geolocation_lng": "-52.598785484136336",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.742708401723664",
+      "geolocation_lng": "-52.968548575455124",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.974976269771624",
+      "geolocation_lng": "-53.63997544870916",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07229972505669",
+      "geolocation_lng": "-53.2444067850588",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.561424784651837",
+      "geolocation_lng": "-52.53373801104953",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.889356191761365",
+      "geolocation_lng": "-52.41748075130198",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.088237238451217",
+      "geolocation_lng": "-53.003709713924295",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10531543057621",
+      "geolocation_lng": "-52.646153859458146",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.077693241096977",
+      "geolocation_lng": "-53.00641144372051",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.847504851793026",
+      "geolocation_lng": "-52.98580117472695",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10242043749149",
+      "geolocation_lng": "-52.60371006246446",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.947705360241123",
+      "geolocation_lng": "-52.528360526804896",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89819",
+      "geolocation_lat": "-26.984744999999997",
+      "geolocation_lng": "-52.60345875",
+      "geolocation_city": "cordilheira alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87589958421767",
+      "geolocation_lng": "-52.40497158619906",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.863849863240137",
+      "geolocation_lng": "-52.967898139614924",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.952445305532624",
+      "geolocation_lng": "-52.511999577828696",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.07755438745062",
+      "geolocation_lng": "-53.00302080393959",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.84998477663593",
+      "geolocation_lng": "-52.984691366638636",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.969520382956087",
+      "geolocation_lng": "-52.53439976739036",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.700662999999945",
+      "geolocation_lng": "-52.94859199999996",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.066504093941436",
+      "geolocation_lng": "-52.62803781317968",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.083879186436075",
+      "geolocation_lng": "-52.60727623839881",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.104479183398308",
+      "geolocation_lng": "-52.68018868418595",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.05980406125895",
+      "geolocation_lng": "-53.159647736064116",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88458066619927",
+      "geolocation_lng": "-52.39273960415177",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.167978709054868",
+      "geolocation_lng": "-53.71295820774685",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.760990340128913",
+      "geolocation_lng": "-53.177167301246364",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.103789999999947",
+      "geolocation_lng": "-52.618469999999945",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.951855963959204",
+      "geolocation_lng": "-52.534147363819905",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.108338780678856",
+      "geolocation_lng": "-52.61583671167477",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96229094320546",
+      "geolocation_lng": "-52.544287158207425",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87510836227753",
+      "geolocation_lng": "-52.40917781777732",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-26.996464500975286",
+      "geolocation_lng": "-53.34496836628708",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.09628630599522",
+      "geolocation_lng": "-52.58852881602317",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.105453754303515",
+      "geolocation_lng": "-53.399634939253886",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.915429736543377",
+      "geolocation_lng": "-52.70385333175463",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12454758036949",
+      "geolocation_lng": "-52.618100019523936",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.766608059006103",
+      "geolocation_lng": "-53.17704884924567",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.09531981736528",
+      "geolocation_lng": "-52.598166332485874",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.988785231793567",
+      "geolocation_lng": "-53.5318821551",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.124234412960412",
+      "geolocation_lng": "-52.62379323809834",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.097689339081096",
+      "geolocation_lng": "-52.67700788940129",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.17699822491971",
+      "geolocation_lng": "-53.71694943937856",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.762184483591042",
+      "geolocation_lng": "-53.1821538423793",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.086921947938684",
+      "geolocation_lng": "-52.62899978839928",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.103450959201776",
+      "geolocation_lng": "-52.64569164462166",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.171699196815414",
+      "geolocation_lng": "-53.72108772278368",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.879416009011234",
+      "geolocation_lng": "-52.40544207814198",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-26.999789667735918",
+      "geolocation_lng": "-53.3437267835701",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.897396796542065",
+      "geolocation_lng": "-53.1696186097041",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98823909749173",
+      "geolocation_lng": "-53.534656097305295",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.17510360307888",
+      "geolocation_lng": "-53.71650360843779",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.10039215670602",
+      "geolocation_lng": "-52.63908593802221",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.956924850675556",
+      "geolocation_lng": "-52.5292871124329",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.09684167950332",
+      "geolocation_lng": "-52.63640760913343",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.096383545304562",
+      "geolocation_lng": "-52.60403407729836",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12356144910583",
+      "geolocation_lng": "-52.61460188027105",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.39561119130705",
+      "geolocation_lng": "-52.73905352384407",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.079547017751644",
+      "geolocation_lng": "-53.002468274042506",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.9036669580067",
+      "geolocation_lng": "-53.16451348633",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.08400248972978",
+      "geolocation_lng": "-52.61052287680145",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.879081362076924",
+      "geolocation_lng": "-52.41022914186387",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89843",
+      "geolocation_lat": "-26.880753370469726",
+      "geolocation_lng": "-52.85932261222206",
+      "geolocation_city": "aguas frias",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873575879142443",
+      "geolocation_lng": "-52.406106688427045",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.569514525423887",
+      "geolocation_lng": "-52.32105694141532",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89856",
+      "geolocation_lat": "-26.65435767670802",
+      "geolocation_lng": "-52.89106618376404",
+      "geolocation_city": "irati",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.908530991254278",
+      "geolocation_lng": "-52.69812123603688",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8719127368214",
+      "geolocation_lng": "-52.414947576442664",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.565771003644322",
+      "geolocation_lng": "-52.33727921446782",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.874579514940564",
+      "geolocation_lng": "-52.40424230855426",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.9070144475249",
+      "geolocation_lng": "-52.70536332195561",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.5659670755017",
+      "geolocation_lng": "-52.33127067360091",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.073836222701395",
+      "geolocation_lng": "-52.64147688207884",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.907846878696006",
+      "geolocation_lng": "-52.703226843382424",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87550137006037",
+      "geolocation_lng": "-52.398701459230175",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12671429206479",
+      "geolocation_lng": "-52.61474715445359",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89872",
+      "geolocation_lat": "-26.77191067141794",
+      "geolocation_lng": "-53.05483811199241",
+      "geolocation_city": "modelo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.55692035252961",
+      "geolocation_lng": "-52.52600440169722",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89872",
+      "geolocation_lat": "-26.772998532417724",
+      "geolocation_lng": "-53.054958901420775",
+      "geolocation_city": "modelo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.876633645777773",
+      "geolocation_lng": "-52.40008524987287",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.093219967206146",
+      "geolocation_lng": "-52.60086872834734",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.564256154102488",
+      "geolocation_lng": "-52.32699836544784",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.957690736016094",
+      "geolocation_lng": "-52.52322477108533",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09723690545698",
+      "geolocation_lng": "-52.66939907695908",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89854",
+      "geolocation_lat": "-26.632242981422237",
+      "geolocation_lng": "-52.67349171689194",
+      "geolocation_city": "santiago do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.907600638369498",
+      "geolocation_lng": "-52.70292215912599",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.967686065820725",
+      "geolocation_lng": "-52.52606042532401",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87114188751854",
+      "geolocation_lng": "-52.40489500511554",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.071937045660775",
+      "geolocation_lng": "-52.6145956115921",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89845",
+      "geolocation_lat": "-26.76237920322867",
+      "geolocation_lng": "-52.85369008715644",
+      "geolocation_city": "uniao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76908746847538",
+      "geolocation_lng": "-53.182338272287275",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89845",
+      "geolocation_lat": "-26.766756465925823",
+      "geolocation_lng": "-52.84823155401804",
+      "geolocation_city": "uniao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76374566402774",
+      "geolocation_lng": "-53.17473249434517",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89859",
+      "geolocation_lat": "-26.647588156548778",
+      "geolocation_lng": "-52.79665437954685",
+      "geolocation_city": "formosa do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.848717897248246",
+      "geolocation_lng": "-52.983705595409056",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07433867600109",
+      "geolocation_lng": "-52.63183629540399",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89860",
+      "geolocation_lat": "-26.80162379833995",
+      "geolocation_lng": "-52.623061682764614",
+      "geolocation_city": "marema",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89859",
+      "geolocation_lat": "-26.64999177510043",
+      "geolocation_lng": "-52.79374544411381",
+      "geolocation_city": "formosa do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.778827633368902",
+      "geolocation_lng": "-53.19674097867628",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.90667",
+      "geolocation_lng": "-52.7032755",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.95905725858781",
+      "geolocation_lng": "-52.54551195462513",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.081398286670844",
+      "geolocation_lng": "-52.62036956592169",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.11995090824939",
+      "geolocation_lng": "-52.62481308639206",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.099483146658386",
+      "geolocation_lng": "-52.62356667226757",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.3979966474749",
+      "geolocation_lng": "-52.73094029832549",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.087056111451624",
+      "geolocation_lng": "-52.614880126722866",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.956896422114816",
+      "geolocation_lng": "-52.5294808518472",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.95691360296417",
+      "geolocation_lng": "-52.53824800584282",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.922314816713882",
+      "geolocation_lng": "-53.008081831914275",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.63891056395618",
+      "geolocation_lng": "-52.45100460134003",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.111402931242466",
+      "geolocation_lng": "-52.611523826153146",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.121400109798373",
+      "geolocation_lng": "-52.62751168913486",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.567881340281684",
+      "geolocation_lng": "-52.32840927492978",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07551743875141",
+      "geolocation_lng": "-53.25057787689266",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.953883438034357",
+      "geolocation_lng": "-52.529909163415915",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.13219692614145",
+      "geolocation_lng": "-52.77640677549006",
+      "geolocation_city": "guatamb\u00fa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.097643855661733",
+      "geolocation_lng": "-53.5935555683599",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.103392518014907",
+      "geolocation_lng": "-52.59930838929236",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.109598006986268",
+      "geolocation_lng": "-52.61304146683969",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.073921891229134",
+      "geolocation_lng": "-53.25451255501305",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89813",
+      "geolocation_lat": "-27.15813735765109",
+      "geolocation_lng": "-52.60057100800561",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.07101281180601",
+      "geolocation_lng": "-53.16011858291133",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.99323109732586",
+      "geolocation_lng": "-53.531899115115245",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.848886307725767",
+      "geolocation_lng": "-52.993568307601485",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.09254758988698",
+      "geolocation_lng": "-53.00715250258521",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.727721682814213",
+      "geolocation_lng": "-52.71963651670179",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.092300112763102",
+      "geolocation_lng": "-52.6353914077505",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.6347603772184",
+      "geolocation_lng": "-52.45382970813485",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.891396807672145",
+      "geolocation_lng": "-53.16861513086948",
+      "geolocation_city": "cunha por\u00e3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89891",
+      "geolocation_lat": "-26.82261003442385",
+      "geolocation_lng": "-53.27452091502855",
+      "geolocation_city": "iraceminha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.168797514354413",
+      "geolocation_lng": "-53.71487458459541",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77458322275954",
+      "geolocation_lng": "-53.19663070896412",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.562397198274944",
+      "geolocation_lng": "-52.53235033637181",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.07038852182074",
+      "geolocation_lng": "-52.63512008486255",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.091026539876246",
+      "geolocation_lng": "-52.63155763604709",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.565598050238382",
+      "geolocation_lng": "-52.53059814413509",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76872029151875",
+      "geolocation_lng": "-53.18583827293219",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.562011978560776",
+      "geolocation_lng": "-52.53374542348449",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87236924926294",
+      "geolocation_lng": "-52.41396628611592",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.092345002341425",
+      "geolocation_lng": "-52.62625055465462",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.10537741596954",
+      "geolocation_lng": "-52.58470260521427",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87700839453175",
+      "geolocation_lng": "-52.4063002536007",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.558573868697014",
+      "geolocation_lng": "-52.534147750152265",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.970863362777504",
+      "geolocation_lng": "-53.63805173009256",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.06522376006522",
+      "geolocation_lng": "-52.63520171980433",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08002247956504",
+      "geolocation_lng": "-53.0012998173761",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88785335333412",
+      "geolocation_lng": "-52.40379966737647",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87755743135933",
+      "geolocation_lng": "-52.37765323951876",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.116005402030037",
+      "geolocation_lng": "-52.61099984300262",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.085018499999997",
+      "geolocation_lng": "-52.60345199999999",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.890983591170773",
+      "geolocation_lng": "-53.173866246754244",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.927706898322313",
+      "geolocation_lng": "-53.00212490891247",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.961124698524007",
+      "geolocation_lng": "-52.53479225963032",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.177995127667966",
+      "geolocation_lng": "-53.725571571604945",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07595910275083",
+      "geolocation_lng": "-53.248017178739765",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.872005348223237",
+      "geolocation_lng": "-52.4054705624972",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.095166007373493",
+      "geolocation_lng": "-52.594701708011904",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.45443769473075",
+      "geolocation_lng": "-52.692961641373",
+      "geolocation_city": "galvao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.9607861486271",
+      "geolocation_lng": "-52.5281818890467",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.56686133261733",
+      "geolocation_lng": "-52.32737640749368",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98275290490382",
+      "geolocation_lng": "-53.53485400168627",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.114589590918918",
+      "geolocation_lng": "-52.622774136661405",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.957947488493506",
+      "geolocation_lng": "-52.53577305211786",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89880",
+      "geolocation_lat": "-27.160340336960914",
+      "geolocation_lng": "-52.88313143015816",
+      "geolocation_city": "caxambu do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.101751422916788",
+      "geolocation_lng": "-53.395404322891736",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.764905732833363",
+      "geolocation_lng": "-53.17916912277961",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.544296999999947",
+      "geolocation_lng": "-52.570663999999965",
+      "geolocation_city": "s\u00e3o domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.063609265890715",
+      "geolocation_lng": "-53.167232973422315",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.557080709795517",
+      "geolocation_lng": "-52.52351642428757",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.845785191248666",
+      "geolocation_lng": "-52.98728542071525",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.886011244625365",
+      "geolocation_lng": "-52.41800330973058",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.896316317478576",
+      "geolocation_lng": "-53.177829827319464",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.116947343850935",
+      "geolocation_lng": "-52.61914925643303",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89882",
+      "geolocation_lat": "-27.071973546310215",
+      "geolocation_lng": "-52.86515552431587",
+      "geolocation_city": "planalto alegre",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76445392485095",
+      "geolocation_lng": "-53.164218500089156",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.09247206542465",
+      "geolocation_lng": "-53.59665395326875",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.091095938441434",
+      "geolocation_lng": "-52.666084239543565",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873489394886626",
+      "geolocation_lng": "-52.41011666236962",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873907154827272",
+      "geolocation_lng": "-52.414932104819165",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.082885978287855",
+      "geolocation_lng": "-52.61449726225853",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.111527222213766",
+      "geolocation_lng": "-52.60732871605173",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.095094",
+      "geolocation_lng": "-52.61589224999999",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76046391945268",
+      "geolocation_lng": "-53.176836404645314",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.076662840281333",
+      "geolocation_lng": "-52.61813778748668",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.076937961727335",
+      "geolocation_lng": "-52.61236999754461",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.075236217790117",
+      "geolocation_lng": "-52.62595171288395",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.552796112671846",
+      "geolocation_lng": "-52.530029336126695",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10068194110678",
+      "geolocation_lng": "-52.6787536723914",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.904437492459053",
+      "geolocation_lng": "-52.69846960510892",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.454468673541026",
+      "geolocation_lng": "-52.68701026474975",
+      "geolocation_city": "galv\u00e3o",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87187156022213",
+      "geolocation_lng": "-52.40855162998768",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.879955354809105",
+      "geolocation_lng": "-52.40530704560275",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.10531375322844",
+      "geolocation_lng": "-52.61689238952797",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.740829606080755",
+      "geolocation_lng": "-52.96699016665216",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877602424812665",
+      "geolocation_lng": "-52.398208302679606",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.970279432553827",
+      "geolocation_lng": "-52.521719709881644",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.08277810423842",
+      "geolocation_lng": "-52.614740660153224",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.096982352504632",
+      "geolocation_lng": "-52.60604722501986",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.087655988094586",
+      "geolocation_lng": "-52.61181968926614",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.1136655",
+      "geolocation_lng": "-52.679826000000006",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89859",
+      "geolocation_lat": "-26.648309389181858",
+      "geolocation_lng": "-52.79199768148469",
+      "geolocation_city": "formosa do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.081153707422004",
+      "geolocation_lng": "-52.63968932958583",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.951604167746517",
+      "geolocation_lng": "-52.52628015135488",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87007891360311",
+      "geolocation_lng": "-52.39945001092693",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.075493139461056",
+      "geolocation_lng": "-52.63492835855555",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.0738338662357",
+      "geolocation_lng": "-53.2505094184298",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.887431122966397",
+      "geolocation_lng": "-52.411519721291995",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877544677126693",
+      "geolocation_lng": "-52.40382229521115",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.091431",
+      "geolocation_lng": "-53.59542075",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.094913358443986",
+      "geolocation_lng": "-52.60367062506299",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.881177736119835",
+      "geolocation_lng": "-52.412604230584115",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88121539817773",
+      "geolocation_lng": "-52.39848563986524",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.874727135944717",
+      "geolocation_lng": "-52.41744368617313",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.56327532393305",
+      "geolocation_lng": "-52.53230828340133",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.101925464408144",
+      "geolocation_lng": "-52.61876792072647",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.06833978923603",
+      "geolocation_lng": "-53.32770385940404",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.074478513397867",
+      "geolocation_lng": "-52.637568784897006",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.56078123636559",
+      "geolocation_lng": "-52.331575718024006",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.11436079943516",
+      "geolocation_lng": "-52.61889448831599",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.099297538281792",
+      "geolocation_lng": "-53.407061635556",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.112295999999947",
+      "geolocation_lng": "-53.68846399999997",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.164316280624316",
+      "geolocation_lng": "-53.71360052080212",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.79224935418035",
+      "geolocation_lng": "-53.19962505628172",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.891356718077386",
+      "geolocation_lng": "-53.17006978594233",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873148629359033",
+      "geolocation_lng": "-52.40570770875818",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.956817260226753",
+      "geolocation_lng": "-52.529390953255714",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07383187210531",
+      "geolocation_lng": "-53.243958369402826",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8803246631483",
+      "geolocation_lng": "-52.37722012460593",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873489394886626",
+      "geolocation_lng": "-52.41011666236962",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.875078621174797",
+      "geolocation_lng": "-52.40469582843522",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.092666812578265",
+      "geolocation_lng": "-53.59654015523321",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.878587279952384",
+      "geolocation_lng": "-52.40840033154311",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88901227273743",
+      "geolocation_lng": "-52.41295870997171",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07292520306182",
+      "geolocation_lng": "-53.2430878223474",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.076872683487625",
+      "geolocation_lng": "-53.00627282316074",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.91121595897509",
+      "geolocation_lng": "-52.70351937093189",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89875",
+      "geolocation_lat": "-26.689125680339632",
+      "geolocation_lng": "-53.15727653821709",
+      "geolocation_city": "tigrinhos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.063037551604086",
+      "geolocation_lng": "-52.62861472120872",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.995115886470344",
+      "geolocation_lng": "-53.53872344064305",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.06938009959972",
+      "geolocation_lng": "-53.160409763161034",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89891",
+      "geolocation_lat": "-26.82318159468777",
+      "geolocation_lng": "-53.273718228189246",
+      "geolocation_city": "iraceminha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.890624348837207",
+      "geolocation_lng": "-52.413819485215754",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.889480563927204",
+      "geolocation_lng": "-52.387859260918034",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880334383378816",
+      "geolocation_lng": "-52.409876825651196",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.097917721196847",
+      "geolocation_lng": "-53.39921768847132",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.869405978257696",
+      "geolocation_lng": "-52.40240040264512",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.847445781797795",
+      "geolocation_lng": "-52.99650586275214",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.964191762069923",
+      "geolocation_lng": "-52.53105416067601",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.095608352930714",
+      "geolocation_lng": "-52.5937968841418",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.107272991092206",
+      "geolocation_lng": "-53.39903125227751",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.783953952288115",
+      "geolocation_lng": "-53.19374506843019",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.11974726098634",
+      "geolocation_lng": "-52.62856161584471",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.08746584726752",
+      "geolocation_lng": "-52.58737473102009",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.634303926994598",
+      "geolocation_lng": "-52.456559738078035",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.725296244024168",
+      "geolocation_lng": "-52.717038881385655",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.83422152474597",
+      "geolocation_lng": "-52.9813148461655",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.082650959252415",
+      "geolocation_lng": "-52.62952308530745",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.571023853650136",
+      "geolocation_lng": "-52.32626007775162",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.080432121059783",
+      "geolocation_lng": "-53.00532152384086",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.857033064748524",
+      "geolocation_lng": "-52.40350319337232",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.173244806135603",
+      "geolocation_lng": "-53.711364613736244",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.889586452159655",
+      "geolocation_lng": "-53.167306154920105",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.63415202181516",
+      "geolocation_lng": "-52.45919358448456",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.178945605024257",
+      "geolocation_lng": "-53.72069849474834",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.895450263240058",
+      "geolocation_lng": "-53.183841389494155",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.724789511748536",
+      "geolocation_lng": "-52.71865382574455",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.104551632233093",
+      "geolocation_lng": "-52.59880077333755",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.106398057114777",
+      "geolocation_lng": "-52.611720735721306",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.90159164766979",
+      "geolocation_lng": "-52.91251878585729",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.090912668378007",
+      "geolocation_lng": "-52.67222650256701",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877266213156773",
+      "geolocation_lng": "-52.40532212260205",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89871",
+      "geolocation_lat": "-26.720079615619795",
+      "geolocation_lng": "-53.04487814738476",
+      "geolocation_city": "serra alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76731938412976",
+      "geolocation_lng": "-53.172218529426864",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77032976301215",
+      "geolocation_lng": "-53.19460367479648",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.069006746808324",
+      "geolocation_lng": "-52.63341581437413",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08356111422902",
+      "geolocation_lng": "-52.62730026185751",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.104692677160802",
+      "geolocation_lng": "-52.605437800504355",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.088632178005867",
+      "geolocation_lng": "-52.634904637320275",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068569737447262",
+      "geolocation_lng": "-53.164104936611054",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.075163912311126",
+      "geolocation_lng": "-52.99934747807777",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.067704872835204",
+      "geolocation_lng": "-53.16471504994663",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.627529847157614",
+      "geolocation_lng": "-52.4550504803453",
+      "geolocation_city": "ipua\u00e7u",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89819",
+      "geolocation_lat": "-26.984146193106984",
+      "geolocation_lng": "-52.602142046236146",
+      "geolocation_city": "cordilheira alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.955267476877328",
+      "geolocation_lng": "-52.524169495020594",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.16855926322469",
+      "geolocation_lng": "-53.70936518270478",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.729879854545295",
+      "geolocation_lng": "-52.71824218297688",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.883838447162187",
+      "geolocation_lng": "-52.41053239657642",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.9561666338871",
+      "geolocation_lng": "-52.52995498177858",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877149651374427",
+      "geolocation_lng": "-52.40805177935287",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.067997418303182",
+      "geolocation_lng": "-52.63098695794867",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.116723428213174",
+      "geolocation_lng": "-52.62917805832445",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880415538972407",
+      "geolocation_lng": "-52.38726236567265",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.114255451588306",
+      "geolocation_lng": "-52.60300797371131",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.123395812971278",
+      "geolocation_lng": "-52.61418456431423",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.39585188441069",
+      "geolocation_lng": "-52.729387501157916",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76491434929975",
+      "geolocation_lng": "-53.18537730294377",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.109764",
+      "geolocation_lng": "-52.576429499999996",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.126354015363674",
+      "geolocation_lng": "-52.78819483877333",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880385972915327",
+      "geolocation_lng": "-52.388282735323145",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.07454164758604",
+      "geolocation_lng": "-53.00564996689769",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.867154982222882",
+      "geolocation_lng": "-52.38990679957121",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.870097600822916",
+      "geolocation_lng": "-52.40570228351814",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.098888894616316",
+      "geolocation_lng": "-52.68681133210886",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.11036000002169",
+      "geolocation_lng": "-52.62586378570855",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.17976949073132",
+      "geolocation_lng": "-53.72152929157861",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10142877710668",
+      "geolocation_lng": "-52.68833047114348",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.091209697167294",
+      "geolocation_lng": "-52.62897583989311",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89883",
+      "geolocation_lat": "-27.07340378649398",
+      "geolocation_lng": "-52.98599989115177",
+      "geolocation_city": "aguas de chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.728946211352625",
+      "geolocation_lng": "-52.71917372203583",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.871900238734614",
+      "geolocation_lng": "-52.39418215253991",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.566247921708715",
+      "geolocation_lng": "-52.32852858279161",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.874722910546737",
+      "geolocation_lng": "-52.40621259845147",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.879822655948605",
+      "geolocation_lng": "-52.409941541671266",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.878801332291786",
+      "geolocation_lng": "-52.396386232303534",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76807342963579",
+      "geolocation_lng": "-53.188483174533005",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.841060013074873",
+      "geolocation_lng": "-52.991311499999995",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.080173641164453",
+      "geolocation_lng": "-52.628520675256304",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.90237403833395",
+      "geolocation_lng": "-53.16755965858311",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.084550592323506",
+      "geolocation_lng": "-52.60280267006453",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.182683149963278",
+      "geolocation_lng": "-53.728868054585945",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.769639838413894",
+      "geolocation_lng": "-53.17663897552956",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.096206520648526",
+      "geolocation_lng": "-53.594434905653245",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.77884979994962",
+      "geolocation_lng": "-53.195845949654306",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.825757810431323",
+      "geolocation_lng": "-52.41434674647517",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89883",
+      "geolocation_lat": "-27.07620316713795",
+      "geolocation_lng": "-52.98619239506357",
+      "geolocation_city": "aguas de chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.978011053217973",
+      "geolocation_lng": "-53.53256768456263",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068521760124476",
+      "geolocation_lng": "-53.16010511552535",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.881445255913395",
+      "geolocation_lng": "-52.41107270562243",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.077521464868877",
+      "geolocation_lng": "-53.15796061419199",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.106208402497987",
+      "geolocation_lng": "-52.60353699973338",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.09103032230255",
+      "geolocation_lng": "-52.621725086366794",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.075372254241707",
+      "geolocation_lng": "-52.62980158962096",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.079898925353007",
+      "geolocation_lng": "-53.00613750162275",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.100619300364638",
+      "geolocation_lng": "-52.66951179056546",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85277024851577",
+      "geolocation_lng": "-52.99006725299631",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.4511654341571",
+      "geolocation_lng": "-52.69201498354093",
+      "geolocation_city": "galvao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.069462",
+      "geolocation_lng": "-52.60971149999999",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96756912162739",
+      "geolocation_lng": "-52.52536079581683",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.109042790129212",
+      "geolocation_lng": "-52.60348576856372",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09887156863888",
+      "geolocation_lng": "-52.66636471390819",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.11519831305493",
+      "geolocation_lng": "-52.62809377191858",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07770245381806",
+      "geolocation_lng": "-52.62896091303926",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07236505688041",
+      "geolocation_lng": "-53.25080568680979",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.102463119969187",
+      "geolocation_lng": "-52.62462829816597",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.105133921393467",
+      "geolocation_lng": "-52.67702957809014",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.119438269341963",
+      "geolocation_lng": "-52.62571449535514",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.873537455416873",
+      "geolocation_lng": "-52.41356573095669",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.841383999999998",
+      "geolocation_lng": "-52.996743",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11319721067969",
+      "geolocation_lng": "-52.596843755171456",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.962070512740006",
+      "geolocation_lng": "-52.54344014962891",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.10098988591655",
+      "geolocation_lng": "-52.64129713996882",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.768379550750268",
+      "geolocation_lng": "-53.18016868309567",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.730096668720204",
+      "geolocation_lng": "-52.7187497143243",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068717230956256",
+      "geolocation_lng": "-53.165605513659685",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.113833182561937",
+      "geolocation_lng": "-52.592953065964394",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.074690264268416",
+      "geolocation_lng": "-52.627554302778414",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8670778695371",
+      "geolocation_lng": "-52.4054105107827",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.174782274354897",
+      "geolocation_lng": "-53.71370176965892",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.098903389237297",
+      "geolocation_lng": "-52.6196069769318",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.117263767954462",
+      "geolocation_lng": "-52.62939024234166",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.887004999999995",
+      "geolocation_lng": "-52.41065624999999",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89875",
+      "geolocation_lat": "-26.677109999999946",
+      "geolocation_lng": "-53.154709999999966",
+      "geolocation_city": "tigrinhos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.95780643256111",
+      "geolocation_lng": "-52.52746537348798",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.098014499999998",
+      "geolocation_lng": "-52.6295925",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.395854623988832",
+      "geolocation_lng": "-52.74098080820608",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.084669120897548",
+      "geolocation_lng": "-52.997451606342246",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87952269198678",
+      "geolocation_lng": "-52.41112582752713",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.987732066471445",
+      "geolocation_lng": "-53.53250215490463",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.083683027796884",
+      "geolocation_lng": "-52.60090537367225",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.06490744834823",
+      "geolocation_lng": "-53.31947332286718",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.889430041379875",
+      "geolocation_lng": "-53.164686607635794",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.985688845290024",
+      "geolocation_lng": "-53.53866416339056",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.911062854176542",
+      "geolocation_lng": "-52.7034436398106",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.081969459318994",
+      "geolocation_lng": "-52.619188833979436",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.917904999999948",
+      "geolocation_lng": "-52.90258399999996",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.099483146658386",
+      "geolocation_lng": "-52.62356667226757",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.096753515153317",
+      "geolocation_lng": "-52.62862679611152",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89886",
+      "geolocation_lat": "-26.98139520388753",
+      "geolocation_lng": "-53.09004063634155",
+      "geolocation_city": "cunhatai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.1089620066589",
+      "geolocation_lng": "-52.60082367091963",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89843",
+      "geolocation_lat": "-26.880240116464897",
+      "geolocation_lng": "-52.86158637998215",
+      "geolocation_city": "aguas frias",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.952731015827165",
+      "geolocation_lng": "-52.533939205966526",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.926293906882965",
+      "geolocation_lng": "-53.006494747504725",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89856",
+      "geolocation_lat": "-26.654160316390705",
+      "geolocation_lng": "-52.89083627393507",
+      "geolocation_city": "irati",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8831791516842",
+      "geolocation_lng": "-52.42198835964823",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.108665523022122",
+      "geolocation_lng": "-52.62114951411855",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.775179671584528",
+      "geolocation_lng": "-53.196876175541135",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89856",
+      "geolocation_lat": "-26.656133981997737",
+      "geolocation_lng": "-52.894078094478836",
+      "geolocation_city": "irati",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.872943747378574",
+      "geolocation_lng": "-52.41575254730862",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.986871065383728",
+      "geolocation_lng": "-53.53520153445297",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.764023580196064",
+      "geolocation_lng": "-53.18588850571502",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.089823167746804",
+      "geolocation_lng": "-52.609493637404164",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.99178384207209",
+      "geolocation_lng": "-53.53871418885196",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87597985651866",
+      "geolocation_lng": "-52.403327039397844",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.091289867139672",
+      "geolocation_lng": "-52.672217887372256",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.7820599350772",
+      "geolocation_lng": "-53.18094537851",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.971453394337747",
+      "geolocation_lng": "-53.638815489325495",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.0911003028096",
+      "geolocation_lng": "-52.60933804432897",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.561738312031366",
+      "geolocation_lng": "-52.53131722074243",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76676031766079",
+      "geolocation_lng": "-53.17864149834198",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08155224362481",
+      "geolocation_lng": "-53.002963598592856",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.867010979874475",
+      "geolocation_lng": "-52.409404091683",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09884544570179",
+      "geolocation_lng": "-52.67649143604369",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.45707097638211",
+      "geolocation_lng": "-52.68728163434312",
+      "geolocation_city": "galvao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960886537576457",
+      "geolocation_lng": "-52.53893983215758",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.855209226688704",
+      "geolocation_lng": "-52.98263526128938",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.103506331088997",
+      "geolocation_lng": "-52.623371528654125",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.766028770107273",
+      "geolocation_lng": "-53.175598137159945",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89824",
+      "geolocation_lat": "-26.734393777596978",
+      "geolocation_lng": "-52.39085754123138",
+      "geolocation_city": "bom jesus",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.065495062357808",
+      "geolocation_lng": "-52.635897859932236",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11011270062571",
+      "geolocation_lng": "-52.6117302529245",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.56886383644576",
+      "geolocation_lng": "-52.32880694999338",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89859",
+      "geolocation_lat": "-26.638112999999947",
+      "geolocation_lng": "-52.788900499999954",
+      "geolocation_city": "formosa do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.864040551775936",
+      "geolocation_lng": "-52.96650779186915",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89819",
+      "geolocation_lat": "-26.985017274648303",
+      "geolocation_lng": "-52.60084582120327",
+      "geolocation_city": "cordilheira alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89871",
+      "geolocation_lat": "-26.72143189032415",
+      "geolocation_lng": "-53.044908246777815",
+      "geolocation_city": "serra alta",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.10020690225959",
+      "geolocation_lng": "-52.63467602774568",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89872",
+      "geolocation_lat": "-26.778413351326268",
+      "geolocation_lng": "-53.05403591765811",
+      "geolocation_city": "modelo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.869813421624627",
+      "geolocation_lng": "-52.39356705629552",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.101550328797195",
+      "geolocation_lng": "-53.593406683486435",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.39096010241192",
+      "geolocation_lng": "-52.72355699999999",
+      "geolocation_city": "jupi\u00e1",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07479757024535",
+      "geolocation_lng": "-53.251031285151385",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.868815725653054",
+      "geolocation_lng": "-52.413368891267325",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.881669016997446",
+      "geolocation_lng": "-52.39532019487702",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.72902576731583",
+      "geolocation_lng": "-52.718483238579694",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.901081923388194",
+      "geolocation_lng": "-52.70181398979818",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.962462466575065",
+      "geolocation_lng": "-52.532378605001966",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.926996869518327",
+      "geolocation_lng": "-53.002221456593404",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.113727285905334",
+      "geolocation_lng": "-52.594466202869405",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.774485154278114",
+      "geolocation_lng": "-53.20142823115491",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.096249376062975",
+      "geolocation_lng": "-53.594409044627284",
+      "geolocation_city": "s\u00e3o jo\u00e3o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89818",
+      "geolocation_lat": "-26.941546448925408",
+      "geolocation_lng": "-52.8143548006261",
+      "geolocation_city": "nova itaberaba",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.096520499999997",
+      "geolocation_lng": "-52.60544324999999",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.036017987660696",
+      "geolocation_lng": "-52.63210871034075",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.11356602039334",
+      "geolocation_lng": "-52.61840380529909",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89883",
+      "geolocation_lat": "-27.07344282973616",
+      "geolocation_lng": "-52.98505362067983",
+      "geolocation_city": "aguas de chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.07986585345272",
+      "geolocation_lng": "-53.006944920861145",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89843",
+      "geolocation_lat": "-26.882312915678025",
+      "geolocation_lng": "-52.86005906982433",
+      "geolocation_city": "aguas frias",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.864172276120154",
+      "geolocation_lng": "-52.39553209451807",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.10963634846815",
+      "geolocation_lng": "-52.67365277346922",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.740436673862245",
+      "geolocation_lng": "-52.96633452929767",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.966278662655466",
+      "geolocation_lng": "-52.5281883564197",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11980564877958",
+      "geolocation_lng": "-52.60702941272525",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.0902925",
+      "geolocation_lng": "-52.614762750000004",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.095868907069146",
+      "geolocation_lng": "-52.6166908642101",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.119405796722567",
+      "geolocation_lng": "-52.6217786263252",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.7657903143618",
+      "geolocation_lng": "-53.174534070136865",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.101992357833442",
+      "geolocation_lng": "-52.61500505337497",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.103295056670575",
+      "geolocation_lng": "-52.6132875502107",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.067317212706804",
+      "geolocation_lng": "-53.323010363321615",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89253655131272",
+      "geolocation_lng": "-53.17664681594282",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.072803085580432",
+      "geolocation_lng": "-52.62956259962264",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960502035100916",
+      "geolocation_lng": "-52.529532711495385",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.98800912531028",
+      "geolocation_lng": "-53.53541686784086",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.101128015861196",
+      "geolocation_lng": "-52.61202154197206",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.895292139078045",
+      "geolocation_lng": "-53.17060542776479",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.557102375450334",
+      "geolocation_lng": "-52.53551572938094",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08026427708616",
+      "geolocation_lng": "-53.005213906092905",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.878742018594846",
+      "geolocation_lng": "-52.40926886511207",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89878",
+      "geolocation_lat": "-26.778481621928208",
+      "geolocation_lng": "-53.34521308394768",
+      "geolocation_city": "flor do sertao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.860628176250728",
+      "geolocation_lng": "-52.401776983144295",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.866878085729716",
+      "geolocation_lng": "-52.4041782524597",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.890991258604387",
+      "geolocation_lng": "-53.173108075759515",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.103533199937072",
+      "geolocation_lng": "-52.64008939499842",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.56383111483112",
+      "geolocation_lng": "-52.53195776313786",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.731289435237297",
+      "geolocation_lng": "-52.72001149396612",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.882062322581596",
+      "geolocation_lng": "-52.4091132436939",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89897",
+      "geolocation_lat": "-27.053767688367763",
+      "geolocation_lng": "-53.59987958700906",
+      "geolocation_city": "sao joao do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.120210173790984",
+      "geolocation_lng": "-52.62211925716838",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09553531122242",
+      "geolocation_lng": "-52.66743385142336",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.09857618155871",
+      "geolocation_lng": "-52.63325711688641",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.085981177493938",
+      "geolocation_lng": "-52.627074048006875",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.126425009300313",
+      "geolocation_lng": "-52.61018434069739",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89886",
+      "geolocation_lat": "-26.97335733134197",
+      "geolocation_lng": "-53.09101679614407",
+      "geolocation_city": "cunhatai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.10926",
+      "geolocation_lng": "-52.71453674999999",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.4007491419481",
+      "geolocation_lng": "-52.73300567023453",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.1084635",
+      "geolocation_lng": "-52.71552224999999",
+      "geolocation_city": "guatambu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.877646706776215",
+      "geolocation_lng": "-52.40644785611658",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87388861419307",
+      "geolocation_lng": "-52.40487746070202",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88016892593671",
+      "geolocation_lng": "-52.40366167200708",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.775372009817044",
+      "geolocation_lng": "-53.20013016708997",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.892176504471177",
+      "geolocation_lng": "-52.39226446627469",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.099711783696343",
+      "geolocation_lng": "-53.39823243615158",
+      "geolocation_city": "monda\u00ed",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.906086768444588",
+      "geolocation_lng": "-52.70273814009011",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.079225802848",
+      "geolocation_lng": "-52.626653851167994",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.093483203399973",
+      "geolocation_lng": "-52.626454964707015",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.10829419257675",
+      "geolocation_lng": "-52.619887981097406",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89401991872024",
+      "geolocation_lng": "-53.18192120059051",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.116668499862627",
+      "geolocation_lng": "-52.604934479753865",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.880373701579217",
+      "geolocation_lng": "-52.376791038335384",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.0961397594949",
+      "geolocation_lng": "-53.41246196624575",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960279120540726",
+      "geolocation_lng": "-52.53621136616836",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.74225589277778",
+      "geolocation_lng": "-52.96874536469385",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.12221859661702",
+      "geolocation_lng": "-52.61897102034452",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.112529886063072",
+      "geolocation_lng": "-52.67762634587995",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.067530950972657",
+      "geolocation_lng": "-53.323327298246824",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.097309504094316",
+      "geolocation_lng": "-52.68778912842409",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89817",
+      "geolocation_lat": "-27.112548590277903",
+      "geolocation_lng": "-52.72270848139895",
+      "geolocation_city": "guatamb\u00fa",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.106906375087384",
+      "geolocation_lng": "-52.68351158307742",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.97950457735527",
+      "geolocation_lng": "-53.53475788533309",
+      "geolocation_city": "ipor\u00e3 do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89802",
+      "geolocation_lat": "-27.10909800042184",
+      "geolocation_lng": "-52.63207226254138",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89828",
+      "geolocation_lat": "-26.859741311897277",
+      "geolocation_lng": "-52.56381379942201",
+      "geolocation_city": "lajeado grande",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.881577928434268",
+      "geolocation_lng": "-52.382811149113735",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.11389107902967",
+      "geolocation_lng": "-52.599901308644625",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.064668908677252",
+      "geolocation_lng": "-52.628858432760694",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.92046947521746",
+      "geolocation_lng": "-53.00823656364771",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.56942273504703",
+      "geolocation_lng": "-52.32537096453009",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.173507281492657",
+      "geolocation_lng": "-53.717949049638676",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.967692135062908",
+      "geolocation_lng": "-53.64140337624379",
+      "geolocation_city": "tunapolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.06415028605471",
+      "geolocation_lng": "-52.62834858776817",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.078073569613572",
+      "geolocation_lng": "-52.61994949519704",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.070928562403044",
+      "geolocation_lng": "-52.6342890932552",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.075119737038627",
+      "geolocation_lng": "-53.24824746995629",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85617430725294",
+      "geolocation_lng": "-52.977963541060525",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.101372206757986",
+      "geolocation_lng": "-52.6559428269881",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.102752148885596",
+      "geolocation_lng": "-52.64479856976288",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.09623969751361",
+      "geolocation_lng": "-52.645946724644354",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.103569588698665",
+      "geolocation_lng": "-52.68275883833893",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.926197374317955",
+      "geolocation_lng": "-53.00604426220134",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.839239501754644",
+      "geolocation_lng": "-52.98166497657786",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.840668193125467",
+      "geolocation_lng": "-52.98566500052642",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89806",
+      "geolocation_lat": "-27.087468747548343",
+      "geolocation_lng": "-52.5929848481893",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.06631290623017",
+      "geolocation_lng": "-52.63059926705189",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89812",
+      "geolocation_lat": "-27.1089620066589",
+      "geolocation_lng": "-52.60082367091963",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.560937326635337",
+      "geolocation_lng": "-52.52888740902656",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.76939638674366",
+      "geolocation_lng": "-53.18366087105131",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.076310750069695",
+      "geolocation_lng": "-52.61942272045496",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.903016230248316",
+      "geolocation_lng": "-52.90477547467257",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.959022899558715",
+      "geolocation_lng": "-52.53225389158295",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.765153999999995",
+      "geolocation_lng": "-53.18176499999999",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.958550037989145",
+      "geolocation_lng": "-52.5321299947077",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.06783212097142",
+      "geolocation_lng": "-53.155653023937504",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.96228883418153",
+      "geolocation_lng": "-52.54665506573718",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.8501380398017",
+      "geolocation_lng": "-52.98789661953356",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.072036689684854",
+      "geolocation_lng": "-53.15983993045553",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.09372011348179",
+      "geolocation_lng": "-52.60957608026067",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89832",
+      "geolocation_lat": "-26.633147665230887",
+      "geolocation_lng": "-52.45296358911318",
+      "geolocation_city": "ipuacu",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08047992508124",
+      "geolocation_lng": "-53.00735007123325",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.929556053050078",
+      "geolocation_lng": "-53.007402407807334",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89838",
+      "geolocation_lat": "-26.457981749002343",
+      "geolocation_lng": "-52.68509478510368",
+      "geolocation_city": "galvao",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89898",
+      "geolocation_lat": "-26.972476141737022",
+      "geolocation_lng": "-53.64112097053665",
+      "geolocation_city": "tun\u00e1polis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.112439926956757",
+      "geolocation_lng": "-52.61584193835235",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.098242869068148",
+      "geolocation_lng": "-52.63577896133149",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.7323715",
+      "geolocation_lng": "-52.71885225",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.767906942674998",
+      "geolocation_lng": "-53.174145144088975",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.071012135938478",
+      "geolocation_lng": "-52.6143703245149",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89895",
+      "geolocation_lat": "-27.06650368562926",
+      "geolocation_lng": "-53.3206967260005",
+      "geolocation_city": "riqueza",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.774254220566796",
+      "geolocation_lng": "-53.19645149192053",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.88416385295266",
+      "geolocation_lng": "-52.41033986617639",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89845",
+      "geolocation_lat": "-26.794829999999948",
+      "geolocation_lng": "-52.859433499999966",
+      "geolocation_city": "uni\u00e3o do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89839",
+      "geolocation_lat": "-26.401952999999946",
+      "geolocation_lng": "-52.70560099999996",
+      "geolocation_city": "jupia",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07601931065148",
+      "geolocation_lng": "-52.631461785692736",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.12893278891642",
+      "geolocation_lng": "-52.62087192909695",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068376180976227",
+      "geolocation_lng": "-53.16751804007831",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.173191593796716",
+      "geolocation_lng": "-53.714498963296215",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.07594826659679",
+      "geolocation_lng": "-52.640368639592424",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.87543923320302",
+      "geolocation_lng": "-52.407429800390936",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.08800939389065",
+      "geolocation_lng": "-52.67968327938878",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.960073798017685",
+      "geolocation_lng": "-52.544656119096224",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10628967133758",
+      "geolocation_lng": "-52.610288105293925",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89854",
+      "geolocation_lat": "-26.6367915",
+      "geolocation_lng": "-52.6765725",
+      "geolocation_city": "santiago do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.882537422957878",
+      "geolocation_lng": "-52.41146796205246",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.094903639614362",
+      "geolocation_lng": "-53.40788027370837",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.89445165441413",
+      "geolocation_lng": "-53.16931306967252",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.911432837676884",
+      "geolocation_lng": "-52.70333849793527",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89848",
+      "geolocation_lat": "-26.72102160685477",
+      "geolocation_lng": "-52.86013746053048",
+      "geolocation_city": "jardinopolis",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.081713491026825",
+      "geolocation_lng": "-53.002285641113254",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.875279999999975",
+      "geolocation_lng": "-52.40703999999994",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.875843107260163",
+      "geolocation_lng": "-52.40518895681458",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.987876665020636",
+      "geolocation_lng": "-53.54037197235858",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.97114356538156",
+      "geolocation_lng": "-52.52596035468403",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.116413045124258",
+      "geolocation_lng": "-52.61227228269368",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.768363337354653",
+      "geolocation_lng": "-53.17350725870846",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08294933496378",
+      "geolocation_lng": "-52.62889357407569",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08220306224947",
+      "geolocation_lng": "-52.628286353773504",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068363455318323",
+      "geolocation_lng": "-53.162289775052514",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.888121970535906",
+      "geolocation_lng": "-53.17363132731013",
+      "geolocation_city": "cunha por\u00e3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.112634999999997",
+      "geolocation_lng": "-52.62006375",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.772804905149098",
+      "geolocation_lng": "-53.19425668875072",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89855",
+      "geolocation_lat": "-26.73934576820035",
+      "geolocation_lng": "-52.96693218357022",
+      "geolocation_city": "sul brasil",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.904371344219534",
+      "geolocation_lng": "-52.703023739306644",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89888",
+      "geolocation_lat": "-27.07196201899552",
+      "geolocation_lng": "-53.24327236960716",
+      "geolocation_city": "caibi",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.561616285181426",
+      "geolocation_lng": "-52.54058293880739",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89893",
+      "geolocation_lat": "-27.098837147548085",
+      "geolocation_lng": "-53.393531234149556",
+      "geolocation_city": "mondai",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.085366360413328",
+      "geolocation_lng": "-52.62076498917947",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.906231240068145",
+      "geolocation_lng": "-52.69442770503003",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.891968615683037",
+      "geolocation_lng": "-53.163141857269935",
+      "geolocation_city": "cunha por\u00e3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.07187184180577",
+      "geolocation_lng": "-52.61469843523162",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10323824538175",
+      "geolocation_lng": "-52.59887103129311",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10588205843406",
+      "geolocation_lng": "-52.610972832613605",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.10144343376787",
+      "geolocation_lng": "-52.61162116154129",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.095070159431174",
+      "geolocation_lng": "-52.62769776085323",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.759787085720824",
+      "geolocation_lng": "-53.16621004291926",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89824",
+      "geolocation_lat": "-26.73392508498306",
+      "geolocation_lng": "-52.389628333280484",
+      "geolocation_city": "bom jesus",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.08173612974545",
+      "geolocation_lng": "-53.00297986161281",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89859",
+      "geolocation_lat": "-26.647741976582136",
+      "geolocation_lng": "-52.79280143136349",
+      "geolocation_city": "formosa do sul",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89830",
+      "geolocation_lat": "-26.565359187323555",
+      "geolocation_lng": "-52.33295528676143",
+      "geolocation_city": "abelardo luz",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89896",
+      "geolocation_lat": "-27.174562340354104",
+      "geolocation_lng": "-53.71408503932467",
+      "geolocation_city": "itapiranga",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.911519494658037",
+      "geolocation_lng": "-52.707069326253475",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.034601628745733",
+      "geolocation_lng": "-52.630336002104755",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.079602066764803",
+      "geolocation_lng": "-52.63298965602657",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.85119886247986",
+      "geolocation_lng": "-52.99813842730959",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.068466214870455",
+      "geolocation_lng": "-53.1668784862543",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89890",
+      "geolocation_lat": "-26.893472591241164",
+      "geolocation_lng": "-53.18021873749673",
+      "geolocation_city": "cunha pora",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89815",
+      "geolocation_lat": "-27.13496756094199",
+      "geolocation_lng": "-52.61922144161469",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.844369979704496",
+      "geolocation_lng": "-52.988526598264485",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.765666341584183",
+      "geolocation_lng": "-53.176812750609145",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89814",
+      "geolocation_lat": "-27.125475837238813",
+      "geolocation_lng": "-52.61250577251627",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.08253825298447",
+      "geolocation_lng": "-52.630544902745335",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.86750463647496",
+      "geolocation_lng": "-52.41351912405369",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.098414999999996",
+      "geolocation_lng": "-52.6094595",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.963387223761384",
+      "geolocation_lng": "-52.531577804838946",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.758434847761407",
+      "geolocation_lng": "-53.17006100768267",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.104219566365664",
+      "geolocation_lng": "-52.64012301185975",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8765959669651",
+      "geolocation_lng": "-52.40187434906984",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89810",
+      "geolocation_lat": "-27.0704864934521",
+      "geolocation_lng": "-52.63152590044411",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.881004076165574",
+      "geolocation_lng": "-52.39899191016995",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.747750999999944",
+      "geolocation_lng": "-52.724514499999955",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.774798805230432",
+      "geolocation_lng": "-53.19780411857552",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89801",
+      "geolocation_lat": "-27.102321",
+      "geolocation_lng": "-52.607643749999994",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89868",
+      "geolocation_lat": "-26.919133531078884",
+      "geolocation_lng": "-53.0080260504715",
+      "geolocation_city": "saudades",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89850",
+      "geolocation_lat": "-26.730854383652442",
+      "geolocation_lng": "-52.71902827501779",
+      "geolocation_city": "quilombo",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89803",
+      "geolocation_lat": "-27.0869651287753",
+      "geolocation_lng": "-52.62537509181661",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.8814810142122",
+      "geolocation_lng": "-52.400016160279485",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.846300316527525",
+      "geolocation_lng": "-52.985155663049504",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.766231276954912",
+      "geolocation_lng": "-53.183910397340895",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89809",
+      "geolocation_lat": "-27.1121895",
+      "geolocation_lng": "-52.66633725",
+      "geolocation_city": "chapec\u00f3",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.981342791857394",
+      "geolocation_lng": "-53.533346724505684",
+      "geolocation_city": "ipor\u00e3 do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.074137639402295",
+      "geolocation_lng": "-53.0040751869131",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.987967788439235",
+      "geolocation_lng": "-53.533655029487655",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89899",
+      "geolocation_lat": "-26.988196472209918",
+      "geolocation_lng": "-53.54196933790212",
+      "geolocation_city": "ipora do oeste",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89874",
+      "geolocation_lat": "-26.754964776185922",
+      "geolocation_lng": "-53.17665947336141",
+      "geolocation_city": "maravilha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89891",
+      "geolocation_lat": "-26.824882499999994",
+      "geolocation_lng": "-53.27235675",
+      "geolocation_city": "iraceminha",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.884002055778797",
+      "geolocation_lng": "-52.41040217995281",
+      "geolocation_city": "xanxere",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89887",
+      "geolocation_lat": "-27.070688768798536",
+      "geolocation_lng": "-53.1584891897023",
+      "geolocation_city": "palmitos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.83768518422072",
+      "geolocation_lng": "-52.98700745684472",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.084141640349852",
+      "geolocation_lng": "-53.00383303528039",
+      "geolocation_city": "s\u00e3o carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89865",
+      "geolocation_lat": "-26.902732712764006",
+      "geolocation_lng": "-52.90941448651509",
+      "geolocation_city": "nova erechim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89825",
+      "geolocation_lat": "-26.957822496155174",
+      "geolocation_lng": "-52.53515367251247",
+      "geolocation_city": "xaxim",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89885",
+      "geolocation_lat": "-27.07924294682432",
+      "geolocation_lng": "-53.006785370126245",
+      "geolocation_city": "sao carlos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89835",
+      "geolocation_lat": "-26.5594830557136",
+      "geolocation_lng": "-52.53370797084381",
+      "geolocation_city": "sao domingos",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89804",
+      "geolocation_lat": "-27.080833950430193",
+      "geolocation_lng": "-52.62812816662031",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89840",
+      "geolocation_lat": "-26.9075600420672",
+      "geolocation_lng": "-52.7063353914085",
+      "geolocation_city": "coronel freitas",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89870",
+      "geolocation_lat": "-26.84488510391487",
+      "geolocation_lng": "-52.99539969114555",
+      "geolocation_city": "pinhalzinho",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89883",
+      "geolocation_lat": "-27.073662418084385",
+      "geolocation_lng": "-52.98514726415752",
+      "geolocation_city": "aguas de chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89805",
+      "geolocation_lat": "-27.081525147173018",
+      "geolocation_lng": "-52.608670697309634",
+      "geolocation_city": "chapeco",
+      "geolocation_state": "SC"
+    },
+    {
+      "geolocation_zip_code_prefix": "89820",
+      "geolocation_lat": "-26.875380051229403",
+      "geolocation_lng": "-52.41374112752448",
+      "geolocation_city": "xanxer\u00ea",
+      "geolocation_state": "SC"
+    }
+  ]
+}

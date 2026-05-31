@@ -1,0 +1,5502 @@
+{
+  "endpoint": "geolocation",
+  "page": 374,
+  "record_count": 785,
+  "records": [
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.014059559748066",
+      "geolocation_lng": "-49.79197925816854",
+      "geolocation_city": "julio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.237485086877456",
+      "geolocation_lng": "-49.9171468262451",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10586696772009",
+      "geolocation_lng": "-50.189909928577514",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.221642765529285",
+      "geolocation_lng": "-49.94583022907872",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.192238043020367",
+      "geolocation_lng": "-49.920710459057105",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.797581499999996",
+      "geolocation_lng": "-50.23769849999999",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.20572112239599",
+      "geolocation_lng": "-49.969499914651756",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.20759598141833",
+      "geolocation_lng": "-49.937739982659096",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10612337110544",
+      "geolocation_lng": "-50.1668836706052",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.257037152374618",
+      "geolocation_lng": "-49.92951707882738",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.185522785734886",
+      "geolocation_lng": "-49.962241844018706",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.180973919239392",
+      "geolocation_lng": "-49.953816439638715",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.212445619160135",
+      "geolocation_lng": "-49.96575693504405",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.208054835968614",
+      "geolocation_lng": "-49.93431626325808",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.250063403507284",
+      "geolocation_lng": "-49.9348650978971",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.101813720751025",
+      "geolocation_lng": "-50.178677766734005",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.197229353970116",
+      "geolocation_lng": "-49.95229506514211",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22451038773156",
+      "geolocation_lng": "-49.9569455800681",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.24803239651044",
+      "geolocation_lng": "-49.92292410559145",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.222498997778292",
+      "geolocation_lng": "-49.95482277407814",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.106892797238118",
+      "geolocation_lng": "-50.17385541009386",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.213291348317874",
+      "geolocation_lng": "-49.9463806121242",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17581347093577",
+      "geolocation_lng": "-49.96632801132757",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.440849323954456",
+      "geolocation_lng": "-49.918253615772045",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.163368222315185",
+      "geolocation_lng": "-49.963518780599",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.155858108728207",
+      "geolocation_lng": "-50.09557831637995",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.217351878152254",
+      "geolocation_lng": "-49.97573206396795",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.209374797391646",
+      "geolocation_lng": "-49.94208337330484",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.223826702464123",
+      "geolocation_lng": "-49.95858165168212",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16488281043339",
+      "geolocation_lng": "-49.97814520497427",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.19448516180968",
+      "geolocation_lng": "-49.9573262149576",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.24993817194071",
+      "geolocation_lng": "-49.94614281864609",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21170619539499",
+      "geolocation_lng": "-49.95409150582839",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.227802020255098",
+      "geolocation_lng": "-49.93179053843274",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.153272172384114",
+      "geolocation_lng": "-49.95433537191057",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.108672660402643",
+      "geolocation_lng": "-50.17340680529113",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21647294754457",
+      "geolocation_lng": "-49.95188872675859",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.24508625284208",
+      "geolocation_lng": "-49.93082451012754",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.175404889809027",
+      "geolocation_lng": "-49.9545957983726",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.23551665445209",
+      "geolocation_lng": "-49.97514780183504",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.207156658895485",
+      "geolocation_lng": "-49.9596159919499",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22687040966009",
+      "geolocation_lng": "-49.95580714279533",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.241697370246413",
+      "geolocation_lng": "-49.92074047544572",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.221227514570955",
+      "geolocation_lng": "-49.91615061226844",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.21422738995325",
+      "geolocation_lng": "-49.976558973772285",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.224136588954917",
+      "geolocation_lng": "-49.950713430751904",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.222547014132967",
+      "geolocation_lng": "-49.945317326173864",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.22126427921402",
+      "geolocation_lng": "-49.950874089647414",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.801807196423454",
+      "geolocation_lng": "-50.24004755671683",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.171372617260097",
+      "geolocation_lng": "-49.97416614669048",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.15685904356863",
+      "geolocation_lng": "-49.970719467107195",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.188742407438397",
+      "geolocation_lng": "-49.963112900773304",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21661118590498",
+      "geolocation_lng": "-49.94887227247733",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.223143047463772",
+      "geolocation_lng": "-49.95784283971951",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.107322172381682",
+      "geolocation_lng": "-50.175335001041084",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.101237852597215",
+      "geolocation_lng": "-50.17934379140162",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.199867497085805",
+      "geolocation_lng": "-49.95837454731953",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.180346556040988",
+      "geolocation_lng": "-49.95651173722193",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.1834545798896",
+      "geolocation_lng": "-49.95965215556076",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.43994268567211",
+      "geolocation_lng": "-49.92620222419107",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.232680502077468",
+      "geolocation_lng": "-49.9408321537596",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.25083941104508",
+      "geolocation_lng": "-49.92253434693288",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.244382774579332",
+      "geolocation_lng": "-49.919707938500274",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.24633007972122",
+      "geolocation_lng": "-49.92438241972006",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.204670720785977",
+      "geolocation_lng": "-49.95983035206879",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.175837413266777",
+      "geolocation_lng": "-49.918570019706834",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.189993505952398",
+      "geolocation_lng": "-49.96627967422162",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.2536948922318",
+      "geolocation_lng": "-49.94195476023754",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.2255178052098",
+      "geolocation_lng": "-49.95754028339157",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.153236998361596",
+      "geolocation_lng": "-49.960269616057",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17533",
+      "geolocation_lat": "-22.155980447691316",
+      "geolocation_lng": "-50.00358587856965",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.193318210658433",
+      "geolocation_lng": "-49.92228448459233",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.25053066610885",
+      "geolocation_lng": "-49.9266487610364",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.178115031911858",
+      "geolocation_lng": "-49.957477360118865",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.182869735212694",
+      "geolocation_lng": "-49.95118267721735",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16789492038562",
+      "geolocation_lng": "-49.94605819710282",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.2398094970858",
+      "geolocation_lng": "-49.925483072854746",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.251464497085806",
+      "geolocation_lng": "-49.99246120858096",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.798840589490595",
+      "geolocation_lng": "-50.23606635699963",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.01223992067803",
+      "geolocation_lng": "-49.793505348565475",
+      "geolocation_city": "j\u00falio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.146252129609362",
+      "geolocation_lng": "-49.95809265474055",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.236208889260762",
+      "geolocation_lng": "-49.92393268942238",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.161204963644728",
+      "geolocation_lng": "-49.96078756910386",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.206403853742223",
+      "geolocation_lng": "-49.94660392547179",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.219274933666114",
+      "geolocation_lng": "-49.946498554677135",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.093870348253194",
+      "geolocation_lng": "-50.18945576525141",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.22083383014024",
+      "geolocation_lng": "-49.95277901970684",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.147596618096824",
+      "geolocation_lng": "-49.964013953372955",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22862253926946",
+      "geolocation_lng": "-49.934798319175975",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22883257729816",
+      "geolocation_lng": "-49.93453490383171",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21668094310117",
+      "geolocation_lng": "-49.95586328045478",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.179377965029715",
+      "geolocation_lng": "-49.960614038576956",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.215046494864115",
+      "geolocation_lng": "-49.94928111128748",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10336600086206",
+      "geolocation_lng": "-50.166387772912685",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.22296990880846",
+      "geolocation_lng": "-49.81993169971303",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.254023419931872",
+      "geolocation_lng": "-49.924338820705174",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.2169354365803",
+      "geolocation_lng": "-49.947655180679796",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.233778260343897",
+      "geolocation_lng": "-49.97370595836461",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.251048998615012",
+      "geolocation_lng": "-49.93093178711988",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.20923880183505",
+      "geolocation_lng": "-49.934988681372296",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21259937874735",
+      "geolocation_lng": "-49.965569436588865",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.204256890492466",
+      "geolocation_lng": "-49.95119120331979",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.165878522355687",
+      "geolocation_lng": "-49.97427031243553",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.220279240170605",
+      "geolocation_lng": "-49.8268575943103",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.102019322278213",
+      "geolocation_lng": "-50.17854023108397",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.209531087977368",
+      "geolocation_lng": "-49.96120561542342",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.23765628642738",
+      "geolocation_lng": "-49.921709924375264",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.22905238038746",
+      "geolocation_lng": "-49.97759297548431",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22233063835193",
+      "geolocation_lng": "-49.96010382001267",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.227982642297846",
+      "geolocation_lng": "-49.93072843580173",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.234430546482812",
+      "geolocation_lng": "-49.971845173610674",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.238279675543918",
+      "geolocation_lng": "-49.91624152400602",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18108585928214",
+      "geolocation_lng": "-49.96249495475792",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.219245720031672",
+      "geolocation_lng": "-49.823853850808916",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18697219401",
+      "geolocation_lng": "-49.954217867332204",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.218947329447744",
+      "geolocation_lng": "-49.951893656673775",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.221948483548434",
+      "geolocation_lng": "-49.95287635009218",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.223262890348995",
+      "geolocation_lng": "-49.948086930296604",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.224127499999994",
+      "geolocation_lng": "-49.95506025000001",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.219539779069784",
+      "geolocation_lng": "-49.95748054524207",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.163926138496166",
+      "geolocation_lng": "-49.97242674785042",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18083527393389",
+      "geolocation_lng": "-49.92156733443941",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.19939791927917",
+      "geolocation_lng": "-49.95865036654853",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.11127360399603",
+      "geolocation_lng": "-50.17093682003204",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22396127200065",
+      "geolocation_lng": "-49.95881331556927",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17533",
+      "geolocation_lat": "-22.15587099986066",
+      "geolocation_lng": "-50.009049166645696",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23128028420567",
+      "geolocation_lng": "-49.9409608246003",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21794015264688",
+      "geolocation_lng": "-49.94858007722308",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.169678709965932",
+      "geolocation_lng": "-49.95561177254891",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.194956074383963",
+      "geolocation_lng": "-49.96119037330483",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.23410009210575",
+      "geolocation_lng": "-49.91718349623642",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.254962689422378",
+      "geolocation_lng": "-49.92498370344506",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.168616658058777",
+      "geolocation_lng": "-49.9528156321195",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.169230061890495",
+      "geolocation_lng": "-49.97074843089614",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.186124051811902",
+      "geolocation_lng": "-49.955656988565515",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.218733497922532",
+      "geolocation_lng": "-49.9492741537596",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.20797553344108",
+      "geolocation_lng": "-49.9373107754631",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.21895954830265",
+      "geolocation_lng": "-49.82298538246697",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.230247263402322",
+      "geolocation_lng": "-49.92621376464307",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21631700305842",
+      "geolocation_lng": "-49.94005375353456",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.166295978071453",
+      "geolocation_lng": "-49.97462637261235",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.218587057447092",
+      "geolocation_lng": "-49.948256776299836",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.204258554532895",
+      "geolocation_lng": "-49.965002947544576",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.151806532892813",
+      "geolocation_lng": "-49.95079947530149",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.103333453542856",
+      "geolocation_lng": "-50.21952387879384",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.218710814876786",
+      "geolocation_lng": "-49.93602152262102",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.186053052455424",
+      "geolocation_lng": "-49.95305677324141",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.091360916198525",
+      "geolocation_lng": "-50.18816190751411",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.256104442408684",
+      "geolocation_lng": "-49.93651212184774",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.09692184676172",
+      "geolocation_lng": "-50.19110131507393",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.21774789869582",
+      "geolocation_lng": "-49.93384298265907",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.233384650008688",
+      "geolocation_lng": "-49.91464941465174",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.22020506633389",
+      "geolocation_lng": "-49.94757821940101",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.202273829303522",
+      "geolocation_lng": "-49.95217704607877",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.796726411009054",
+      "geolocation_lng": "-50.24158790058539",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.20429947821568",
+      "geolocation_lng": "-49.96468266180969",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10053664374086",
+      "geolocation_lng": "-50.19010504859248",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18796523258697",
+      "geolocation_lng": "-49.93458021856427",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22446776052043",
+      "geolocation_lng": "-49.93512392017347",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.23503283965305",
+      "geolocation_lng": "-49.91869271033365",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.237908184958613",
+      "geolocation_lng": "-49.92969455727988",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.255727982514856",
+      "geolocation_lng": "-49.93126683014023",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17503",
+      "geolocation_lat": "-22.224855696179734",
+      "geolocation_lng": "-49.9683671437672",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.191962121724696",
+      "geolocation_lng": "-49.95413640815685",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.191957519931965",
+      "geolocation_lng": "-49.94999348214627",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.194478655288815",
+      "geolocation_lng": "-49.94703591978765",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22959942131686",
+      "geolocation_lng": "-49.93884176533555",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.237117271080724",
+      "geolocation_lng": "-49.91848410790818",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.20644854010618",
+      "geolocation_lng": "-49.9722641297536",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.210520804605018",
+      "geolocation_lng": "-49.95357912906109",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.167607777684808",
+      "geolocation_lng": "-49.97463608021235",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.231685761078758",
+      "geolocation_lng": "-49.96346877114999",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.200729687817454",
+      "geolocation_lng": "-49.96963563188479",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.20125937468981",
+      "geolocation_lng": "-49.950052113797646",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.20647307799065",
+      "geolocation_lng": "-49.96118624049282",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.21983481932019",
+      "geolocation_lng": "-49.97360363641867",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.199203869731118",
+      "geolocation_lng": "-49.964418098821646",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.220855528449416",
+      "geolocation_lng": "-49.95637089439665",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.25129981542506",
+      "geolocation_lng": "-49.92977244699632",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.183621104074135",
+      "geolocation_lng": "-49.92176309645675",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.217708545934556",
+      "geolocation_lng": "-49.93866456841136",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.106892797238118",
+      "geolocation_lng": "-50.17385541009386",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.21786573572057",
+      "geolocation_lng": "-49.935949688907854",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.206363545824846",
+      "geolocation_lng": "-49.958951576403834",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.18705495475793",
+      "geolocation_lng": "-49.963615507761624",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.18885411168346",
+      "geolocation_lng": "-49.96321503380411",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17539",
+      "geolocation_lat": "-22.21946730625635",
+      "geolocation_lng": "-49.88346013059084",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.23418253733621",
+      "geolocation_lng": "-49.974408628916855",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.203749399388318",
+      "geolocation_lng": "-49.948668104910844",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.010410175221537",
+      "geolocation_lng": "-49.78095360875668",
+      "geolocation_city": "j\u00falio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.200422311962598",
+      "geolocation_lng": "-49.95853350874256",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.198020051328264",
+      "geolocation_lng": "-49.95449264828774",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.25494468942238",
+      "geolocation_lng": "-49.924815710658436",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.220569110739238",
+      "geolocation_lng": "-49.950213229384325",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.23578387303861",
+      "geolocation_lng": "-49.91620067156698",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.441094517473758",
+      "geolocation_lng": "-49.917791667640984",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.101694529835296",
+      "geolocation_lng": "-50.191566468604044",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.443904944462908",
+      "geolocation_lng": "-49.913164875124636",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.184005912670784",
+      "geolocation_lng": "-49.954831554034264",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.20488944425261",
+      "geolocation_lng": "-49.93802121612398",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18159564741987",
+      "geolocation_lng": "-49.96109004360206",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.254659308355922",
+      "geolocation_lng": "-49.940047110190974",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18080202605233",
+      "geolocation_lng": "-49.95570196773605",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.225506779069782",
+      "geolocation_lng": "-49.96058996142303",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.160996927001005",
+      "geolocation_lng": "-49.96578880711517",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.160582392396424",
+      "geolocation_lng": "-49.96485129353104",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.240972046853685",
+      "geolocation_lng": "-49.92056469073233",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22069177906979",
+      "geolocation_lng": "-49.955162877604",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.174483285042395",
+      "geolocation_lng": "-49.95626840590919",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.110380091410722",
+      "geolocation_lng": "-50.17145961679208",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.23678730668751",
+      "geolocation_lng": "-49.92053716839306",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.215369625310178",
+      "geolocation_lng": "-49.94466038620235",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18191778795659",
+      "geolocation_lng": "-49.960105616711836",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.09136959546105",
+      "geolocation_lng": "-50.18760371680512",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23114642491122",
+      "geolocation_lng": "-49.93625978754438",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.206599413266773",
+      "geolocation_lng": "-49.957754605603334",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.22233600222169",
+      "geolocation_lng": "-49.9476709797449",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.235626491331992",
+      "geolocation_lng": "-49.91625473405351",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.244682011279203",
+      "geolocation_lng": "-49.917654086679065",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.238098589130892",
+      "geolocation_lng": "-49.97127531399958",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.107810217260464",
+      "geolocation_lng": "-50.17361747152144",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.153116731811597",
+      "geolocation_lng": "-50.09069751584226",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.01162432750025",
+      "geolocation_lng": "-49.79220036909689",
+      "geolocation_city": "julio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18288667692889",
+      "geolocation_lng": "-49.95125115168212",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.2223059111893",
+      "geolocation_lng": "-49.936296772404674",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.222166343290972",
+      "geolocation_lng": "-49.95796982415435",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.204578237872237",
+      "geolocation_lng": "-49.95659385033858",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.241496048848745",
+      "geolocation_lng": "-49.92140159394658",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.148109000000005",
+      "geolocation_lng": "-50.098549500000004",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.224048862888814",
+      "geolocation_lng": "-49.953480212880116",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.204188520497226",
+      "geolocation_lng": "-49.96076528059526",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.235661027365477",
+      "geolocation_lng": "-49.935025242830775",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.226589779907062",
+      "geolocation_lng": "-49.82417718052487",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17120850888425",
+      "geolocation_lng": "-49.95992687023975",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.223546329447743",
+      "geolocation_lng": "-49.95937363113857",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.250069717179304",
+      "geolocation_lng": "-49.93145229378498",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.14620196419299",
+      "geolocation_lng": "-49.964064779069794",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.148583642247065",
+      "geolocation_lng": "-49.959946917017696",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.192288284736346",
+      "geolocation_lng": "-49.95197852063301",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.235687004991657",
+      "geolocation_lng": "-49.91056445184373",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.24056332806277",
+      "geolocation_lng": "-49.93137849653756",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.229958971406347",
+      "geolocation_lng": "-49.975356797535866",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.255348473772287",
+      "geolocation_lng": "-49.933771370938906",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.17686834831786",
+      "geolocation_lng": "-49.91792432959197",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.225469698784263",
+      "geolocation_lng": "-49.94674043744608",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.220583304192836",
+      "geolocation_lng": "-49.97501487576691",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.182321877713385",
+      "geolocation_lng": "-49.957848103941146",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.206435237835198",
+      "geolocation_lng": "-49.94659257927839",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.19105527116393",
+      "geolocation_lng": "-49.96137998112987",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.182578618620713",
+      "geolocation_lng": "-49.968788074230204",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.222054435195325",
+      "geolocation_lng": "-49.94206718082403",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.203748529286134",
+      "geolocation_lng": "-49.96466966472386",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.25734279655493",
+      "geolocation_lng": "-49.92476949500834",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21773621762499",
+      "geolocation_lng": "-49.94945341689282",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.193018235356938",
+      "geolocation_lng": "-49.961738236337894",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.146232651682134",
+      "geolocation_lng": "-49.96176963765942",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22645470246411",
+      "geolocation_lng": "-49.96057081932019",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.221346834545333",
+      "geolocation_lng": "-49.97537491233935",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.1456653173141",
+      "geolocation_lng": "-49.964765949215206",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.2162769904599",
+      "geolocation_lng": "-49.93833094799985",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.219536991949912",
+      "geolocation_lng": "-49.947808557591316",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.228217916180967",
+      "geolocation_lng": "-49.94111476311386",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.185689165416367",
+      "geolocation_lng": "-49.96451949806676",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16186499773796",
+      "geolocation_lng": "-49.96620695813686",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.188550335694462",
+      "geolocation_lng": "-49.964415540786064",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.225038081038203",
+      "geolocation_lng": "-49.94424299546849",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23389372078598",
+      "geolocation_lng": "-49.93876475728547",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.104681318219075",
+      "geolocation_lng": "-50.16854676422525",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.2180535634197",
+      "geolocation_lng": "-49.93593998265909",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.231191887587315",
+      "geolocation_lng": "-49.97473915543303",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.198080111575955",
+      "geolocation_lng": "-49.9547528381903",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.2333666126137",
+      "geolocation_lng": "-49.97999065629254",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.1059422121858",
+      "geolocation_lng": "-50.17059705897447",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.235034446852076",
+      "geolocation_lng": "-49.933369765335556",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.251606600611677",
+      "geolocation_lng": "-49.94340167430317",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.221551837208995",
+      "geolocation_lng": "-49.94542062672427",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.205384696635733",
+      "geolocation_lng": "-49.9380276217035",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.227854539086177",
+      "geolocation_lng": "-49.93058958043777",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.188025152374617",
+      "geolocation_lng": "-49.93249446627046",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.193422516147727",
+      "geolocation_lng": "-49.950069610272536",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.186034077990655",
+      "geolocation_lng": "-49.951064766028054",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18353829758299",
+      "geolocation_lng": "-49.95492108466859",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21665674760279",
+      "geolocation_lng": "-49.95481151544141",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.107274644321667",
+      "geolocation_lng": "-50.16330470700691",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.173076813203355",
+      "geolocation_lng": "-49.954438283513184",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.247462780330203",
+      "geolocation_lng": "-49.91634834537926",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.237789756592985",
+      "geolocation_lng": "-49.969588672773966",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.17129159687263",
+      "geolocation_lng": "-49.97475042769142",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.217714863725543",
+      "geolocation_lng": "-49.95140828504238",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.252423368861425",
+      "geolocation_lng": "-49.93592621065844",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.22516600499166",
+      "geolocation_lng": "-49.94008511102769",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18079185567545",
+      "geolocation_lng": "-49.95872509686078",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.244925866495503",
+      "geolocation_lng": "-49.93224956356393",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16460288281238",
+      "geolocation_lng": "-49.96785578277359",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.21961341326677",
+      "geolocation_lng": "-49.95678409838999",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.205356638351926",
+      "geolocation_lng": "-49.9382076217035",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.249352808211693",
+      "geolocation_lng": "-49.929112979744886",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.24521907299898",
+      "geolocation_lng": "-49.91808411379764",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10232666562844",
+      "geolocation_lng": "-50.180387351724114",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.441006804958043",
+      "geolocation_lng": "-49.91776862452245",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.227632072242656",
+      "geolocation_lng": "-49.927508209551",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.227171066333895",
+      "geolocation_lng": "-49.96007345184373",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.199573661665454",
+      "geolocation_lng": "-49.95045876908647",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.099645948470563",
+      "geolocation_lng": "-50.25200670661325",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.098081118710503",
+      "geolocation_lng": "-50.187765061446065",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.235890248015444",
+      "geolocation_lng": "-49.9704113331965",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.207535947544567",
+      "geolocation_lng": "-49.961590726758594",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.222604318492397",
+      "geolocation_lng": "-49.939296690808504",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.184026994171617",
+      "geolocation_lng": "-49.95319529877663",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22914908683949",
+      "geolocation_lng": "-49.939989731155315",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.216324599386226",
+      "geolocation_lng": "-49.82456499937341",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.22139369525076",
+      "geolocation_lng": "-49.95148170996594",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.24050492838599",
+      "geolocation_lng": "-49.925029347769616",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17503",
+      "geolocation_lat": "-22.22359054371286",
+      "geolocation_lng": "-49.96597911740434",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21691745031745",
+      "geolocation_lng": "-49.95796141781701",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16583041831771",
+      "geolocation_lng": "-49.97690708018863",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.214655007756573",
+      "geolocation_lng": "-49.93940148128849",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22549808298231",
+      "geolocation_lng": "-49.924835607132565",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18117532500434",
+      "geolocation_lng": "-49.9221547178718",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.201574290870777",
+      "geolocation_lng": "-49.94713611379765",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.100407354984558",
+      "geolocation_lng": "-50.192220011289244",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.238342675543915",
+      "geolocation_lng": "-49.91612002400601",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.163887623925206",
+      "geolocation_lng": "-49.94574792423106",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.20693642576025",
+      "geolocation_lng": "-49.967702522765265",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.234741278881813",
+      "geolocation_lng": "-49.92649487321068",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.238951060505514",
+      "geolocation_lng": "-49.96912091909516",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.166708196779965",
+      "geolocation_lng": "-49.975537389953246",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22517705828381",
+      "geolocation_lng": "-49.92157377309717",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.181118107969272",
+      "geolocation_lng": "-49.96255009631252",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.223715368084868",
+      "geolocation_lng": "-49.82379579927144",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.1656635678631",
+      "geolocation_lng": "-49.94781857937563",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.163008001280573",
+      "geolocation_lng": "-49.94857711482154",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.229850446852076",
+      "geolocation_lng": "-49.93801826533556",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.184669383396972",
+      "geolocation_lng": "-49.95647443278653",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.1879632146253",
+      "geolocation_lng": "-49.92726672720098",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.194983747163683",
+      "geolocation_lng": "-49.931139144616125",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.219493138051902",
+      "geolocation_lng": "-49.959872237784325",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.110125169196824",
+      "geolocation_lng": "-50.17690091540158",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.15933455783579",
+      "geolocation_lng": "-50.092943731343155",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.14790766778229",
+      "geolocation_lng": "-49.96086730045006",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.217961614025768",
+      "geolocation_lng": "-49.94857586910957",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21125008530869",
+      "geolocation_lng": "-49.95543607604032",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.21985528058766",
+      "geolocation_lng": "-49.8263065605014",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.24005267920973",
+      "geolocation_lng": "-49.9657704269097",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.19551187560239",
+      "geolocation_lng": "-49.965305275166486",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.196403942596223",
+      "geolocation_lng": "-49.96153940950701",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21606323258697",
+      "geolocation_lng": "-49.94814322315192",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.242915639188656",
+      "geolocation_lng": "-49.93120005828379",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21534482569683",
+      "geolocation_lng": "-49.94329072577763",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.231413680824026",
+      "geolocation_lng": "-49.965004289197324",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.188651212880128",
+      "geolocation_lng": "-49.92790119164409",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.011604969162068",
+      "geolocation_lng": "-49.793436475809266",
+      "geolocation_city": "julio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.22595977997368",
+      "geolocation_lng": "-49.823691180733796",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18087080651615",
+      "geolocation_lng": "-49.91450302943698",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.798962724191508",
+      "geolocation_lng": "-50.24414837841237",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.15342214790629",
+      "geolocation_lng": "-50.09525628603769",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22442932512084",
+      "geolocation_lng": "-49.93736485186339",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.23319197327883",
+      "geolocation_lng": "-49.96067532092425",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.162016912574284",
+      "geolocation_lng": "-49.966327503606664",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.184993346932885",
+      "geolocation_lng": "-49.93601115015292",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.228392887039064",
+      "geolocation_lng": "-49.95481662392521",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.181590813203346",
+      "geolocation_lng": "-49.956648019014345",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.216467420334574",
+      "geolocation_lng": "-49.93638667327936",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.227991281983982",
+      "geolocation_lng": "-49.955535376911506",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.1056367354221",
+      "geolocation_lng": "-50.17452273097012",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.249616469328892",
+      "geolocation_lng": "-49.92289426311385",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.24589267862643",
+      "geolocation_lng": "-49.91485742472973",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.19043927921401",
+      "geolocation_lng": "-49.95847475728547",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16044749763407",
+      "geolocation_lng": "-49.9458419572681",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22244546161396",
+      "geolocation_lng": "-49.93586647156492",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.218878849847073",
+      "geolocation_lng": "-49.94604434831786",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.17205767118688",
+      "geolocation_lng": "-49.97320096601309",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.239054702202452",
+      "geolocation_lng": "-49.96423082246302",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.22916512683939",
+      "geolocation_lng": "-49.975307439494486",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22730070644655",
+      "geolocation_lng": "-49.922366187433724",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.226581760747923",
+      "geolocation_lng": "-49.96095226103639",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.207634842633716",
+      "geolocation_lng": "-49.95193596932888",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10253049273013",
+      "geolocation_lng": "-50.18824214988587",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.204513161306817",
+      "geolocation_lng": "-49.95948949189216",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.198411445467105",
+      "geolocation_lng": "-49.970722080904835",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.19420572483295",
+      "geolocation_lng": "-49.95456158024821",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23105083152522",
+      "geolocation_lng": "-49.928549699694145",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.231985423125586",
+      "geolocation_lng": "-49.97449948901076",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.191022246465426",
+      "geolocation_lng": "-49.954911564112194",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.1057511461701",
+      "geolocation_lng": "-50.191356606921154",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.186536268868917",
+      "geolocation_lng": "-49.92805829115464",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.200240826201693",
+      "geolocation_lng": "-49.96830024209864",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.217238953187948",
+      "geolocation_lng": "-49.93858257537103",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22561246203763",
+      "geolocation_lng": "-49.963339358985536",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.215961357760495",
+      "geolocation_lng": "-49.93503329469807",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.104302711927012",
+      "geolocation_lng": "-50.186497201312406",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18655646572221",
+      "geolocation_lng": "-49.93039968151652",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.202567832361936",
+      "geolocation_lng": "-49.97007033527612",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22746258400071",
+      "geolocation_lng": "-49.91732545467752",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.108360012490586",
+      "geolocation_lng": "-50.15875423299826",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.238561294477464",
+      "geolocation_lng": "-49.92175311226845",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.172969168474783",
+      "geolocation_lng": "-49.95336080376829",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.231278000000003",
+      "geolocation_lng": "-49.93620242353855",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.22136377185643",
+      "geolocation_lng": "-49.94662459686078",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.222025528449418",
+      "geolocation_lng": "-49.948668927145235",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.191160701036804",
+      "geolocation_lng": "-49.952309590784914",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.193998095301026",
+      "geolocation_lng": "-49.95760589957595",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.205161048012023",
+      "geolocation_lng": "-49.938259232038725",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.24708412210384",
+      "geolocation_lng": "-49.937627512064765",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.217017505135882",
+      "geolocation_lng": "-49.9477008193202",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.101770881173785",
+      "geolocation_lng": "-50.17547118028272",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.236755112960935",
+      "geolocation_lng": "-49.91700072398863",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.239882086397174",
+      "geolocation_lng": "-49.91144172011535",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.24392993402087",
+      "geolocation_lng": "-49.918090944764465",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.104943638053438",
+      "geolocation_lng": "-50.16985258512973",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.113984027348348",
+      "geolocation_lng": "-50.151631247921685",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.209724445467106",
+      "geolocation_lng": "-49.95275699584506",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.189181982514853",
+      "geolocation_lng": "-49.920430515407666",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.20619385789716",
+      "geolocation_lng": "-49.959992430751925",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.239809224536895",
+      "geolocation_lng": "-49.93498106411218",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.22216624450051",
+      "geolocation_lng": "-49.82337107366543",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.225135023313527",
+      "geolocation_lng": "-49.930615027468455",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.23385845406544",
+      "geolocation_lng": "-49.93138140452422",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.170255564553592",
+      "geolocation_lng": "-49.971393258548275",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.258959039213536",
+      "geolocation_lng": "-49.94416118238124",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.228553777145148",
+      "geolocation_lng": "-49.81160793670523",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.797923909153983",
+      "geolocation_lng": "-50.242599139131336",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.203287486814027",
+      "geolocation_lng": "-49.93878734569214",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.199991663338885",
+      "geolocation_lng": "-49.96044841271852",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.228189491257424",
+      "geolocation_lng": "-49.91859282416762",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10626786320593",
+      "geolocation_lng": "-50.17546191354498",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.191611364418023",
+      "geolocation_lng": "-49.96125880099834",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.230910564003985",
+      "geolocation_lng": "-49.973177361429066",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.218788273933892",
+      "geolocation_lng": "-49.98155027491485",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17503",
+      "geolocation_lat": "-22.20410036151737",
+      "geolocation_lng": "-49.952747898951245",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.2024456880374",
+      "geolocation_lng": "-49.96192260061167",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.22576286288971",
+      "geolocation_lng": "-49.82543765936235",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.2071119730798",
+      "geolocation_lng": "-49.95456869401001",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.226892412761472",
+      "geolocation_lng": "-49.82084284087686",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.15369567802703",
+      "geolocation_lng": "-49.96054842827242",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.23865558111079",
+      "geolocation_lng": "-49.968193930323395",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.206095737722865",
+      "geolocation_lng": "-49.93652603580701",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.104185262767068",
+      "geolocation_lng": "-50.18463791497199",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.200354953372948",
+      "geolocation_lng": "-49.941085243407",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.165973638830643",
+      "geolocation_lng": "-49.956564995252066",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18824699861502",
+      "geolocation_lng": "-49.95439116126143",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.254223976686475",
+      "geolocation_lng": "-49.933660347769596",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.179700519562612",
+      "geolocation_lng": "-49.96332753344107",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.235742566189657",
+      "geolocation_lng": "-49.973104859426364",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.206464135691885",
+      "geolocation_lng": "-49.960623986828516",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.246466716340983",
+      "geolocation_lng": "-49.927695507193455",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.181523778521527",
+      "geolocation_lng": "-49.96299917430317",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.09145562545066",
+      "geolocation_lng": "-50.18658212099331",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10277587137613",
+      "geolocation_lng": "-50.179789838988036",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.1961614454671",
+      "geolocation_lng": "-49.96717169608749",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.172899243407006",
+      "geolocation_lng": "-49.9598265642564",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.192139545934552",
+      "geolocation_lng": "-49.92142154287613",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.258633557591324",
+      "geolocation_lng": "-49.932481447544575",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.204329485429042",
+      "geolocation_lng": "-49.96549266180969",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.183195861503833",
+      "geolocation_lng": "-49.959105171244744",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.149968416325194",
+      "geolocation_lng": "-49.96247961019098",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.192583940331208",
+      "geolocation_lng": "-49.949188270615686",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.194149962924307",
+      "geolocation_lng": "-49.95192489058685",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.223024228739494",
+      "geolocation_lng": "-49.9358994085275",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.161211145709522",
+      "geolocation_lng": "-49.961607956431365",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.197704773241405",
+      "geolocation_lng": "-49.96388490966009",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.235295939494492",
+      "geolocation_lng": "-49.93045241909516",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22544180904842",
+      "geolocation_lng": "-49.93713569969415",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.213608516792643",
+      "geolocation_lng": "-49.94481492062436",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.2204890221923",
+      "geolocation_lng": "-49.94461092568933",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.1587219597496",
+      "geolocation_lng": "-49.955785825437026",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.107441506544696",
+      "geolocation_lng": "-50.173652514951144",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.222054435195325",
+      "geolocation_lng": "-49.94206718082403",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22369322093021",
+      "geolocation_lng": "-49.96097314793121",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.206977245628707",
+      "geolocation_lng": "-49.956583714957596",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.221036303912516",
+      "geolocation_lng": "-49.95416563835194",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.235085000000005",
+      "geolocation_lng": "-49.93901324999999",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.08959121946522",
+      "geolocation_lng": "-50.18809408145721",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.233933303912526",
+      "geolocation_lng": "-49.9379403871833",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.2049477621329",
+      "geolocation_lng": "-49.94224884179699",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.209769330284463",
+      "geolocation_lng": "-49.954035373853095",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.439606358501777",
+      "geolocation_lng": "-49.92351876655796",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.231882731162067",
+      "geolocation_lng": "-49.967888090011144",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.00811087187288",
+      "geolocation_lng": "-49.78523532559295",
+      "geolocation_city": "julio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21520762531019",
+      "geolocation_lng": "-49.94478091173756",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.11263814842123",
+      "geolocation_lng": "-50.170370257367225",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.207632726066098",
+      "geolocation_lng": "-49.950105359974636",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.248506307649713",
+      "geolocation_lng": "-49.93837519216573",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.197433557591324",
+      "geolocation_lng": "-49.930864454757945",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.197568939915318",
+      "geolocation_lng": "-49.93394613187379",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.248645401061747",
+      "geolocation_lng": "-49.918923884961586",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21254257784642",
+      "geolocation_lng": "-49.947726126983625",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.20002268720067",
+      "geolocation_lng": "-49.95112574355124",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.207723165520388",
+      "geolocation_lng": "-49.94111111684797",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.25623733611285",
+      "geolocation_lng": "-49.92779831487678",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.197392328819596",
+      "geolocation_lng": "-49.95612572726875",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22298311157595",
+      "geolocation_lng": "-49.95887467055226",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.096394625517444",
+      "geolocation_lng": "-50.19118042065357",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.207691718208054",
+      "geolocation_lng": "-49.95535897710349",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17513437192589",
+      "geolocation_lng": "-49.961527267038306",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.24144142301088",
+      "geolocation_lng": "-49.92148537446535",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.236012428312154",
+      "geolocation_lng": "-49.932347243106086",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.173402076640084",
+      "geolocation_lng": "-49.95680998088229",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.250179289197334",
+      "geolocation_lng": "-49.93862154815624",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.097493020180668",
+      "geolocation_lng": "-50.187204609189685",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.207612892867445",
+      "geolocation_lng": "-49.942220626695175",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.099814620504116",
+      "geolocation_lng": "-50.19148706506527",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.230386360811348",
+      "geolocation_lng": "-49.936593489035715",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21631700305842",
+      "geolocation_lng": "-49.94005375353456",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.235300872152145",
+      "geolocation_lng": "-49.98009074004776",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.221631182669757",
+      "geolocation_lng": "-49.82006071243377",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.2199166689442",
+      "geolocation_lng": "-49.94590410444384",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.100942006676753",
+      "geolocation_lng": "-50.19270863657543",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16490008742571",
+      "geolocation_lng": "-49.97378593089614",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.153431535291794",
+      "geolocation_lng": "-50.09527975450145",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.250558424296155",
+      "geolocation_lng": "-49.94021400434773",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.253668973079794",
+      "geolocation_lng": "-49.93081381265509",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.21835999999996",
+      "geolocation_lng": "-49.822569999999985",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.245148266321863",
+      "geolocation_lng": "-49.92282836683908",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16423503274658",
+      "geolocation_lng": "-49.967632278936144",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.211512218708517",
+      "geolocation_lng": "-49.96001755482136",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.232913789341566",
+      "geolocation_lng": "-49.91014661157595",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.204969292255754",
+      "geolocation_lng": "-49.96433750805008",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.23361027232379",
+      "geolocation_lng": "-49.98014184153295",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.245369134436825",
+      "geolocation_lng": "-49.91924167154288",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.201064045052476",
+      "geolocation_lng": "-49.94015215551125",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.242834639188647",
+      "geolocation_lng": "-49.9341115582838",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.227812297535877",
+      "geolocation_lng": "-49.96220287385308",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.190484132667777",
+      "geolocation_lng": "-49.93197464501702",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.213401129061094",
+      "geolocation_lng": "-49.97750849945173",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.194495367187983",
+      "geolocation_lng": "-49.96306778504239",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.207655064112192",
+      "geolocation_lng": "-49.968598940186986",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.209328692552198",
+      "geolocation_lng": "-49.942004869044496",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.196262551762942",
+      "geolocation_lng": "-49.96099326395056",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.23659370996594",
+      "geolocation_lng": "-49.927932188729876",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.194076169859766",
+      "geolocation_lng": "-49.96632992867446",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.255492024288323",
+      "geolocation_lng": "-49.943051395729945",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.15362699197894",
+      "geolocation_lng": "-50.09533068513146",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.240791639188647",
+      "geolocation_lng": "-49.93123249624907",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.179952383288146",
+      "geolocation_lng": "-49.923825108517526",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.255734394396647",
+      "geolocation_lng": "-49.92755140161",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.218891067471464",
+      "geolocation_lng": "-49.97719638171847",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.170203103105166",
+      "geolocation_lng": "-49.95540496179507",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.214687271954542",
+      "geolocation_lng": "-49.94159872374973",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.203416137111184",
+      "geolocation_lng": "-49.96159389647411",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.225510198421315",
+      "geolocation_lng": "-49.938321802894244",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.164450684430715",
+      "geolocation_lng": "-49.955160714265105",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.797283949167376",
+      "geolocation_lng": "-50.23882778815685",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.199596889260757",
+      "geolocation_lng": "-49.955339252293804",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.241529859282142",
+      "geolocation_lng": "-49.933422570777275",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.182304787956593",
+      "geolocation_lng": "-49.95980420053089",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.25677776602805",
+      "geolocation_lng": "-49.92656548765074",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.226148189738705",
+      "geolocation_lng": "-49.91759546571642",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.24678666363635",
+      "geolocation_lng": "-49.92996943826421",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.167510003606683",
+      "geolocation_lng": "-49.97802590536093",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21600397307979",
+      "geolocation_lng": "-49.952077726758596",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.2204890221923",
+      "geolocation_lng": "-49.94461092568933",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.178807591176614",
+      "geolocation_lng": "-49.923350365947236",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.234879970021375",
+      "geolocation_lng": "-49.939649198309176",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.21978050748783",
+      "geolocation_lng": "-49.974391334190514",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.105533882857003",
+      "geolocation_lng": "-50.16994943987772",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.23613488842404",
+      "geolocation_lng": "-49.92989458673321",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.21987746211552",
+      "geolocation_lng": "-49.936093575624724",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.2255178052098",
+      "geolocation_lng": "-49.95754028339157",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.108097693217967",
+      "geolocation_lng": "-50.164483362484795",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.217107012493475",
+      "geolocation_lng": "-49.97748246878062",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.223745882314763",
+      "geolocation_lng": "-49.93471568124175",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.253829286427376",
+      "geolocation_lng": "-49.9397719499105",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.223333064777634",
+      "geolocation_lng": "-49.93771826394345",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.22388191866763",
+      "geolocation_lng": "-49.824665739608335",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.170345368242113",
+      "geolocation_lng": "-49.97417718285164",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.205429342130707",
+      "geolocation_lng": "-49.958313805462865",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.43904959045684",
+      "geolocation_lng": "-49.921144430928386",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.09878829559775",
+      "geolocation_lng": "-50.18779285958413",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.236385945322866",
+      "geolocation_lng": "-49.91622090452421",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.22956165304883",
+      "geolocation_lng": "-49.96246622767212",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.213119195394988",
+      "geolocation_lng": "-49.9553828381903",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.156799416873458",
+      "geolocation_lng": "-49.97153304913721",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.20339639855159",
+      "geolocation_lng": "-49.93679908520401",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.206589062579127",
+      "geolocation_lng": "-49.94629947935129",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.228260838570158",
+      "geolocation_lng": "-49.81509520701363",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.010732403247328",
+      "geolocation_lng": "-49.791408080514515",
+      "geolocation_city": "j\u00falio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.19363241701043",
+      "geolocation_lng": "-49.95555761614632",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16183235553123",
+      "geolocation_lng": "-49.94833584791383",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.099848366029175",
+      "geolocation_lng": "-50.19194392679417",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.216779094090818",
+      "geolocation_lng": "-49.94252583014023",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.183961536931648",
+      "geolocation_lng": "-49.96791529625851",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.21731631782667",
+      "geolocation_lng": "-49.82301083946865",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.154689854290474",
+      "geolocation_lng": "-49.96404697807146",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17539",
+      "geolocation_lat": "-22.220736027631478",
+      "geolocation_lng": "-49.88095741805628",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.22996745767212",
+      "geolocation_lng": "-49.97097107937564",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.180749977523195",
+      "geolocation_lng": "-49.954996330284466",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.174945458154365",
+      "geolocation_lng": "-49.95611379169222",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22331921763181",
+      "geolocation_lng": "-49.935344135318424",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.15235452085834",
+      "geolocation_lng": "-50.09123509740942",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17533",
+      "geolocation_lat": "-22.21627475459014",
+      "geolocation_lng": "-49.94896046723708",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.21816963113857",
+      "geolocation_lng": "-49.93687065015291",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.11148518643388",
+      "geolocation_lng": "-50.172045413948645",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.176253299469117",
+      "geolocation_lng": "-49.92205677615559",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18498812626607",
+      "geolocation_lng": "-49.95091767129548",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.221755771742714",
+      "geolocation_lng": "-49.82173894568438",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.199119783937192",
+      "geolocation_lng": "-49.97033362291009",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17073845767212",
+      "geolocation_lng": "-49.95597394615958",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.220769060484038",
+      "geolocation_lng": "-49.95836355963186",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.259537842633712",
+      "geolocation_lng": "-49.93180774646543",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.194412131456865",
+      "geolocation_lng": "-49.95868778701064",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.204028431300177",
+      "geolocation_lng": "-49.93687197584976",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.205109111575958",
+      "geolocation_lng": "-49.960954812655075",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.241041679658696",
+      "geolocation_lng": "-49.93593442869434",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.107672380192078",
+      "geolocation_lng": "-50.167651953943526",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.185466526572455",
+      "geolocation_lng": "-49.95271314281396",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.181226411881802",
+      "geolocation_lng": "-49.96156993450284",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.218192136274457",
+      "geolocation_lng": "-49.95218368942236",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.203510108517527",
+      "geolocation_lng": "-49.93979494768881",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.179833591176624",
+      "geolocation_lng": "-49.92300747530148",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.220756402446728",
+      "geolocation_lng": "-49.93745379017829",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18432634617881",
+      "geolocation_lng": "-49.92730962082581",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.197418994171613",
+      "geolocation_lng": "-49.950656324311836",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.218257126839404",
+      "geolocation_lng": "-49.9331540173409",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.797919550904748",
+      "geolocation_lng": "-50.24022618124037",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.222907927001014",
+      "geolocation_lng": "-49.95819074409949",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.244733301258062",
+      "geolocation_lng": "-49.92266643958559",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17510",
+      "geolocation_lat": "-22.191081362031596",
+      "geolocation_lng": "-49.9510061885563",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.225395441097778",
+      "geolocation_lng": "-49.96080297472687",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.15262489425242",
+      "geolocation_lng": "-49.95708881432854",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.14686850874257",
+      "geolocation_lng": "-49.963391978908184",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.203073812106837",
+      "geolocation_lng": "-49.97105371302434",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17503",
+      "geolocation_lat": "-22.2300674189803",
+      "geolocation_lng": "-49.967818808745655",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23404427921401",
+      "geolocation_lng": "-49.938522768249754",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.227526344930123",
+      "geolocation_lng": "-49.95481067889049",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.2141943952944",
+      "geolocation_lng": "-49.949995853446765",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17533",
+      "geolocation_lat": "-22.217388709149358",
+      "geolocation_lng": "-49.94881297459493",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21751359331087",
+      "geolocation_lng": "-49.94562551936614",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.207803066333895",
+      "geolocation_lng": "-49.93874250819432",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17590",
+      "geolocation_lat": "-21.79805201791713",
+      "geolocation_lng": "-50.23864451313771",
+      "geolocation_city": "queiroz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.23173627591889",
+      "geolocation_lng": "-49.91399964431045",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.106593684528534",
+      "geolocation_lng": "-50.17285183514079",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.234313965029713",
+      "geolocation_lng": "-49.9127749679439",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.220198790501026",
+      "geolocation_lng": "-49.948052209798",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.17895527313487",
+      "geolocation_lng": "-49.96790785345836",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.249306733843042",
+      "geolocation_lng": "-49.929018013777345",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.215290927714477",
+      "geolocation_lng": "-49.97543602297649",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.21253194859327",
+      "geolocation_lng": "-49.94145254681173",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.184627235157187",
+      "geolocation_lng": "-49.92358418218797",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.102578806464088",
+      "geolocation_lng": "-50.16270117205435",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.226489528997675",
+      "geolocation_lng": "-49.92276150000001",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.211272594013447",
+      "geolocation_lng": "-49.94107012353077",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.146071823416143",
+      "geolocation_lng": "-49.9554283227464",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.164567297247412",
+      "geolocation_lng": "-49.95533432237861",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.24061041326678",
+      "geolocation_lng": "-49.93077613113858",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.243038555259176",
+      "geolocation_lng": "-49.92999220935227",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.175728644235978",
+      "geolocation_lng": "-49.954872650258416",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.212093804339364",
+      "geolocation_lng": "-49.94334607079379",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.200635347481143",
+      "geolocation_lng": "-49.94315325284206",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.1623538598574",
+      "geolocation_lng": "-49.96585631927522",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21380248320735",
+      "geolocation_lng": "-49.94739002109183",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.151182651682127",
+      "geolocation_lng": "-49.952390663194656",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21820849125743",
+      "geolocation_lng": "-49.942373453372966",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.20145612877264",
+      "geolocation_lng": "-49.939172481678135",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.24295753788448",
+      "geolocation_lng": "-49.921650449910494",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.182984680824028",
+      "geolocation_lng": "-49.954145631282806",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.146333077527157",
+      "geolocation_lng": "-50.09544095962126",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.096254194794362",
+      "geolocation_lng": "-50.18316250209883",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.166786702752578",
+      "geolocation_lng": "-49.958568728691816",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.171569600611686",
+      "geolocation_lng": "-49.95525054662704",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17390446874387",
+      "geolocation_lng": "-49.95993465871487",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.241915392174956",
+      "geolocation_lng": "-49.93285281556928",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.25633755176294",
+      "geolocation_lng": "-49.9340221290611",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.19938797224308",
+      "geolocation_lng": "-49.96254346433721",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.215849231307352",
+      "geolocation_lng": "-49.9482897233002",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.243255606440055",
+      "geolocation_lng": "-49.923232653759584",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.212313666964977",
+      "geolocation_lng": "-49.950892214130754",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.109925408084216",
+      "geolocation_lng": "-50.16891827198011",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.105200302385725",
+      "geolocation_lng": "-50.165481056328844",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17570",
+      "geolocation_lat": "-22.149688500000003",
+      "geolocation_lng": "-50.096128500000006",
+      "geolocation_city": "oriente",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.22148737246812",
+      "geolocation_lng": "-49.978703682209016",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.205263744258747",
+      "geolocation_lng": "-49.952287209945794",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.258435641410344",
+      "geolocation_lng": "-49.933724422009334",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.216911317790988",
+      "geolocation_lng": "-49.93757958090484",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.206423425760253",
+      "geolocation_lng": "-49.968123573835705",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.19177220122337",
+      "geolocation_lng": "-49.93688613558197",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17550",
+      "geolocation_lat": "-22.008325070424675",
+      "geolocation_lng": "-49.79062311686525",
+      "geolocation_city": "julio mesquita",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.204908503462452",
+      "geolocation_lng": "-49.96484974854289",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.179377965029715",
+      "geolocation_lng": "-49.960614038576956",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17503",
+      "geolocation_lat": "-22.224691592506503",
+      "geolocation_lng": "-49.96474258895682",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.182304787956593",
+      "geolocation_lng": "-49.95980420053089",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.247758497922522",
+      "geolocation_lng": "-49.924147871775624",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.219258023313515",
+      "geolocation_lng": "-49.951033690259095",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.190910097697493",
+      "geolocation_lng": "-49.96534137468981",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.218693925620588",
+      "geolocation_lng": "-49.940433229242224",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.14762736659455",
+      "geolocation_lng": "-49.96226558019147",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.232855137744366",
+      "geolocation_lng": "-49.925115150209514",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21330877701729",
+      "geolocation_lng": "-49.95886521987161",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.223753213716847",
+      "geolocation_lng": "-49.95245103857696",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.204859882366176",
+      "geolocation_lng": "-49.969479771230056",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.441249962928094",
+      "geolocation_lng": "-49.91736901287411",
+      "geolocation_city": "ocau\u00e7u",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.239177925616023",
+      "geolocation_lng": "-49.919569851664754",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.22028450596969",
+      "geolocation_lng": "-49.95133139872998",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17521",
+      "geolocation_lat": "-22.233671340267787",
+      "geolocation_lng": "-49.91269186219632",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.19184244157196",
+      "geolocation_lng": "-49.931903415344244",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.212777169692252",
+      "geolocation_lng": "-49.95749574822749",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.20572177185643",
+      "geolocation_lng": "-49.96006893588782",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.096831208413327",
+      "geolocation_lng": "-50.190323199505656",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.23422241106907",
+      "geolocation_lng": "-49.978409751526605",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.43717766583051",
+      "geolocation_lng": "-49.92309673763419",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.228702145709526",
+      "geolocation_lng": "-49.95408887607479",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.20625262531019",
+      "geolocation_lng": "-49.950857860667114",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.225743848462095",
+      "geolocation_lng": "-49.947876796006675",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.17675636040527",
+      "geolocation_lng": "-49.962486760963756",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.241804228143565",
+      "geolocation_lng": "-49.929683505828365",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.108852653917964",
+      "geolocation_lng": "-50.158534609665686",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10652018597485",
+      "geolocation_lng": "-50.16512789737836",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.178807591176614",
+      "geolocation_lng": "-49.923350365947236",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.108813580965798",
+      "geolocation_lng": "-50.16858718983654",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.204512117532726",
+      "geolocation_lng": "-49.949367929146234",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.221259964179083",
+      "geolocation_lng": "-49.94782073551475",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.23285681742517",
+      "geolocation_lng": "-49.942040496058645",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.251287336112842",
+      "geolocation_lng": "-49.93552482001268",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10486513077835",
+      "geolocation_lng": "-50.1690830666802",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.21049696421489",
+      "geolocation_lng": "-49.93895038068868",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.218157236193658",
+      "geolocation_lng": "-49.93486349901905",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.226891615875118",
+      "geolocation_lng": "-49.95588729892085",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.187828210658424",
+      "geolocation_lng": "-49.92167451734092",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.174117731894487",
+      "geolocation_lng": "-49.95470796364474",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17506",
+      "geolocation_lat": "-22.19686579212495",
+      "geolocation_lng": "-49.96157575448745",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.189689052455424",
+      "geolocation_lng": "-49.95559574770619",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.155380953124837",
+      "geolocation_lng": "-49.95811526488426",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.24711728781235",
+      "geolocation_lng": "-49.93905051526344",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.096760292961836",
+      "geolocation_lng": "-50.19417392163181",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.169455313347576",
+      "geolocation_lng": "-49.97302806578564",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21397700813676",
+      "geolocation_lng": "-49.96061510764546",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17505",
+      "geolocation_lat": "-22.20703336219633",
+      "geolocation_lng": "-49.9696931575105",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.089794338273233",
+      "geolocation_lng": "-50.19107628155076",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.25815864224707",
+      "geolocation_lng": "-49.92582310851754",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.102198909376266",
+      "geolocation_lng": "-50.1822023612941",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.219979982514857",
+      "geolocation_lng": "-49.93338954094288",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.189588758002635",
+      "geolocation_lng": "-49.96545171772466",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.11615230966374",
+      "geolocation_lng": "-50.157663398525706",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.243131691223677",
+      "geolocation_lng": "-49.93009518362288",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18649513183106",
+      "geolocation_lng": "-49.93296502761269",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.219428017485143",
+      "geolocation_lng": "-49.94727755759132",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17514",
+      "geolocation_lat": "-22.18690686816894",
+      "geolocation_lng": "-49.93413891410349",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.180580805380913",
+      "geolocation_lng": "-49.95713492987761",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17524",
+      "geolocation_lat": "-22.240393501529205",
+      "geolocation_lng": "-49.935652873853094",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.231214748542897",
+      "geolocation_lng": "-49.94154578864908",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.20299093727279",
+      "geolocation_lng": "-49.942290158347234",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.190675510964265",
+      "geolocation_lng": "-49.963808535114495",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.209863720524407",
+      "geolocation_lng": "-49.93931845459877",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.181084738271117",
+      "geolocation_lng": "-49.955316056062095",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.250112600611683",
+      "geolocation_lng": "-49.940949174303164",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.16158209463907",
+      "geolocation_lng": "-49.96392694921801",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17516",
+      "geolocation_lat": "-22.22248151096427",
+      "geolocation_lng": "-49.91475991326678",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17522",
+      "geolocation_lat": "-22.24903278450855",
+      "geolocation_lng": "-49.93469079218919",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10621650727248",
+      "geolocation_lng": "-50.16979853246002",
+      "geolocation_city": "pomp\u00e9ia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.21435250957929",
+      "geolocation_lng": "-49.9470044716948",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17527",
+      "geolocation_lat": "-22.21396175936294",
+      "geolocation_lng": "-49.974697748831346",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.1739832872641",
+      "geolocation_lng": "-49.96421730183504",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10528976877725",
+      "geolocation_lng": "-50.17960314354265",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.159680013878454",
+      "geolocation_lng": "-49.94513854371286",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.214045747908223",
+      "geolocation_lng": "-49.9444834875226",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.224170433012038",
+      "geolocation_lng": "-49.93947109316937",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.235630427145235",
+      "geolocation_lng": "-49.97434598473654",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.15870204604",
+      "geolocation_lng": "-49.96291757279324",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.1649969708581",
+      "geolocation_lng": "-49.97377763849616",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17515",
+      "geolocation_lat": "-22.21107810268915",
+      "geolocation_lng": "-49.939697441571965",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.160992797916574",
+      "geolocation_lng": "-49.946577018333706",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.173273018751445",
+      "geolocation_lng": "-49.95608654148399",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.163243840743785",
+      "geolocation_lng": "-49.952443185707324",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.18093436356674",
+      "geolocation_lng": "-49.96103428656632",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17526",
+      "geolocation_lat": "-22.23723251151253",
+      "geolocation_lng": "-49.977992656529565",
+      "geolocation_city": "mar\u00edlia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17525",
+      "geolocation_lat": "-22.229242491257423",
+      "geolocation_lng": "-49.96067576019965",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17523",
+      "geolocation_lat": "-22.25884813266778",
+      "geolocation_lng": "-49.93895414501702",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.22790443519532",
+      "geolocation_lng": "-49.934535071469774",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.21520719539499",
+      "geolocation_lng": "-49.953052980293165",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.204058448237063",
+      "geolocation_lng": "-49.9369320313636",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17500",
+      "geolocation_lat": "-22.21770077185643",
+      "geolocation_lng": "-49.952058935887806",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17512",
+      "geolocation_lat": "-22.154139481822366",
+      "geolocation_lng": "-49.950651142939556",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17509",
+      "geolocation_lat": "-22.216856563419697",
+      "geolocation_lng": "-49.93974142437527",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17540",
+      "geolocation_lat": "-22.44007312428675",
+      "geolocation_lng": "-49.92468812337606",
+      "geolocation_city": "ocaucu",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17520",
+      "geolocation_lat": "-22.23746027699232",
+      "geolocation_lng": "-49.92518590521669",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17560",
+      "geolocation_lat": "-22.223974940523913",
+      "geolocation_lng": "-49.82523181830131",
+      "geolocation_city": "vera cruz",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17519",
+      "geolocation_lat": "-22.231646999999995",
+      "geolocation_lng": "-49.93634298182237",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17507",
+      "geolocation_lat": "-22.18188378934157",
+      "geolocation_lng": "-49.969806946707855",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17513",
+      "geolocation_lat": "-22.199567207651842",
+      "geolocation_lng": "-49.942382492147075",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.22774217346644",
+      "geolocation_lng": "-49.96016859048412",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17580",
+      "geolocation_lat": "-22.10754783336438",
+      "geolocation_lng": "-50.16600361750039",
+      "geolocation_city": "pompeia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17502",
+      "geolocation_lat": "-22.214294664723866",
+      "geolocation_lng": "-49.959903489035725",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17501",
+      "geolocation_lat": "-22.22158668720068",
+      "geolocation_lng": "-49.94224724355126",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17511",
+      "geolocation_lat": "-22.171643167483218",
+      "geolocation_lng": "-49.95948295473231",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    },
+    {
+      "geolocation_zip_code_prefix": "17504",
+      "geolocation_lat": "-22.212981975476982",
+      "geolocation_lng": "-49.95242681272553",
+      "geolocation_city": "marilia",
+      "geolocation_state": "SP"
+    }
+  ]
+}
