@@ -2,3 +2,8 @@ __pycache__
 .env
 .vscode/*
 .venv
+.DS_Store
+submission/.DS_Store
+submission/notebooks/.DS_Store
+submission/notebooks/.ipynb_checkpoints/
+submission/output/logs/

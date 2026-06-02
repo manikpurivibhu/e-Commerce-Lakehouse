@@ -13,12 +13,6 @@ services:
       - RATE_LIMIT_RETRY_AFTER=${RATE_LIMIT_RETRY_AFTER:-2}
       - API_USERNAME=${API_USERNAME:-candidate}
       - API_PASSWORD=${API_PASSWORD:-blue-owls-2026}
-    healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health')"]
-      interval: 10s
-      timeout: 5s
-      retries: 3
-      start_period: 10s
 
   notebook:
     image: jupyter/pyspark-notebook:latest
@@ -33,5 +27,25 @@ services:
       - API_PASSWORD=${API_PASSWORD:-blue-owls-2026}
     command: start-notebook.sh --NotebookApp.token='' --NotebookApp.password=''
     depends_on:
-      mock-api:
-        condition: service_healthy
+      - mock-api
+
+  airflow:
+    image: jupyter/pyspark-notebook:latest
+    container_name: airflow
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./submission:/home/jovyan/work
+      - ./airflow:/home/jovyan/airflow
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - AIRFLOW_HOME=/home/jovyan/airflow
+      - AIRFLOW__CORE__DAGS_FOLDER=/home/jovyan/work/dags
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+    depends_on:
+      - mock-api
+    command: >
+      bash -c "
+      pip install apache-airflow==3.2.1 papermill pyspark==3.5.0 delta-spark==3.2.0 &&
+      airflow standalone
+      "

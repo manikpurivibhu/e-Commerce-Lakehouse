@@ -1,0 +1,5 @@
+pyspark==3.5.0
+delta-spark
+jupyter
+apache-airflow==3.2.1
+papermill
